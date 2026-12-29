@@ -312,7 +312,7 @@ footer{margin-top:clamp(40px,5vw,72px);background:#0a0e1a;padding-block:44px 52p
 footer .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr);gap:32px 64px}
 footer b{display:block;color:var(--ink);font-weight:600;margin-bottom:6px}footer li{margin-top:5px}footer li a{text-decoration:none;color:var(--ink2)}footer li a:hover{color:var(--sky)}footer p+p{margin-top:10px}
 /* paper list */
-.find{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.find>:first-child{grid-column:span 2}.find{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
 .find label{font-size:13px;color:var(--ink3);display:block}
 .find input,.find select{width:100%;margin-top:5px;font:inherit;font-size:15px;color:var(--ink);background:var(--surface);border:0;border-radius:14px;padding:11px 14px;appearance:none;-webkit-appearance:none}
 .find select{background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2398a0b8' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:34px}
@@ -347,3 +347,5 @@ footer b{display:block;color:var(--ink);font-weight:600;margin-bottom:6px}footer
 @media (max-width:900px){.fr.h2 .r{grid-template-columns:minmax(0,1fr) auto}.fr.h2 .r>.v{grid-row:1;grid-column:2;align-self:start}.fr.h2 .r>.v:last-child{grid-row:1;grid-column:2;align-self:end;display:block;text-align:right;font-size:13px}.fr.h2 .r>.v:last-child b{font-size:13px}}
 @media (max-width:640px){.gh{flex-wrap:wrap;gap:1px 11px}.gh small{flex-basis:100%;margin-left:24px}.pl li{margin-inline:-12px;padding-inline:12px}}
 @media (max-width:360px){.chips{grid-template-columns:minmax(0,1fr)}}
+#money .tbl th{white-space:normal}#money .tbl b{color:var(--ink);font-weight:600}#money .defs a{font-size:15px}.sec h3.sub+p{margin-top:8px}
+@media (max-width:640px){.find>:first-child{grid-column:1/-1}}

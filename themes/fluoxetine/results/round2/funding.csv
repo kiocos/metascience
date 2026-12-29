@@ -1,0 +1,6 @@
+group,reports,abstract_only,further_reports,median_year,size_known,median_size,reliable,usable with limits,not reliable,not evidence on patients,bias_low,bias_some,bias_high,high_randomisation,high_deviations,high_missing,high_measurement,high_selection,concealment_adequate,concealment_known,too_small,primary_named,primary_known
+maker,177,6,62,1998,106,121.0,5,131,39,2,0,66,111,7,25,90,8,24,16,153,82,103,171
+rival maker,105,4,27,2002,70,237.0,4,86,14,1,0,50,55,6,10,37,5,22,14,94,40,68,104
+mixed,121,8,34,2003,78,55.0,4,70,43,4,0,51,70,6,18,57,7,29,21,102,82,70,118
+public or none,351,10,121,2010,289,70.0,14,177,145,15,8,149,194,22,67,114,34,78,101,317,231,190,343
+not stated,393,193,86,2003,294,62.0,1,186,198,8,0,159,234,26,71,106,81,90,15,338,262,93,372

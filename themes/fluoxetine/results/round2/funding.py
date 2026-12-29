@@ -1,0 +1,27 @@
+"""funding.py: ratings of the 1,147 randomised trial reports by who paid -> funding.csv (one row per group) and funding_model.csv.
+The model asks whether a group differs from publicly funded reports after allowing for study design, year and abstract-only reading (logistic regression; standard errors clustered by trial)."""
+import pathlib, numpy as np, pandas as pd
+H = pathlib.Path(__file__).resolve().parent; rd = lambda f: pd.read_csv(f, dtype=str, keep_default_na=False)
+P = rd(H/'papers2.csv'); A = rd(H.parent/'all_papers/all_papers.csv').set_index('paper')
+G = ['maker', 'rival maker', 'mixed', 'public or none', 'not stated']
+t = P[P.q_tool.eq('RoB2')].copy(); t['f'] = t.funding.replace({'none': 'public or none', 'public or charity': 'public or none'}); assert len(t) == 1147 and set(t.f) == set(G)
+t['val'] = [v or A.validity.get(p, '') for v, p in zip(t.validity, t.paper)]
+t.loc[t.paper.isin(['10.1016--s0029-7844(02)02166-x', '10.1016--s2215-0366(19)30215-9']), 'val'] = 'usable with limits'  # lowered on the second reading, see REPORT.md
+t['pr'] = [p or A.problems.get(k, '') for p, k in zip(t.problems, t.paper)]; t['y'] = pd.to_numeric(t.year, errors='coerce'); t['size'] = pd.to_numeric(t.n, errors='coerce'); out = []
+for g in G:
+    q = t[t.f.eq(g)]; r = dict(group=g, reports=len(q), abstract_only=q.source.eq('abstract only').sum(), further_reports=q.design.eq('secondary report').sum(), median_year=int(q.y.median()), size_known=q['size'].notna().sum(), median_size=q['size'].median())
+    for v in ('reliable', 'usable with limits', 'not reliable', 'not evidence on patients'): r[v] = q.val.eq(v).sum()
+    for v in ('low', 'some', 'high'): r['bias_'+v] = q.q_overall.eq(v).sum()
+    for d in ('randomisation', 'deviations', 'missing', 'measurement', 'selection'): r['high_'+d] = q['q_'+d].eq('high').sum()
+    r['concealment_adequate'], r['concealment_known'] = q.t_concealment.eq('adequate').sum(), q.t_concealment.ne('').sum(); r['too_small'] = q.pr.str.contains('too small').sum(); r['primary_named'], r['primary_known'] = q.t_primary_named.eq('yes').sum(), q.t_primary_named.ne('').sum(); out.append(r)
+pd.DataFrame(out).to_csv(H/'funding.csv', index=False)
+def model(q, y, size=False):
+    q = q[q['size'].gt(0)] if size else q; y = y.loc[q.index].astype(float).values; ks = [g for g in G if g != 'public or none']; X = [np.ones(len(q))] + [q.f.eq(k).astype(float).values for k in ks]
+    X += [z for z in (q.design.eq(d).astype(float).values for d in ('rct active', 'rct add-on', 'rct other', 'rct relapse', 'secondary report', 'pharmacology')) if z.sum() > 5] + [q.source.eq('abstract only').astype(float).values]
+    yy = ((q.y-2003)/10).fillna(0).values; X += [yy, yy**2] + ([np.log(q['size'].values)] if size else []); X = np.column_stack(X); b = np.zeros(X.shape[1])
+    for _ in range(80): p = 1/(1+np.exp(-X@b)); I = np.linalg.pinv(X.T@(X*(p*(1-p))[:, None])); b = b + I@(X.T@(y-p))
+    c = [n or k for n, k in zip(q.trial_name, q.paper)]; S = pd.DataFrame(X*(y-p)[:, None]).groupby(c).sum().values; m = len(S); se = np.sqrt(np.diag(I@(S.T@S)@I)*m/(m-1))
+    return [(k, len(q), *np.exp([b[i], b[i]-1.96*se[i], b[i]+1.96*se[i]]).round(2)) for i, k in enumerate(ks, 1)]
+e = t[t.val.ne('not evidence on patients')]; M = [('high risk of bias', '', t, t.q_overall.eq('high')), ('high risk of bias', 'and size', t, t.q_overall.eq('high')), ('not reliable', '', e, e.val.eq('not reliable')), ('not reliable', 'and size', e, e.val.eq('not reliable'))]
+m = pd.DataFrame([(o, 'design, year, abstract only ' + s, *r) for o, s, q, y in M for r in model(q, y, bool(s))], columns='outcome adjusted_for group reports odds_ratio lo hi'.split()); m.to_csv(H/'funding_model.csv', index=False)
+if __name__ == '__main__': print(pd.DataFrame(out).T.to_string()); print(m.to_string())

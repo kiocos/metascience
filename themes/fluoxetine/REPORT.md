@@ -285,6 +285,20 @@ Counts are out of the 2,793 papers added in this round. The first 756 show the s
 - The files of the US regulator held numbers that the journals did not give for OCD, panic disorder and premenstrual dysphoria. They changed no verdict, but they made panic disorder less sure.
 - About a dozen more registered trials have no result anywhere I could find, most of them small.
 
+### Ratings by who paid
+
+| Who paid | Trial reports | Not reliable | High risk of bias | High risk from people leaving early or missing results |
+|---|---|---|---|---|
+| Maker of Prozac | 177 | 39 (22%) | 111 (63%) | 90 (51%) |
+| Maker of a rival drug | 105 | 14 (13%) | 55 (52%) | 37 (35%) |
+| Company and others | 121 | 43 (36%) | 70 (58%) | 57 (47%) |
+| Public, charity or no funding | 351 | 145 (41%) | 194 (55%) | 114 (32%) |
+| Not stated | 393 | 198 (50%) | 234 (60%) | 106 (27%) |
+
+- After allowing for study type, year and abstract-only reading, high risk of bias is not clearly more common when the maker of Prozac paid than with public funding (odds ratio 1.27, 0.79 to 2.06). It is more common when the funder is unknown (1.77, 1.19 to 2.63).
+- Unreliable conclusions are less common when the maker paid (0.44, 0.27 to 0.73), but not clearly so once trial size is counted (0.60, 0.32 to 1.11).
+- For 193 of the 393 "not stated" reports only the abstract was seen. The ratings were not blind to the funder. Script: `results/round2/funding.py`.
+
 ### Papers whose main claim should not be reused
 
 I checked the deciding numbers of these in the paper itself. Most look like data entry or copying errors.

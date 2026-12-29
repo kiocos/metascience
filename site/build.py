@@ -28,6 +28,7 @@ def link(doi, pmid): return f'https://doi.org/{doi}' if doi else f'https://pubme
 two = P.set_index('paper'); SLUG = {}
 for c in C:
     for k in c['papers']: SLUG.setdefault(cond(k), c['slug'])
+PAY = {'maker': 'Maker of Prozac', 'rival maker': 'Maker of a rival drug', 'mixed': 'Company and others', 'public or charity': 'Public, charity or no funding', 'none': 'Public, charity or no funding', 'not stated': 'Not stated'}
 rows, DOI = [], {}
 # second reading changed these ratings of the first round (REPORT.md counts them the same way)
 CHANGED = {'10.1016--s2215-0366(19)30215-9': 'Lowered from reliable on a second reading: 153 of the 260 planned people took part, and the range still holds a worthwhile benefit.',
@@ -36,7 +37,7 @@ def put(r, typ, con, src):
     val = 'usable with limits' if r.paper in CHANGED else two.validity.get(r.paper, '') or r.validity; why = CHANGED.get(r.paper) or r.why_validity
     v = RATE.index(val) if val in RATE else 4; b = two.q_overall.get(r.paper, '') if two.q_tool.get(r.paper, '') in ('RoB2', 'ROBINS-I') else ''
     b = {'some': 'some concerns'}.get(b, b); c = cond(con); text = lambda x: re.sub(r'\s+', ' ', x).strip()
-    rows.append([text(html.unescape(re.sub(r'<[^>]+>', '', r.title))).rstrip('.'), r.year, link(r.doi, r.pmid), TYPE[typ], c, v, b, text(r.bottom_line), text(why), 1 if src == 'abstract only' else 0, SLUG.get(c, '')])
+    rows.append([text(html.unescape(re.sub(r'<[^>]+>', '', r.title))).rstrip('.'), r.year, link(r.doi, r.pmid), TYPE[typ], c, v, b, text(r.bottom_line), text(why), 1 if src == 'abstract only' else 0, SLUG.get(c, ''), PAY[two.funding[r.paper]] if two.q_tool.get(r.paper, '') == 'RoB2' else ''])
 for r in A.itertuples(): put(r, two.design.get(r.paper, '') or r.kind, two.condition.get(r.paper, '') or cond1(r.topic), two.source.get(r.paper, '') or r.source)
 for r in P[P.job.eq('NEW')].itertuples(): put(r, r.design, r.condition, r.source)
 for r in list(A.itertuples()) + list(P.itertuples()): DOI[r.paper] = link(r.doi, r.pmid)
@@ -163,7 +164,21 @@ rob, rev, obs = q('RoB2', ['low', 'some', 'high']), q('AMSTAR2', ['high', 'moder
 BC = [('Best rating', 'var(--gain)'), ('Middle rating', 'var(--warn)'), ('Poor rating', 'var(--harm)')]
 V['bias'] = stack([('Randomised trials', 'RoB 2: low, some concerns, high', rob), ('Studies without randomisation', 'ROBINS-I: moderate, serious, critical', obs[1:]), ('Reviews', 'AMSTAR-2: high or moderate, low, critically low', [rev[0]+rev[1], rev[2], rev[3]])], BC); print('bias', rob, obs, rev)
 rt = P[P.q_tool.eq('RoB2')].funding.value_counts(); fund = [rt['maker'], rt['rival maker'], rt['mixed'], rt['public or charity'] + rt['none'], rt['not stated']]; assert sum(fund) == 1147 and sum(fund[:3]) == 403, fund
-V['fund'] = stack([('Who paid', '1,147 trial reports', fund)], [('Maker of Prozac', '#e84d78'), ('Maker of a rival drug', '#e9b04e'), ('Company and others', '#c79bd8'), ('Public, charity or no funding', '#2fbf95'), ('Not stated', '#949db8')])
+PC = dict(zip(dict.fromkeys(PAY.values()), ['#e84d78', '#e9b04e', '#c79bd8', '#2fbf95', '#949db8'])); V['fund'] = stack([('Who paid', '1,147 trial reports', fund)], list(PC.items()))
+FU, FM = rd(R/'funding.csv'), rd(R/'funding_model.csv'); FU.index = list(PC)
+for c in FU.columns[1:]: FU[c] = FU[c].astype(float)
+for j, (g, u) in enumerate(FU.iterrows()):
+    mine = [r for r in rows if r[11] == g]; assert len(mine) == u.reports == fund[j] and [sum(r[5] == k for r in mine) for k in range(4)] == [u[x] for x in RATE] and sum(r[6] == 'high' for r in mine) == u.bias_high, g
+pct = lambda a, b: f'{100*a/b:.0f}%'
+V['pay_rate'] = stack([(g, f'{num(u.reports)} reports', [int(u[x]) for x in RATE]) for g, u in FU.iterrows()], RC + [('Not evidence on patients', 'var(--mid)')])
+V['pay_bias'] = stack([(g, f'{pct(u.bias_high, u.reports)} at high risk', [int(u[x]) for x in ('bias_low', 'bias_some', 'bias_high')]) for g, u in FU.iterrows()], [('Low', 'var(--gain)'), ('Some concerns', 'var(--warn)'), ('High', 'var(--harm)')])
+DOM = [('missing', 'People left early or results are missing'), ('deviations', 'Treatment not followed, or people left out of the analysis'), ('selection', 'Results may have been picked from many'), ('measurement', 'How the results were measured'), ('randomisation', 'How people were assigned to groups')]
+def dcell(v): return f'<b>{v:.0f}%</b>' if v >= 30 else f'{v:.0f}%'
+V['pay_dom'] = table(['Source of bias', *PC], [[n, *(dcell(100*u['high_' + k]/u.reports) for _, u in FU.iterrows())] for k, n in DOM], (1, 2, 3, 4, 5))
+orr = lambda o, g, sz=False: (lambda m: f'{f2(m.odds_ratio)} times the odds, {f2(m.lo)} to {f2(m.hi)}')(FM[FM.outcome.eq(o) & FM.group.eq(g) & FM.adjusted_for.str.endswith('and size').eq(sz)].iloc[0])
+for k, g in enumerate(PC):
+    u = FU.loc[g]; V.update({f'p{k}n': num(u.reports), f'p{k}nr': num(u['not reliable']), f'p{k}hi': num(u.bias_high), f'p{k}ms': pct(u.high_missing, u.reports), f'p{k}ca': num(u.concealment_adequate), f'p{k}ck': num(u.concealment_known), f'p{k}sz': f'{u.median_size:.0f}', f'p{k}ab': num(u.abstract_only), f'p{k}ft': num(u.reports - u.abstract_only), f'p{k}sm': pct(u.too_small, u.reports), f'p{k}pn': pct(u.primary_named, u.primary_known), f'p{k}fr': num(u.further_reports), f'p{k}c': PC[g]})
+V.update(paysz=num(FU.size_known.sum()), or_hi_maker=orr('high risk of bias', 'maker'), or_hi_ns=orr('high risk of bias', 'not stated'), or_nr_maker=orr('not reliable', 'maker'), or_nr_maker_sz=orr('not reliable', 'maker', True), or_nr_rival=orr('not reliable', 'rival maker'), or_nr_rival_sz=orr('not reliable', 'rival maker', True))
 sup = lambda v: int(P[P.job.eq('NEW')].supported.eq(v).sum() + A.supported.eq(v).sum()); V['sup'] = stack([('Conclusion supported by the paper’s own data', '3,549 papers', [sup('yes'), sup('partly'), sup('no'), 3549 - sup('yes') - sup('partly') - sup('no')])], [('Yes', 'var(--gain)'), ('Partly', 'var(--warn)'), ('No', 'var(--harm)'), ('Does not apply or cannot be judged', 'var(--mid)')]); print('supported', sup('yes'), sup('partly'), sup('no'))
 md = (F/'REPORT.md').read_text(); md = md[md.index('### Papers whose main claim should not be reused'):md.index('### Do the weak papers')]
 ml = lambda t: re.sub(r'\[([^\]]+)\]\(([^)\s]*(?:\([^)]*\)[^)\s]*)*)\)', r'<a href="\2">\1</a>', e(t, quote=False))
