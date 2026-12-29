@@ -297,6 +297,7 @@ Counts are out of the 1,819 core papers added in this round.
 
 - After allowing for study type and year, high risk of bias is not clearly more common when the maker of Prozac paid than with public funding (odds ratio 1.17, 0.69 to 1.99). It is more common when the funder is unknown (1.59, 1.03 to 2.45).
 - Unreliable conclusions are less common when the maker paid (0.37, 0.22 to 0.63). Part of that comes from larger trials: once size is counted the gap is smaller and only just clear (0.49, 0.24 to 0.99).
+- Across all 2,352 core papers, the share rated not reliable is 72 of 253 (28%) for the maker of Prozac, 14 of 117 (12%) for a rival maker, 61 of 177 (34%) for company and others, 260 of 789 (33%) for public, charity or no funding, and 363 of 1,016 (36%) where the funder is not stated. The mix of papers differs: 458 of those 1,016 are case reports or case series. Outside randomised trials the maker's papers do no better than publicly funded ones (38 of 82, 46%, against 143 of 331, 43%, leaving out papers that are not evidence on patients).
 - The ratings were not blind to the funder. Script: `results/round2/funding.py`.
 
 ### Papers whose main claim should not be reused

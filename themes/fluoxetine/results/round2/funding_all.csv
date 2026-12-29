@@ -1,0 +1,11 @@
+group,kind,papers,case_reports,reliable,usable with limits,not reliable,not evidence on patients
+maker,trial report,159,0,5,118,34,2
+maker,other,94,3,0,44,38,12
+rival maker,trial report,89,0,4,76,9,0
+rival maker,other,28,1,1,15,5,7
+mixed,trial report,104,0,4,58,38,4
+mixed,other,73,2,0,36,23,14
+public or none,trial report,290,0,14,147,117,12
+public or none,other,499,46,7,181,143,168
+not stated,trial report,173,0,1,69,98,5
+not stated,other,843,458,0,289,265,289

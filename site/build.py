@@ -178,7 +178,10 @@ for c in FU.columns[1:]: FU[c] = FU[c].astype(float)
 for j, (g, u) in enumerate(FU.iterrows()):
     mine = [r for r in core if r[11] == g]; assert len(mine) == u.reports == fund[j] and [sum(r[5] == k for r in mine) for k in range(4)] == [u[x] for x in RATE] and sum(r[6] == 'high' for r in mine) == u.bias_high, g
 pct = lambda a, b: f'{100*a/b:.0f}%'
-V['pay_rate'] = stack([(g, f'{num(u.reports)} reports', [int(u[x]) for x in RATE]) for g, u in FU.iterrows()], RC + [('Not evidence on patients', 'var(--other)')])
+FA = rd(R/'funding_all.csv'); FA[FA.columns[2:]] = FA[FA.columns[2:]].astype(int); FT = FA.groupby('group', sort=False)[list(FA.columns[2:])].sum(); FT.index = PC; FO = FA[FA.kind.eq('other')].set_index('group')
+assert FT.papers.sum() == len(core) and [int(FT[x].sum()) for x in RATE] == n; judged = lambda g: pct(FO['not reliable'][g], FO.papers[g] - FO['not evidence on patients'][g])
+V.update(a4n=num(FT.papers['Funder not known']), a4c=num(FT.case_reports['Funder not known']), o_maker=judged('maker'), o_public=judged('public or none'))
+V['pay_rate'] = stack([(g, f'{num(u.papers)} papers', [int(u[x]) for x in RATE]) for g, u in FT.iterrows()], RC + [('Not evidence on patients', 'var(--other)')])
 V['pay_bias'] = stack([(g, f'{pct(u.bias_high, u.reports)} at high risk', [int(u[x]) for x in ('bias_low', 'bias_some', 'bias_high')]) for g, u in FU.iterrows()], [('Low', 'var(--gain)'), ('Some concerns', 'var(--warn)'), ('High', 'var(--harm)')])
 DOM = [('missing', 'People left early or results are missing'), ('deviations', 'Treatment not followed, or people left out of the analysis'), ('selection', 'Results may have been picked from many'), ('measurement', 'How the results were measured'), ('randomisation', 'How people were assigned to groups')]
 def dcell(v): return f'<b>{v:.0f}%</b>' if v >= 30 else f'{v:.0f}%'
@@ -191,9 +194,9 @@ NW = PC2[PC2.job.eq('NEW')]; prob = lambda s: f"{100*NW.problems.str.contains(s)
 V.update(paysz=num(FU.size_known.sum()), or_hi_maker=orr('high risk of bias', 'maker'), or_hi_ns=orr('high risk of bias', 'not stated'), or_nr_maker=orr('not reliable', 'maker'), or_nr_maker_sz=orr('not reliable', 'maker', True), or_nr_rival=orr('not reliable', 'rival maker'), or_nr_rival_sz=orr('not reliable', 'rival maker', True))
 sup = lambda v: int(P[P.job.eq('NEW') & P.paper.map(CORE)].supported.eq(v).sum() + A[A.paper.map(CORE)].supported.eq(v).sum()); V['sup'] = stack([('Conclusion supported by the paper’s own data', '2,352 core papers', [sup('yes'), sup('partly'), sup('no'), 2352 - sup('yes') - sup('partly') - sup('no')])], [('Yes', 'var(--gain)'), ('Partly', 'var(--warn)'), ('No', 'var(--harm)'), ('Does not apply or cannot be judged', 'var(--mid)')]); print('supported', sup('yes'), sup('partly'), sup('no'))
 md = (F/'REPORT.md').read_text(); md = md[md.index('### Papers whose main claim should not be reused'):md.index('### Do the weak papers')]
-ml = lambda t: re.sub(r'\[([^\]]+)\]\(([^)\s]*(?:\([^)]*\)[^)\s]*)*)\)', r'<a href="\2">\1</a>', e(t, quote=False))
+ml = lambda t: re.sub(r'\[([^\]]+)\]\(([^()\s]*(?:\([^)]*\)[^()\s]*)*)\)', r'<a href="\2">\1</a>', e(t, quote=False))
 fl = [[x.strip() for x in l.strip('|').split('|')] for l in md.splitlines() if l.startswith('| [')]; V['flaws'] = '<div class="flaw">' + ''.join(f'<div><h3>{ml(a)}</h3><p><span>Claims:</span> {ml(b)}<br><span>Problem:</span> {ml(c)}</p></div>' for a, b, c in fl) + '</div>'; V['nflaws'] = str(len(fl))
-V['flaws2'] = '<ul class="pts" style="margin-top:0">' + ''.join(f'<li>{ml(l[2:])}</li>' for l in md.splitlines() if l.startswith('- [')) + '</ul>'
+V['flaws2'] = '<ul class="pts">' + ''.join(f'<li>{ml(l[2:])}</li>' for l in md.splitlines() if l.startswith('- [')) + '</ul>'
 V['cover'] = stack([('Papers found', f'{num(3549 + never - 6)} in all', [full, passing, abst, off, never])], [('Core: full text, mainly about fluoxetine', 'var(--gain)'), ('Full text, fluoxetine in passing', 'var(--other)'), ('Abstract only', 'var(--warn)'), ('Another subject, or unusable file', 'var(--unknown)'), ('Never obtained, not read', 'var(--mid)')]); V['field'] = ','.join(map(str, n))
 
 # ---------- pages ----------
