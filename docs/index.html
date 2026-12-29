@@ -31,12 +31,11 @@
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:56px;background:var(--ground)}
 body{margin:0;color:var(--ink);font:400 16px/1.6 var(--body);overflow-x:clip}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 -.2'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
 h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0;padding:0}
 ul,ol{list-style:none}
 h1,h2,h3,h4{font-family:var(--display);text-wrap:balance;letter-spacing:-.01em}
 h1{font-size:clamp(36px,4.2vw,58px);line-height:1;font-weight:700;letter-spacing:-.035em}
-h2{font-size:clamp(28px,2.9vw,40px);line-height:1.1;font-weight:700;letter-spacing:-.022em;max-width:26ch}
+h2{font-size:clamp(28px,2.9vw,40px);line-height:1.1;font-weight:700;letter-spacing:-.022em;max-width:36ch}
 h3{font-size:18px;line-height:1.3;font-weight:600}
 h4{font:600 17px/1.35 var(--display)}
 a{color:inherit;text-decoration-color:var(--sky);text-decoration-thickness:2px;text-underline-offset:3px;transition:color .2s}
@@ -52,17 +51,15 @@ section{padding-block:clamp(56px,6.5vw,96px)}
 .sw.gain{background:var(--gain)} .sw.harm{background:var(--harm)}
 .mk{width:14px;height:14px;border-radius:50%;flex:none}
 
-/* floating contents: a capsule that fills as you read */
+/* contents */
 .nav{position:fixed;z-index:40;top:14px;left:50%;transform:translate(-50%,-90px);transition:transform .6s var(--out);display:flex;gap:1px;align-items:center;padding:4px;border-radius:99px;background:rgba(22,29,48,.72);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 12px 40px rgba(4,7,16,.5);max-width:calc(100% - 24px)}
 .nav.on,.nav:focus-within{transform:translate(-50%,0)}
 .nav a{padding:4px 10px;border-radius:99px;font-size:13px;font-weight:500;line-height:1.3;text-decoration:none;color:var(--ink2);white-space:nowrap;transition:background .25s,color .25s}
 .nav a:hover{color:var(--ink)}
 .nav a[aria-current]{background:var(--ink);color:var(--ground)}
-.nav .fill{width:38px;height:16px;border-radius:99px;margin:0 6px;flex:none;position:relative;overflow:hidden;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.22)}
-.nav .fill i{position:absolute;inset:2px;border-radius:99px;background:var(--sky);transform-origin:left;clip-path:inset(0 calc(100% - var(--r,0%)) 0 0 round 99px)}
 
 /* opening */
-.hero{position:relative;overflow:clip;padding-bottom:clamp(40px,5vw,72px)}
+.hero{position:relative;overflow:clip;padding-bottom:clamp(12px,1.5vw,20px)}
 .skyglow{position:absolute;inset:0;pointer-events:none}
 .skyglow .gl{position:absolute;right:-4%;top:-8%;width:min(1000px,110vw);aspect-ratio:1;border-radius:50%;opacity:0;transition:opacity 1.4s;filter:blur(20px)}
 .skyglow .gl.g{background:radial-gradient(closest-side,rgba(47,191,149,.24),rgba(47,130,191,.08) 58%,transparent)}
@@ -144,14 +141,6 @@ section{padding-block:clamp(56px,6.5vw,96px)}
 .wk .pod i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.24);transition:scale .6s var(--spring) calc(var(--n)*45ms)}
 .wk .pod i.on{background:var(--gain);box-shadow:0 0 12px var(--gain)}
 
-.cap-l{font-size:14px!important;line-height:1.4;color:var(--ink2);margin-top:18px!important}
-.vs{display:grid;gap:8px;margin-top:12px}
-.vs li{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:center;font-size:14px;color:var(--ink2)}
-.vs li>span:first-child{grid-column:1/-1}
-.vs .pod{display:inline-flex;gap:3px;padding:6px 7px;border-radius:99px;background:rgba(9,13,28,.42)}
-.vs .pod i{width:12px;height:12px;border-radius:50%;background:var(--mid);transition:scale .6s var(--spring) calc(var(--n)*55ms)}
-.vs .pod.hot i{background:var(--harm)}
-.vs b{font:700 18px/1 var(--display);color:var(--ink)}
 
 /* costs */
 .cost{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px 64px;margin-top:36px;align-items:start}
@@ -182,7 +171,6 @@ section{padding-block:clamp(56px,6.5vw,96px)}
 .tw .b{height:6px;border-radius:3px;opacity:.42}.tw .d{width:16px;height:16px;margin-left:-8px;border-radius:50%;box-shadow:0 0 0 2px var(--ground)}
 .tw .two{transition:left 1.2s var(--out) var(--d),width 1.2s var(--out) var(--d),top .8s var(--out) var(--d)}
 .tw .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink3)}.tw .v b{font-weight:600;color:var(--ink)}
-.why{display:grid;gap:12px;margin-top:14px;font-size:15.5px;line-height:1.55;color:var(--ink2)}.why b{color:var(--ink);font-weight:600}
 
 /* young people */
 .h-wine{background:radial-gradient(90% 110% at 0 0,#5a1f47 0,#34152f 46%,var(--wine) 100%)}
@@ -203,13 +191,32 @@ section{padding-block:clamp(56px,6.5vw,96px)}
 .chips .sw{width:12px;height:12px;border:0}
 #field canvas{display:block;width:100%}
 .c0{background:var(--gain)}.c1{background:var(--warn)}.c2{background:var(--harm)}.c3{background:var(--other)}.c4{background:var(--unknown)}
-.h3big{font-size:clamp(23px,2.1vw,28px);line-height:1.15;letter-spacing:-.018em;font-weight:700;margin-top:64px;max-width:26ch}
-.faults{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 56px;margin-top:28px}
-.faults .n{display:block;font:700 34px/1 var(--display);letter-spacing:-.025em;font-variant-numeric:tabular-nums}
-.meter{display:block;height:12px;border-radius:99px;margin:10px 0 12px;padding:2px;background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--pale-line)}
-.meter i{display:block;height:100%;border-radius:99px;min-width:8px;width:var(--p);background:linear-gradient(90deg,var(--other),var(--sky));transition:width 1.4s var(--out) .1s}
-.faults p{font-size:15.5px;line-height:1.55;color:var(--ink2);margin-top:4px}
-.defs{display:grid;gap:26px;margin-top:40px}
+.h3big{font-size:clamp(22px,2vw,26px);line-height:1.15;letter-spacing:-.018em;font-weight:700;margin-top:48px}
+.meter{display:block;height:10px;border-radius:99px;padding:2px;background:var(--surface);box-shadow:inset 0 0 0 1.5px var(--pale-line)}
+.meter i{display:block;height:100%;border-radius:99px;min-width:6px;width:var(--p);background:var(--other);transition:width 1.4s var(--out) .1s}
+.chips b{font-weight:500;opacity:.65;font-variant-numeric:tabular-nums}
+
+/* things that open */
+:root{interpolate-size:allow-keywords}
+details::details-content{height:0;overflow:clip;transition:height .4s var(--out),content-visibility .4s allow-discrete}
+details[open]::details-content{height:auto}
+summary{cursor:pointer;list-style:none;display:flex;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";width:12px;height:12px;flex:none;background:linear-gradient(var(--sky) 0 0) center/12px 2px no-repeat,linear-gradient(var(--sky) 0 0) center/2px 12px no-repeat;transition:rotate .35s var(--out)}
+details[open]>summary::before{rotate:45deg}
+.more{margin-top:18px;font-size:15.5px;color:var(--ink2)}
+.more>summary{font-weight:500;color:var(--sky);width:fit-content;padding-block:4px}
+.more>summary:hover{color:var(--ink)}
+.in-more{padding:12px 0 8px 24px}.in-more>p{max-width:72ch;line-height:1.6}.in-more>*+p{margin-top:12px}.in-more>.defs+p{margin-top:22px}
+.stack{margin-top:36px}.stack .more{margin-top:8px}
+.acc{margin-top:14px;display:grid;gap:2px}
+.acc summary{padding:9px 14px;margin-inline:-14px;border-radius:18px;font-size:16px;line-height:1.35;font-weight:500;transition:background .25s}
+.acc summary:hover{background:var(--surface)}
+.acc p{padding:2px 0 14px 24px;font-size:15.5px;line-height:1.55;color:var(--ink2);max-width:66ch}
+.faults{max-width:760px;margin-top:18px}
+.faults .t{flex:0 0 min(17em,46%)}.faults .meter{flex:1}
+.faults .n{flex:none;width:2.6em;text-align:right;font:700 20px/1 var(--display);font-variant-numeric:tabular-nums}
+.defs{display:grid;gap:22px}
 .defs li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 40px;align-items:start}
 .defs .num{display:flex;gap:12px;align-items:center;font:700 30px/1 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .defs .sw{width:18px;height:18px;border:0;box-shadow:inset -3px -4px 7px rgba(0,0,0,.25),inset 3px 3px 6px rgba(255,255,255,.3)}
@@ -218,24 +225,22 @@ section{padding-block:clamp(56px,6.5vw,96px)}
 .defs .ex{color:var(--ink3)}
 
 /* takeaways */
-.verdicts{display:grid;gap:clamp(44px,4.5vw,60px);margin-top:40px}
-.verdict{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.7fr);gap:24px 56px;align-items:start}
-.vh h3{display:flex;gap:11px;align-items:center;font-size:22px;letter-spacing:-.015em;line-height:1.2;font-weight:700}
-.vh h3 .mk{width:16px;height:16px}
-.vh p{font-size:15px;line-height:1.5;color:var(--ink2);margin-top:8px;max-width:32ch}
-.verdict ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px}
-.verdict li p{font-size:15.5px;line-height:1.55;color:var(--ink2);margin-top:3px}
-.verdict li b{color:var(--ink);font-weight:600}
-.weigh{width:min(1240px,100% - 24px);gap:14px}
-.weigh .verdict{border-radius:clamp(32px,4vw,56px);padding:clamp(34px,3.6vw,52px) clamp(24px,6.5vw,80px)}
-.weigh .verdict:nth-child(1){background:radial-gradient(80% 130% at 0 0,#1c6a5b 0,#12403d 52%,#103632 100%)}
-.weigh .verdict:nth-child(2){background:radial-gradient(80% 130% at 0 0,#70502b 0,#44321f 52%,#382a1c 100%)}
-.weigh .verdict:nth-child(3){background:radial-gradient(80% 130% at 0 0,#3d4763 0,#262e45 52%,#20273b 100%)}
-.weigh .verdict p{color:rgba(247,244,238,.84)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px}
+.card{border-radius:32px;padding:26px 28px 30px}
+.card:nth-child(1){background:#123f3b}.card:nth-child(2){background:#40301f}.card:nth-child(3){background:#242c42}
+.card h3,.vh h3{display:flex;gap:11px;align-items:center;font-size:21px;letter-spacing:-.015em;line-height:1.2;font-weight:700}
+.card h3 .mk,.vh h3 .mk{width:16px;height:16px}
+.card p{font-size:15px;line-height:1.5;color:rgba(247,244,238,.8);margin-top:8px}
+.card ul{display:grid;gap:9px;margin-top:18px;font-weight:500;line-height:1.35}
+.verdicts{display:grid;gap:36px}
+.verdicts .verdict ul{margin-top:14px}
+.verdict ul,.six{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px}
+.six{margin-top:18px}
+.verdict li p,.six li p{font-size:15.5px;line-height:1.55;color:var(--ink2);margin-top:3px}
+.verdict li b,.six li b{color:var(--ink);font-weight:600}
+.six .meter{margin:8px 0 6px;max-width:220px}
 .method{padding-top:0}
-.method .meter{height:12px;margin:8px 0 6px;max-width:220px}
-.method .meter i{background:linear-gradient(90deg,var(--other),var(--sky))}
-.src{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 48px;font-size:15px;line-height:1.45;color:var(--ink2);margin-top:16px}
+.src{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 48px;font-size:15px;line-height:1.45;color:var(--ink2)}
 
 /* movement: hidden start states exist only when the script has said it will play them */
 .mv .rv{opacity:0;translate:0 34px;transition:opacity .8s var(--out) var(--d,0s),translate 1s var(--out) var(--d,0s)}
@@ -246,7 +251,7 @@ section{padding-block:clamp(56px,6.5vw,96px)}
 .mv .go:not(.in) .two{left:var(--from)!important;top:var(--ft)!important}.mv .go:not(.in) .two.b{width:var(--fw)!important}
 .mv .go:not(.in) .pod i{scale:0}
 .mv .go:not(.in) .hit{transform:scale(.5);fill:var(--wine-dot)}
-.mv .go:not(.in) .meter i,.mv .go.meter:not(.in) i{width:0}
+.mv .go.meter:not(.in) i{width:0}
 
 @media (max-height:800px) and (min-width:901px){.hero-grid{align-items:start}}
 @media (max-width:1080px){.nav a{display:none}.nav a[aria-current]{display:block;background:none;color:var(--ink)}}
@@ -260,10 +265,10 @@ section{padding-block:clamp(56px,6.5vw,96px)}
   .key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
   .key li{position:relative;left:auto;top:auto!important;transform:none;font-size:14px;padding-top:22px}
   .key li::before{left:0;top:7px}.key b,.key .x b{font-size:32px;line-height:1;margin-bottom:4px}
-  .sum,.cond,.cost,.dtext,.verdict,.use{grid-template-columns:minmax(0,1fr)}
+  .sum,.cond,.cost,.dtext,.cards,.use{grid-template-columns:minmax(0,1fr)}
   .sum{gap:26px}
   .rare{grid-template-columns:1fr 1fr}
-  .faults{grid-template-columns:1fr 1fr}.panel{position:static;margin:8px 0 16px}
+  .panel{position:static;margin:8px 0 16px}
 }
 @media (max-width:640px){
   body{font-size:16px}
@@ -276,15 +281,15 @@ section{padding-block:clamp(56px,6.5vw,96px)}
   .panel{padding:22px 20px 24px;border-radius:26px}
   .db li{grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:8px}
   .tw li{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.tw .t{grid-column:1/-1;grid-row:2}.tw .z{top:0;bottom:0}
-  .verdict ul,.defs li,.src{grid-template-columns:minmax(0,1fr)}.verdict ul{gap:20px}.defs li{gap:12px}
-  .crowds,.faults,.rare{grid-template-columns:minmax(0,1fr)}.rare{margin-top:48px}
+  .verdict ul,.six,.defs li,.src{grid-template-columns:minmax(0,1fr)}.verdict ul{gap:20px}.defs li{gap:12px}
+  .faults .t{flex-basis:52%}.crowds,.rare{grid-template-columns:minmax(0,1fr)}.rare{margin-top:48px}
   .chips .pill{text-align:left}.chips{display:grid;grid-template-columns:1fr 1fr}.chips .pill:first-child{grid-column:1/-1;justify-content:center}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{transition:none!important;animation:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,details::details-content{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<nav class="nav" aria-label="Contents"><span class="fill" aria-hidden="true"><i></i></span><a href="#benefit">Benefit</a><a href="#solid">Doubts</a><a href="#use">Use</a><a href="#side">Side effects</a><a href="#young">Young people</a><a href="#papers">Papers</a><a href="#weigh">Weighing it up</a><a href="#method">Method</a></nav>
+<nav class="nav" aria-label="Contents"><a href="#benefit">Benefit</a><a href="#use">Use</a><a href="#side">Side effects</a><a href="#young">Young people</a><a href="#weigh">Overall</a><a href="#papers">Papers</a><a href="#method">Method</a></nav>
 <main>
 <header class="hero" id="top" data-mood="gain">
   <div class="skyglow" aria-hidden="true"><i class="gl g"></i><i class="gl h"></i></div>
@@ -315,43 +320,44 @@ section{padding-block:clamp(56px,6.5vw,96px)}
       <ul class="sum">
         <li><i class="mk" style="background:var(--gain)"></i><div><b>Probably helps</b>Depression, by a small amount on average. OCD, bulimia and severe premenstrual symptoms, by more.</div></li>
         <li><i class="mk" style="background:var(--mid)"></i><div><b>Not shown to help</b>PTSD, social anxiety and several other uses. For most of these, no benefit has been shown, but one has not been ruled out.</div></li>
-        <li><i class="mk" style="background:var(--harm)"></i><div><b>Many flawed trials</b>Of 1,147 trial reports we rated, 664 had a high risk of bias, 475 had some concerns and 8 had low risk.</div></li>
+        <li><i class="mk" style="background:var(--harm)"></i><div><b>Many flawed trials</b>Of 1,147 trial reports we rated, 664 had a high risk of bias and only 8 had a low risk.</div></li>
       </ul>
   </div>
 </header>
 
 <section class="wrap" id="benefit">
   <h2>The likely benefit depends on the condition</h2>
-  <p class="lead">The dot shows the average gain over placebo; the line shows the range where the true average is likely to lie. When the line crosses “no gain”, the trials have not shown a benefit. That does not prove there is none. Select a condition to see what its result means.</p>
+  <p class="lead">The dot shows the average gain over placebo; the line shows where the true average is likely to lie. If the line crosses “no gain”, a benefit has not been shown, but it has not been ruled out either. Select a condition to see what its result means.</p>
   <div class="cond">
     <div id="rows">
       <div class="axis" aria-hidden="true"><i></i><div id="axis"></div></div>
     </div>
     <aside class="panel" id="panel" aria-live="polite"></aside>
   </div>
-  <p class="note" style="margin-top:22px">Gains are measured in standard deviations, so results from different symptom scales can be compared on one axis. * Based on only two or three trials: the true uncertainty is wider than the line shows. Not shown: after a stroke, fluoxetine did not improve recovery in trials of 5,907 people. It did reduce the number who became depressed (10 in 100 vs 13 in 100), but fractures were twice as common. It probably does not help people stop smoking. For anorexia, bipolar depression without another drug, and alcohol problems, the trials are too weak to tell. Across conditions, people taking fluoxetine also rated their daily life slightly better than those on placebo (0.22 standard deviations, moderate certainty).</p>
+  <p class="note" style="margin-top:22px">* Based on only two or three trials: the true uncertainty is wider than the line shows.</p>
+  <details class="more"><summary>How gains are measured, and what the chart leaves out</summary><div class="in-more"><p>Gains are measured in standard deviations, so results from different symptom scales can be compared on one axis.</p><p>Not in the chart: after a stroke, fluoxetine did not improve recovery in trials of 5,907 people. It did reduce the number who became depressed (10 in 100 vs 13 in 100), but fractures were twice as common. It probably does not help people stop smoking. For anorexia, bipolar depression without another drug, and alcohol problems, the trials are too weak to tell. Across conditions, people taking fluoxetine also rated their daily life slightly better than those on placebo (0.22 standard deviations, moderate certainty).</p></div></details>
 </section>
 
 <section class="wrap" id="solid" style="padding-top:0">
   <h2>How solid are those benefits?</h2>
-  <p class="lead">The chart above includes only trials that compared fluoxetine with placebo. Every trial we rated had at least some flaws. To see how much those flaws matter, we removed the trials at high risk of bias and recalculated the averages.</p>
+  <p class="lead">Every trial we rated had at least some flaws. To see how much they matter, we removed the trials at high risk of bias and recalculated the averages.</p>
   <div class="cost">
     <div>
       <div class="lg"><span><i class="sw base"></i>All trials</span><span><i class="sw gain"></i>Without high-risk trials</span></div>
       <ul class="tw" id="tw"></ul>
-      <p class="note" style="margin-top:18px">Gain over placebo in standard deviations, with 95% ranges. The vertical line marks no gain. * Three trials left, so the true uncertainty is wider than shown. † We could not run this test for depression in adults because most of its trials came from an existing data set and were not rated individually. For that condition, the second estimate leaves out only the most extreme trial. The same gap applies to children and teenagers.</p>
+      <p class="note" style="margin-top:18px">Gain over placebo in standard deviations, with 95% ranges. The vertical line marks no gain. * Three trials left, so the true uncertainty is wider than shown. † Leaves out only the most extreme trial, because most of these trials were not rated individually. The same gap applies to children and teenagers.</p>
     </div>
     <div>
       <h3 class="side">Most gains remain, with caveats</h3>
-      <ul class="why">
-        <li><b>Most averages did not shrink.</b> Several grew, which may be chance. The exception is severe premenstrual symptoms, where the range now just reaches zero.</li>
-        <li><b>The remaining trials still have some problems.</b> No one can say what a set of flawless trials would show.</li>
-        <li><b>People may have guessed which pill they were taking.</b> Side effects can reveal it, and expectations can affect symptom scores. Only 39 of 1,147 trial reports say they tested this.</li>
-        <li><b>About 3 in 10 people dropped out early,</b> at similar rates on fluoxetine and placebo. Their final scores often had to be estimated.</li>
-        <li><b>Some results were never published.</b> We added the ones we found in trial registers and regulator files. They changed the averages little, but more may still be missing.</li>
-        <li><b>Drug companies paid for many trials.</b> At least 403 of 1,147 trial reports had company funding, some from makers of competing drugs. Another 394 did not report who paid.</li>
+      <ul class="acc">
+        <li><details><summary>Most averages did not shrink</summary><p>Several grew, which may be chance. The exception is severe premenstrual symptoms, where the range now just reaches zero.</p></details></li>
+        <li><details><summary>The remaining trials still have some problems</summary><p>No one can say what a set of flawless trials would show.</p></details></li>
+        <li><details><summary>People may have guessed which pill they were taking</summary><p>Side effects can reveal it, and expectations can affect symptom scores. Only 39 of 1,147 trial reports say they tested this.</p></details></li>
+        <li><details><summary>About 3 in 10 people dropped out early</summary><p>The rates were similar on fluoxetine and placebo. Their final scores often had to be estimated.</p></details></li>
+        <li><details><summary>Some results were never published</summary><p>We added the ones we found in trial registers and regulator files. They changed the averages little, but more may still be missing. One trial, which gave fluoxetine to 253 adults and placebo to 260, found no benefit and appears only in a public register.</p></details></li>
+        <li><details><summary>Drug companies paid for many trials</summary><p>At least 403 of 1,147 trial reports had company funding, some from makers of competing drugs. Another 394 did not report who paid.</p></details></li>
       </ul>
-      <p class="note" style="margin-top:20px">A flaw of a given size matters more when the benefit is small, as in depression. These problems are why no benefit in the chart has a certainty rating above moderate.</p>
+      <p class="note" style="margin-top:20px">These problems are why no benefit in the chart has a certainty rating above moderate.</p>
     </div>
   </div>
 </section>
@@ -374,15 +380,17 @@ section{padding-block:clamp(56px,6.5vw,96px)}
     <div>
       <p class="big">6 months</p>
       <h3 style="margin-top:8px">Continuing probably lowers the risk of relapse</h3>
-      <p>The trials support continuing for at least this long after recovery. Even so, 55 of 100 people switched to placebo did not relapse. In one trial of people who had taken one of four antidepressants for a long time, 56 in 100 relapsed within a year of tapering off, compared with 39 in 100 who stayed on treatment.</p>
+      <p>The trials support continuing for at least this long after recovery. Even so, 55 of 100 people switched to placebo did not relapse.</p>
     </div>
   </div>
 
-  <h2 style="margin-top:clamp(56px,6vw,84px)">How it compares with other treatments</h2>
+  <details class="more"><summary>What about stopping after years of use?</summary><div class="in-more"><p>In one trial of people who had taken one of four antidepressants for a long time, 56 in 100 relapsed within a year of tapering off, compared with 39 in 100 who stayed on treatment.</p></div></details>
+
+  <h2 style="margin-top:clamp(48px,5vw,68px)">How it compares with other treatments</h2>
   <p class="lead">Fluoxetine’s small average gain in depression is not unusual: most alternatives perform similarly.</p>
   <div class="use">
-    <div><h3>Other modern antidepressants</h3><p>In head-to-head trials, about 7 fewer people in 100 improved on fluoxetine than on sertraline, and 4 fewer than on venlafaxine. Most of those trials were run by the makers of the competing drugs. Against escitalopram, paroxetine, citalopram and mirtazapine, no clear difference was shown.</p><ul class="vs" id="vsNew"></ul></div>
-    <div><h3>Older tricyclics</h3><p>About the same number of people improve. Fluoxetine is easier to keep taking: 6 in 100 stopped because of side effects, compared with 15 in 100 on amitriptyline. Overdose is also less dangerous, though still an emergency.</p><ul class="vs" id="vsOld"></ul></div>
+    <div><h3>Other modern antidepressants</h3><p>About 7 fewer people in 100 improved than on sertraline, and 4 fewer than on venlafaxine. Most of those trials were run by the makers of the competing drugs. Against escitalopram, paroxetine, citalopram and mirtazapine, no clear difference was shown.</p></div>
+    <div><h3>Older tricyclics</h3><p>About the same number of people improve. Fluoxetine is easier to keep taking: 6 in 100 stopped because of side effects, compared with 15 in 100 on amitriptyline. Overdose is also less dangerous, though still an emergency.</p></div>
     <div><h3>Talking therapy</h3><p>For adult depression, we found no trial large enough to show which works better. In teenagers, fluoxetine works faster than therapy alone, but by about six months the two are about equal.</p></div>
   </div>
 </section>
@@ -394,7 +402,8 @@ section{padding-block:clamp(56px,6.5vw,96px)}
     <div>
       <div class="lg"><span><i class="sw base"></i>Placebo</span><span><i class="sw harm"></i>Fluoxetine</span><span>People in 100</span></div>
       <ul class="db" id="db"></ul>
-      <p class="note" style="margin-top:18px">Placebo-controlled trials in mental illness, all ages except “any sexual problem”, which covers adults only. * Two trials. These are the effects that differed clearly. No clear difference was found for headache, dry mouth or dizziness, and in adults weight hardly changes over a year. Overall, the same share left the trials on fluoxetine as on placebo (29 in 100): more stopped because of side effects, and fewer because the drug was not working.</p>
+      <p class="note" style="margin-top:18px">* Two trials.</p>
+      <details class="more"><summary>Who was in these trials, and what did not differ</summary><div class="in-more"><p>Placebo-controlled trials in mental illness, all ages except “any sexual problem”, which covers adults only. These are the effects that differed clearly. No clear difference was found for headache, dry mouth or dizziness, and in adults weight hardly changes over a year. Overall, the same share left the trials on fluoxetine as on placebo (29 in 100): more stopped because of side effects, and fewer because the drug was not working.</p></div></details>
     </div>
     <div>
       <h3 class="side">Asking changes the number</h3>
@@ -408,9 +417,9 @@ section{padding-block:clamp(56px,6.5vw,96px)}
   <div class="rare">
     <div><h3>Broken bones</h3><p>After a stroke, about 3 in 100 people on fluoxetine had a fracture within 6 months, compared with 1 to 2 in 100 on placebo. We found no trials that tested this in other groups.</p></div>
     <div><h3>Low sodium</h3><p>In the same stroke trials, about 1.3 in 100 on fluoxetine, compared with 0.6 in 100 on placebo. Older and physically ill people are most at risk.</p></div>
-    <div><h3>Gut bleeding</h3><p>Observational studies found it about a third more common, but it is rare: well under 1 extra case per 100 people. Certainty: low.</p></div>
-    <div><h3>Stopping</h3><p>After weeks or months of use, withdrawal symptoms appear milder than with most similar drugs. After years of use they are more common. The US label advises reducing the dose gradually.</p></div>
-    <div><h3>Drug mixing</h3><p>Fluoxetine raises the level of many other medicines, and does so for about 6 weeks after the last dose. Combining it with MAO inhibitors, an older class of antidepressants, can be fatal.</p></div>
+    <div><h3>Gut bleeding</h3><p>Observational studies found it about a third more common, but it is still rare: well under 1 extra case per 100 people. Certainty: low.</p></div>
+    <div><h3>Stopping</h3><p>Withdrawal symptoms appear milder than with most similar drugs after weeks or months of use, but are more common after years. The US label advises reducing the dose gradually.</p></div>
+    <div><h3>Drug mixing</h3><p>It raises the level of many other medicines, even for about 6 weeks after the last dose. Combining it with MAO inhibitors, an older class of antidepressants, can be fatal.</p></div>
     <div><h3>Pregnancy</h3><p>The evidence is weak. Short-lived newborn adaptation problems are common, and a small rise in heart defects cannot be ruled out. Any rise may come from the illness rather than the drug.</p></div>
   </div>
 </section>
@@ -423,47 +432,23 @@ section{padding-block:clamp(56px,6.5vw,96px)}
     <figure><figcaption><b>10 of 1,131</b>on placebo</figcaption><div id="crowdP"></div></figure>
   </div>
   <div class="dtext">
-    <p>About 16 of the 28 were <b>suicidal thoughts, attempts, self-harm or overdose</b>, compared with 4 or 5 on placebo. No suicides occurred. We are moderately certain that the excess is real, but much less certain of its size: the risk could be 1.7 to 7 times that on placebo. Adding two older trials lowers the best estimate from 3.4 to 2.5 times.</p>
-    <p><b>Not every measure agrees.</b> In two trials that asked every participant at every visit, new or worse suicidal thoughts were equally common: 18 of 225 on fluoxetine and 18 of 220 on placebo. The average benefit at this age is small, and untreated depression also carries risks, so the balance differs from person to person.</p>
-    <p>The US label carries its strongest warning for children, teenagers and young adults. For antidepressants as a group, results at ages 18 to 24 are uncertain and lean towards harm. At ages 25 to 64 there is no increase, and over 65 there were fewer events.</p>
+    <p>About 16 of the 28 were <b>suicidal thoughts, attempts, self-harm or overdose</b>, compared with 4 or 5 on placebo. No suicides occurred. We are moderately certain that the excess is real, but much less certain of its size.</p>
+    <p><b>Not every measure agrees.</b> In two trials that asked every participant at every visit, new or worse suicidal thoughts were equally common: 18 of 225 on fluoxetine and 18 of 220 on placebo.</p>
+    <p>The US label carries its <b>strongest warning</b> for children, teenagers and young adults. The average benefit at this age is small, and untreated depression also carries risks, so the balance differs from person to person.</p>
   </div>
+  <details class="more"><summary>Size of the risk, and other ages</summary><div class="in-more"><p>The risk could be 1.7 to 7 times that on placebo. Adding two older trials lowers the best estimate from 3.4 to 2.5 times.</p><p>For antidepressants as a group, results at ages 18 to 24 are uncertain and lean towards harm. At ages 25 to 64 there is no increase, and over 65 there were fewer events.</p></div></details>
 </section>
 
-<section class="wrap" id="papers">
-  <h2>Few papers are reliable on their own: 42 of 3,549</h2>
-  <p class="lead">Each dot is one paper, coloured by how far its main conclusion can be trusted. The ratings are explained below.</p>
-  <figure class="papers"><div class="chips" id="chips" role="group" aria-label="Highlight a rating"></div><div id="field"></div>
-    <ul class="defs">
-      <li><b class="num"><i class="sw c0"></i>42</b><div><h3>Reliable</h3><p>The main conclusion would barely change if the study were done again, and no serious flaw affects it.</p><p class="ex">Examples: three large trials of fluoxetine against placebo after a stroke, <a href="https://doi.org/10.1016/S0140-6736(18)32823-X">FOCUS</a>, <a href="https://doi.org/10.1016/S1474-4422(20)30207-6">AFFINITY</a> and <a href="https://doi.org/10.1016/S1474-4422(20)30219-2">EFFECTS</a>.</p></div></li>
-      <li><b class="num"><i class="sw c1"></i>1,569</b><div><h3>Usable, with limits</h3><p>The paper has real flaws, but its data are still useful if read with care. Its conclusion should not be taken on its own.</p><p class="ex">Example: <a href="https://doi.org/10.1007/s10578-016-0675-y">a blinded trial in teenagers who refused school</a>. With about 20 per group, it is too small to rule out a modest benefit.</p></div></li>
-      <li><b class="num"><i class="sw c2"></i>1,171</b><div><h3>Main conclusion not reliable</h3><p>The flaws are serious enough that the main conclusion cannot be accepted as written. Some of the data may still be useful. This does not mean anyone acted wrongly.</p><p class="ex">Example: <a href="https://doi.org/10.1089/104454603322572660">a study of ten teenagers with bulimia</a>. They improved, but all took fluoxetine and had therapy too. With no comparison group, it cannot show what caused the improvement.</p></div></li>
-      <li><b class="num"><i class="sw c3"></i>667</b><div><h3>Not evidence on patients</h3><p>A different kind of paper, not a failed study. It cannot show how well the drug works in patients.</p><p class="ex">Example: <a href="https://doi.org/10.1016/j.ceca.2015.06.003">an experiment on human immune cells</a>.</p></div></li>
-      <li><b class="num"><i class="sw c4"></i>100</b><div><h3>Not rated</h3><p>84 turned out not to be about fluoxetine. For the other 16, we had no usable copy.</p></div></li>
-    </ul>
-  </figure>
-  <p class="note" style="margin-top:26px">The boundary between “usable” and “not reliable” is a judgement the AI model made paper by paper. When 48 papers were rated a second time without seeing the first rating, 45 received the same label. We did not rate other drugs, so this does not show that research on fluoxetine is worse than usual.</p>
-
-  <h3 class="h3big">Common problems in these studies</h3>
-  <ol class="faults">
-    <li><span class="n">60%</span><div><h3>Too few people</h3><p>Small trials vary widely by chance, so one can make a drug look much better or much worse than it is.</p></div></li>
-    <li><span class="n">38%</span><div><h3>Nothing to compare with</h3><p>Nearly 4 in 10 people with depression improve on placebo. Without a comparison group, the drug gets the credit for all of them. About half of these papers are case reports or case series, where this is expected.</p></div></li>
-    <li><span class="n">30%</span><div><h3>Many outcomes tested</h3><p>Measure twenty outcomes and one will look good by chance. Check which outcomes the study named in advance.</p></div></li>
-    <li><span class="n">26%</span><div><h3>Numbers that disagree</h3><p>Tables, text and abstract give different figures. One review entered the same trial twice, once with the effect reversed. Corrected, its conclusion changes in favour of fluoxetine.</p></div></li>
-    <li><span class="n">24%</span><div><h3>Benefits overstated</h3><p>The conclusion claims more than the results show. The opposite problem, harms played down, was noted in 4%.</p></div></li>
-    <li><span class="n">18%</span><div><h3>“No difference” read as “equal”</h3><p>A small trial that finds no difference between two drugs may simply have been too small to see one.</p></div></li>
-  </ol>
-  <p class="note" style="margin-top:22px">Percentages are of the 2,793 papers added in the second round. A paper can have more than one problem.</p>
-  <p class="lead" style="margin-top:22px"><b style="color:var(--ink);font-weight:600">Some results never reach a journal.</b> One trial gave fluoxetine to 253 adults and placebo to 260, and found no benefit. We found it only in a public register. Including it lowered the average for adults only slightly.</p>
-</section>
-
-<section id="weigh" style="padding-top:0">
-  <div class="wrap">
+<section class="wrap" id="weigh">
   <h2>Weighing the gain against the cost</h2>
-  <p class="lead">A condition can rank lower here than in the first chart because side effects and doubts count too. Where to draw the line is a judgement, and other readers might place some of these differently.</p>
+  <p class="lead">Here side effects and doubts count too, so a condition can rank lower than in the first chart. Where to draw the line is a judgement.</p>
+  <div class="cards">
+    <div class="card"><h3><i class="mk" style="background:var(--gain)"></i>Probable benefit</h3><p>The trials point to a benefit, but their flaws leave room for doubt.</p><ul><li>Moderate to severe depression</li><li>Staying well after depression</li><li>Obsessive-compulsive disorder</li><li>Severe premenstrual symptoms</li><li>Bulimia</li></ul></div>
+    <div class="card"><h3><i class="mk" style="border:3.5px solid var(--warn)"></i>Unclear balance</h3><p>The gain is small or uncertain, or the risks are higher.</p><ul><li>Depression in teenagers</li><li>Long-lasting mild depression</li><li>Panic disorder and childhood anxiety</li><li>Depression after 60</li><li>Pregnancy and breastfeeding</li></ul></div>
+    <div class="card"><h3><i class="mk" style="background:var(--mid)"></i>No benefit shown</h3><p>For recovery after a stroke, large trials show it does not help. For the others, the trials are too few, too small or too inconsistent to settle the question.</p><ul><li>Recovery after a stroke</li><li>A higher dose when 20 mg fails</li><li>Quitting smoking</li><li>Post-traumatic stress disorder (PTSD)</li><li>Social anxiety</li><li>Binge eating</li><li>Repetitive behaviour in autism</li></ul></div>
   </div>
-  <div class="verdicts weigh wrap">
-    <div class="verdict">
-      <div class="vh"><h3><i class="mk" style="background:var(--gain)"></i>Probable benefit</h3><p>The trials point to a benefit, but their flaws leave room for doubt.</p></div>
+  <details class="more"><summary>Why each one is placed there</summary><div class="in-more"><div class="verdicts">    <div class="verdict">
+      <div class="vh"><h3><i class="mk" style="background:var(--gain)"></i>Probable benefit</h3></div>
       <ul>
         <li><h4>Moderate to severe depression</h4><p>About <b>10 more adults in 100</b> improve than on placebo.</p></li>
         <li><h4>Staying well after depression</h4><p>About <b>19 fewer people in 100</b> relapse. Sudden stopping in the placebo groups may make the gap look larger.</p></li>
@@ -473,7 +458,7 @@ section{padding-block:clamp(56px,6.5vw,96px)}
       </ul>
     </div>
     <div class="verdict">
-      <div class="vh"><h3><i class="mk" style="border:3.5px solid var(--warn)"></i>Unclear balance</h3><p>The gain is small or uncertain, or the risks are higher.</p></div>
+      <div class="vh"><h3><i class="mk" style="border:3.5px solid var(--warn)"></i>Unclear balance</h3></div>
       <ul>
         <li><h4>Depression in teenagers</h4><p>The gain is <b>small</b>. About 3 in 100 had a serious event, against 1 in 100 on placebo.</p></li>
         <li><h4>Long-lasting mild depression</h4><p><b>Probably some gain</b>, but only four trials tested it.</p></li>
@@ -483,7 +468,7 @@ section{padding-block:clamp(56px,6.5vw,96px)}
       </ul>
     </div>
     <div class="verdict">
-      <div class="vh"><h3><i class="mk" style="background:var(--mid)"></i>No benefit shown</h3><p>For recovery after a stroke, large trials show it does not help. For the others, the trials are too few, too small or too inconsistent to settle the question.</p></div>
+      <div class="vh"><h3><i class="mk" style="background:var(--mid)"></i>No benefit shown</h3></div>
       <ul>
         <li><h4>Recovery after a stroke</h4><p>After six months, about <b>50 in 100 on fluoxetine lived independently, compared with 51 in 100 on placebo</b>. This comes from three large trials with 5,907 people. Fewer became depressed (10 vs 13 in 100), but more broke a bone (3.1 vs 1.4 in 100).</p></li>
         <li><h4>A higher dose when 20 mg fails</h4><p>Two trials took 446 people whose depression had not improved on 20 mg. Moving up to 60 mg gave <b>no clear benefit over staying on 20 mg</b>: one trial leaned towards 60 mg, the other towards 20 mg.</p></li>
@@ -494,46 +479,63 @@ section{padding-block:clamp(56px,6.5vw,96px)}
         <li><h4>Repetitive behaviour in autism</h4><p>Four trials with 337 people. <b>The two largest point in opposite directions</b>: one leaned towards fluoxetine, the other towards placebo.</p></li>
       </ul>
     </div>
-  </div>
+</div></div></details>
+</section>
+
+<section class="wrap" id="papers" style="padding-top:0">
+  <h2>Few papers are reliable on their own: 42 of 3,549</h2>
+  <p class="lead">Each dot is one paper, coloured by how far its main conclusion can be trusted. A low rating does not mean anyone acted wrongly.</p>
+  <figure class="papers"><div class="chips" id="chips" role="group" aria-label="Highlight a rating"></div><div id="field"></div>
+  </figure>
+  <p class="note" style="margin-top:20px">We did not rate other drugs, so this does not show that research on fluoxetine is worse than usual.</p>
+  <details class="more"><summary>What each rating means, with examples</summary><div class="in-more">    <ul class="defs">
+      <li><b class="num"><i class="sw c0"></i>42</b><div><h3>Reliable</h3><p>The main conclusion would barely change if the study were done again, and no serious flaw affects it.</p><p class="ex">Examples: three large trials of fluoxetine against placebo after a stroke, <a href="https://doi.org/10.1016/S0140-6736(18)32823-X">FOCUS</a>, <a href="https://doi.org/10.1016/S1474-4422(20)30207-6">AFFINITY</a> and <a href="https://doi.org/10.1016/S1474-4422(20)30219-2">EFFECTS</a>.</p></div></li>
+      <li><b class="num"><i class="sw c1"></i>1,569</b><div><h3>Usable, with limits</h3><p>The paper has real flaws, but its data are still useful if read with care. Its conclusion should not be taken on its own.</p><p class="ex">Example: <a href="https://doi.org/10.1007/s10578-016-0675-y">a blinded trial in teenagers who refused school</a>. With about 20 per group, it is too small to rule out a modest benefit.</p></div></li>
+      <li><b class="num"><i class="sw c2"></i>1,171</b><div><h3>Main conclusion not reliable</h3><p>The flaws are serious enough that the main conclusion cannot be accepted as written. Some of the data may still be useful.</p><p class="ex">Example: <a href="https://doi.org/10.1089/104454603322572660">a study of ten teenagers with bulimia</a>. They improved, but all took fluoxetine and had therapy too. With no comparison group, it cannot show what caused the improvement.</p></div></li>
+      <li><b class="num"><i class="sw c3"></i>667</b><div><h3>Not evidence on patients</h3><p>A different kind of paper, not a failed study. It cannot show how well the drug works in patients.</p><p class="ex">Example: <a href="https://doi.org/10.1016/j.ceca.2015.06.003">an experiment on human immune cells</a>.</p></div></li>
+      <li><b class="num"><i class="sw c4"></i>100</b><div><h3>Not rated</h3><p>84 turned out not to be about fluoxetine. For the other 16, we had no usable copy.</p></div></li>
+    </ul>
+<p>The boundary between “usable” and “not reliable” is a judgement the AI model made paper by paper. When 48 papers were rated a second time without seeing the first rating, 45 received the same label.</p></div></details>
+
+  <h3 class="h3big">Common problems in these studies</h3>
+  <ol class="acc faults">
+    <li><details><summary><span class="t">Too few people</span><span class="n">60%</span></summary><p>Small trials vary widely by chance, so one can make a drug look much better or much worse than it is.</p></details></li>
+    <li><details><summary><span class="t">Nothing to compare with</span><span class="n">38%</span></summary><p>Nearly 4 in 10 people with depression improve on placebo. Without a comparison group, the drug gets the credit for all of them. About half of these papers are case reports or case series, where this is expected.</p></details></li>
+    <li><details><summary><span class="t">Many outcomes tested</span><span class="n">30%</span></summary><p>Measure twenty outcomes and one will look good by chance. Check which outcomes the study named in advance.</p></details></li>
+    <li><details><summary><span class="t">Numbers that disagree</span><span class="n">26%</span></summary><p>Tables, text and abstract give different figures. One review entered the same trial twice, once with the effect reversed. Corrected, its conclusion changes in favour of fluoxetine.</p></details></li>
+    <li><details><summary><span class="t">Benefits overstated</span><span class="n">24%</span></summary><p>The conclusion claims more than the results show. The opposite problem, harms played down, was noted in 4%.</p></details></li>
+    <li><details><summary><span class="t">“No difference” read as “equal”</span><span class="n">18%</span></summary><p>A small trial that finds no difference between two drugs may simply have been too small to see one.</p></details></li>
+  </ol>
+  <p class="note" style="margin-top:22px">Percentages are of the 2,793 papers added in the second round. A paper can have more than one problem.</p>
 </section>
 
 <section class="wrap method" id="method">
   <h2>How we did it, and what could be wrong</h2>
   <p class="lead">An AI model, Claude, did the reading, the ratings and the calculations. <b style="color:var(--ink);font-weight:600">No person has checked the numbers against the papers yet.</b></p>
-  <div class="verdicts">
-    <div class="verdict">
-      <div class="vh"><h3>What was done</h3></div>
-      <ul>
-        <li><h4>Reading</h4><p>Claude went through <b>3,549 papers</b> and recorded the results, side effects and how each study was designed.</p></li>
-        <li><h4>Rating each study</h4><p>It used published checklists: RoB 2 for randomised trials, ROBINS-I for non-randomised studies and AMSTAR-2 for reviews.</p></li>
-        <li><h4>Combining trials</h4><p>For each condition, it combined the trials that compared fluoxetine with placebo, giving more weight to larger trials.</p></li>
-        <li><h4>Looking for missing results</h4><p>It searched ClinicalTrials.gov and files from the US drug regulator for trials that were never published.</p></li>
-      </ul>
-    </div>
-    <div class="verdict">
-      <div class="vh"><h3>What was checked twice</h3><p>A second reader worked without seeing the first. The figures below show how often they agreed.</p></div>
-      <ul id="twice">
-        <li><h4>Average scores in the trials</h4><p><b>134 of 136</b> matched.</p></li>
-        <li><h4>Numbers of people who improved</h4><p><b>116 of 126</b> closely matched. The rest differed because one reading chose a different dose group or counted different people.</p></li>
-        <li><h4>Numbers of people with side effects</h4><p><b>63 of 70</b> matched, in a random sample.</p></li>
-        <li><h4>How certain each result is</h4><p><b>46 of 52</b> got the same rating. The other 6 were one step apart, on a scale of four.</p></li>
-        <li><h4>Risk of bias in each study</h4><p><b>39 of 48</b> got the same rating, in a random sample. This was the lowest agreement of the five.</p></li>
-      </ul>
-    </div>
-    <div class="verdict">
-      <div class="vh"><h3>What could be wrong</h3></div>
-      <ul>
-        <li><h4>Shared mistakes</h4><p>The second reader was <b>the same AI model</b>. If it misreads something the same way twice, the checks above will not catch it.</p></li>
+  <h3 class="h3big">What could be wrong</h3>
+  <ul class="six">
+        <li><h4>Shared mistakes</h4><p>Some figures were read twice, but the second reader was <b>the same AI model</b>. If it misreads something the same way twice, checking twice will not catch it.</p></li>
         <li><h4>Adult depression</h4><p>Numbers for <b>35 of the 50 trials</b> came from a data set published with a 2018 review. They were not checked against the original papers, and 36 of the 50 were not rated for bias.</p></li>
         <li><h4>Papers not read in full</h4><p>For <b>414 papers</b>, only the abstract was available. Abstracts leave out many flaws and side effects.</p></li>
         <li><h4>Short trials</h4><p>About <b>7 in 10 placebo trials</b> measured the result within 12 weeks, so they say little about taking the drug for years.</p></li>
         <li><h4>People left out</h4><p>At least <b>79 of 309 placebo trials</b> excluded people at risk of suicide, and most of the others do not say. Results may be different for those people.</p></li>
         <li><h4>What a person should check first</h4><p>The count of serious events in young people: <b>28 of 979 on fluoxetine, 10 of 1,131 on placebo</b>. This number matters most, and because events are so few, a handful of miscounted cases would change the estimated risk.</p></li>
       </ul>
-    </div>
-  </div>
-  <h3 class="h3big">Studies behind key figures</h3>
-  <ul class="src">
+  <div class="stack">
+  <details class="more"><summary>What was done</summary><div class="in-more"><ul class="six">
+        <li><h4>Reading</h4><p>Claude went through <b>3,549 papers</b> and recorded the results, side effects and how each study was designed.</p></li>
+        <li><h4>Rating each study</h4><p>It used published checklists: RoB 2 for randomised trials, ROBINS-I for non-randomised studies and AMSTAR-2 for reviews.</p></li>
+        <li><h4>Combining trials</h4><p>For each condition, it combined the trials that compared fluoxetine with placebo, giving more weight to larger trials.</p></li>
+        <li><h4>Looking for missing results</h4><p>It searched ClinicalTrials.gov and files from the US drug regulator for trials that were never published.</p></li>
+      </ul></div></details>
+  <details class="more"><summary>What was checked twice</summary><div class="in-more"><p>A second reader worked without seeing the first. The figures below show how often they agreed.</p><ul id="twice" class="six">
+        <li><h4>Average scores in the trials</h4><p><b>134 of 136</b> matched.</p></li>
+        <li><h4>Numbers of people who improved</h4><p><b>116 of 126</b> closely matched. The rest differed because one reading chose a different dose group or counted different people.</p></li>
+        <li><h4>Numbers of people with side effects</h4><p><b>63 of 70</b> matched, in a random sample.</p></li>
+        <li><h4>How certain each result is</h4><p><b>46 of 52</b> got the same rating. The other 6 were one step apart, on a scale of four.</p></li>
+        <li><h4>Risk of bias in each study</h4><p><b>39 of 48</b> got the same rating, in a random sample. This was the lowest agreement of the five.</p></li>
+      </ul></div></details>
+  <details class="more"><summary>Studies behind key figures</summary><div class="in-more"><ul class="src">
       <li><a href="https://doi.org/10.1016/S0140-6736(17)32802-7">Largest review of antidepressants in adult depression</a>, 2018</li>
       <li><a href="https://doi.org/10.1176/ajp.155.9.1247">How long to continue after recovery</a>, 1998</li>
       <li><a href="https://doi.org/10.1056/NEJMoa2106356">Stopping after years of use (ANTLER trial)</a>, 2021</li>
@@ -545,7 +547,8 @@ section{padding-block:clamp(56px,6.5vw,96px)}
       <li><a href="https://doi.org/10.1089/cap.2014.0076">Suicidal thoughts when every young person is asked, two trials</a>, 2015</li>
       <li><a href="https://doi.org/10.1177/17474930241242628">Fluoxetine after stroke, three large trials</a>, 2024</li>
       <li><a href="https://doi.org/10.1097/00004714-200204000-00010">How long the drug keeps interacting</a>, 2002</li>
-    </ul>
+    </ul></div></details>
+  </div>
   <p class="note" style="margin-top:48px">December 2026. The full report, the data and the code are on <a href="https://github.com/kiocos/metascience">GitHub</a>.</p>
 </section>
 </main>
@@ -557,7 +560,7 @@ const h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=nul
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window), narrow=matchMedia('(max-width:900px)');
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 if(!calm)document.documentElement.classList.add('mv');
-addEventListener('beforeprint',()=>document.documentElement.classList.remove('mv'));
+addEventListener('beforeprint',()=>{document.documentElement.classList.remove('mv');$$('details').forEach(d=>d.open=true)});
 /* run once when an element comes into view */
 const seen=(e,f,m='-12%')=>{if(calm)return f();const o=new IntersectionObserver(x=>{if(x.some(y=>y.isIntersecting||y.boundingClientRect.top<0)){o.disconnect();f()}},{rootMargin:`0px 0px ${m} 0px`});o.observe(e)};
 const play=e=>{e.classList.add('go');seen(e,()=>e.classList.add('in'),'-18%')};
@@ -569,7 +572,7 @@ function count(e){const n=[...e.childNodes].find(x=>x.nodeType===3&&/\d/.test(x.
 /* ---- the opening capsule: exactly 100 beads, in lanes of 13,14,15,16,15,14,13 ----
    u runs along the capsule (0 = closed end), v across it. It stands upright on wide screens and lies down on narrow ones. */
 const Q=[
- {b:38,x:10,k:'gain',l:['improve on placebo as well','more improve on fluoxetine','do not improve by half'],n:'Adults with depression in trials that mostly lasted 6 to 12 weeks. “Improve” means their depression score fell by half or more: 48 in 100 on fluoxetine, 38 in 100 on placebo. Improvement in the placebo group includes getting better with time. These are group averages, and no one can yet tell in advance who will benefit. Most of the flaws we found would tend to make the drug look better than it is.'},
+ {b:38,x:10,k:'gain',l:['improve on placebo as well','more improve on fluoxetine','do not improve by half'],n:'Adults with depression in trials that mostly lasted 6 to 12 weeks. “Improve” means their depression score fell by half or more: 48 in 100 on fluoxetine, 38 in 100 on placebo. No one can yet tell in advance who will benefit. Most of the flaws we found would tend to make the drug look better than it is.'},
  {b:26,x:19,k:'gain',l:['relapse on either','more stay well on fluoxetine','stay well on either'],n:'People who had already got well on fluoxetine, then either stayed on it or were switched to placebo. 26 in 100 relapsed on fluoxetine and 45 on placebo. Some of that gap may come from stopping the drug abruptly.'},
  {b:11,x:7,k:'harm',l:['feel sick on placebo as well','more feel sick on fluoxetine','do not feel sick'],n:'Adults in placebo-controlled trials in mental illness: 18 in 100 on fluoxetine, 11 on placebo.'},
  {b:13,x:15,k:'harm',l:['have a problem on placebo as well','more have one on fluoxetine','have no sexual problem'],n:'Adults in trials where people were asked directly: 28 in 100 on fluoxetine, 13 on placebo. When people are not asked, many cases go unnoticed.'}];
@@ -718,9 +721,6 @@ show(5);narrow.addEventListener('change',place);
 /* ---- weeks ---- */
 [['Week 2',3],['Week 4',5],['Week 6',15]].forEach(([w,n])=>{const li=h('li'),box=h('span'),pod=h('span','pod');for(let i=0;i<n;i++){const b=h('i',i?'':'on');b.style.setProperty('--n',i);pod.append(b)}pod.setAttribute('role','img');pod.setAttribute('aria-label',`about 1 in ${n}`);box.append(pod,h('span','',` 1 in ${n}`));li.append(h('span','',w),box);$('#wk').append(li)});play($('#wk'));
 
-/* ---- against other drugs ---- */
-[['#vsNew','How many fewer improved on fluoxetine, in 100',[['Compared with sertraline',7],['Compared with venlafaxine',4]],''],['#vsOld','Stopped because of side effects, in 100',[['Fluoxetine',6],['Amitriptyline',15]],'hot']].forEach(([s,t,rows,c])=>{const u=$(s);u.before(h('p','cap-l',t));rows.forEach(([w,n])=>{const li=h('li'),pod=h('span','pod '+c);for(let i=0;i<n;i++){const b=h('i');b.style.setProperty('--n',i);pod.append(b)}pod.setAttribute('aria-hidden','true');li.append(h('span','',w),pod,h('b','',n));u.append(li)});play(u)});
-
 /* ---- side effects ---- */
 [['Trouble reaching orgasm*',9,29],['Any sexual problem',13,28],['Nausea',11,18],['Insomnia',10,17],['Sleepiness',7,16],['Tiredness',8,14],['Poor appetite',4,13],['Diarrhoea',9,12],['Tremor',2,10],['Anxiety',6,10],['Sweating',3,9],['Quit because of side effects',4,9]].forEach(([n,p,f],i,a)=>{
   const x=v=>(v+3)/36*100,li=h('li',i===a.length-1?'last':''),t=h('span','t'),ln=h('i','ln'),P=h('i','p'),F=h('i','f'),pl=h('span','pl',p),fl=h('span','fl',f);t.style.cssText=`--from:${x(p)}%;--d:${i*60}ms`;
@@ -751,22 +751,22 @@ crowd('#crowdF',979,28,4711,'979 dots, 28 highlighted');crowd('#crowdP',1131,10,
       c.globalAlpha=dim[j];if(w){c.fillStyle=grey;c.fill(wait)}c.fillStyle=col[j];if(!j&&dim[0]>.5){c.shadowColor=col[0];c.shadowBlur=14*dpr}c.fill(done);c.shadowBlur=0});c.globalAlpha=1}
   function loop(t){T=Math.max(T,Math.min(9,T<3?(t-t0)/1000:9));let busy=T<9;dim=dim.map((v,j)=>{const to=pick<0||pick===j?1:.13,n=v+(to-v)*.16;if(Math.abs(to-n)>.01){busy=true;return n}return to});draw();raf=busy?requestAnimationFrame(loop):0}
   const wake=()=>{if(calm){dim=dim.map((v,j)=>pick<0||pick===j?1:.13);return draw()}if(!raf)raf=requestAnimationFrame(loop)};
-  const chips=$('#chips');[['All papers',-1],...K.map((k,j)=>[k[2],j])].forEach(([t,j])=>{const b=h('button','pill');if(j>=0)b.append(h('i','sw c'+j));b.append(t);b.setAttribute('aria-pressed',j<0);b.onclick=()=>{pick=j;[...chips.children].forEach(x=>x.setAttribute('aria-pressed',x===b));if(T>0)wake()};chips.append(b)});
+  const chips=$('#chips');[['All papers',-1],...K.map((k,j)=>[k[2],j])].forEach(([t,j])=>{const b=h('button','pill');if(j>=0)b.append(h('i','sw c'+j));b.append(t);if(j>=0)b.append(h('b','',K[j][0].toLocaleString('en-US')));b.setAttribute('aria-pressed',j<0);b.onclick=()=>{pick=j;[...chips.children].forEach(x=>x.setAttribute('aria-pressed',x===b));if(T>0)wake()};chips.append(b)});
   new ResizeObserver(size).observe(host);size();
   if(!calm)seen(cv,()=>{t0=performance.now();T=0;wake()},'-35%')})();
 
 /* ---- share bars ---- */
-$$('.faults li').forEach(li=>{const n=li.querySelector('.n'),m=h('span','meter');m.style.setProperty('--p',n.textContent);m.append(h('i'));n.after(m);play(m);count(n)});
+$$('.faults li').forEach(li=>{const n=li.querySelector('.n'),m=h('span','meter');m.style.setProperty('--p',n.textContent);m.append(h('i'));n.before(m);play(m)});
 $$('#twice li').forEach(li=>{const [a,b]=li.querySelector('b').textContent.match(/\d+/g),m=h('span','meter');m.style.setProperty('--p',a/b*100+'%');m.setAttribute('aria-hidden','true');m.append(h('i'));li.querySelector('h4').after(m);play(m)});
-$$('.defs .num,.crowds figcaption b').forEach(count);
+$$('.crowds figcaption b').forEach(count);
 
 /* ---- things rise into place once ---- */
-$$('h2,h2+.lead,.sum li,.use>div,.rare>div,.dtext p,.why li,.defs li,.faults li>div,.verdict .vh,.verdict li,.panel,.told,.src').forEach(e=>{const i=[...e.parentNode.children].indexOf(e);e.classList.add('rv');e.style.setProperty('--d',e.matches('li,.use>div,.rare>div,.dtext p')?i%3*90+'ms':'0ms');seen(e,()=>e.classList.add('in'),'-6%')});
+$$('h2,h2+.lead,.sum li,.use>div,.rare>div,.dtext p,.acc li,.card,.six li,.panel,.told').forEach(e=>{if(e.closest('details'))return;const i=[...e.parentNode.children].indexOf(e);e.classList.add('rv');e.style.setProperty('--d',e.matches('li,.use>div,.rare>div,.dtext p,.card')?i%3*90+'ms':'0ms');seen(e,()=>e.classList.add('in'),'-6%')});
 
 /* ---- contents: hidden while reading, shown on scrolling back up, gone again after a pause ---- */
-(()=>{const nav=$('.nav'),fill=nav.querySelector('.fill i'),links=[...nav.querySelectorAll('a')],to=links.map(a=>$(a.getAttribute('href')));let q=0,was=scrollY,rest=0;
+(()=>{const nav=$('.nav'),links=[...nav.querySelectorAll('a')],to=links.map(a=>$(a.getAttribute('href')));let q=0,was=scrollY,rest=0;
   const hide=()=>{if(nav.matches(':hover'))rest=setTimeout(hide,1500);else nav.classList.remove('on')};
-  function f(){q=0;const y=scrollY,m=document.documentElement.scrollHeight-innerHeight;const top=y<=innerHeight*.7;nav.inert=top;if(top||y>was+4)nav.classList.remove('on');else if(y<was-4){nav.classList.add('on');clearTimeout(rest);rest=setTimeout(hide,2200)}was=y;fill.style.setProperty('--r',y/m*100+'%');
+  function f(){q=0;const y=scrollY,top=y<=innerHeight*.7;nav.inert=top;if(top||y>was+4)nav.classList.remove('on');else if(y<was-4){nav.classList.add('on');clearTimeout(rest);rest=setTimeout(hide,2200)}was=y;
     let k=-1;to.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)k=i});links.forEach((a,i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
   addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(f)},{passive:true});addEventListener('resize',f);f()})();
 </script>
