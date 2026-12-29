@@ -1,0 +1,101 @@
+[
+ {
+  "id": "Bipolar depression :: Amsterdam & Shults 2005",
+  "pool": "Bipolar depression",
+  "paper": "10.1097--01.yic.0000171519.64080.c9",
+  "trial": "Amsterdam & Shults 2005",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Relapse of major depression (HAM-D17 of 14 or more plus DSM-IV criteria)",
+  "weeks": "26"
+ },
+ {
+  "id": "PTSD :: PMID17284128 :: 0",
+  "pool": "PTSD",
+  "paper": "PMID17284128",
+  "trial": "van der Kolk 2007",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "CAPS total",
+  "weeks": "8"
+ },
+ {
+  "id": "PTSD :: PMID7814344 :: 0",
+  "pool": "PTSD",
+  "paper": "PMID7814344",
+  "trial": "van der Kolk 1994",
+  "comparison": "fluoxetine v placebo; not stated",
+  "outcome": "Clinician-Administered PTSD Scale (CAPS), total",
+  "weeks": "5"
+ },
+ {
+  "id": "Relapse prevention, other :: 10.1097--01.jcp.0000155817.21467.6c :: 0",
+  "pool": "Relapse prevention, other",
+  "paper": "10.1097--01.jcp.0000155817.21467.6c",
+  "trial": "Davidson 2005 PTSD relapse",
+  "comparison": "fluoxetine v placebo; all had taken open fluoxetine for 24 weeks and had improved at least minimally",
+  "outcome": "relapse on CGI-Improvement",
+  "weeks": "24"
+ },
+ {
+  "id": "Bulimia :: 10.1176--appi.ajp.161.3.556 :: 0",
+  "pool": "Bulimia",
+  "paper": "10.1176--appi.ajp.161.3.556",
+  "trial": "Walsh 2004 (primary care)",
+  "comparison": "fluoxetine v placebo; guided self-help in 24 of 44 and 25 of 47; brief medical visits for all",
+  "outcome": "objective binge episodes per month, Eating Disorder Examination interview (first of two declared primary outcomes)",
+  "weeks": "16"
+ },
+ {
+  "id": "Bulimia :: 10.1176--appi.ajp.161.3.556 :: 1",
+  "pool": "Bulimia",
+  "paper": "10.1176--appi.ajp.161.3.556",
+  "trial": "Walsh 2004 (primary care)",
+  "comparison": "fluoxetine v placebo; guided self-help in 24 of 44 and 25 of 47; brief medical visits for all",
+  "outcome": "vomiting episodes per month, Eating Disorder Examination interview (second declared primary outcome)",
+  "weeks": "16"
+ },
+ {
+  "id": "Bulimia :: 10.3109--00048679709065073 :: 0",
+  "pool": "Bulimia",
+  "paper": "10.3109--00048679709065073",
+  "trial": "Beumont 1997",
+  "comparison": "fluoxetine v placebo; weekly individual nutritional counselling in both arms",
+  "outcome": "Total bulimic episodes per week (diary)",
+  "weeks": "8"
+ },
+ {
+  "id": "Bulimia :: 10.1097--00004850-199300840-00017 :: 0",
+  "pool": "Bulimia",
+  "paper": "10.1097--00004850-199300840-00017",
+  "trial": "Cuzzolaro 1993 (Italian 6-month bulimia trial)",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "response, women with a blood sample only",
+  "weeks": "26"
+ },
+ {
+  "id": "Childhood anxiety :: 10.1007--s10578-016-0675-y :: 0",
+  "pool": "Childhood anxiety",
+  "paper": "10.1007--s10578-016-0675-y",
+  "trial": "Melvin 2017",
+  "comparison": "fluoxetine v placebo; cognitive behavioural therapy in both arms",
+  "outcome": "proportion of school attended in the prior 4 weeks (0-1), after acute treatment",
+  "weeks": "20"
+ },
+ {
+  "id": "Childhood anxiety :: 10.1089--cap.2012.0110 :: 0",
+  "pool": "Childhood anxiety",
+  "paper": "10.1089--cap.2012.0110",
+  "trial": "da Costa 2013",
+  "comparison": "fluoxetine v placebo; none (no psychotherapy)",
+  "outcome": "MASC total (child-rated)",
+  "weeks": "12"
+ },
+ {
+  "id": "Aggression :: 10.4088--jcp.09m05256gry :: 0",
+  "pool": "Aggression",
+  "paper": "10.4088--jcp.09m05256gry",
+  "trial": "George 2011",
+  "comparison": "fluoxetine v placebo; alcohol treatment and individual cognitive-behavioural therapy",
+  "outcome": "MOAS irritability subscale",
+  "weeks": "12"
+ }
+]

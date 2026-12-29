@@ -1,0 +1,38 @@
+[
+ {
+  "id": "Hot flushes :: 10.1097--00042192-200512010-00006 :: 0",
+  "pool": "Hot flushes",
+  "paper": "10.1097--00042192-200512010-00006",
+  "trial": "Suvanto-Luukkonen 2005",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "hot flushes per day (diary)",
+  "weeks": "39"
+ },
+ {
+  "id": "Hot flushes :: 10.1097--00042192-200512010-00006 :: 1",
+  "pool": "Hot flushes",
+  "paper": "10.1097--00042192-200512010-00006",
+  "trial": "Suvanto-Luukkonen 2005",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "modified Kupperman index (0-51)",
+  "weeks": "39"
+ },
+ {
+  "id": "Chronic fatigue :: 10.1016--s0140-6736(96)91345-8 :: 0",
+  "pool": "Chronic fatigue",
+  "paper": "10.1016--s0140-6736(96)91345-8",
+  "trial": "Vercoulen 1996",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "daily observed fatigue score (first-listed of nine primary outcomes)",
+  "weeks": "8"
+ },
+ {
+  "id": "Chronic fatigue :: 10.1192--bjp.172.6.485 :: 0",
+  "pool": "Chronic fatigue",
+  "paper": "10.1192--bjp.172.6.485",
+  "trial": "Wearden 1998",
+  "comparison": "fluoxetine v placebo; graded exercise or appointments only, balanced",
+  "outcome": "fatigue scale, 14 items, Likert scoring",
+  "weeks": "26"
+ }
+]

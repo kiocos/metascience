@@ -1,0 +1,101 @@
+[
+ {
+  "id": "Depression in physical illness :: PMID17274900 :: 0",
+  "pool": "Depression in physical illness",
+  "paper": "PMID17274900",
+  "trial": "Chest pain with normal arteries and depression 2006 (PMID17274900, authors not in the abstract)",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAMD",
+  "weeks": "4"
+ },
+ {
+  "id": "Depression in physical illness :: 10.1002--(sici)1099-1166(199708)12~8<817~~aid-gps645>3.0.co;2-4 :: 0",
+  "pool": "Depression in physical illness",
+  "paper": "10.1002--(sici)1099-1166(199708)12~8<817~~aid-gps645>3.0.co;2-4",
+  "trial": "Evans 1997 (Liverpool medical inpatients)",
+  "comparison": "fluoxetine v placebo; usual medical care with close follow-up visits and informal support",
+  "outcome": "HAM-D17 response",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression with addiction :: 10.1016--s0165-0327(01)00419-0 :: 0",
+  "pool": "Depression with addiction",
+  "paper": "10.1016--s0165-0327(01)00419-0",
+  "trial": "Dean 2002",
+  "comparison": "fluoxetine v placebo; methadone maintenance (mean about 76 mg/day)",
+  "outcome": "MADRS total at 90 days",
+  "weeks": "13"
+ },
+ {
+  "id": "Alcohol, drinking :: 10.1097--00004850-199611020-00005 :: 0",
+  "pool": "Alcohol, drinking",
+  "paper": "10.1097--00004850-199611020-00005",
+  "trial": "Janiri 1996",
+  "comparison": "fluoxetine v placebo; low-dose chlordiazepoxide, weekly psychological interviews, Alcoholics Anonymous",
+  "outcome": "abstinent (no relapse) at 60 days",
+  "weeks": "8.5"
+ },
+ {
+  "id": "Alcohol, drinking :: 10.3109--15622970009150572 :: 0",
+  "pool": "Alcohol, drinking",
+  "paper": "10.3109--15622970009150572",
+  "trial": "Romeo 2000",
+  "comparison": "fluoxetine v placebo; misoprostol in all groups",
+  "outcome": "HAM-D 17 items, day 28",
+  "weeks": "4"
+ },
+ {
+  "id": "Alcohol, drinking :: pmid-21584128 :: 0",
+  "pool": "Alcohol, drinking",
+  "paper": "pmid-21584128",
+  "trial": "Chatterjee 1996",
+  "comparison": "fluoxetine v placebo; inpatient alcohol withdrawal; other withdrawal drugs not mentioned",
+  "outcome": "total craving score, 10 items rated 0-10, daily for 15 days",
+  "weeks": "2"
+ },
+ {
+  "id": "Dysthymia, minor depression :: PMID15653941 :: 0",
+  "pool": "Dysthymia, minor depression",
+  "paper": "PMID15653941",
+  "trial": "Fluoxetine v placebo in elderly dysthymia 2005 (PMID15653941, authors not in the abstract)",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "HAM-D 24 items",
+  "weeks": "12"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1016--0006-3223(91)90294-v :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1016--0006-3223(91)90294-v",
+  "trial": "O'Flynn 1991",
+  "comparison": "fluoxetine v placebo; none (temazepam 10 mg if needed)",
+  "outcome": "HAM-D total, week 4",
+  "weeks": "4"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1016--j.jad.2006.07.012 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1016--j.jad.2006.07.012",
+  "trial": "Song 2007",
+  "comparison": "fluoxetine v placebo; sham electroacupuncture in both arms",
+  "outcome": "HAMD-24",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1016--j.jpsychires.2003.11.006 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1016--j.jpsychires.2003.11.006",
+  "trial": "Evans 2004 (Boehringer flibanserin studies C and D, fluoxetine as check drug)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "HAM-D17, study C, all patients",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1016--j.jpsychires.2003.11.006 :: 1",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1016--j.jpsychires.2003.11.006",
+  "trial": "Evans 2004 (Boehringer flibanserin studies C and D, fluoxetine as check drug)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "HAM-D17, study D, all patients",
+  "weeks": "6"
+ }
+]

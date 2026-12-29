@@ -1,0 +1,92 @@
+[
+ {
+  "id": "Aggression :: PMID19389333 :: 0",
+  "pool": "Aggression",
+  "paper": "PMID19389333",
+  "trial": "Coccaro 2009",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "OAS-M aggression score (declared primary)",
+  "weeks": ""
+ },
+ {
+  "id": "Aggression :: PMID7714224 :: 0",
+  "pool": "Aggression",
+  "paper": "PMID7714224",
+  "trial": "Salzman 1995 (author named from Constantino 1997, which cites it)",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "anger (scale not named in the abstract)",
+  "weeks": "13"
+ },
+ {
+  "id": "Aggression :: 10.1016--j.psychres.2015.07.078 :: 0",
+  "pool": "Aggression",
+  "paper": "10.1016--j.psychres.2015.07.078",
+  "trial": "Coccaro 2015 (fluoxetine v divalproex v placebo)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "OAS-M aggression (log)",
+  "weeks": "12"
+ },
+ {
+  "id": "Aggression :: PMID15096078 :: 0",
+  "pool": "Aggression",
+  "paper": "PMID15096078",
+  "trial": "Fluoxetine with dialectical behaviour therapy in borderline personality disorder 2004 (authors not printed)",
+  "comparison": "fluoxetine v placebo; dialectical behaviour therapy, individual and group",
+  "outcome": "self-rated depression (one of five scales, none named as main)",
+  "weeks": "12"
+ },
+ {
+  "id": "Hypochondriasis :: 10.1097--jcp.0b013e31818d21cf :: 0",
+  "pool": "Hypochondriasis",
+  "paper": "10.1097--jcp.0b013e31818d21cf",
+  "trial": "Fallon 2008",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "responders on the CGI change rating for hypochondriasis, independent evaluator",
+  "weeks": "12"
+ },
+ {
+  "id": "Hypochondriasis :: 10.1176--appi.ajp.2017.16020189 :: 0",
+  "pool": "Hypochondriasis",
+  "paper": "10.1176--appi.ajp.2017.16020189",
+  "trial": "Fallon 2017",
+  "comparison": "fluoxetine v placebo; monthly to weekly visits with a psychiatrist, no psychotherapy",
+  "outcome": "response on both Whiteley Index and H-YBOCS-M (primary)",
+  "weeks": "24"
+ },
+ {
+  "id": "Depression in physical illness :: 10.1007--s10549-007-9841-z :: 0",
+  "pool": "Depression in physical illness",
+  "paper": "10.1007--s10549-007-9841-z",
+  "trial": "Navari 2008",
+  "comparison": "fluoxetine v placebo; adjuvant cancer treatment (chemotherapy, hormones or both)",
+  "outcome": "Brief Zung Self-Rating Depression Scale, share with 'significant improvement'",
+  "weeks": "26"
+ },
+ {
+  "id": "Depression in physical illness :: 10.1007--s11255-025-04719-4 :: 0",
+  "pool": "Depression in physical illness",
+  "paper": "10.1007--s11255-025-04719-4",
+  "trial": "Askari 2026",
+  "comparison": "fluoxetine v placebo; haemodialysis three times a week",
+  "outcome": "BDI-II (self-rated)",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression in physical illness :: 10.1089--acm.2008.0010 :: 0",
+  "pool": "Depression in physical illness",
+  "paper": "10.1089--acm.2008.0010",
+  "trial": "Li 2008 (post-stroke depression, Jinan)",
+  "comparison": "fluoxetine v placebo; daily rehabilitation; benzodiazepines up to 14 days",
+  "outcome": "Hamilton Depression Scale (number of items not stated)",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression in physical illness :: PMID9632030 :: 0",
+  "pool": "Depression in physical illness",
+  "paper": "PMID9632030",
+  "trial": "Zisook 1998",
+  "comparison": "fluoxetine v placebo; weekly supportive group psychotherapy in both arms",
+  "outcome": "HAM-D17",
+  "weeks": "7"
+ }
+]

@@ -1,0 +1,9 @@
+"""chart.py: forest chart of the round 2 pooled results, grouped by the GRADE certainty -> chart.html (same drawing as ../efficacy/chart.py)."""
+import pathlib, pandas as pd
+R = pathlib.Path(__file__).resolve().parent; E = R.parent/'efficacy'; Z = pd.read_csv(R/'pools/pooled2.csv'); Z = Z[Z.test.eq('main')].set_index('pool')
+def row(name, pool): z = Z.loc[pool]; return (name, int(z.k), int(z.n), z.est, z.lo, z.hi)
+GROUPS = [('Beats placebo, moderate certainty', [row('Premenstrual dysphoria', 'Premenstrual dysphoria'), row('Obsessive-compulsive disorder', 'OCD'), row('Depression with physical illness', 'Depression in physical illness'), row('Dysthymia, minor depression', 'Dysthymia, minor depression'), row('Bulimia', 'Bulimia'), row('Depression, adults', 'Depression, adults'), row('Depression, children and teenagers', 'Depression, young people')]),
+  ('May help, low certainty', [row('Childhood anxiety', 'Childhood anxiety'), row('Body dysmorphic disorder', 'Body dysmorphic disorder'), row('Bipolar, added to olanzapine', 'Bipolar depression, fluoxetine added to olanzapine'), row('Panic disorder', 'Panic disorder')]),
+  ('Not shown, or too uncertain', [row('Impulsive aggression', 'Impulsive aggression'), row('Hypochondriasis', 'Hypochondriasis'), row('Schizophrenia, negative symptoms', 'Schizophrenia, negative symptoms (add-on)'), row('Binge eating disorder', 'Binge eating disorder'), row('PTSD', 'PTSD'), row('Alcohol, drinking', 'Alcohol, drinking'),
+     row('Social anxiety, adults', 'Social anxiety, adults'), row('Autism, repetitive behaviour', 'Autism, repetitive behaviour'), row('Depression with addiction', 'Depression with addiction'), row('Depression over 60', 'Depression over 60'), row('Chronic fatigue', 'Chronic fatigue')])]
+s = (E/'chart.py').read_text(); body = s[s.index('LO, HI = '):].replace("open(H + '/chart.html', 'w')", "open(R/'chart.html', 'w')"); import html, json; exec(body)

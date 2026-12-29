@@ -1,0 +1,110 @@
+[
+ {
+  "id": "Panic disorder :: Michelson 1998 acute phase",
+  "pool": "Panic disorder",
+  "paper": "10.1176--ajp.155.11.1570",
+  "trial": "Michelson 1998 acute phase",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Change in total panic attacks per week (first of two declared primaries; the other is the clinician CGI-I)",
+  "weeks": "10"
+ },
+ {
+  "id": "Panic disorder :: Michelson 2001",
+  "pool": "Panic disorder",
+  "paper": "10.1192--bjp.179.6.514",
+  "trial": "Michelson 2001",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Panic-free at end-point (declared primary). The means are change on the PDSS, the clinician-rated panic scale, a secondary outcome.",
+  "weeks": "12"
+ },
+ {
+  "id": "Social anxiety, adults :: Kobak 2002",
+  "pool": "Social anxiety, adults",
+  "paper": "10.1097--00004714-200206000-00005",
+  "trial": "Kobak 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Change in LSAS total",
+  "weeks": "14"
+ },
+ {
+  "id": "Social anxiety, adults :: Clark 2003",
+  "pool": "Social anxiety, adults",
+  "paper": "10.1037--0022-006x.71.6.1058",
+  "trial": "Clark 2003",
+  "comparison": "fluoxetine v placebo; Same self-exposure instructions and homework in both arms",
+  "outcome": "ADIS fear and avoidance rating by an independent assessor (the only clinician-rated social phobia scale)",
+  "weeks": "16"
+ },
+ {
+  "id": "Social anxiety, adults :: Davidson 2004 fluoxetine v placebo",
+  "pool": "Social anxiety, adults",
+  "paper": "10.1001--archpsyc.61.10.1005",
+  "trial": "Davidson 2004 fluoxetine v placebo",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "BSPS by blinded evaluator (one of the declared primaries, with CGI). The means are raw scores of patients still in treatment at week 14; the response counts are all randomised.",
+  "weeks": "14"
+ },
+ {
+  "id": "Social anxiety, adults :: Davidson 2004 fluoxetine added to group CBT",
+  "pool": "Social anxiety, adults",
+  "paper": "10.1001--archpsyc.61.10.1005",
+  "trial": "Davidson 2004 fluoxetine added to group CBT",
+  "comparison": "fluoxetine v placebo; Comprehensive group cognitive behavioural therapy in both arms",
+  "outcome": "BSPS by blinded evaluator (one of the declared primaries, with CGI). The means are raw scores of patients still in treatment at week 14; the response counts are all randomised.",
+  "weeks": "14"
+ },
+ {
+  "id": "Childhood anxiety :: Birmaher 2003",
+  "pool": "Childhood anxiety",
+  "paper": "10.1097--01.chi.0000037049.04952.9f",
+  "trial": "Birmaher 2003",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CGI-I response, 1 or 2 (declared primary). The means are the PARS, the clinician-rated anxiety scale, a secondary outcome in patients still observed at week 12.",
+  "weeks": "12"
+ },
+ {
+  "id": "Childhood anxiety :: Beidel 2007",
+  "pool": "Childhood anxiety",
+  "paper": "10.1097--chi.0b013e318154bb57",
+  "trial": "Beidel 2007",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CGI-I response, 1 or 2",
+  "weeks": "12"
+ },
+ {
+  "id": "Childhood anxiety :: Black 1994",
+  "pool": "Childhood anxiety",
+  "paper": "10.1097--00004583-199409000-00010",
+  "trial": "Black 1994",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Clinician rating of mutism change (CGI)",
+  "weeks": "12"
+ },
+ {
+  "id": "Bulimia :: FBNC 1992",
+  "pool": "Bulimia",
+  "paper": "10.1001--archpsyc.1992.01820020059008",
+  "trial": "FBNC 1992",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Binge-eating episodes per week (co-primary with vomiting episodes per week)",
+  "weeks": "8"
+ },
+ {
+  "id": "Bulimia :: Goldstein 1995",
+  "pool": "Bulimia",
+  "paper": "10.1192--bjp.166.5.660",
+  "trial": "Goldstein 1995",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Vomiting episodes per week, change from baseline",
+  "weeks": "16"
+ },
+ {
+  "id": "Relapse prevention, other :: Michelson 1998 continuation phase",
+  "pool": "Relapse prevention, other",
+  "paper": "10.1176--ajp.155.11.1570",
+  "trial": "Michelson 1998 continuation phase",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Relapse (CGI-I 4 or more at two visits in a row)",
+  "weeks": "24"
+ }
+]

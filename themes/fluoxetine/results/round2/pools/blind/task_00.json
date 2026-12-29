@@ -1,0 +1,101 @@
+[
+ {
+  "id": "OCD :: Geller 2001",
+  "pool": "OCD",
+  "paper": "10.1097--00004583-200107000-00011",
+  "trial": "Geller 2001",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CY-BOCS total, change from baseline to endpoint",
+  "weeks": "13"
+ },
+ {
+  "id": "OCD :: Jenike 1997",
+  "pool": "OCD",
+  "paper": "10.1176--ajp.154.9.1261",
+  "trial": "Jenike 1997",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Y-BOCS total at week 10",
+  "weeks": "10"
+ },
+ {
+  "id": "OCD :: Liebowitz 2002",
+  "pool": "OCD",
+  "paper": "10.1097--00004583-200212000-00014",
+  "trial": "Liebowitz 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CY-BOCS total at week 8 (one of two primary measures)",
+  "weeks": "8"
+ },
+ {
+  "id": "OCD :: Montgomery 1993",
+  "pool": "OCD",
+  "paper": "10.1016--0924-977x(93)90266-o",
+  "trial": "Montgomery 1993",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Y-BOCS total, change from baseline to endpoint",
+  "weeks": "8"
+ },
+ {
+  "id": "OCD :: Riddle 1992",
+  "pool": "OCD",
+  "paper": "10.1097--00004583-199211000-00011",
+  "trial": "Riddle 1992",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CY-BOCS total, change from baseline to week 8 (one of two primary measures)",
+  "weeks": "8 (first period)"
+ },
+ {
+  "id": "OCD :: Tollefson 1994 (two trials pooled)",
+  "pool": "OCD",
+  "paper": "10.1001--archpsyc.1994.03950070051010",
+  "trial": "Tollefson 1994 (two trials pooled)",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Y-BOCS total, change from baseline to last visit",
+  "weeks": "13"
+ },
+ {
+  "id": "PTSD :: Connor 1999",
+  "pool": "PTSD",
+  "paper": "10.1192--bjp.175.1.17",
+  "trial": "Connor 1999",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Duke Global Rating for PTSD, severity (clinician-rated)",
+  "weeks": "12"
+ },
+ {
+  "id": "PTSD :: Hertzberg 2000",
+  "pool": "PTSD",
+  "paper": "10.1023--a~1009076231175",
+  "trial": "Hertzberg 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "SIP (Structured Interview for PTSD), the clinician-rated PTSD scale",
+  "weeks": "12"
+ },
+ {
+  "id": "PTSD :: Martenyi 2007",
+  "pool": "PTSD",
+  "paper": "10.1097--jcp.0b013e31803308ce",
+  "trial": "Martenyi 2007",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Change in TOP-8 total (mixed model, least-squares means)",
+  "weeks": "12"
+ },
+ {
+  "id": "PTSD :: Martenyi 2002 acute phase",
+  "pool": "PTSD",
+  "paper": "10.1192--bjp.181.4.315",
+  "trial": "Martenyi 2002 acute phase",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Responders at week 12. The declared primary, change in TOP-8, is only in the main report.",
+  "weeks": "12"
+ },
+ {
+  "id": "Relapse prevention, other :: Martenyi 2002 relapse prevention",
+  "pool": "Relapse prevention, other",
+  "paper": "10.1192--bjp.181.4.315",
+  "trial": "Martenyi 2002 relapse prevention",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Time to relapse",
+  "weeks": "24"
+ }
+]

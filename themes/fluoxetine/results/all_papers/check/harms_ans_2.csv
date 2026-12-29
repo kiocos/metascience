@@ -1,0 +1,30 @@
+row,paper,term,events_flx,n_flx,events_cmp,n_cmp,page,note
+1519,10.1001--archpsyc.1992.01820020059008,left because of no effect,6,258,11,129,7,Table 4: 20 mg 5/129 + 60 mg 1/129; placebo 11/129
+1520,10.1001--archpsyc.1992.01820020059008,seizure,0,258,0,129,6,Text: no seizures recorded in any study group; n randomised 129 per arm
+1740,10.1007--bf02246213,other:psychotic symptoms worse by more than 20%,4,21,6,20,4,"Discussion as printed: 4 of 21 fluoxetine (19%) vs 6 of 20 placebo (30%). Conflicts with Table 1, which has fluoxetine n=20, placebo n=21; printed denominators may be swapped"
+1690,10.1007--s10803-019-04120-y,left because of no effect,2,78,2,80,5,"Fig 1 CONSORT, lack of efficacy"
+1751,10.1016--j.addbeh.2009.03.008,left for any reason,0,24,3,26,text,"No PDF, XML only: 3 subjects stopped in weeks 6-12, all on placebo; arm sizes from Table 1"
+1836,10.1016--j.jsat.2010.11.010,left because of side effects,3,94,0,92,5,"Fig 2, ""Adverse Event"" only: FV 1+1 of 46, F 1 of 48; placebo arms PV 45 + P 47 none. Voucher arms pooled. Another 2 on F left for ""Safety/Medical Issues"" (would give 5/94)"
+689,10.1016--s0140-6736(18)32823-x,other:any further stroke,56,1564,64,1563,7,"Table 3, Any stroke at 6 months"
+3225,10.1016--s0149-2918(01)80090-4,other:dissatisfied with sexual functioning,27,123,11,120,12,Read off Fig 6 at week 8 (LOCF): about 22.1% and 9.1%; no numbers printed. Denominator is patients satisfied at baseline
+2616,10.1016--s0165-0327(96)00089-4,left for any reason,1,13,2,12,4,All patients also took trazodone; n = completers (12 and 10) + non-completers (1 and 2). Pindolol arm left out
+1781,10.1016--s0376-8716(98)00032-5,left for any reason,3,23,4,21,3,"Seven non-completers: 3 fluoxetine, 4 placebo; n from Table 1"
+703,10.1016--s1474-4422(20)30219-2,left because of side effects,62,750,66,750,13,"Accepted manuscript: stopped study medication within first 90 days, reason given as perceived side effects; stopping drug, not leaving the trial"
+1857,10.1037----0022-006x.70.4.887,left because of side effects,131,656,16,333,Table 3,XML only: 30 mg 51/328 + 60 mg 80/328; placebo 16/333
+1845,10.1046--j.1360-0443.1999.94710076.x,left for any reason,4,52,1,53,3,"Fig 1 withdrawn: fluoxetine 3 side effects + 1 pregnancy; placebo 1, excluded only at the 1-year follow-up, so 0 within 15 weeks if counted strictly"
+3416,10.1093--ajcn--54.2.321,other:depression,1,23,1,22,3,Table 2: 1 in the occasional column in each arm. Lower part of page image does not render; read from word positions in the text layer. n = randomised
+1694,10.1097--00002826-199304000-00009,left for any reason,1,5,1,6,3,One from each group terminated before month 2
+1230,10.1097--00004583-200212000-00014,nervousness,5,21,4,22,5,"Table 3: 23.8% of 21, 18.2% of 22"
+199,10.1097--00004714-200208000-00010,left for any reason,30,127,52,128,3,Withdrew prematurely 23.6% vs 40.6%
+198,10.1097--00004714-200208000-00010,any side effect,81,127,78,128,4,81 (64%) vs 78 (61%) reported adverse events
+1734,10.1097--00004850-199400940-00007,other:psychotic relapse,1,17,0,17,2,"One fluoxetine patient had acute relapse; the only placebo dropout was a respiratory infection, so placebo 0 is inferred"
+1736,10.1097--00004850-199400940-00007,tremor,1,17,0,17,4,"One fluoxetine subject developed mild tremor; placebo 0 inferred from ""minimal or no increases"" in extrapyramidal ratings (p3). n = entered"
+1418,10.1097--jcp.0b013e31803308ce,nausea,43,323,9,88,4,"Table 4: 12.9% of 163 = 21, 13.8% of 160 = 22; placebo 10.2% of 88 = 9"
+2011,10.1111--j.1526-4610.1992.hed3202101.x,left because of side effects,1,16,0,16,2,One stopped for anxiety and insomnia. n per arm = 9 completers + 7 lost in each arm (32 randomised); placebo reasons list no side effects
+392,10.1136--bmj.314.7085.932,left because of no effect,3,43,0,44,journal p934,"XML text only: Table 3, lack of improvement; fluoxetine 2/22 + 1/21, placebo 0/23 + 0/21 (counselling arms pooled)"
+1818,10.1176--ajp.152.3.391,sexual dysfunction,17,48,9,50,3,"""Less sexual interest or performance"" 35% vs 18%. n=48 is not printed: it is the only n near 51 that reproduces all printed fluoxetine percentages and chi2=3.81; with randomised n=51 it would be 18/51"
+1655,10.1176--appi.ajp.2011.10050764,other:neck pain,1,22,0,15,5,"Table 4, neck pain (mild)"
+1761,10.1186--1753-2000-3-11,diarrhoea,2,18,2,16,10,"Table 4, diarrhea"
+3044,10.1192--bjp.172.6.485,left because of side effects,9,68,2,68,3,"Eleven dropped out for medication side effects, two on placebo drug. n from Fig 1 (33+35, 34+34); text prints 69 for placebo. Exercise arms pooled"
+3588,10.1200--jco.2002.20.6.1578,insomnia,15,33,25,35,4,"Trouble sleeping, first period, 44% fluoxetine vs 71% placebo. Denominator not printed; used patients with first-period data (33 and 35), 44% of 33 = 14.5 rounded up. With all treated (40 and 41) it would be 18/40 and 29/41"
+483,10.2337--diacare.23.5.618,left because of side effects,1,30,0,30,3,"Fluoxetine 1 for medication side effects. Placebo 1 left for a cardiac event, not called a side effect; would be 1/30 if any adverse event counts"

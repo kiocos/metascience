@@ -1,0 +1,110 @@
+[
+ {
+  "id": "Premenstrual dysphoria :: 10.1016--s0020-7292(98)00035-6 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1016--s0020-7292(98)00035-6",
+  "trial": "Diegoli 1998",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "total premenstrual symptom score (Abraham questionnaire)",
+  "weeks": "12"
+ },
+ {
+  "id": "Premenstrual dysphoria :: 10.1016--s0301-2115(97)02741-3 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1016--s0301-2115(97)02741-3",
+  "trial": "Ozeren 1997",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Calendar of Premenstrual Experiences, luteal score after three cycles",
+  "weeks": "12"
+ },
+ {
+  "id": "Premenstrual dysphoria :: 10.1016--s0301-2115(97)02741-3 :: 1",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1016--s0301-2115(97)02741-3",
+  "trial": "Ozeren 1997",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "responders",
+  "weeks": "12"
+ },
+ {
+  "id": "Premenstrual dysphoria :: 10.1097--jcp.0b013e31829c7697 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1097--jcp.0b013e31829c7697",
+  "trial": "Yonkers 2013",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Premenstrual Tension Scale, observer rated, visit 5",
+  "weeks": "17"
+ },
+ {
+  "id": "Premenstrual dysphoria :: 10.1097--jcp.0b013e31829c7697 :: 1",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1097--jcp.0b013e31829c7697",
+  "trial": "Yonkers 2013",
+  "comparison": "fluoxetine v calcium; none",
+  "outcome": "Premenstrual Tension Scale, observer rated, visit 5",
+  "weeks": "17"
+ },
+ {
+  "id": "Premenstrual dysphoria :: 10.4103--abr.abr_49_20 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.4103--abr.abr_49_20",
+  "trial": "Rajabi 2020",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Daily Record of Severity of Problems, change after two cycles",
+  "weeks": "8"
+ },
+ {
+  "id": "Premenstrual dysphoria :: PMID1495689 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "PMID1495689",
+  "trial": "Wood 1992",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Calendar of Premenstrual Experiences, total score",
+  "weeks": "13"
+ },
+ {
+  "id": "Premenstrual dysphoria :: PMID2071558 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "PMID2071558",
+  "trial": "Stone 1991",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "response of premenstrual symptoms over two menstrual cycles",
+  "weeks": "8"
+ },
+ {
+  "id": "Premenstrual dysphoria :: PMID37572412 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "PMID37572412",
+  "trial": "Maranho 2023",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Daily Record of Severity of Problems, total score on the day before the period",
+  "weeks": "4"
+ },
+ {
+  "id": "Premenstrual dysphoria :: PMID9241004 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "PMID9241004",
+  "trial": "Pearlstein 1997",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Clinical Global Impressions, rated premenstrually",
+  "weeks": "8"
+ },
+ {
+  "id": "Relapse prevention, depression :: 10.1192--s0007125000297328 :: 0",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1192--s0007125000297328",
+  "trial": "Montgomery 1988",
+  "comparison": "fluoxetine v placebo; all had taken open fluoxetine 40-80 mg for 6 months",
+  "outcome": "recurrence of depression (Hamilton-21 above 18) within one year",
+  "weeks": "52"
+ },
+ {
+  "id": "Relapse prevention, depression :: PMID10917403 :: 0",
+  "pool": "Relapse prevention, depression",
+  "paper": "PMID10917403",
+  "trial": "Burke 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D",
+  "weeks": "7"
+ }
+]

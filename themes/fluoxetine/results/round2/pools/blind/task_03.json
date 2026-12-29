@@ -1,0 +1,92 @@
+[
+ {
+  "id": "Premenstrual dysphoria :: Menkes 1992",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1136--bmj.305.6849.346",
+  "trial": "Menkes 1992",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Premenstrual Assessment Form total score (called the main measure of severity)",
+  "weeks": "12"
+ },
+ {
+  "id": "Premenstrual dysphoria :: Su 1997",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1016--s0893-133x(96)00245-x",
+  "trial": "Su 1997",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Premenstrual Tension Syndrome Scale, observer-rated, late luteal, mean of three cycles",
+  "weeks": "12"
+ },
+ {
+  "id": "Autism, repetitive behaviour :: Hollander 2005",
+  "pool": "Autism, repetitive behaviour",
+  "paper": "10.1038--sj.npp.1300627",
+  "trial": "Hollander 2005",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CY-BOCS compulsions subscale (independent evaluator), week 8 of the first period",
+  "weeks": "8"
+ },
+ {
+  "id": "Autism, repetitive behaviour :: Hollander 2012",
+  "pool": "Autism, repetitive behaviour",
+  "paper": "10.1176--appi.ajp.2011.10050764",
+  "trial": "Hollander 2012",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Y-BOCS compulsion subscale (independent evaluator)",
+  "weeks": "12"
+ },
+ {
+  "id": "Autism, repetitive behaviour :: Reddihough 2019 (FAB)",
+  "pool": "Autism, repetitive behaviour",
+  "paper": "10.1001--jama.2019.14685",
+  "trial": "Reddihough 2019 (FAB)",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CYBOCS-PDD total (0-20) at 16 weeks",
+  "weeks": "16"
+ },
+ {
+  "id": "Autism, repetitive behaviour :: SOFIA (Herscu 2020)",
+  "pool": "Autism, repetitive behaviour",
+  "paper": "10.1007--s10803-019-04120-y",
+  "trial": "SOFIA (Herscu 2020)",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CYBOCS-PDD total (primary analysis: percent change from baseline to week 14 or last assessment)",
+  "weeks": "14"
+ },
+ {
+  "id": "Depression in physical illness :: Lustman 2000",
+  "pool": "Depression in physical illness",
+  "paper": "10.2337--diacare.23.5.618",
+  "trial": "Lustman 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D at week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression in physical illness :: Strik 2000",
+  "pool": "Depression in physical illness",
+  "paper": "10.1097--00006842-200011000-00007",
+  "trial": "Strik 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D (17 items), change at week 9",
+  "weeks": "9"
+ },
+ {
+  "id": "Depression in physical illness :: Wiart 2000",
+  "pool": "Depression in physical illness",
+  "paper": "10.1161--01.str.31.8.1829",
+  "trial": "Wiart 2000",
+  "comparison": "fluoxetine v placebo; stroke rehabilitation",
+  "outcome": "MADRS, change at day 45",
+  "weeks": "6"
+ },
+ {
+  "id": "Depression in physical illness :: Robinson 2000",
+  "pool": "Depression in physical illness",
+  "paper": "10.1176--appi.ajp.157.3.351",
+  "trial": "Robinson 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D (28 items) at week 12",
+  "weeks": "12"
+ }
+]

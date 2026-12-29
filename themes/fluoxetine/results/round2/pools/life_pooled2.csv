@@ -1,0 +1,14 @@
+rated_by,who,k,g,lo,hi,i2,trials
+patients or parents,all,26,0.257,0.161,0.353,33.104,"McGrath 2000; Nemeroff & Thase 2007; Tollefson 1995 (SF-36: Heiligenstein 1995); TADS 2004 (reanalysis 2025); YoDA-C 2019; Judd 2004; Rabkin 1999; Fisch 2003; Razavi 1996; Kobak 2002; Connor 1999; Hertzberg 2000; Martenyi 2002, veterans only; Michelson 1998; Michelson 2001; Geller 2001; Liebowitz 2002; Phillips 2002; Miner 2002; Cohen 2002; Walsh 2006; Devlin 2005; Andreoli 2002; Huss 2025 (Findling 2022 / Arango 2022 trials); Lam 2016; Dean 2002"
+patients or parents,"all, without selectively printed results",24,0.224,0.149,0.299,0.0,Nemeroff & Thase 2007; Tollefson 1995 (SF-36: Heiligenstein 1995); TADS 2004 (reanalysis 2025); YoDA-C 2019; Judd 2004; Rabkin 1999; Fisch 2003; Razavi 1996; Kobak 2002; Connor 1999; Hertzberg 2000; Michelson 1998; Michelson 2001; Geller 2001; Liebowitz 2002; Phillips 2002; Miner 2002; Cohen 2002; Walsh 2006; Devlin 2005; Andreoli 2002; Huss 2025 (Findling 2022 / Arango 2022 trials); Lam 2016; Dean 2002
+patients or parents,depression,9,0.192,0.065,0.318,10.612,Nemeroff & Thase 2007; Tollefson 1995 (SF-36: Heiligenstein 1995); TADS 2004 (reanalysis 2025); YoDA-C 2019; Judd 2004; Andreoli 2002; Huss 2025 (Findling 2022 / Arango 2022 trials); Lam 2016; Dean 2002
+patients or parents,physical illness,3,0.132,-0.122,0.386,0.0,Rabkin 1999; Fisch 2003; Razavi 1996
+patients or parents,"anxiety, OCD, PTSD",8,0.368,0.172,0.563,0.0,Kobak 2002; Connor 1999; Hertzberg 2000; Michelson 1998; Michelson 2001; Geller 2001; Liebowitz 2002; Phillips 2002
+patients or parents,premenstrual dysphoria,2,0.324,0.123,0.525,0.0,Miner 2002; Cohen 2002
+patients or parents,eating disorders,2,-0.074,-0.352,0.204,0.0,Walsh 2006; Devlin 2005
+clinicians,all,15,0.302,0.173,0.431,21.304,Emslie 1997; Emslie 2002; TADS 2004 (reanalysis 2025); YoDA-C 2019; Judd 2004; Vanelle 1997; Cornelius 1997; Findling 2009; Phillips 2002; Kobak 2002; Birmaher 2003; Beidel 2007; Goff 1995; Huss 2025 (Findling 2022 / Arango 2022 trials); Melvin 2017
+clinicians,"all, without selectively printed results",15,0.302,0.173,0.431,21.304,Emslie 1997; Emslie 2002; TADS 2004 (reanalysis 2025); YoDA-C 2019; Judd 2004; Vanelle 1997; Cornelius 1997; Findling 2009; Phillips 2002; Kobak 2002; Birmaher 2003; Beidel 2007; Goff 1995; Huss 2025 (Findling 2022 / Arango 2022 trials); Melvin 2017
+clinicians,depression,9,0.263,0.123,0.402,0.0,Emslie 1997; Emslie 2002; TADS 2004 (reanalysis 2025); YoDA-C 2019; Judd 2004; Vanelle 1997; Cornelius 1997; Findling 2009; Huss 2025 (Findling 2022 / Arango 2022 trials)
+clinicians,"anxiety, OCD, PTSD",5,0.482,-0.045,1.01,59.232,Phillips 2002; Kobak 2002; Birmaher 2003; Beidel 2007; Melvin 2017
+clinicians,schizophrenia,1,0.027,-0.585,0.64,,Goff 1995
+"patients: 'much or very much better', risk ratio",all,8,1.399,1.163,1.684,19.988,331/727 v 216/685

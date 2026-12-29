@@ -1,0 +1,30 @@
+row,paper,trial,population,comparator,dose_mg,weeks,term
+1519,10.1001--archpsyc.1992.01820020059008,FBNC 1992,adults,placebo,20-60 (arms of 20 and 60),8,left because of no effect
+1520,10.1001--archpsyc.1992.01820020059008,FBNC 1992,adults,placebo,20-60 (arms of 20 and 60),8,seizure
+1740,10.1007--bf02246213,Goff 1995,adults,placebo,20,6,other:psychotic symptoms worse by more than 20%
+1690,10.1007--s10803-019-04120-y,SOFIA (Herscu 2020),youth,placebo,2-18 (mean final 11.8),14,left because of no effect
+1751,10.1016--j.addbeh.2009.03.008,Cornelius 2009,youth,placebo,10-20,12,left for any reason
+1836,10.1016--j.jsat.2010.11.010,Winstanley 2011,adults,placebo,60,16,left because of side effects
+689,10.1016--s0140-6736(18)32823-x,FOCUS 2019,physical illness,placebo,20,26,other:any further stroke
+3225,10.1016--s0149-2918(01)80090-4,Coleman 2001,adults,placebo,20-60,8,other:dissatisfied with sexual functioning
+2616,10.1016--s0165-0327(96)00089-4,Maes 1996,adults,placebo,20,4,left for any reason
+1781,10.1016--s0376-8716(98)00032-5,Petrakis 1998,adults,placebo,20-60,12,left for any reason
+703,10.1016--s1474-4422(20)30219-2,EFFECTS 2020,physical illness,placebo,20,26,left because of side effects
+1857,10.1037----0022-006x.70.4.887,Niaura 2002,adults,placebo,30-60,10,left because of side effects
+1845,10.1046--j.1360-0443.1999.94710076.x,Blondal 1999,adults,placebo,20,15,left for any reason
+3416,10.1093--ajcn--54.2.321,Darga 1991,adults,placebo,60,52,other:depression
+1694,10.1097--00002826-199304000-00009,Kurlan 1993,youth,placebo,20-40,17,left for any reason
+1230,10.1097--00004583-200212000-00014,Liebowitz 2002,youth,placebo,20-80 (mean 64.8 at week 8),8,nervousness
+199,10.1097--00004714-200208000-00010,Andreoli 2002,adults,placebo,20-40,8,left for any reason
+198,10.1097--00004714-200208000-00010,Andreoli 2002,adults,placebo,20-40,8,any side effect
+1734,10.1097--00004850-199400940-00007,Spina 1994,adults,placebo,20,12,other:psychotic relapse
+1736,10.1097--00004850-199400940-00007,Spina 1994,adults,placebo,20,12,tremor
+1418,10.1097--jcp.0b013e31803308ce,Martenyi 2007,adults,placebo,20 and 40 (arms combined),12,nausea
+2011,10.1111--j.1526-4610.1992.hed3202101.x,Adly 1992,adults,placebo,20 every other day to 40 daily,8,left because of side effects
+392,10.1136--bmj.314.7085.932,Appleby 1997,adults,placebo,,12,left because of no effect
+1818,10.1176--ajp.152.3.391,Kranzler 1995,adults,placebo,up to 60 (mean 47),12,sexual dysfunction
+1655,10.1176--appi.ajp.2011.10050764,Hollander 2012,adults,placebo,10-80 (mean endpoint 64.8),12,other:neck pain
+1761,10.1186--1753-2000-3-11,Findling 2009,youth,placebo,10-20,8,diarrhoea
+3044,10.1192--bjp.172.6.485,Wearden 1998,physical illness,placebo,20,26,left because of side effects
+3588,10.1200--jco.2002.20.6.1578,Loprinzi 2002 hot flashes,adults,placebo,20,4,insomnia
+483,10.2337--diacare.23.5.618,Lustman 2000,physical illness,placebo,20-40,8,left because of side effects

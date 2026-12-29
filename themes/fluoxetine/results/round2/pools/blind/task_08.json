@@ -1,0 +1,101 @@
+[
+ {
+  "id": "Smoking :: Niaura 2002",
+  "pool": "Smoking",
+  "paper": "10.1037----0022-006x.70.4.887",
+  "trial": "Niaura 2002",
+  "comparison": "fluoxetine v placebo; nine sessions of individual cognitive behaviour therapy",
+  "outcome": "Verified 7-day abstinence at the end of treatment (week 8 after quitting); the declared primary is abstinence at every visit",
+  "weeks": "10"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: Appleby 1997",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1136--bmj.314.7085.932",
+  "trial": "Appleby 1997",
+  "comparison": "fluoxetine v placebo; 1 or 6 sessions of cognitive-behavioural counselling in both arms",
+  "outcome": "Revised Clinical Interview Schedule at 12 weeks (general psychiatric symptoms, the principal outcome measure)",
+  "weeks": "12"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: Lam 2016",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1001--jamapsychiatry.2015.2235",
+  "trial": "Lam 2016",
+  "comparison": "fluoxetine v placebo; inactive negative ion generator (sham device)",
+  "outcome": "MADRS change, week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: Rothschild 2004 trial 1",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1097--01.jcp.0000130557.08996.7a",
+  "trial": "Rothschild 2004 trial 1",
+  "comparison": "fluoxetine v placebo; olanzapine 5-20 mg",
+  "outcome": "HAM-D24 total, change from baseline to endpoint",
+  "weeks": "8"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: Rothschild 2004 trial 2",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1097--01.jcp.0000130557.08996.7a",
+  "trial": "Rothschild 2004 trial 2",
+  "comparison": "fluoxetine v placebo; olanzapine 5-20 mg",
+  "outcome": "HAM-D24 total, change from baseline to endpoint",
+  "weeks": "8"
+ },
+ {
+  "id": "Elderly depression :: Tollefson 1995 (Fluoxetine Collaborative geriatric trial)",
+  "pool": "Elderly depression",
+  "paper": "10.1017--s1041610295001888",
+  "trial": "Tollefson 1995 (Fluoxetine Collaborative geriatric trial)",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Response: 50% or greater fall in HAM-D17 after 4 or more weeks of treatment (declared primary). The means are HAM-D17 change, a declared secondary outcome.",
+  "weeks": "6"
+ },
+ {
+  "id": "Elderly depression :: Schatzberg & Roose 2006",
+  "pool": "Elderly depression",
+  "paper": "10.1097--01.jgp.0000194645.70869.3b",
+  "trial": "Schatzberg & Roose 2006",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D21 total at week 8 (one of several co-primary scales in the protocol; the paper focuses on it)",
+  "weeks": "8"
+ },
+ {
+  "id": "Body dysmorphic disorder :: Phillips 2002",
+  "pool": "Body dysmorphic disorder",
+  "paper": "10.1001--archpsyc.59.4.381",
+  "trial": "Phillips 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "BDD-YBOCS total at endpoint",
+  "weeks": "12"
+ },
+ {
+  "id": "Anorexia :: Attia 1998",
+  "pool": "Anorexia",
+  "paper": "10.1176--ajp.155.4.548",
+  "trial": "Attia 1998",
+  "comparison": "fluoxetine v placebo; Structured inpatient weight-gain programme with psychotherapy in both arms",
+  "outcome": "Weight at end of treatment, % of ideal body weight",
+  "weeks": "7"
+ },
+ {
+  "id": "Anorexia :: Kaye 2001",
+  "pool": "Anorexia",
+  "paper": "10.1016--s0006-3223(00)01013-1",
+  "trial": "Kaye 2001",
+  "comparison": "fluoxetine v placebo; None standardised; outside treatment allowed",
+  "outcome": "Staying in the study for 1 year (used by the authors as a stand-in for no relapse)",
+  "weeks": "52"
+ },
+ {
+  "id": "Anorexia :: Walsh 2006",
+  "pool": "Anorexia",
+  "paper": "10.1001--jama.295.22.2605",
+  "trial": "Walsh 2006",
+  "comparison": "fluoxetine v placebo; Individual cognitive behavioural therapy in both arms",
+  "outcome": "Time to relapse (any stop before 1 year counted as relapse)",
+  "weeks": "52"
+ }
+]

@@ -1,0 +1,36 @@
+rated_by,trial,group,measure,selective,g,se
+self,McGrath 2000,depression,"SF-36 mental health, from t = 3.4; the other 7 parts did not differ",1,0.672,0.205
+self,Nemeroff & Thase 2007,depression,General Life Functioning Scale,0,0.178,0.155
+self,Tollefson 1995 (SF-36: Heiligenstein 1995),depression,"SF-36 mental health, aged 60 and over",0,0.266,0.087
+self,TADS 2004 (reanalysis 2025),depression,"PQ-LES-Q, adjusted; aged 12-17",0,0.021,0.164
+self,YoDA-C 2019,depression,Q-LES-Q; both arms had CBT; aged 15-25,0,0.255,0.162
+self,Judd 2004,depression,SF-36 social and emotional role; minor depression,0,0.068,0.162
+self,Rabkin 1999,physical illness,Q-LES-Q; HIV,0,0.134,0.308
+self,Fisch 2003,physical illness,"FACT-G, best change; advanced cancer",0,0.147,0.177
+self,Razavi 1996,physical illness,Spitzer index; cancer,0,0.102,0.243
+self,Kobak 2002,"anxiety, OCD, PTSD",SF-36 mental health; social anxiety,0,0.234,0.259
+self,Connor 1999,"anxiety, OCD, PTSD",Sheehan Disability Scale; PTSD,0,0.732,0.295
+self,Hertzberg 2000,"anxiety, OCD, PTSD",Sheehan Disability Scale; PTSD,0,0.167,0.578
+self,"Martenyi 2002, veterans only","anxiety, OCD, PTSD",SF-36 mental health; six of eight scales not printed; PTSD,1,0.88,0.203
+self,Michelson 1998,"anxiety, OCD, PTSD",Sheehan Disability Scale; panic,0,0.104,0.185
+self,Michelson 2001,"anxiety, OCD, PTSD","Sheehan Disability Scale, three parts; panic",0,0.418,0.151
+self,Geller 2001,"anxiety, OCD, PTSD",Child OCD Impact Scale,0,0.511,0.236
+self,Liebowitz 2002,"anxiety, OCD, PTSD","Child OCD Impact Scale, parent",0,0.409,0.325
+self,Phillips 2002,"anxiety, OCD, PTSD",SF-36 mental health; body dysmorphic disorder,0,0.424,0.247
+self,Miner 2002,premenstrual dysphoria,"Sheehan Disability Scale, three parts",0,0.272,0.137
+self,Cohen 2002,premenstrual dysphoria,"daily record, social functioning",0,0.392,0.155
+self,Walsh 2006,eating disorders,Q-LES-Q; anorexia,0,-0.034,0.22
+self,Devlin 2005,eating disorders,Inventory of Interpersonal Problems; binge eating,0,-0.102,0.186
+clinician,Emslie 1997,depression,CGAS,0,0.272,0.205
+clinician,Emslie 2002,depression,GAF,0,0.196,0.146
+clinician,TADS 2004 (reanalysis 2025),depression,CGAS,0,0.3,0.166
+clinician,YoDA-C 2019,depression,SOFAS; both arms had CBT,0,0.117,0.162
+clinician,Judd 2004,depression,GAF; minor depression,0,0.211,0.16
+clinician,Vanelle 1997,depression,GAF; dysthymia,0,0.324,0.225
+clinician,Cornelius 1997,depression,GAS; with alcohol dependence,0,0.722,0.289
+clinician,Findling 2009,depression,CGAS; with substance use,0,0.128,0.366
+clinician,Phillips 2002,"anxiety, OCD, PTSD",GAF; body dysmorphic disorder,0,0.832,0.255
+clinician,Kobak 2002,"anxiety, OCD, PTSD",GAF; social anxiety,0,-0.07,0.258
+clinician,Birmaher 2003,"anxiety, OCD, PTSD",CGAS; childhood anxiety,0,0.691,0.268
+clinician,Beidel 2007,"anxiety, OCD, PTSD",CGAS; childhood social anxiety,0,0.788,0.258
+clinician,Goff 1995,schizophrenia,GAS,0,0.027,0.312

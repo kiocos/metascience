@@ -1,0 +1,92 @@
+[
+ {
+  "id": "Bulimia :: Fichter 1991",
+  "pool": "Bulimia",
+  "paper": "10.1055--s-2007-1014424",
+  "trial": "Fichter 1991",
+  "comparison": "fluoxetine v placebo; Intensive inpatient behavioural psychotherapy in both arms",
+  "outcome": "Urge to binge in the last week, visual analogue scale 0-4 (declared \"pivotal\")",
+  "weeks": "5"
+ },
+ {
+  "id": "Bulimia :: Mitchell 2001",
+  "pool": "Bulimia",
+  "paper": "10.1097--00004714-200106000-00008",
+  "trial": "Mitchell 2001",
+  "comparison": "fluoxetine v placebo; Self-help manual in about half of each arm",
+  "outcome": "Vomiting episodes per week, % change from baseline",
+  "weeks": "16"
+ },
+ {
+  "id": "Bulimia :: Walsh 2000",
+  "pool": "Bulimia",
+  "paper": "10.1176--appi.ajp.157.8.1332",
+  "trial": "Walsh 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Binge episodes in the past 28 days, Eating Disorder Examination (co-primary with purging)",
+  "weeks": "8"
+ },
+ {
+  "id": "Bulimia :: Goldbloom 1997",
+  "pool": "Bulimia",
+  "paper": "10.1016--s0005-7967(97)00041-7",
+  "trial": "Goldbloom 1997",
+  "comparison": "fluoxetine v placebo; Individual cognitive behavioural therapy (CBT) in both arms compared",
+  "outcome": "Objective binge episodes in 4 weeks, Eating Disorder Examination interview",
+  "weeks": "16 (outcome measured 4 weeks later)"
+ },
+ {
+  "id": "Binge eating disorder :: Arnold 2002",
+  "pool": "Binge eating disorder",
+  "paper": "10.4088--jcp.v63n1113",
+  "trial": "Arnold 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Binge episodes per week",
+  "weeks": "6"
+ },
+ {
+  "id": "Binge eating disorder :: Devlin 2005",
+  "pool": "Binge eating disorder",
+  "paper": "10.1038--oby.2005.126",
+  "trial": "Devlin 2005",
+  "comparison": "fluoxetine v placebo; Group behavioural weight control for all; individual cognitive behavioural therapy (CBT) in about half of each arm",
+  "outcome": "Binge days in 4 weeks, Eating Disorder Examination (co-primary with weight)",
+  "weeks": "20"
+ },
+ {
+  "id": "Binge eating disorder :: Grilo 2005",
+  "pool": "Binge eating disorder",
+  "paper": "10.1016--j.biopsych.2004.11.002",
+  "trial": "Grilo 2005",
+  "comparison": "fluoxetine v placebo; Cognitive behavioural therapy (CBT) in about half of each arm",
+  "outcome": "Remission: no binges for 28 days (daily self-monitoring). Means are binge episodes per month, same source",
+  "weeks": "16"
+ },
+ {
+  "id": "Premenstrual dysphoria :: Cohen 2002",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1016--s0029-7844(02)02166-x",
+  "trial": "Cohen 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Daily Record of Severity of Problems total luteal score, change from baseline to mean of three cycles",
+  "weeks": "12 (3 cycles)"
+ },
+ {
+  "id": "Premenstrual dysphoria :: Miner 2002",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1016--s0149-2918(02)85043-3",
+  "trial": "Miner 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Daily Record of Severity of Problems total luteal score, change from baseline to mean of three cycles",
+  "weeks": "12 (3 cycles)"
+ },
+ {
+  "id": "Premenstrual dysphoria :: Steiner 1995",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1056--nejm199506083322301",
+  "trial": "Steiner 1995",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Percent change from baseline in luteal-phase mean of three visual-analogue scales (tension, irritability, dysphoria), after cycle 1",
+  "weeks": "26 (6 cycles); extracted result is after cycle 1, about 4 weeks"
+ }
+]

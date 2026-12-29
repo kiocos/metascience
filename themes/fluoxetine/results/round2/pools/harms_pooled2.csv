@@ -1,0 +1,1292 @@
+term,who,trials,n_flx,n_pbo,ev_flx,ev_pbo,pct_flx,pct_pbo,rr,lo,hi,i2,pred_lo,pred_hi,extra_per_100
+abnormal dreams,"mental illness, all ages",2,43,37,9,0,20.93,0.0,8.249,1.096,62.078,0.0,,,0.0
+abnormal dreams,"mental illness, round 1 only",2,43,37,9,0,20.93,0.0,8.249,1.096,62.078,0.0,,,0.0
+abnormal dreams,"mental illness, adults",1,22,15,3,0,13.636,0.0,4.87,0.27,87.947,,,,0.0
+abnormal dreams,"mental illness, youth",1,21,22,6,0,28.571,0.0,13.591,0.813,227.212,,,,0.0
+abnormal dreams,all trials except the three large stroke trials,2,43,37,9,0,20.93,0.0,8.249,1.096,62.078,0.0,,,0.0
+abnormal dreams,"mental illness, tables with a threshold included",2,43,37,9,0,20.93,0.0,8.249,1.096,62.078,0.0,,,0.0
+abnormal dreams,"youth, tables with a threshold included",1,21,22,6,0,28.571,0.0,13.591,0.813,227.212,,,,0.0
+agitation,"mental illness, all ages",7,434,422,42,36,9.677,8.531,1.284,0.43,3.832,44.614,0.158,10.447,2.422
+agitation,"mental illness, round 1 only",6,412,399,40,36,9.709,9.023,1.136,0.344,3.755,47.426,0.142,9.094,1.23
+agitation,"mental illness, adults",4,234,223,28,26,11.966,11.659,1.159,0.196,6.871,47.113,0.029,46.917,1.855
+agitation,"mental illness, youth",2,100,103,8,10,8.0,9.709,1.103,0.171,7.134,44.053,,,1.002
+agitation,elderly,1,100,96,6,0,6.0,0.0,12.485,0.713,218.657,,,,0.0
+agitation,"physical illness, not the large stroke trials",3,90,79,11,6,12.222,7.595,1.675,0.655,4.285,0.0,0.004,739.212,5.124
+agitation,all trials except the three large stroke trials,11,556,521,55,42,9.892,8.061,1.273,0.682,2.374,21.729,0.393,4.123,2.197
+agitation,"mental illness, tables with a threshold included",8,543,534,42,37,7.735,6.929,1.134,0.442,2.907,37.495,0.217,5.916,0.928
+agitation,"youth, tables with a threshold included",3,209,215,8,11,3.828,5.116,0.709,0.294,1.711,0.198,0.002,213.909,-1.488
+anxiety,"mental illness, all ages",9,928,816,97,50,10.453,6.127,1.581,1.059,2.362,0.519,1.049,2.384,3.562
+anxiety,"mental illness, round 1 only",8,888,776,93,49,10.473,6.314,1.544,1.01,2.361,4.184,1.004,2.374,3.435
+anxiety,"mental illness, adults",7,493,384,43,19,8.722,4.948,1.457,0.599,3.544,16.536,0.317,6.69,2.261
+anxiety,elderly,2,435,432,54,31,12.414,7.176,1.725,1.132,2.629,0.0,,,5.203
+anxiety,"physical illness, not the large stroke trials",3,129,134,9,10,6.977,7.463,0.749,0.157,3.579,33.346,0.0,3745443.891,-1.874
+anxiety,all trials except the three large stroke trials,15,1124,1017,115,64,10.231,6.293,1.565,1.122,2.184,0.0,1.119,2.189,3.556
+anxiety,"mental illness, tables with a threshold included",12,1432,1125,157,63,10.964,5.6,1.668,1.2,2.317,0.0,1.195,2.326,3.739
+anxiety,"youth, tables with a threshold included",1,109,112,1,0,0.917,0.0,3.082,0.127,74.844,,,,0.0
+any side effect,"mental illness, all ages",33,2979,2378,1861,1274,62.471,53.574,1.074,1.027,1.123,26.612,1.033,1.116,3.957
+any side effect,"mental illness, round 1 only",19,1803,1054,1224,626,67.887,59.393,1.09,1.035,1.149,8.856,1.037,1.146,5.363
+any side effect,"mental illness, adults",18,1710,1001,1098,506,64.211,50.549,1.156,1.048,1.276,43.55,0.932,1.435,7.903
+any side effect,"mental illness, youth",14,1169,1281,669,685,57.228,53.474,1.029,0.961,1.102,0.0,0.961,1.103,1.57
+any side effect,elderly,1,100,96,94,83,94.0,86.458,1.087,0.99,1.194,,,,7.542
+any side effect,"physical illness, not the large stroke trials",8,414,361,272,214,65.7,59.28,1.05,0.968,1.14,32.148,0.979,1.126,2.978
+any side effect,all trials except the three large stroke trials,44,3502,2825,2196,1527,62.707,54.053,1.07,1.032,1.11,24.718,1.037,1.104,3.804
+any side effect,"mental illness, tables with a threshold included",33,2979,2378,1861,1274,62.471,53.574,1.074,1.027,1.123,26.612,1.033,1.116,3.957
+any side effect,"youth, tables with a threshold included",14,1169,1281,669,685,57.228,53.474,1.029,0.961,1.102,0.0,0.961,1.103,1.57
+bleeding,"mental illness, all ages",3,294,360,5,2,1.701,0.556,2.356,0.49,11.326,13.999,0.0,62103.416,0.753
+bleeding,"mental illness, adults",1,99,95,0,1,0.0,1.053,0.32,0.013,7.76,,,,-0.716
+bleeding,"mental illness, youth",2,195,265,5,1,2.564,0.377,4.464,0.735,27.121,0.0,,,1.307
+bleeding,all trials except the three large stroke trials,3,294,360,5,2,1.701,0.556,2.356,0.49,11.326,13.999,0.0,62103.416,0.753
+bleeding,"mental illness, tables with a threshold included",3,294,360,5,2,1.701,0.556,2.356,0.49,11.326,13.999,0.0,62103.416,0.753
+bleeding,"youth, tables with a threshold included",2,195,265,5,1,2.564,0.377,4.464,0.735,27.121,0.0,,,1.307
+blurred vision,"mental illness, all ages",8,812,703,37,21,4.557,2.987,1.321,0.661,2.64,1.502,0.617,2.83,0.96
+blurred vision,"mental illness, round 1 only",8,812,703,37,21,4.557,2.987,1.321,0.661,2.64,1.502,0.617,2.83,0.96
+blurred vision,"mental illness, adults",5,356,249,27,15,7.584,6.024,1.328,0.518,3.403,0.0,0.452,3.905,1.976
+blurred vision,"mental illness, youth",1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+blurred vision,elderly,2,435,432,7,5,1.609,1.157,1.673,0.121,23.161,63.96,,,0.779
+blurred vision,all trials except the three large stroke trials,8,812,703,37,21,4.557,2.987,1.321,0.661,2.64,1.502,0.617,2.83,0.96
+blurred vision,"mental illness, tables with a threshold included",11,1593,1159,62,26,3.892,2.243,1.655,0.931,2.942,4.43,0.844,3.244,1.469
+blurred vision,"youth, tables with a threshold included",1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+constipation,"mental illness, all ages",6,346,339,24,15,6.936,4.425,1.537,0.646,3.658,0.0,0.603,3.921,2.378
+constipation,"mental illness, round 1 only",6,346,339,24,15,6.936,4.425,1.537,0.646,3.658,0.0,0.603,3.921,2.378
+constipation,"mental illness, adults",4,225,221,12,11,5.333,4.977,1.08,0.272,4.288,0.0,0.168,6.966,0.4
+constipation,"mental illness, youth",1,21,22,2,0,9.524,0.0,5.227,0.266,102.876,,,,0.0
+constipation,elderly,1,100,96,10,4,10.0,4.167,2.4,0.779,7.394,,,,5.833
+constipation,"physical illness, not the large stroke trials",3,32,41,0,5,0.0,12.195,0.291,0.052,1.64,0.0,0.0,21621.768,-8.65
+constipation,all trials except the three large stroke trials,11,447,449,29,21,6.488,4.677,1.398,0.721,2.713,0.0,0.714,2.74,1.863
+constipation,"mental illness, tables with a threshold included",11,1283,952,91,70,7.093,7.353,1.184,0.608,2.305,47.38,0.267,5.246,1.352
+constipation,"youth, tables with a threshold included",2,133,134,2,4,1.504,2.985,0.752,0.017,32.737,69.553,,,-0.741
+death,"mental illness, all ages",1,127,128,0,1,0.0,0.781,0.336,0.014,8.17,,,,-0.519
+death,"mental illness, round 1 only",1,127,128,0,1,0.0,0.781,0.336,0.014,8.17,,,,-0.519
+death,"mental illness, adults",1,127,128,0,1,0.0,0.781,0.336,0.014,8.17,,,,-0.519
+death,"physical illness, not the large stroke trials",8,356,362,14,12,3.933,3.315,1.149,0.475,2.778,0.0,0.461,2.864,0.493
+death,all trials except the three large stroke trials,9,483,490,14,13,2.899,2.653,1.08,0.467,2.5,0.0,0.457,2.554,0.213
+death,"mental illness, tables with a threshold included",1,127,128,0,1,0.0,0.781,0.336,0.014,8.17,,,,-0.519
+decreased appetite,"mental illness, all ages",10,1062,774,142,33,13.371,4.264,2.713,1.597,4.608,17.061,1.015,7.253,7.302
+decreased appetite,"mental illness, round 1 only",10,1062,774,142,33,13.371,4.264,2.713,1.597,4.608,17.061,1.015,7.253,7.302
+decreased appetite,"mental illness, adults",7,606,320,87,20,14.356,6.25,2.001,1.108,3.614,0.0,1.075,3.724,6.255
+decreased appetite,"mental illness, youth",1,21,22,8,3,38.095,13.636,2.794,0.855,9.133,,,,24.459
+decreased appetite,elderly,2,435,432,47,10,10.805,2.315,4.318,1.956,9.535,25.031,,,7.681
+decreased appetite,"physical illness, not the large stroke trials",6,218,209,13,3,5.963,1.435,2.563,0.674,9.75,0.0,0.605,10.851,2.244
+decreased appetite,all trials except the three large stroke trials,18,1325,1027,162,37,12.226,3.603,2.756,1.819,4.175,0.0,1.342,5.659,6.325
+decreased appetite,"mental illness, tables with a threshold included",16,2230,1687,231,57,10.359,3.379,2.629,1.918,3.602,0.0,1.808,3.822,5.503
+decreased appetite,"youth, tables with a threshold included",4,404,476,33,12,8.168,2.521,2.907,1.027,8.225,0.0,0.712,11.862,4.808
+diarrhoea,"mental illness, all ages",17,1675,1280,204,109,12.179,8.516,1.403,1.093,1.8,0.0,1.091,1.803,3.428
+diarrhoea,"mental illness, round 1 only",17,1675,1280,204,109,12.179,8.516,1.403,1.093,1.8,0.0,1.091,1.803,3.428
+diarrhoea,"mental illness, adults",12,1123,730,126,56,11.22,7.671,1.357,0.945,1.949,0.0,0.941,1.958,2.74
+diarrhoea,"mental illness, youth",3,117,118,17,10,14.53,8.475,1.683,0.8,3.542,0.0,0.014,209.39,5.788
+diarrhoea,elderly,2,435,432,61,43,14.023,9.954,1.349,0.837,2.172,31.198,,,3.469
+diarrhoea,"physical illness, not the large stroke trials",6,159,151,16,13,10.063,8.609,1.163,0.463,2.923,0.0,0.43,3.147,1.403
+diarrhoea,all trials except the three large stroke trials,27,1929,1525,229,128,11.871,8.393,1.392,1.11,1.745,0.0,1.109,1.746,3.288
+diarrhoea,"mental illness, tables with a threshold included",25,2381,2028,252,137,10.584,6.755,1.436,1.153,1.788,0.0,1.152,1.789,2.943
+diarrhoea,"youth, tables with a threshold included",8,589,713,36,25,6.112,3.506,1.485,0.778,2.833,0.0,0.761,2.897,1.7
+dizziness,"mental illness, all ages",16,1127,991,120,74,10.648,7.467,1.35,0.992,1.837,0.0,0.99,1.841,2.612
+dizziness,"mental illness, round 1 only",16,1127,991,120,74,10.648,7.467,1.35,0.992,1.837,0.0,0.99,1.841,2.612
+dizziness,"mental illness, adults",12,653,521,69,31,10.567,5.95,1.595,0.99,2.569,0.0,0.944,2.692,3.537
+dizziness,"mental illness, youth",2,39,38,6,4,15.385,10.526,1.488,0.458,4.838,0.0,,,5.136
+dizziness,elderly,2,435,432,45,39,10.345,9.028,1.146,0.762,1.723,0.0,,,1.316
+dizziness,"physical illness, not the large stroke trials",12,383,386,28,23,7.311,5.959,1.194,0.687,2.076,0.0,0.682,2.09,1.157
+dizziness,all trials except the three large stroke trials,30,1579,1446,153,98,9.69,6.777,1.319,1.022,1.702,0.0,1.022,1.702,2.163
+dizziness,"mental illness, tables with a threshold included",26,2292,2118,203,115,8.857,5.43,1.449,1.108,1.894,0.0,0.933,2.249,2.436
+dizziness,"youth, tables with a threshold included",7,631,790,25,27,3.962,3.418,1.069,0.524,2.179,0.0,0.506,2.259,0.235
+dry mouth,"mental illness, all ages",15,1159,846,151,94,13.028,11.111,1.294,0.915,1.829,19.397,0.63,2.655,3.261
+dry mouth,"mental illness, round 1 only",15,1159,846,151,94,13.028,11.111,1.294,0.915,1.829,19.397,0.63,2.655,3.261
+dry mouth,"mental illness, adults",12,1020,712,139,77,13.627,10.815,1.351,0.996,1.832,0.0,0.993,1.839,3.798
+dry mouth,"mental illness, youth",2,39,38,6,3,15.385,7.895,1.613,0.144,18.053,59.102,,,4.842
+dry mouth,elderly,1,100,96,6,14,6.0,14.583,0.411,0.165,1.027,,,,-8.583
+dry mouth,"physical illness, not the large stroke trials",4,83,82,6,5,7.229,6.098,1.127,0.193,6.565,0.0,0.104,12.209,0.771
+dry mouth,all trials except the three large stroke trials,23,1387,1075,206,128,14.852,11.907,1.374,1.073,1.759,0.0,0.861,2.19,4.449
+dry mouth,"mental illness, tables with a threshold included",21,1547,1229,200,123,12.928,10.008,1.322,0.982,1.78,23.422,0.648,2.7,3.224
+dry mouth,"youth, tables with a threshold included",3,122,191,6,7,4.918,3.665,0.924,0.128,6.681,51.041,0.0,661379977.604,-0.278
+dyspepsia,"mental illness, all ages",7,697,683,82,46,11.765,6.735,1.686,1.076,2.642,0.0,0.982,2.896,4.621
+dyspepsia,"mental illness, round 1 only",7,697,683,82,46,11.765,6.735,1.686,1.076,2.642,0.0,0.982,2.896,4.621
+dyspepsia,"mental illness, adults",4,241,229,26,19,10.788,8.297,1.255,0.517,3.045,0.0,0.379,4.16,2.115
+dyspepsia,"mental illness, youth",1,21,22,2,2,9.524,9.091,1.048,0.162,6.774,,,,0.433
+dyspepsia,elderly,2,435,432,54,25,12.414,5.787,2.135,1.356,3.362,0.0,,,6.568
+dyspepsia,"physical illness, not the large stroke trials",5,174,172,13,12,7.471,6.977,1.236,0.389,3.931,10.107,0.352,4.346,1.649
+dyspepsia,all trials except the three large stroke trials,15,953,925,102,61,10.703,6.595,1.575,1.115,2.224,0.0,1.074,2.311,3.793
+dyspepsia,"mental illness, tables with a threshold included",8,718,704,86,47,11.978,6.676,1.727,1.132,2.637,0.0,1.059,2.818,4.857
+dyspepsia,"youth, tables with a threshold included",1,21,22,2,2,9.524,9.091,1.048,0.162,6.774,,,,0.433
+fall,"mental illness, all ages",1,112,112,5,2,4.464,1.786,2.5,0.495,12.618,,,,2.679
+fall,"mental illness, youth",1,112,112,5,2,4.464,1.786,2.5,0.495,12.618,,,,2.679
+fall,"physical illness, not the large stroke trials",2,48,53,10,6,20.833,11.321,1.811,0.703,4.664,0.0,,,9.182
+fall,all trials except the three large stroke trials,3,160,165,15,8,9.375,4.848,1.966,0.869,4.449,0.0,0.01,391.797,4.683
+fall,"mental illness, tables with a threshold included",1,112,112,5,2,4.464,1.786,2.5,0.495,12.618,,,,2.679
+fall,"youth, tables with a threshold included",1,112,112,5,2,4.464,1.786,2.5,0.495,12.618,,,,2.679
+fatigue,"mental illness, all ages",16,1198,1053,167,79,13.94,7.502,1.782,1.327,2.392,0.0,1.182,2.686,5.865
+fatigue,"mental illness, round 1 only",15,1098,953,164,77,14.936,8.08,1.798,1.327,2.436,0.0,1.159,2.79,6.447
+fatigue,"mental illness, adults",13,742,599,104,33,14.016,5.509,2.221,1.483,3.326,0.0,1.477,3.339,6.726
+fatigue,"mental illness, youth",1,21,22,10,7,47.619,31.818,1.497,0.701,3.196,,,,15.801
+fatigue,elderly,2,435,432,53,39,12.184,9.028,1.346,0.909,1.992,0.0,,,3.124
+fatigue,"physical illness, not the large stroke trials",7,173,166,21,6,12.139,3.614,2.484,0.896,6.888,0.0,0.851,7.253,5.364
+fatigue,all trials except the three large stroke trials,27,1507,1331,218,104,14.466,7.814,1.705,1.333,2.18,0.0,1.162,2.501,5.506
+fatigue,"mental illness, tables with a threshold included",24,2161,1690,321,116,14.854,6.864,1.946,1.532,2.471,0.0,1.282,2.954,6.492
+fatigue,"youth, tables with a threshold included",3,242,246,17,11,7.025,4.472,1.557,0.807,3.004,0.0,0.022,110.337,2.489
+fracture,"mental illness, all ages",2,182,248,3,0,1.648,0.0,5.297,0.59,47.539,0.0,,,0.0
+fracture,"mental illness, adults",1,99,95,1,0,1.01,0.0,2.88,0.119,69.838,,,,0.0
+fracture,"mental illness, youth",1,83,153,2,0,2.41,0.0,9.167,0.445,188.733,,,,0.0
+fracture,all trials except the three large stroke trials,2,182,248,3,0,1.648,0.0,5.297,0.59,47.539,0.0,,,0.0
+fracture,"mental illness, tables with a threshold included",2,182,248,3,0,1.648,0.0,5.297,0.59,47.539,0.0,,,0.0
+fracture,"youth, tables with a threshold included",1,83,153,2,0,2.41,0.0,9.167,0.445,188.733,,,,0.0
+headache,"mental illness, all ages",24,2251,1618,498,335,22.124,20.705,1.119,0.982,1.276,0.0,0.981,1.276,2.465
+headache,"mental illness, round 1 only",22,2198,1565,487,326,22.157,20.831,1.114,0.974,1.274,0.0,0.974,1.274,2.374
+headache,"mental illness, adults",20,1777,1148,367,218,20.653,18.99,1.117,0.945,1.321,0.0,0.911,1.369,2.225
+headache,"mental illness, youth",2,39,38,21,16,53.846,42.105,1.254,0.785,2.003,0.0,,,10.687
+headache,elderly,2,435,432,110,101,25.287,23.38,1.073,0.818,1.408,12.175,,,1.711
+headache,"physical illness, not the large stroke trials",9,272,270,33,20,12.132,7.407,1.438,0.772,2.681,0.0,0.759,2.724,3.247
+headache,all trials except the three large stroke trials,36,2595,1960,542,362,20.886,18.469,1.139,1.006,1.289,0.0,1.006,1.29,2.567
+headache,"mental illness, tables with a threshold included",39,3435,2857,685,535,19.942,18.726,1.066,0.959,1.185,0.0,0.958,1.185,1.23
+headache,"youth, tables with a threshold included",9,811,934,116,138,14.303,14.775,0.931,0.712,1.218,0.0,0.707,1.226,-1.017
+hyponatraemia,"physical illness, not the large stroke trials",1,57,56,2,2,3.509,3.571,0.982,0.143,6.735,,,,-0.063
+hyponatraemia,all trials except the three large stroke trials,1,57,56,2,2,3.509,3.571,0.982,0.143,6.735,,,,-0.063
+increased appetite,"mental illness, all ages",3,93,97,24,20,25.806,20.619,1.186,0.715,1.967,0.0,0.045,31.462,3.835
+increased appetite,"mental illness, round 1 only",3,93,97,24,20,25.806,20.619,1.186,0.715,1.967,0.0,0.045,31.462,3.835
+increased appetite,"mental illness, adults",2,72,75,21,17,29.167,22.667,1.425,0.514,3.952,28.939,,,9.627
+increased appetite,"mental illness, youth",1,21,22,3,3,14.286,13.636,1.048,0.237,4.623,,,,0.649
+increased appetite,"physical illness, not the large stroke trials",1,24,25,3,1,12.5,4.0,3.125,0.349,28.001,,,,8.5
+increased appetite,all trials except the three large stroke trials,4,117,122,27,21,23.077,17.213,1.245,0.56,2.772,0.0,0.422,3.674,4.225
+increased appetite,"mental illness, tables with a threshold included",4,119,125,25,21,21.008,16.8,1.182,0.527,2.65,0.0,0.397,3.521,3.061
+increased appetite,"youth, tables with a threshold included",1,21,22,3,3,14.286,13.636,1.048,0.237,4.623,,,,0.649
+insomnia,"mental illness, all ages",24,2161,1633,378,166,17.492,10.165,1.516,1.264,1.818,0.0,1.264,1.819,5.246
+insomnia,"mental illness, round 1 only",22,2021,1493,372,165,18.407,11.052,1.502,1.25,1.805,0.0,1.249,1.806,5.547
+insomnia,"mental illness, adults",19,1609,1083,288,105,17.899,9.695,1.542,1.228,1.937,0.0,1.195,1.991,5.258
+insomnia,"mental illness, youth",3,117,118,18,15,15.385,12.712,1.268,0.677,2.372,0.0,0.022,73.72,3.402
+insomnia,elderly,2,435,432,72,46,16.552,10.648,1.543,1.093,2.178,0.0,,,5.779
+insomnia,"physical illness, not the large stroke trials",11,415,374,41,37,9.88,9.893,1.001,0.644,1.555,0.0,0.64,1.566,0.01
+insomnia,all trials except the three large stroke trials,41,2769,2179,465,238,16.793,10.922,1.421,1.168,1.728,10.798,0.793,2.546,4.595
+insomnia,"mental illness, tables with a threshold included",41,3915,3045,707,306,18.059,10.049,1.515,1.327,1.729,0.0,1.234,1.86,5.174
+insomnia,"youth, tables with a threshold included",9,806,861,52,40,6.452,4.646,1.278,0.794,2.055,0.0,0.785,2.08,1.29
+left because of no effect,"mental illness, all ages",54,5748,4342,293,432,5.097,9.949,0.521,0.442,0.615,8.903,0.346,0.785,-4.761
+left because of no effect,"mental illness, round 1 only",43,4769,3269,263,376,5.515,11.502,0.514,0.427,0.619,18.214,0.33,0.801,-5.59
+left because of no effect,"mental illness, adults",37,4214,2748,238,340,5.648,12.373,0.516,0.418,0.637,25.428,0.288,0.925,-5.99
+left because of no effect,"mental illness, youth",14,935,982,35,60,3.743,6.11,0.515,0.329,0.805,0.0,0.328,0.808,-2.964
+left because of no effect,elderly,3,599,612,20,32,3.339,5.229,0.638,0.368,1.105,0.0,0.018,22.518,-1.895
+left because of no effect,"physical illness, not the large stroke trials",6,270,243,3,13,1.111,5.35,0.334,0.089,1.259,0.0,0.08,1.4,-3.563
+left because of no effect,all trials except the three large stroke trials,65,6166,4731,315,481,5.109,10.167,0.518,0.446,0.601,0.0,0.377,0.711,-4.9
+left because of no effect,"mental illness, tables with a threshold included",54,5748,4342,293,432,5.097,9.949,0.521,0.442,0.615,8.903,0.346,0.785,-4.761
+left because of no effect,"youth, tables with a threshold included",14,935,982,35,60,3.743,6.11,0.515,0.329,0.805,0.0,0.328,0.808,-2.964
+left because of side effects,"mental illness, all ages",76,7025,5551,623,235,8.868,4.233,1.727,1.428,2.088,0.0,0.885,3.368,3.076
+left because of side effects,"mental illness, round 1 only",58,5523,3886,534,193,9.669,4.967,1.651,1.331,2.049,0.272,0.816,3.341,3.235
+left because of side effects,"mental illness, adults",56,5045,3447,478,149,9.475,4.323,1.752,1.385,2.216,0.0,0.832,3.689,3.25
+left because of side effects,"mental illness, youth",17,1381,1492,67,43,4.852,2.882,1.463,0.954,2.242,0.0,0.952,2.247,1.333
+left because of side effects,elderly,5,619,632,82,46,13.247,7.278,1.895,0.91,3.946,34.993,0.48,7.473,6.511
+left because of side effects,"physical illness, not the large stroke trials",23,785,721,82,26,10.446,3.606,2.202,1.432,3.385,0.0,1.43,3.389,4.334
+left because of side effects,all trials except the three large stroke trials,111,8208,6644,739,283,9.003,4.259,1.761,1.495,2.074,0.0,0.962,3.225,3.242
+left because of side effects,"mental illness, tables with a threshold included",76,7025,5551,623,235,8.868,4.233,1.727,1.428,2.088,0.0,0.885,3.368,3.076
+left because of side effects,"youth, tables with a threshold included",17,1381,1492,67,43,4.852,2.882,1.463,0.954,2.242,0.0,0.952,2.247,1.333
+left for any reason,"mental illness, all ages",100,7077,5716,2086,1683,29.476,29.444,0.927,0.863,0.997,27.042,0.652,1.318,-2.14
+left for any reason,"mental illness, round 1 only",75,5706,4262,1746,1293,30.599,30.338,0.926,0.849,1.009,32.406,0.62,1.383,-2.259
+left for any reason,"mental illness, adults",75,5299,3891,1703,1292,32.138,33.205,0.911,0.841,0.986,27.044,0.653,1.272,-2.955
+left for any reason,"mental illness, youth",22,1299,1347,269,296,20.708,21.975,0.931,0.757,1.146,26.917,0.54,1.606,-1.506
+left for any reason,elderly,6,532,523,128,102,24.06,19.503,1.226,0.905,1.661,0.0,0.884,1.702,4.417
+left for any reason,"physical illness, not the large stroke trials",33,1083,992,215,167,19.852,16.835,1.163,0.965,1.402,0.0,0.965,1.402,2.747
+left for any reason,all trials except the three large stroke trials,150,8728,7241,2431,1973,27.853,27.248,0.954,0.894,1.017,18.93,0.679,1.341,-1.255
+left for any reason,"mental illness, tables with a threshold included",100,7077,5716,2086,1683,29.476,29.444,0.927,0.863,0.997,27.042,0.652,1.318,-2.14
+left for any reason,"youth, tables with a threshold included",22,1299,1347,269,296,20.708,21.975,0.931,0.757,1.146,26.917,0.54,1.606,-1.506
+low libido,"mental illness, all ages",9,709,613,74,32,10.437,5.22,1.958,1.24,3.092,0.0,1.226,3.128,5.001
+low libido,"mental illness, round 1 only",8,609,513,73,31,11.987,6.043,1.985,1.237,3.186,0.0,1.216,3.239,5.951
+low libido,"mental illness, adults",8,609,517,66,31,10.837,5.996,1.862,1.155,3.0,0.0,1.136,3.05,5.168
+low libido,elderly,1,100,96,8,1,8.0,1.042,7.68,0.979,60.254,,,,6.958
+low libido,all trials except the three large stroke trials,11,762,668,78,36,10.236,5.389,1.887,1.23,2.896,0.0,1.222,2.915,4.781
+low libido,"mental illness, tables with a threshold included",10,1005,715,93,33,9.254,4.615,2.046,1.318,3.177,0.0,1.307,3.204,4.827
+mania,"mental illness, all ages",6,352,315,7,3,1.989,0.952,1.596,0.375,6.786,0.0,0.334,7.62,0.568
+mania,"mental illness, round 1 only",6,352,315,7,3,1.989,0.952,1.596,0.375,6.786,0.0,0.334,7.62,0.568
+mania,"mental illness, adults",3,63,61,2,1,3.175,1.639,1.413,0.231,8.662,0.0,0.0,179846.175,0.677
+mania,"mental illness, youth",3,289,254,5,2,1.73,0.787,1.714,0.427,6.89,0.0,0.0,14134.608,0.563
+mania,"physical illness, not the large stroke trials",1,17,13,2,0,11.765,0.0,3.889,0.203,74.673,,,,0.0
+mania,all trials except the three large stroke trials,7,369,328,9,3,2.439,0.915,1.78,0.49,6.47,0.0,0.459,6.906,0.713
+mania,"mental illness, tables with a threshold included",6,352,315,7,3,1.989,0.952,1.596,0.375,6.786,0.0,0.334,7.62,0.568
+mania,"youth, tables with a threshold included",3,289,254,5,2,1.73,0.787,1.714,0.427,6.89,0.0,0.0,14134.608,0.563
+nausea,"mental illness, all ages",25,2515,1782,462,192,18.37,10.774,1.626,1.293,2.044,34.661,0.804,3.286,6.743
+nausea,"mental illness, round 1 only",23,2402,1669,439,181,18.276,10.845,1.608,1.261,2.05,36.779,0.773,3.347,6.594
+nausea,"mental illness, adults",21,2041,1312,371,144,18.177,10.976,1.617,1.227,2.131,40.425,0.704,3.713,6.773
+nausea,"mental illness, youth",2,39,38,12,10,30.769,26.316,1.169,0.574,2.381,0.0,,,4.453
+nausea,elderly,2,435,432,79,38,18.161,8.796,2.042,1.421,2.933,0.0,,,9.165
+nausea,"physical illness, not the large stroke trials",12,366,327,57,30,15.574,9.174,1.728,1.111,2.688,0.0,1.105,2.702,6.681
+nausea,all trials except the three large stroke trials,42,3019,2246,550,237,18.218,10.552,1.652,1.373,1.988,18.437,0.91,2.999,6.881
+nausea,"mental illness, tables with a threshold included",44,5021,3688,983,377,19.578,10.222,1.673,1.441,1.943,25.092,1.006,2.783,6.882
+nausea,"youth, tables with a threshold included",8,702,822,55,58,7.835,7.056,1.041,0.679,1.596,0.0,0.669,1.62,0.289
+nervousness,"mental illness, all ages",9,1047,730,148,80,14.136,10.959,1.152,0.801,1.659,20.899,0.603,2.203,1.671
+nervousness,"mental illness, round 1 only",9,1047,730,148,80,14.136,10.959,1.152,0.801,1.659,20.899,0.603,2.203,1.671
+nervousness,"mental illness, adults",6,591,276,97,49,16.413,17.754,0.969,0.606,1.55,17.312,0.611,1.537,-0.55
+nervousness,"mental illness, youth",1,21,22,5,4,23.81,18.182,1.31,0.406,4.223,,,,5.628
+nervousness,elderly,2,435,432,46,27,10.575,6.25,1.695,1.076,2.67,0.0,,,4.343
+nervousness,"physical illness, not the large stroke trials",3,72,66,5,7,6.944,10.606,0.702,0.227,2.171,0.0,0.0,1055.449,-3.157
+nervousness,all trials except the three large stroke trials,13,1141,818,156,89,13.672,10.88,1.129,0.821,1.551,0.0,0.658,1.937,1.399
+nervousness,"mental illness, tables with a threshold included",14,1416,1020,178,96,12.571,9.412,1.222,0.925,1.614,0.0,0.81,1.844,2.089
+nervousness,"youth, tables with a threshold included",2,130,134,5,5,3.846,3.731,1.117,0.372,3.352,0.0,,,0.435
+orgasm delay,"mental illness, all ages",2,169,171,49,16,28.994,9.357,2.911,1.741,4.866,0.0,,,17.88
+orgasm delay,"mental illness, round 1 only",2,169,171,49,16,28.994,9.357,2.911,1.741,4.866,0.0,,,17.88
+orgasm delay,"mental illness, adults",2,169,171,49,16,28.994,9.357,2.911,1.741,4.866,0.0,,,17.88
+orgasm delay,all trials except the three large stroke trials,2,169,171,49,16,28.994,9.357,2.911,1.741,4.866,0.0,,,17.88
+orgasm delay,"mental illness, tables with a threshold included",4,270,278,81,25,30.0,8.993,3.195,1.638,6.231,0.0,1.295,7.882,19.739
+other:Young Mania score 12 or more at any visit,"mental illness, all ages",1,8,9,1,1,12.5,11.111,1.125,0.083,15.194,,,,1.389
+other:Young Mania score 12 or more at any visit,"mental illness, round 1 only",1,8,9,1,1,12.5,11.111,1.125,0.083,15.194,,,,1.389
+other:Young Mania score 12 or more at any visit,"mental illness, adults",1,8,9,1,1,12.5,11.111,1.125,0.083,15.194,,,,1.389
+other:Young Mania score 12 or more at any visit,all trials except the three large stroke trials,1,8,9,1,1,12.5,11.111,1.125,0.083,15.194,,,,1.389
+other:Young Mania score 12 or more at any visit,"mental illness, tables with a threshold included",1,8,9,1,1,12.5,11.111,1.125,0.083,15.194,,,,1.389
+other:Young Mania score 8 or more at any visit,"mental illness, all ages",1,8,9,4,3,50.0,33.333,1.5,0.473,4.761,,,,16.667
+other:Young Mania score 8 or more at any visit,"mental illness, round 1 only",1,8,9,4,3,50.0,33.333,1.5,0.473,4.761,,,,16.667
+other:Young Mania score 8 or more at any visit,"mental illness, adults",1,8,9,4,3,50.0,33.333,1.5,0.473,4.761,,,,16.667
+other:Young Mania score 8 or more at any visit,all trials except the three large stroke trials,1,8,9,4,3,50.0,33.333,1.5,0.473,4.761,,,,16.667
+other:Young Mania score 8 or more at any visit,"mental illness, tables with a threshold included",1,8,9,4,3,50.0,33.333,1.5,0.473,4.761,,,,16.667
+other:abdominal cramp,all trials except the three large stroke trials,1,22,22,4,2,18.182,9.091,2.0,0.407,9.819,,,,9.091
+other:abdominal pain,"mental illness, all ages",3,80,80,23,8,28.75,10.0,1.924,0.907,4.084,45.877,0.015,252.894,9.243
+other:abdominal pain,"mental illness, round 1 only",3,80,80,23,8,28.75,10.0,1.924,0.907,4.084,45.877,0.015,252.894,9.243
+other:abdominal pain,"mental illness, adults",2,59,58,14,3,23.729,5.172,3.748,0.185,76.043,72.896,,,14.212
+other:abdominal pain,"mental illness, youth",1,21,22,9,5,42.857,22.727,1.886,0.755,4.709,,,,20.13
+other:abdominal pain,"physical illness, not the large stroke trials",2,63,63,3,4,4.762,6.349,0.778,0.186,3.253,0.0,,,-1.41
+other:abdominal pain,all trials except the three large stroke trials,6,172,172,27,12,15.698,6.977,1.625,0.681,3.878,3.435,0.646,4.091,4.361
+other:abdominal pain,"mental illness, tables with a threshold included",8,489,448,66,27,13.497,6.027,1.717,1.035,2.846,2.824,1.025,2.875,4.318
+other:abdominal pain,"youth, tables with a threshold included",5,320,356,44,23,13.75,6.461,1.657,0.87,3.154,0.0,0.75,3.658,4.243
+other:abnormal menstrual bleeding,"physical illness, not the large stroke trials",1,16,13,1,0,6.25,0.0,2.471,0.109,56.035,,,,0.0
+other:abnormal menstrual bleeding,all trials except the three large stroke trials,1,16,13,1,0,6.25,0.0,2.471,0.109,56.035,,,,0.0
+other:abnormal thinking,"mental illness, tables with a threshold included",1,656,333,109,45,16.616,13.514,1.23,0.892,1.695,,,,3.102
+other:abnormal thoughts,"physical illness, not the large stroke trials",1,6,7,1,0,16.667,0.0,3.429,0.165,71.365,,,,0.0
+other:abnormal thoughts,all trials except the three large stroke trials,1,6,7,1,0,16.667,0.0,3.429,0.165,71.365,,,,0.0
+other:abnormal vaginal bleeding,"mental illness, all ages",1,100,100,2,2,2.0,2.0,1.0,0.144,6.961,,,,0.0
+other:abnormal vaginal bleeding,"mental illness, adults",1,100,100,2,2,2.0,2.0,1.0,0.144,6.961,,,,0.0
+other:abnormal vaginal bleeding,all trials except the three large stroke trials,1,100,100,2,2,2.0,2.0,1.0,0.144,6.961,,,,0.0
+other:abnormal vaginal bleeding,"mental illness, tables with a threshold included",1,100,100,2,2,2.0,2.0,1.0,0.144,6.961,,,,0.0
+other:accidental injury,"mental illness, all ages",2,421,424,6,25,1.425,5.896,0.244,0.101,0.591,0.0,,,-4.456
+other:accidental injury,"mental illness, round 1 only",2,421,424,6,25,1.425,5.896,0.244,0.101,0.591,0.0,,,-4.456
+other:accidental injury,"mental illness, adults",1,86,88,1,6,1.163,6.818,0.171,0.021,1.387,,,,-5.655
+other:accidental injury,elderly,1,335,336,5,19,1.493,5.655,0.264,0.1,0.699,,,,-4.162
+other:accidental injury,all trials except the three large stroke trials,2,421,424,6,25,1.425,5.896,0.244,0.101,0.591,0.0,,,-4.456
+other:accidental injury,"mental illness, tables with a threshold included",2,421,424,6,25,1.425,5.896,0.244,0.101,0.591,0.0,,,-4.456
+other:activation leading to leaving,"mental illness, all ages",1,6,6,1,0,16.667,0.0,3.0,0.146,61.742,,,,0.0
+other:activation leading to leaving,"mental illness, round 1 only",1,6,6,1,0,16.667,0.0,3.0,0.146,61.742,,,,0.0
+other:activation leading to leaving,"mental illness, adults",1,6,6,1,0,16.667,0.0,3.0,0.146,61.742,,,,0.0
+other:activation leading to leaving,all trials except the three large stroke trials,1,6,6,1,0,16.667,0.0,3.0,0.146,61.742,,,,0.0
+other:activation leading to leaving,"mental illness, tables with a threshold included",1,6,6,1,0,16.667,0.0,3.0,0.146,61.742,,,,0.0
+other:activation syndrome,"mental illness, all ages",1,78,80,7,9,8.974,11.25,0.798,0.312,2.036,,,,-2.276
+other:activation syndrome,"mental illness, round 1 only",1,78,80,7,9,8.974,11.25,0.798,0.312,2.036,,,,-2.276
+other:activation syndrome,"mental illness, youth",1,78,80,7,9,8.974,11.25,0.798,0.312,2.036,,,,-2.276
+other:activation syndrome,all trials except the three large stroke trials,1,78,80,7,9,8.974,11.25,0.798,0.312,2.036,,,,-2.276
+other:activation syndrome,"mental illness, tables with a threshold included",1,78,80,7,9,8.974,11.25,0.798,0.312,2.036,,,,-2.276
+other:activation syndrome,"youth, tables with a threshold included",1,78,80,7,9,8.974,11.25,0.798,0.312,2.036,,,,-2.276
+other:aggression,"mental illness, all ages",1,78,80,8,6,10.256,7.5,1.368,0.497,3.76,,,,2.756
+other:aggression,"mental illness, round 1 only",1,78,80,8,6,10.256,7.5,1.368,0.497,3.76,,,,2.756
+other:aggression,"mental illness, youth",1,78,80,8,6,10.256,7.5,1.368,0.497,3.76,,,,2.756
+other:aggression,all trials except the three large stroke trials,1,78,80,8,6,10.256,7.5,1.368,0.497,3.76,,,,2.756
+other:aggression,"mental illness, tables with a threshold included",1,78,80,8,6,10.256,7.5,1.368,0.497,3.76,,,,2.756
+other:aggression,"youth, tables with a threshold included",1,78,80,8,6,10.256,7.5,1.368,0.497,3.76,,,,2.756
+other:anejaculation,all trials except the three large stroke trials,1,20,20,1,0,5.0,0.0,3.0,0.129,69.519,,,,0.0
+other:anger,"physical illness, not the large stroke trials",1,46,39,0,1,0.0,2.564,0.284,0.012,6.773,,,,-1.837
+other:anger,all trials except the three large stroke trials,1,46,39,0,1,0.0,2.564,0.284,0.012,6.773,,,,-1.837
+other:anticholinergic group,"mental illness, all ages",1,54,19,10,2,18.519,10.526,1.759,0.423,7.317,,,,7.992
+other:anticholinergic group,"mental illness, round 1 only",1,54,19,10,2,18.519,10.526,1.759,0.423,7.317,,,,7.992
+other:anticholinergic group,"mental illness, adults",1,54,19,10,2,18.519,10.526,1.759,0.423,7.317,,,,7.992
+other:anticholinergic group,all trials except the three large stroke trials,1,54,19,10,2,18.519,10.526,1.759,0.423,7.317,,,,7.992
+other:anticholinergic group,"mental illness, tables with a threshold included",1,54,19,10,2,18.519,10.526,1.759,0.423,7.317,,,,7.992
+other:any digestive disorder,"physical illness, not the large stroke trials",1,57,56,14,6,24.561,10.714,2.292,0.949,5.54,,,,13.847
+other:any digestive disorder,all trials except the three large stroke trials,1,57,56,14,6,24.561,10.714,2.292,0.949,5.54,,,,13.847
+other:any possible activation event,"mental illness, all ages",1,78,80,33,36,42.308,45.0,0.94,0.659,1.341,,,,-2.692
+other:any possible activation event,"mental illness, round 1 only",1,78,80,33,36,42.308,45.0,0.94,0.659,1.341,,,,-2.692
+other:any possible activation event,"mental illness, youth",1,78,80,33,36,42.308,45.0,0.94,0.659,1.341,,,,-2.692
+other:any possible activation event,all trials except the three large stroke trials,1,78,80,33,36,42.308,45.0,0.94,0.659,1.341,,,,-2.692
+other:any possible activation event,"mental illness, tables with a threshold included",1,78,80,33,36,42.308,45.0,0.94,0.659,1.341,,,,-2.692
+other:any possible activation event,"youth, tables with a threshold included",1,78,80,33,36,42.308,45.0,0.94,0.659,1.341,,,,-2.692
+other:any psychiatric side effect,"mental illness, tables with a threshold included",1,109,112,20,9,18.349,8.036,2.283,1.088,4.792,,,,10.313
+other:any psychiatric side effect,"youth, tables with a threshold included",1,109,112,20,9,18.349,8.036,2.283,1.088,4.792,,,,10.313
+other:apathy,"mental illness, all ages",1,21,22,2,1,9.524,4.545,2.095,0.205,21.424,,,,4.978
+other:apathy,"mental illness, round 1 only",1,21,22,2,1,9.524,4.545,2.095,0.205,21.424,,,,4.978
+other:apathy,"mental illness, youth",1,21,22,2,1,9.524,4.545,2.095,0.205,21.424,,,,4.978
+other:apathy,all trials except the three large stroke trials,1,21,22,2,1,9.524,4.545,2.095,0.205,21.424,,,,4.978
+other:apathy,"mental illness, tables with a threshold included",1,21,22,2,1,9.524,4.545,2.095,0.205,21.424,,,,4.978
+other:apathy,"youth, tables with a threshold included",1,21,22,2,1,9.524,4.545,2.095,0.205,21.424,,,,4.978
+other:appetite disturbance,"mental illness, all ages",1,27,13,8,1,29.63,7.692,3.852,0.537,27.642,,,,21.937
+other:appetite disturbance,"mental illness, round 1 only",1,27,13,8,1,29.63,7.692,3.852,0.537,27.642,,,,21.937
+other:appetite disturbance,"mental illness, adults",1,27,13,8,1,29.63,7.692,3.852,0.537,27.642,,,,21.937
+other:appetite disturbance,all trials except the three large stroke trials,1,27,13,8,1,29.63,7.692,3.852,0.537,27.642,,,,21.937
+other:appetite disturbance,"mental illness, tables with a threshold included",1,27,13,8,1,29.63,7.692,3.852,0.537,27.642,,,,21.937
+other:arousal disorder,"mental illness, all ages",1,146,145,18,13,12.329,8.966,1.375,0.7,2.702,,,,3.363
+other:arousal disorder,"mental illness, round 1 only",1,146,145,18,13,12.329,8.966,1.375,0.7,2.702,,,,3.363
+other:arousal disorder,"mental illness, adults",1,146,145,18,13,12.329,8.966,1.375,0.7,2.702,,,,3.363
+other:arousal disorder,all trials except the three large stroke trials,1,146,145,18,13,12.329,8.966,1.375,0.7,2.702,,,,3.363
+other:arousal disorder,"mental illness, tables with a threshold included",1,146,145,18,13,12.329,8.966,1.375,0.7,2.702,,,,3.363
+other:arrhythmia,"physical illness, not the large stroke trials",1,39,43,6,2,15.385,4.651,3.308,0.709,15.437,,,,10.733
+other:arrhythmia,all trials except the three large stroke trials,1,39,43,6,2,15.385,4.651,3.308,0.709,15.437,,,,10.733
+other:asthenia,"mental illness, all ages",1,100,100,7,5,7.0,5.0,1.4,0.46,4.264,,,,2.0
+other:asthenia,"mental illness, adults",1,100,100,7,5,7.0,5.0,1.4,0.46,4.264,,,,2.0
+other:asthenia,all trials except the three large stroke trials,1,100,100,7,5,7.0,5.0,1.4,0.46,4.264,,,,2.0
+other:asthenia,"mental illness, tables with a threshold included",1,100,100,7,5,7.0,5.0,1.4,0.46,4.264,,,,2.0
+other:back pain,"mental illness, all ages",2,186,184,4,12,2.151,6.522,0.332,0.043,2.551,48.852,,,-4.356
+other:back pain,"mental illness, round 1 only",2,186,184,4,12,2.151,6.522,0.332,0.043,2.551,48.852,,,-4.356
+other:back pain,"mental illness, adults",1,86,88,4,6,4.651,6.818,0.682,0.199,2.333,,,,-2.167
+other:back pain,elderly,1,100,96,0,6,0.0,6.25,0.074,0.004,1.294,,,,-5.788
+other:back pain,all trials except the three large stroke trials,2,186,184,4,12,2.151,6.522,0.332,0.043,2.551,48.852,,,-4.356
+other:back pain,"mental illness, tables with a threshold included",3,207,205,8,15,3.865,7.317,0.728,0.305,1.741,37.778,0.003,207.043,-1.988
+other:bad taste,"mental illness, all ages",1,21,22,4,2,19.048,9.091,2.095,0.428,10.26,,,,9.957
+other:bad taste,"mental illness, round 1 only",1,21,22,4,2,19.048,9.091,2.095,0.428,10.26,,,,9.957
+other:bad taste,"mental illness, youth",1,21,22,4,2,19.048,9.091,2.095,0.428,10.26,,,,9.957
+other:bad taste,all trials except the three large stroke trials,1,21,22,4,2,19.048,9.091,2.095,0.428,10.26,,,,9.957
+other:bad taste,"mental illness, tables with a threshold included",1,21,22,4,2,19.048,9.091,2.095,0.428,10.26,,,,9.957
+other:bad taste,"youth, tables with a threshold included",1,21,22,4,2,19.048,9.091,2.095,0.428,10.26,,,,9.957
+other:bed-wetting,"mental illness, all ages",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:bed-wetting,"mental illness, round 1 only",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:bed-wetting,"mental illness, youth",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:bed-wetting,all trials except the three large stroke trials,1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:bed-wetting,"mental illness, tables with a threshold included",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:bed-wetting,"youth, tables with a threshold included",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:bipolar I disorder (serious event),"mental illness, tables with a threshold included",1,166,160,1,0,0.602,0.0,2.892,0.119,70.482,,,,0.0
+other:bipolar I disorder (serious event),"youth, tables with a threshold included",1,166,160,1,0,0.602,0.0,2.892,0.119,70.482,,,,0.0
+other:breast pain,"mental illness, all ages",2,272,185,3,4,1.103,2.162,0.524,0.013,20.379,74.442,,,-1.028
+other:breast pain,"mental illness, round 1 only",1,172,85,0,3,0.0,3.529,0.071,0.004,1.359,,,,-3.279
+other:breast pain,"mental illness, adults",2,272,185,3,4,1.103,2.162,0.524,0.013,20.379,74.442,,,-1.028
+other:breast pain,all trials except the three large stroke trials,2,272,185,3,4,1.103,2.162,0.524,0.013,20.379,74.442,,,-1.028
+other:breast pain,"mental illness, tables with a threshold included",2,272,185,3,4,1.103,2.162,0.524,0.013,20.379,74.442,,,-1.028
+other:bronchitis,"physical illness, not the large stroke trials",1,6,7,1,0,16.667,0.0,3.429,0.165,71.365,,,,0.0
+other:bronchitis,all trials except the three large stroke trials,1,6,7,1,0,16.667,0.0,3.429,0.165,71.365,,,,0.0
+other:bruising,all trials except the three large stroke trials,1,21,21,2,0,9.524,0.0,5.0,0.254,98.277,,,,0.0
+other:cardiac event,"physical illness, not the large stroke trials",1,30,30,0,1,0.0,3.333,0.333,0.014,7.87,,,,-2.222
+other:cardiac event,all trials except the three large stroke trials,1,30,30,0,1,0.0,3.333,0.333,0.014,7.87,,,,-2.222
+other:cardiovascular complaints,"physical illness, not the large stroke trials",1,9,10,1,2,11.111,20.0,0.556,0.06,5.142,,,,-8.889
+other:cardiovascular complaints,all trials except the three large stroke trials,1,9,10,1,2,11.111,20.0,0.556,0.06,5.142,,,,-8.889
+other:cardiovascular group,"mental illness, all ages",1,54,19,6,2,11.111,10.526,1.056,0.233,4.79,,,,0.585
+other:cardiovascular group,"mental illness, round 1 only",1,54,19,6,2,11.111,10.526,1.056,0.233,4.79,,,,0.585
+other:cardiovascular group,"mental illness, adults",1,54,19,6,2,11.111,10.526,1.056,0.233,4.79,,,,0.585
+other:cardiovascular group,all trials except the three large stroke trials,1,54,19,6,2,11.111,10.526,1.056,0.233,4.79,,,,0.585
+other:cardiovascular group,"mental illness, tables with a threshold included",1,54,19,6,2,11.111,10.526,1.056,0.233,4.79,,,,0.585
+other:central nervous system group,"mental illness, all ages",1,54,19,28,6,51.852,31.579,1.642,0.807,3.34,,,,20.273
+other:central nervous system group,"mental illness, round 1 only",1,54,19,28,6,51.852,31.579,1.642,0.807,3.34,,,,20.273
+other:central nervous system group,"mental illness, adults",1,54,19,28,6,51.852,31.579,1.642,0.807,3.34,,,,20.273
+other:central nervous system group,all trials except the three large stroke trials,1,54,19,28,6,51.852,31.579,1.642,0.807,3.34,,,,20.273
+other:central nervous system group,"mental illness, tables with a threshold included",1,54,19,28,6,51.852,31.579,1.642,0.807,3.34,,,,20.273
+other:chest pain,"mental illness, all ages",2,34,35,7,2,20.588,5.714,3.116,0.816,11.899,0.0,,,12.091
+other:chest pain,"mental illness, round 1 only",1,21,22,6,2,28.571,9.091,3.143,0.712,13.868,,,,19.481
+other:chest pain,"mental illness, adults",1,13,13,1,0,7.692,0.0,3.0,0.133,67.516,,,,0.0
+other:chest pain,"mental illness, youth",1,21,22,6,2,28.571,9.091,3.143,0.712,13.868,,,,19.481
+other:chest pain,"physical illness, not the large stroke trials",1,27,27,5,4,18.519,14.815,1.25,0.376,4.157,,,,3.704
+other:chest pain,all trials except the three large stroke trials,3,61,62,12,6,19.672,9.677,1.878,0.768,4.595,0.0,0.006,620.198,8.499
+other:chest pain,"mental illness, tables with a threshold included",2,34,35,7,2,20.588,5.714,3.116,0.816,11.899,0.0,,,12.091
+other:chest pain,"youth, tables with a threshold included",1,21,22,6,2,28.571,9.091,3.143,0.712,13.868,,,,19.481
+other:chills,"mental illness, all ages",1,21,22,4,1,19.048,4.545,4.19,0.509,34.501,,,,14.502
+other:chills,"mental illness, round 1 only",1,21,22,4,1,19.048,4.545,4.19,0.509,34.501,,,,14.502
+other:chills,"mental illness, youth",1,21,22,4,1,19.048,4.545,4.19,0.509,34.501,,,,14.502
+other:chills,all trials except the three large stroke trials,1,21,22,4,1,19.048,4.545,4.19,0.509,34.501,,,,14.502
+other:chills,"mental illness, tables with a threshold included",1,21,22,4,1,19.048,4.545,4.19,0.509,34.501,,,,14.502
+other:chills,"youth, tables with a threshold included",1,21,22,4,1,19.048,4.545,4.19,0.509,34.501,,,,14.502
+other:cold symptoms,"mental illness, all ages",1,47,43,7,4,14.894,9.302,1.601,0.504,5.091,,,,5.591
+other:cold symptoms,"mental illness, round 1 only",1,47,43,7,4,14.894,9.302,1.601,0.504,5.091,,,,5.591
+other:cold symptoms,"mental illness, adults",1,47,43,7,4,14.894,9.302,1.601,0.504,5.091,,,,5.591
+other:cold symptoms,all trials except the three large stroke trials,1,47,43,7,4,14.894,9.302,1.601,0.504,5.091,,,,5.591
+other:cold symptoms,"mental illness, tables with a threshold included",1,47,43,7,4,14.894,9.302,1.601,0.504,5.091,,,,5.591
+other:confusion,"physical illness, not the large stroke trials",1,16,15,1,0,6.25,0.0,2.824,0.124,64.393,,,,0.0
+other:confusion,all trials except the three large stroke trials,1,16,15,1,0,6.25,0.0,2.824,0.124,64.393,,,,0.0
+other:conjunctivitis,"mental illness, tables with a threshold included",1,296,102,1,3,0.338,2.941,0.115,0.012,1.092,,,,-2.603
+other:cough,"mental illness, all ages",2,121,118,13,8,10.744,6.78,1.587,0.694,3.626,0.0,,,3.977
+other:cough,"mental illness, round 1 only",2,121,118,13,8,10.744,6.78,1.587,0.694,3.626,0.0,,,3.977
+other:cough,"mental illness, youth",1,21,22,5,4,23.81,18.182,1.31,0.406,4.223,,,,5.628
+other:cough,elderly,1,100,96,8,4,8.0,4.167,1.92,0.598,6.168,,,,3.833
+other:cough,"physical illness, not the large stroke trials",1,6,7,0,2,0.0,28.571,0.229,0.013,3.999,,,,-22.041
+other:cough,all trials except the three large stroke trials,3,127,125,13,10,10.236,8.0,1.367,0.618,3.024,0.0,0.008,235.299,2.934
+other:cough,"mental illness, tables with a threshold included",2,121,118,13,8,10.744,6.78,1.587,0.694,3.626,0.0,,,3.977
+other:cough,"youth, tables with a threshold included",1,21,22,5,4,23.81,18.182,1.31,0.406,4.223,,,,5.628
+other:cramps,all trials except the three large stroke trials,1,29,29,1,0,3.448,0.0,3.0,0.127,70.74,,,,0.0
+other:decrease in aortic flow on echocardiography,"physical illness, not the large stroke trials",1,27,27,8,0,29.63,0.0,17.0,1.03,280.596,,,,0.0
+other:decrease in aortic flow on echocardiography,all trials except the three large stroke trials,1,27,27,8,0,29.63,0.0,17.0,1.03,280.596,,,,0.0
+other:decreased concentration,"physical illness, not the large stroke trials",1,76,76,1,0,1.316,0.0,3.0,0.124,72.505,,,,0.0
+other:decreased concentration,all trials except the three large stroke trials,1,76,76,1,0,1.316,0.0,3.0,0.124,72.505,,,,0.0
+other:decreased ejaculate,"physical illness, not the large stroke trials",1,46,39,3,0,6.522,0.0,5.957,0.317,111.914,,,,0.0
+other:decreased ejaculate,all trials except the three large stroke trials,1,46,39,3,0,6.522,0.0,5.957,0.317,111.914,,,,0.0
+other:decreased sexual arousal,"mental illness, all ages",1,25,25,6,1,24.0,4.0,6.0,0.778,46.29,,,,20.0
+other:decreased sexual arousal,"mental illness, round 1 only",1,25,25,6,1,24.0,4.0,6.0,0.778,46.29,,,,20.0
+other:decreased sexual arousal,"mental illness, adults",1,25,25,6,1,24.0,4.0,6.0,0.778,46.29,,,,20.0
+other:decreased sexual arousal,all trials except the three large stroke trials,1,25,25,6,1,24.0,4.0,6.0,0.778,46.29,,,,20.0
+other:decreased sexual arousal,"mental illness, tables with a threshold included",1,25,25,6,1,24.0,4.0,6.0,0.778,46.29,,,,20.0
+other:dehydration,"physical illness, not the large stroke trials",1,6,7,0,1,0.0,14.286,0.381,0.018,7.929,,,,-8.844
+other:dehydration,all trials except the three large stroke trials,1,6,7,0,1,0.0,14.286,0.381,0.018,7.929,,,,-8.844
+other:delayed ejaculation,"mental illness, all ages",1,22,25,2,1,9.091,4.0,2.273,0.221,23.385,,,,5.091
+other:delayed ejaculation,"mental illness, round 1 only",1,22,25,2,1,9.091,4.0,2.273,0.221,23.385,,,,5.091
+other:delayed ejaculation,"mental illness, adults",1,22,25,2,1,9.091,4.0,2.273,0.221,23.385,,,,5.091
+other:delayed ejaculation,all trials except the three large stroke trials,1,22,25,2,1,9.091,4.0,2.273,0.221,23.385,,,,5.091
+other:delayed ejaculation,"mental illness, tables with a threshold included",1,22,25,2,1,9.091,4.0,2.273,0.221,23.385,,,,5.091
+other:delayed urination,"mental illness, all ages",1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:delayed urination,"mental illness, round 1 only",1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:delayed urination,"mental illness, youth",1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:delayed urination,all trials except the three large stroke trials,1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:delayed urination,"mental illness, tables with a threshold included",1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:delayed urination,"youth, tables with a threshold included",1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:depressed mood,"mental illness, all ages",1,22,15,2,1,9.091,6.667,1.364,0.135,13.725,,,,2.424
+other:depressed mood,"mental illness, round 1 only",1,22,15,2,1,9.091,6.667,1.364,0.135,13.725,,,,2.424
+other:depressed mood,"mental illness, adults",1,22,15,2,1,9.091,6.667,1.364,0.135,13.725,,,,2.424
+other:depressed mood,all trials except the three large stroke trials,1,22,15,2,1,9.091,6.667,1.364,0.135,13.725,,,,2.424
+other:depressed mood,"mental illness, tables with a threshold included",1,22,15,2,1,9.091,6.667,1.364,0.135,13.725,,,,2.424
+other:depression,all trials except the three large stroke trials,2,52,51,1,2,1.923,3.922,0.612,0.078,4.787,0.0,,,-1.522
+other:depression,"mental illness, tables with a threshold included",2,317,123,34,21,10.726,17.073,0.834,0.252,2.765,57.067,,,-2.831
+other:depression as adverse event,"mental illness, tables with a threshold included",1,34,33,4,10,11.765,30.303,0.388,0.135,1.116,,,,-18.538
+other:depression as side effect,"mental illness, all ages",1,21,22,3,2,14.286,9.091,1.571,0.291,8.485,,,,5.195
+other:depression as side effect,"mental illness, round 1 only",1,21,22,3,2,14.286,9.091,1.571,0.291,8.485,,,,5.195
+other:depression as side effect,"mental illness, youth",1,21,22,3,2,14.286,9.091,1.571,0.291,8.485,,,,5.195
+other:depression as side effect,all trials except the three large stroke trials,1,21,22,3,2,14.286,9.091,1.571,0.291,8.485,,,,5.195
+other:depression as side effect,"mental illness, tables with a threshold included",1,21,22,3,2,14.286,9.091,1.571,0.291,8.485,,,,5.195
+other:depression as side effect,"youth, tables with a threshold included",1,21,22,3,2,14.286,9.091,1.571,0.291,8.485,,,,5.195
+other:diabetic symptoms,"physical illness, not the large stroke trials",1,9,10,1,4,11.111,40.0,0.278,0.038,2.048,,,,-28.889
+other:diabetic symptoms,all trials except the three large stroke trials,1,9,10,1,4,11.111,40.0,0.278,0.038,2.048,,,,-28.889
+other:difficulty concentrating,"mental illness, all ages",1,21,22,4,4,19.048,18.182,1.048,0.3,3.658,,,,0.866
+other:difficulty concentrating,"mental illness, round 1 only",1,21,22,4,4,19.048,18.182,1.048,0.3,3.658,,,,0.866
+other:difficulty concentrating,"mental illness, youth",1,21,22,4,4,19.048,18.182,1.048,0.3,3.658,,,,0.866
+other:difficulty concentrating,all trials except the three large stroke trials,1,21,22,4,4,19.048,18.182,1.048,0.3,3.658,,,,0.866
+other:difficulty concentrating,"mental illness, tables with a threshold included",1,21,22,4,4,19.048,18.182,1.048,0.3,3.658,,,,0.866
+other:difficulty concentrating,"youth, tables with a threshold included",1,21,22,4,4,19.048,18.182,1.048,0.3,3.658,,,,0.866
+other:difficulty falling asleep,"mental illness, all ages",1,21,22,4,5,19.048,22.727,0.838,0.26,2.703,,,,-3.68
+other:difficulty falling asleep,"mental illness, round 1 only",1,21,22,4,5,19.048,22.727,0.838,0.26,2.703,,,,-3.68
+other:difficulty falling asleep,"mental illness, youth",1,21,22,4,5,19.048,22.727,0.838,0.26,2.703,,,,-3.68
+other:difficulty falling asleep,all trials except the three large stroke trials,1,21,22,4,5,19.048,22.727,0.838,0.26,2.703,,,,-3.68
+other:difficulty falling asleep,"mental illness, tables with a threshold included",1,21,22,4,5,19.048,22.727,0.838,0.26,2.703,,,,-3.68
+other:difficulty falling asleep,"youth, tables with a threshold included",1,21,22,4,5,19.048,22.727,0.838,0.26,2.703,,,,-3.68
+"other:difficulty getting an erection (men, questionnaire)","mental illness, tables with a threshold included",1,45,48,10,8,22.222,16.667,1.333,0.578,3.076,,,,5.556
+other:difficulty waking in the morning,"mental illness, all ages",1,21,22,5,3,23.81,13.636,1.746,0.476,6.41,,,,10.173
+other:difficulty waking in the morning,"mental illness, round 1 only",1,21,22,5,3,23.81,13.636,1.746,0.476,6.41,,,,10.173
+other:difficulty waking in the morning,"mental illness, youth",1,21,22,5,3,23.81,13.636,1.746,0.476,6.41,,,,10.173
+other:difficulty waking in the morning,all trials except the three large stroke trials,1,21,22,5,3,23.81,13.636,1.746,0.476,6.41,,,,10.173
+other:difficulty waking in the morning,"mental illness, tables with a threshold included",1,21,22,5,3,23.81,13.636,1.746,0.476,6.41,,,,10.173
+other:difficulty waking in the morning,"youth, tables with a threshold included",1,21,22,5,3,23.81,13.636,1.746,0.476,6.41,,,,10.173
+other:digestive complaints,"physical illness, not the large stroke trials",1,45,46,11,6,24.444,13.043,1.874,0.757,4.637,,,,11.401
+other:digestive complaints,all trials except the three large stroke trials,1,45,46,11,6,24.444,13.043,1.874,0.757,4.637,,,,11.401
+other:dilated pupils,"mental illness, tables with a threshold included",1,258,129,4,0,1.55,0.0,4.517,0.245,83.273,,,,0.0
+other:dissatisfied with sexual functioning,"mental illness, all ages",1,123,120,27,11,21.951,9.167,2.395,1.245,4.607,,,,12.785
+other:dissatisfied with sexual functioning,"mental illness, round 1 only",1,123,120,27,11,21.951,9.167,2.395,1.245,4.607,,,,12.785
+other:dissatisfied with sexual functioning,"mental illness, adults",1,123,120,27,11,21.951,9.167,2.395,1.245,4.607,,,,12.785
+other:dissatisfied with sexual functioning,all trials except the three large stroke trials,1,123,120,27,11,21.951,9.167,2.395,1.245,4.607,,,,12.785
+other:dissatisfied with sexual functioning,"mental illness, tables with a threshold included",1,123,120,27,11,21.951,9.167,2.395,1.245,4.607,,,,12.785
+other:dose reduced because of side effects,"mental illness, all ages",2,341,345,22,10,6.452,2.899,1.378,0.178,10.683,54.839,,,1.094
+other:dose reduced because of side effects,"mental illness, round 1 only",2,341,345,22,10,6.452,2.899,1.378,0.178,10.683,54.839,,,1.094
+other:dose reduced because of side effects,"mental illness, youth",1,6,9,0,2,0.0,22.222,0.286,0.016,5.083,,,,-15.873
+other:dose reduced because of side effects,elderly,1,335,336,22,8,6.567,2.381,2.758,1.246,6.107,,,,4.186
+other:dose reduced because of side effects,all trials except the three large stroke trials,2,341,345,22,10,6.452,2.899,1.378,0.178,10.683,54.839,,,1.094
+other:dose reduced because of side effects,"mental illness, tables with a threshold included",2,341,345,22,10,6.452,2.899,1.378,0.178,10.683,54.839,,,1.094
+other:dose reduced because of side effects,"youth, tables with a threshold included",1,6,9,0,2,0.0,22.222,0.286,0.016,5.083,,,,-15.873
+other:drowsiness or headache,"mental illness, tables with a threshold included",1,36,36,16,5,44.444,13.889,3.2,1.312,7.805,,,,30.556
+other:drowsiness or headache,"youth, tables with a threshold included",1,36,36,16,5,44.444,13.889,3.2,1.312,7.805,,,,30.556
+other:dyspnoea,"physical illness, not the large stroke trials",2,45,50,5,5,11.111,10.0,1.071,0.34,3.38,0.0,,,0.714
+other:dyspnoea,all trials except the three large stroke trials,2,45,50,5,5,11.111,10.0,1.071,0.34,3.38,0.0,,,0.714
+other:easy to anger,"physical illness, not the large stroke trials",1,46,39,3,2,6.522,5.128,1.272,0.224,7.228,,,,1.394
+other:easy to anger,all trials except the three large stroke trials,1,46,39,3,2,6.522,5.128,1.272,0.224,7.228,,,,1.394
+other:emotional lability,"mental illness, tables with a threshold included",1,296,102,8,8,2.703,7.843,0.345,0.133,0.894,,,,-5.14
+other:erectile dysfunction,"mental illness, tables with a threshold included",2,101,107,8,9,7.921,8.411,1.262,0.097,16.42,77.196,,,2.203
+other:erection problem,"mental illness, all ages",1,24,26,1,0,4.167,0.0,3.24,0.138,75.919,,,,0.0
+other:erection problem,"mental illness, round 1 only",1,24,26,1,0,4.167,0.0,3.24,0.138,75.919,,,,0.0
+other:erection problem,"mental illness, adults",1,24,26,1,0,4.167,0.0,3.24,0.138,75.919,,,,0.0
+other:erection problem,all trials except the three large stroke trials,1,24,26,1,0,4.167,0.0,3.24,0.138,75.919,,,,0.0
+other:erection problem,"mental illness, tables with a threshold included",1,24,26,1,0,4.167,0.0,3.24,0.138,75.919,,,,0.0
+other:eructation,"mental illness, all ages",1,100,96,5,5,5.0,5.208,0.96,0.287,3.212,,,,-0.208
+other:eructation,"mental illness, round 1 only",1,100,96,5,5,5.0,5.208,0.96,0.287,3.212,,,,-0.208
+other:eructation,elderly,1,100,96,5,5,5.0,5.208,0.96,0.287,3.212,,,,-0.208
+other:eructation,all trials except the three large stroke trials,1,100,96,5,5,5.0,5.208,0.96,0.287,3.212,,,,-0.208
+other:eructation,"mental illness, tables with a threshold included",1,100,96,5,5,5.0,5.208,0.96,0.287,3.212,,,,-0.208
+other:events outside nerves and gut,"mental illness, tables with a threshold included",1,91,49,17,11,18.681,22.449,0.832,0.424,1.633,,,,-3.768
+other:excitability,"mental illness, all ages",1,21,22,6,4,28.571,18.182,1.571,0.515,4.792,,,,10.39
+other:excitability,"mental illness, round 1 only",1,21,22,6,4,28.571,18.182,1.571,0.515,4.792,,,,10.39
+other:excitability,"mental illness, youth",1,21,22,6,4,28.571,18.182,1.571,0.515,4.792,,,,10.39
+other:excitability,all trials except the three large stroke trials,1,21,22,6,4,28.571,18.182,1.571,0.515,4.792,,,,10.39
+other:excitability,"mental illness, tables with a threshold included",1,21,22,6,4,28.571,18.182,1.571,0.515,4.792,,,,10.39
+other:excitability,"youth, tables with a threshold included",1,21,22,6,4,28.571,18.182,1.571,0.515,4.792,,,,10.39
+other:excitation or hyperactivity,"mental illness, all ages",1,25,25,2,3,8.0,12.0,0.667,0.122,3.654,,,,-4.0
+other:excitation or hyperactivity,"mental illness, round 1 only",1,25,25,2,3,8.0,12.0,0.667,0.122,3.654,,,,-4.0
+other:excitation or hyperactivity,"mental illness, adults",1,25,25,2,3,8.0,12.0,0.667,0.122,3.654,,,,-4.0
+other:excitation or hyperactivity,all trials except the three large stroke trials,1,25,25,2,3,8.0,12.0,0.667,0.122,3.654,,,,-4.0
+other:excitation or hyperactivity,"mental illness, tables with a threshold included",1,25,25,2,3,8.0,12.0,0.667,0.122,3.654,,,,-4.0
+"other:excitement, giddiness or disinhibition","mental illness, tables with a threshold included",1,37,37,7,4,18.919,10.811,1.75,0.559,5.477,,,,8.108
+"other:excitement, giddiness or disinhibition","youth, tables with a threshold included",1,37,37,7,4,18.919,10.811,1.75,0.559,5.477,,,,8.108
+other:fainting,"mental illness, all ages",1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+other:fainting,"mental illness, round 1 only",1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+other:fainting,"mental illness, youth",1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+other:fainting,all trials except the three large stroke trials,1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+other:fainting,"mental illness, tables with a threshold included",1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+other:fainting,"youth, tables with a threshold included",1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+other:feeling cold,"mental illness, all ages",1,23,14,3,0,13.043,0.0,4.375,0.243,78.891,,,,0.0
+other:feeling cold,"mental illness, round 1 only",1,23,14,3,0,13.043,0.0,4.375,0.243,78.891,,,,0.0
+other:feeling cold,"mental illness, adults",1,23,14,3,0,13.043,0.0,4.375,0.243,78.891,,,,0.0
+other:feeling cold,all trials except the three large stroke trials,1,23,14,3,0,13.043,0.0,4.375,0.243,78.891,,,,0.0
+other:feeling cold,"mental illness, tables with a threshold included",1,23,14,3,0,13.043,0.0,4.375,0.243,78.891,,,,0.0
+other:felt worse overall,"physical illness, not the large stroke trials",1,44,51,16,10,36.364,19.608,1.855,0.94,3.659,,,,16.756
+other:felt worse overall,all trials except the three large stroke trials,1,44,51,16,10,36.364,19.608,1.855,0.94,3.659,,,,16.756
+other:fever,"mental illness, all ages",1,21,22,3,3,14.286,13.636,1.048,0.237,4.623,,,,0.649
+other:fever,"mental illness, round 1 only",1,21,22,3,3,14.286,13.636,1.048,0.237,4.623,,,,0.649
+other:fever,"mental illness, youth",1,21,22,3,3,14.286,13.636,1.048,0.237,4.623,,,,0.649
+other:fever,all trials except the three large stroke trials,1,21,22,3,3,14.286,13.636,1.048,0.237,4.623,,,,0.649
+other:fever,"mental illness, tables with a threshold included",2,92,54,11,5,11.957,9.259,1.372,0.479,3.931,0.0,,,3.447
+other:fever,"youth, tables with a threshold included",2,92,54,11,5,11.957,9.259,1.372,0.479,3.931,0.0,,,3.447
+other:flatulence,"mental illness, all ages",1,335,336,24,8,7.164,2.381,3.009,1.371,6.602,,,,4.783
+other:flatulence,"mental illness, round 1 only",1,335,336,24,8,7.164,2.381,3.009,1.371,6.602,,,,4.783
+other:flatulence,elderly,1,335,336,24,8,7.164,2.381,3.009,1.371,6.602,,,,4.783
+other:flatulence,all trials except the three large stroke trials,1,335,336,24,8,7.164,2.381,3.009,1.371,6.602,,,,4.783
+other:flatulence,"mental illness, tables with a threshold included",1,335,336,24,8,7.164,2.381,3.009,1.371,6.602,,,,4.783
+other:flu,"mental illness, all ages",2,79,74,1,3,1.266,4.054,0.451,0.06,3.412,0.0,,,-2.224
+other:flu,"mental illness, round 1 only",2,79,74,1,3,1.266,4.054,0.451,0.06,3.412,0.0,,,-2.224
+other:flu,"mental illness, adults",2,79,74,1,3,1.266,4.054,0.451,0.06,3.412,0.0,,,-2.224
+other:flu,"physical illness, not the large stroke trials",1,6,7,1,0,16.667,0.0,3.429,0.165,71.365,,,,0.0
+other:flu,all trials except the three large stroke trials,3,85,81,2,3,2.353,3.704,0.842,0.156,4.532,0.0,0.0,46163.217,-0.585
+other:flu,"mental illness, tables with a threshold included",3,182,172,12,7,6.593,4.07,1.276,0.296,5.508,28.275,0.0,1199556.057,1.123
+other:flu syndrome,"mental illness, all ages",2,186,184,8,1,4.301,0.543,4.894,0.833,28.742,0.0,,,2.116
+other:flu syndrome,"mental illness, round 1 only",2,186,184,8,1,4.301,0.543,4.894,0.833,28.742,0.0,,,2.116
+other:flu syndrome,"mental illness, adults",1,86,88,3,1,3.488,1.136,3.07,0.326,28.94,,,,2.352
+other:flu syndrome,elderly,1,100,96,5,0,5.0,0.0,10.564,0.592,188.511,,,,0.0
+other:flu syndrome,all trials except the three large stroke trials,2,186,184,8,1,4.301,0.543,4.894,0.833,28.742,0.0,,,2.116
+other:flu syndrome,"mental illness, tables with a threshold included",2,186,184,8,1,4.301,0.543,4.894,0.833,28.742,0.0,,,2.116
+other:flu-like symptoms,"physical illness, not the large stroke trials",1,16,13,1,0,6.25,0.0,2.471,0.109,56.035,,,,0.0
+other:flu-like symptoms,all trials except the three large stroke trials,1,16,13,1,0,6.25,0.0,2.471,0.109,56.035,,,,0.0
+other:flushed face,"mental illness, all ages",1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:flushed face,"mental illness, round 1 only",1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:flushed face,"mental illness, youth",1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:flushed face,all trials except the three large stroke trials,1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:flushed face,"mental illness, tables with a threshold included",1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:flushed face,"youth, tables with a threshold included",1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:flushing,"mental illness, tables with a threshold included",1,258,129,6,0,2.326,0.0,6.525,0.37,114.942,,,,0.0
+other:frequent urination,"mental illness, all ages",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:frequent urination,"mental illness, round 1 only",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:frequent urination,"mental illness, youth",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:frequent urination,all trials except the three large stroke trials,1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:frequent urination,"mental illness, tables with a threshold included",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:frequent urination,"youth, tables with a threshold included",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:furunculosis,"physical illness, not the large stroke trials",1,6,7,1,0,16.667,0.0,3.429,0.165,71.365,,,,0.0
+other:furunculosis,all trials except the three large stroke trials,1,6,7,1,0,16.667,0.0,3.429,0.165,71.365,,,,0.0
+other:gastric problems,"physical illness, not the large stroke trials",1,16,13,2,0,12.5,0.0,4.118,0.215,78.898,,,,0.0
+other:gastric problems,all trials except the three large stroke trials,1,16,13,2,0,12.5,0.0,4.118,0.215,78.898,,,,0.0
+other:gastroenteritis,"physical illness, not the large stroke trials",2,26,27,3,2,11.538,7.407,1.254,0.044,35.867,63.082,,,1.883
+other:gastroenteritis,all trials except the three large stroke trials,2,26,27,3,2,11.538,7.407,1.254,0.044,35.867,63.082,,,1.883
+other:gastroenteritis,"mental illness, tables with a threshold included",1,97,186,1,2,1.031,1.075,0.959,0.088,10.442,,,,-0.044
+other:gastroenteritis,"youth, tables with a threshold included",1,97,186,1,2,1.031,1.075,0.959,0.088,10.442,,,,-0.044
+other:gastrointestinal,"physical illness, not the large stroke trials",1,39,43,20,18,51.282,41.86,1.225,0.768,1.953,,,,9.422
+other:gastrointestinal,all trials except the three large stroke trials,1,39,43,20,18,51.282,41.86,1.225,0.768,1.953,,,,9.422
+other:gastrointestinal complaints,"physical illness, not the large stroke trials",1,27,27,8,6,29.63,22.222,1.333,0.534,3.327,,,,7.407
+other:gastrointestinal complaints,all trials except the three large stroke trials,1,27,27,8,6,29.63,22.222,1.333,0.534,3.327,,,,7.407
+other:gastrointestinal complaints (abdominal pain or nausea),"mental illness, tables with a threshold included",1,35,32,16,7,45.714,21.875,2.09,0.989,4.414,,,,23.839
+other:gastrointestinal complaints (abdominal pain or nausea),"youth, tables with a threshold included",1,35,32,16,7,45.714,21.875,2.09,0.989,4.414,,,,23.839
+other:gastrointestinal discomfort,"physical illness, not the large stroke trials",1,76,76,3,0,3.947,0.0,7.0,0.368,133.255,,,,0.0
+other:gastrointestinal discomfort,all trials except the three large stroke trials,1,76,76,3,0,3.947,0.0,7.0,0.368,133.255,,,,0.0
+other:gastrointestinal disorder,"mental illness, tables with a threshold included",1,656,333,33,8,5.03,2.402,2.094,0.978,4.482,,,,2.628
+other:gastrointestinal disorders,"mental illness, all ages",1,78,80,26,17,33.333,21.25,1.569,0.927,2.654,,,,12.083
+other:gastrointestinal disorders,"mental illness, round 1 only",1,78,80,26,17,33.333,21.25,1.569,0.927,2.654,,,,12.083
+other:gastrointestinal disorders,"mental illness, youth",1,78,80,26,17,33.333,21.25,1.569,0.927,2.654,,,,12.083
+other:gastrointestinal disorders,all trials except the three large stroke trials,1,78,80,26,17,33.333,21.25,1.569,0.927,2.654,,,,12.083
+other:gastrointestinal disorders,"mental illness, tables with a threshold included",1,78,80,26,17,33.333,21.25,1.569,0.927,2.654,,,,12.083
+other:gastrointestinal disorders,"youth, tables with a threshold included",1,78,80,26,17,33.333,21.25,1.569,0.927,2.654,,,,12.083
+other:gastrointestinal events,"mental illness, tables with a threshold included",1,91,49,11,8,12.088,16.327,0.74,0.319,1.718,,,,-4.239
+other:gastrointestinal group,"mental illness, all ages",1,54,19,26,3,48.148,15.789,3.049,1.041,8.932,,,,32.359
+other:gastrointestinal group,"mental illness, round 1 only",1,54,19,26,3,48.148,15.789,3.049,1.041,8.932,,,,32.359
+other:gastrointestinal group,"mental illness, adults",1,54,19,26,3,48.148,15.789,3.049,1.041,8.932,,,,32.359
+other:gastrointestinal group,all trials except the three large stroke trials,1,54,19,26,3,48.148,15.789,3.049,1.041,8.932,,,,32.359
+other:gastrointestinal group,"mental illness, tables with a threshold included",1,54,19,26,3,48.148,15.789,3.049,1.041,8.932,,,,32.359
+other:gastrointestinal problems,"mental illness, all ages",1,75,71,10,7,13.333,9.859,1.352,0.545,3.359,,,,3.474
+other:gastrointestinal problems,"mental illness, round 1 only",1,75,71,10,7,13.333,9.859,1.352,0.545,3.359,,,,3.474
+other:gastrointestinal problems,"mental illness, youth",1,75,71,10,7,13.333,9.859,1.352,0.545,3.359,,,,3.474
+other:gastrointestinal problems,all trials except the three large stroke trials,1,75,71,10,7,13.333,9.859,1.352,0.545,3.359,,,,3.474
+other:gastrointestinal problems,"mental illness, tables with a threshold included",1,75,71,10,7,13.333,9.859,1.352,0.545,3.359,,,,3.474
+other:gastrointestinal problems,"youth, tables with a threshold included",1,75,71,10,7,13.333,9.859,1.352,0.545,3.359,,,,3.474
+other:gastrointestinal symptoms,"mental illness, all ages",1,40,40,8,9,20.0,22.5,0.889,0.382,2.07,,,,-2.5
+other:gastrointestinal symptoms,"mental illness, adults",1,40,40,8,9,20.0,22.5,0.889,0.382,2.07,,,,-2.5
+other:gastrointestinal symptoms,"physical illness, not the large stroke trials",1,16,15,6,6,37.5,40.0,0.938,0.387,2.273,,,,-2.5
+other:gastrointestinal symptoms,all trials except the three large stroke trials,2,56,55,14,15,25.0,27.273,0.912,0.495,1.681,0.0,,,-2.407
+other:gastrointestinal symptoms,"mental illness, tables with a threshold included",2,111,110,27,16,24.324,14.545,1.556,0.528,4.581,70.92,,,8.082
+other:gastrointestinal symptoms,"youth, tables with a threshold included",1,71,70,19,7,26.761,10.0,2.676,1.201,5.963,,,,16.761
+other:gastrointestinal upset,"mental illness, all ages",1,47,43,10,5,21.277,11.628,1.83,0.679,4.928,,,,9.649
+other:gastrointestinal upset,"mental illness, round 1 only",1,47,43,10,5,21.277,11.628,1.83,0.679,4.928,,,,9.649
+other:gastrointestinal upset,"mental illness, adults",1,47,43,10,5,21.277,11.628,1.83,0.679,4.928,,,,9.649
+other:gastrointestinal upset,all trials except the three large stroke trials,1,47,43,10,5,21.277,11.628,1.83,0.679,4.928,,,,9.649
+other:gastrointestinal upset,"mental illness, tables with a threshold included",1,47,43,10,5,21.277,11.628,1.83,0.679,4.928,,,,9.649
+other:greater sexual interest or performance,"mental illness, all ages",1,48,50,13,6,27.083,12.0,2.257,0.934,5.455,,,,15.083
+other:greater sexual interest or performance,"mental illness, round 1 only",1,48,50,13,6,27.083,12.0,2.257,0.934,5.455,,,,15.083
+other:greater sexual interest or performance,"mental illness, adults",1,48,50,13,6,27.083,12.0,2.257,0.934,5.455,,,,15.083
+other:greater sexual interest or performance,all trials except the three large stroke trials,1,48,50,13,6,27.083,12.0,2.257,0.934,5.455,,,,15.083
+other:greater sexual interest or performance,"mental illness, tables with a threshold included",1,48,50,13,6,27.083,12.0,2.257,0.934,5.455,,,,15.083
+other:harm-related event (self or others),"mental illness, tables with a threshold included",1,109,112,13,6,11.927,5.357,2.226,0.878,5.647,,,,6.569
+other:harm-related event (self or others),"youth, tables with a threshold included",1,109,112,13,6,11.927,5.357,2.226,0.878,5.647,,,,6.569
+other:heartburn,"mental illness, all ages",1,21,22,2,0,9.524,0.0,5.227,0.266,102.876,,,,0.0
+other:heartburn,"mental illness, round 1 only",1,21,22,2,0,9.524,0.0,5.227,0.266,102.876,,,,0.0
+other:heartburn,"mental illness, youth",1,21,22,2,0,9.524,0.0,5.227,0.266,102.876,,,,0.0
+other:heartburn,all trials except the three large stroke trials,1,21,22,2,0,9.524,0.0,5.227,0.266,102.876,,,,0.0
+other:heartburn,"mental illness, tables with a threshold included",1,21,22,2,0,9.524,0.0,5.227,0.266,102.876,,,,0.0
+other:heartburn,"youth, tables with a threshold included",1,21,22,2,0,9.524,0.0,5.227,0.266,102.876,,,,0.0
+other:heavier periods,"mental illness, all ages",1,40,40,3,2,7.5,5.0,1.5,0.265,8.501,,,,2.5
+other:heavier periods,"mental illness, adults",1,40,40,3,2,7.5,5.0,1.5,0.265,8.501,,,,2.5
+other:heavier periods,all trials except the three large stroke trials,1,40,40,3,2,7.5,5.0,1.5,0.265,8.501,,,,2.5
+other:heavier periods,"mental illness, tables with a threshold included",1,40,40,3,2,7.5,5.0,1.5,0.265,8.501,,,,2.5
+other:hiccups,"mental illness, all ages",1,21,22,3,3,14.286,13.636,1.048,0.237,4.623,,,,0.649
+other:hiccups,"mental illness, round 1 only",1,21,22,3,3,14.286,13.636,1.048,0.237,4.623,,,,0.649
+other:hiccups,"mental illness, youth",1,21,22,3,3,14.286,13.636,1.048,0.237,4.623,,,,0.649
+other:hiccups,all trials except the three large stroke trials,1,21,22,3,3,14.286,13.636,1.048,0.237,4.623,,,,0.649
+other:hiccups,"mental illness, tables with a threshold included",1,21,22,3,3,14.286,13.636,1.048,0.237,4.623,,,,0.649
+other:hiccups,"youth, tables with a threshold included",1,21,22,3,3,14.286,13.636,1.048,0.237,4.623,,,,0.649
+other:hot flushes,"physical illness, not the large stroke trials",1,14,12,1,0,7.143,0.0,2.6,0.116,58.488,,,,0.0
+other:hot flushes,all trials except the three large stroke trials,1,14,12,1,0,7.143,0.0,2.6,0.116,58.488,,,,0.0
+other:hyperactivity,"mental illness, tables with a threshold included",1,109,112,1,0,0.917,0.0,3.082,0.127,74.844,,,,0.0
+other:hyperactivity,"youth, tables with a threshold included",1,109,112,1,0,0.917,0.0,3.082,0.127,74.844,,,,0.0
+other:hypersomnia,"mental illness, all ages",1,21,22,4,2,19.048,9.091,2.095,0.428,10.26,,,,9.957
+other:hypersomnia,"mental illness, round 1 only",1,21,22,4,2,19.048,9.091,2.095,0.428,10.26,,,,9.957
+other:hypersomnia,"mental illness, youth",1,21,22,4,2,19.048,9.091,2.095,0.428,10.26,,,,9.957
+other:hypersomnia,all trials except the three large stroke trials,1,21,22,4,2,19.048,9.091,2.095,0.428,10.26,,,,9.957
+other:hypersomnia,"mental illness, tables with a threshold included",1,21,22,4,2,19.048,9.091,2.095,0.428,10.26,,,,9.957
+other:hypersomnia,"youth, tables with a threshold included",1,21,22,4,2,19.048,9.091,2.095,0.428,10.26,,,,9.957
+other:hyperventilating,"mental illness, all ages",1,21,22,0,1,0.0,4.545,0.348,0.015,8.107,,,,-2.961
+other:hyperventilating,"mental illness, round 1 only",1,21,22,0,1,0.0,4.545,0.348,0.015,8.107,,,,-2.961
+other:hyperventilating,"mental illness, youth",1,21,22,0,1,0.0,4.545,0.348,0.015,8.107,,,,-2.961
+other:hyperventilating,all trials except the three large stroke trials,1,21,22,0,1,0.0,4.545,0.348,0.015,8.107,,,,-2.961
+other:hyperventilating,"mental illness, tables with a threshold included",1,21,22,0,1,0.0,4.545,0.348,0.015,8.107,,,,-2.961
+other:hyperventilating,"youth, tables with a threshold included",1,21,22,0,1,0.0,4.545,0.348,0.015,8.107,,,,-2.961
+other:hypotension,"physical illness, not the large stroke trials",1,6,7,4,1,66.667,14.286,4.667,0.697,31.225,,,,52.381
+other:hypotension,all trials except the three large stroke trials,1,6,7,4,1,66.667,14.286,4.667,0.697,31.225,,,,52.381
+other:impaired thinking,"mental illness, all ages",1,48,50,12,12,25.0,24.0,1.042,0.52,2.088,,,,1.0
+other:impaired thinking,"mental illness, round 1 only",1,48,50,12,12,25.0,24.0,1.042,0.52,2.088,,,,1.0
+other:impaired thinking,"mental illness, adults",1,48,50,12,12,25.0,24.0,1.042,0.52,2.088,,,,1.0
+other:impaired thinking,all trials except the three large stroke trials,1,48,50,12,12,25.0,24.0,1.042,0.52,2.088,,,,1.0
+other:impaired thinking,"mental illness, tables with a threshold included",1,48,50,12,12,25.0,24.0,1.042,0.52,2.088,,,,1.0
+other:increased energy,"mental illness, all ages",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:increased energy,"mental illness, round 1 only",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:increased energy,"mental illness, adults",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:increased energy,all trials except the three large stroke trials,1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:increased energy,"mental illness, tables with a threshold included",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:increased sleep,"mental illness, all ages",1,23,26,6,1,26.087,3.846,6.783,0.881,52.233,,,,22.241
+other:increased sleep,"mental illness, round 1 only",1,23,26,6,1,26.087,3.846,6.783,0.881,52.233,,,,22.241
+other:increased sleep,"mental illness, adults",1,23,26,6,1,26.087,3.846,6.783,0.881,52.233,,,,22.241
+other:increased sleep,all trials except the three large stroke trials,1,23,26,6,1,26.087,3.846,6.783,0.881,52.233,,,,22.241
+other:increased sleep,"mental illness, tables with a threshold included",1,23,26,6,1,26.087,3.846,6.783,0.881,52.233,,,,22.241
+other:infection,"mental illness, all ages",2,205,119,8,13,3.902,10.924,0.45,0.115,1.767,60.922,,,-6.007
+other:infection,"mental illness, round 1 only",2,205,119,8,13,3.902,10.924,0.45,0.115,1.767,60.922,,,-6.007
+other:infection,"mental illness, adults",2,205,119,8,13,3.902,10.924,0.45,0.115,1.767,60.922,,,-6.007
+other:infection,"physical illness, not the large stroke trials",2,48,53,11,26,22.917,49.057,0.541,0.229,1.277,51.224,,,-22.52
+other:infection,all trials except the three large stroke trials,4,253,172,19,39,7.51,22.674,0.51,0.185,1.402,35.001,0.07,3.689,-11.114
+other:infection,"mental illness, tables with a threshold included",3,308,217,13,19,4.221,8.756,0.563,0.249,1.273,33.246,0.0,823.949,-3.825
+other:infections,"mental illness, all ages",1,78,80,25,25,32.051,31.25,1.026,0.649,1.622,,,,0.801
+other:infections,"mental illness, round 1 only",1,78,80,25,25,32.051,31.25,1.026,0.649,1.622,,,,0.801
+other:infections,"mental illness, youth",1,78,80,25,25,32.051,31.25,1.026,0.649,1.622,,,,0.801
+other:infections,"physical illness, not the large stroke trials",1,20,20,10,11,50.0,55.0,0.909,0.503,1.642,,,,-5.0
+other:infections,all trials except the three large stroke trials,2,98,100,35,36,35.714,36.0,0.98,0.682,1.408,0.0,,,-0.712
+other:infections,"mental illness, tables with a threshold included",1,78,80,25,25,32.051,31.25,1.026,0.649,1.622,,,,0.801
+other:infections,"youth, tables with a threshold included",1,78,80,25,25,32.051,31.25,1.026,0.649,1.622,,,,0.801
+other:influenza,"mental illness, tables with a threshold included",2,221,224,4,1,1.81,0.446,2.89,0.444,18.816,0.0,,,0.844
+other:influenza,"youth, tables with a threshold included",2,221,224,4,1,1.81,0.446,2.89,0.444,18.816,0.0,,,0.844
+other:injuries and accidents,"physical illness, not the large stroke trials",1,20,20,3,3,15.0,15.0,1.0,0.229,4.373,,,,0.0
+other:injuries and accidents,all trials except the three large stroke trials,1,20,20,3,3,15.0,15.0,1.0,0.229,4.373,,,,0.0
+other:irritability,"mental illness, all ages",3,146,144,13,4,8.904,2.778,2.52,0.888,7.151,0.0,0.003,2178.039,4.222
+other:irritability,"mental illness, round 1 only",3,146,144,13,4,8.904,2.778,2.52,0.888,7.151,0.0,0.003,2178.039,4.222
+other:irritability,"mental illness, adults",1,25,26,3,1,12.0,3.846,3.12,0.347,28.035,,,,8.154
+other:irritability,"mental illness, youth",1,21,22,5,3,23.81,13.636,1.746,0.476,6.41,,,,10.173
+other:irritability,elderly,1,100,96,5,0,5.0,0.0,10.564,0.592,188.511,,,,0.0
+other:irritability,"physical illness, not the large stroke trials",1,46,39,3,3,6.522,7.692,0.848,0.181,3.964,,,,-1.171
+other:irritability,all trials except the three large stroke trials,5,221,212,16,8,7.24,3.774,1.593,0.489,5.187,0.0,0.412,6.164,2.237
+other:irritability,"mental illness, tables with a threshold included",4,255,256,14,4,5.49,1.562,2.569,0.514,12.851,0.0,0.291,22.647,2.452
+other:irritability,"youth, tables with a threshold included",2,130,134,6,3,4.615,2.239,1.893,0.568,6.313,0.0,,,2.0
+other:irritability or mood disturbance,"mental illness, all ages",1,75,71,9,12,12.0,16.901,0.71,0.319,1.582,,,,-4.901
+other:irritability or mood disturbance,"mental illness, round 1 only",1,75,71,9,12,12.0,16.901,0.71,0.319,1.582,,,,-4.901
+other:irritability or mood disturbance,"mental illness, youth",1,75,71,9,12,12.0,16.901,0.71,0.319,1.582,,,,-4.901
+other:irritability or mood disturbance,all trials except the three large stroke trials,1,75,71,9,12,12.0,16.901,0.71,0.319,1.582,,,,-4.901
+other:irritability or mood disturbance,"mental illness, tables with a threshold included",1,75,71,9,12,12.0,16.901,0.71,0.319,1.582,,,,-4.901
+other:irritability or mood disturbance,"youth, tables with a threshold included",1,75,71,9,12,12.0,16.901,0.71,0.319,1.582,,,,-4.901
+other:itch,"physical illness, not the large stroke trials",1,16,13,1,1,6.25,7.692,0.812,0.056,11.774,,,,-1.442
+other:itch,all trials except the three large stroke trials,1,16,13,1,1,6.25,7.692,0.812,0.056,11.774,,,,-1.442
+other:itching,"mental illness, all ages",2,121,118,3,7,2.479,5.932,0.425,0.113,1.601,0.0,,,-3.412
+other:itching,"mental illness, round 1 only",2,121,118,3,7,2.479,5.932,0.425,0.113,1.601,0.0,,,-3.412
+other:itching,"mental illness, youth",1,21,22,1,2,4.762,9.091,0.524,0.051,5.356,,,,-4.329
+other:itching,elderly,1,100,96,2,5,2.0,5.208,0.384,0.076,1.932,,,,-3.208
+other:itching,"physical illness, not the large stroke trials",1,6,7,1,0,16.667,0.0,3.429,0.165,71.365,,,,0.0
+other:itching,all trials except the three large stroke trials,3,127,125,4,7,3.15,5.6,0.594,0.176,2.003,0.0,0.0,1572.302,-2.274
+other:itching,"mental illness, tables with a threshold included",3,142,139,7,7,4.93,5.036,0.899,0.166,4.863,45.147,0.0,15034433.584,-0.508
+other:itching,"youth, tables with a threshold included",1,21,22,1,2,4.762,9.091,0.524,0.051,5.356,,,,-4.329
+other:joint complaints,"physical illness, not the large stroke trials",1,9,10,1,2,11.111,20.0,0.556,0.06,5.142,,,,-8.889
+other:joint complaints,all trials except the three large stroke trials,1,9,10,1,2,11.111,20.0,0.556,0.06,5.142,,,,-8.889
+other:joint pain,"mental illness, all ages",2,68,65,5,10,7.353,15.385,0.528,0.135,2.058,39.19,,,-7.262
+other:joint pain,"mental illness, round 1 only",2,68,65,5,10,7.353,15.385,0.528,0.135,2.058,39.19,,,-7.262
+other:joint pain,"mental illness, adults",1,47,43,2,7,4.255,16.279,0.261,0.057,1.191,,,,-12.024
+other:joint pain,"mental illness, youth",1,21,22,3,3,14.286,13.636,1.048,0.237,4.623,,,,0.649
+other:joint pain,all trials except the three large stroke trials,2,68,65,5,10,7.353,15.385,0.528,0.135,2.058,39.19,,,-7.262
+other:joint pain,"mental illness, tables with a threshold included",3,180,177,8,14,4.444,7.91,0.597,0.253,1.413,0.0,0.002,158.53,-3.184
+other:joint pain,"youth, tables with a threshold included",2,133,134,6,7,4.511,5.224,0.885,0.311,2.52,0.0,,,-0.599
+other:left because admitted to hospital,"mental illness, all ages",1,94,92,5,2,5.319,2.174,2.447,0.487,12.296,,,,3.145
+other:left because admitted to hospital,"mental illness, round 1 only",1,94,92,5,2,5.319,2.174,2.447,0.487,12.296,,,,3.145
+other:left because admitted to hospital,"mental illness, adults",1,94,92,5,2,5.319,2.174,2.447,0.487,12.296,,,,3.145
+other:left because admitted to hospital,all trials except the three large stroke trials,1,94,92,5,2,5.319,2.174,2.447,0.487,12.296,,,,3.145
+other:left because admitted to hospital,"mental illness, tables with a threshold included",1,94,92,5,2,5.319,2.174,2.447,0.487,12.296,,,,3.145
+other:left because disliked the drug,"mental illness, all ages",1,43,44,2,3,4.651,6.818,0.682,0.12,3.883,,,,-2.167
+other:left because disliked the drug,"mental illness, round 1 only",1,43,44,2,3,4.651,6.818,0.682,0.12,3.883,,,,-2.167
+other:left because disliked the drug,"mental illness, adults",1,43,44,2,3,4.651,6.818,0.682,0.12,3.883,,,,-2.167
+other:left because disliked the drug,all trials except the three large stroke trials,1,43,44,2,3,4.651,6.818,0.682,0.12,3.883,,,,-2.167
+other:left because disliked the drug,"mental illness, tables with a threshold included",1,43,44,2,3,4.651,6.818,0.682,0.12,3.883,,,,-2.167
+other:left because of a sexual side effect,"mental illness, tables with a threshold included",1,150,150,0,1,0.0,0.667,0.333,0.014,8.118,,,,-0.444
+other:left because of depression,"mental illness, tables with a threshold included",1,52,56,2,2,3.846,3.571,1.077,0.157,7.37,,,,0.275
+other:left because of depression or no effect,"mental illness, tables with a threshold included",1,56,58,4,2,7.143,3.448,2.071,0.395,10.864,,,,3.695
+other:left because of emotional deterioration,"mental illness, tables with a threshold included",1,24,21,1,4,4.167,19.048,0.219,0.026,1.807,,,,-14.881
+other:left because of haematoma,"physical illness, not the large stroke trials",1,54,53,1,0,1.852,0.0,2.945,0.123,70.727,,,,0.0
+other:left because of haematoma,all trials except the three large stroke trials,1,54,53,1,0,1.852,0.0,2.945,0.123,70.727,,,,0.0
+other:left because of headache,"physical illness, not the large stroke trials",1,54,53,2,1,3.704,1.887,1.963,0.183,21.007,,,,1.817
+other:left because of headache,all trials except the three large stroke trials,1,54,53,2,1,3.704,1.887,1.963,0.183,21.007,,,,1.817
+other:left because of nausea,"physical illness, not the large stroke trials",1,54,53,2,0,3.704,0.0,4.909,0.241,99.903,,,,0.0
+other:left because of nausea,all trials except the three large stroke trials,1,54,53,2,0,3.704,0.0,4.909,0.241,99.903,,,,0.0
+other:left because of skin reactions,"physical illness, not the large stroke trials",1,54,53,3,1,5.556,1.887,2.944,0.316,27.417,,,,3.669
+other:left because of skin reactions,all trials except the three large stroke trials,1,54,53,3,1,5.556,1.887,2.944,0.316,27.417,,,,3.669
+other:left because of weight gain,all trials except the three large stroke trials,1,23,22,0,2,0.0,9.091,0.192,0.01,3.781,,,,-7.348
+"other:left because of worse mood, anxiety or headaches","mental illness, all ages",1,15,16,2,2,13.333,12.5,1.067,0.171,6.643,,,,0.833
+"other:left because of worse mood, anxiety or headaches","mental illness, round 1 only",1,15,16,2,2,13.333,12.5,1.067,0.171,6.643,,,,0.833
+"other:left because of worse mood, anxiety or headaches","mental illness, adults",1,15,16,2,2,13.333,12.5,1.067,0.171,6.643,,,,0.833
+"other:left because of worse mood, anxiety or headaches",all trials except the three large stroke trials,1,15,16,2,2,13.333,12.5,1.067,0.171,6.643,,,,0.833
+"other:left because of worse mood, anxiety or headaches","mental illness, tables with a threshold included",1,15,16,2,2,13.333,12.5,1.067,0.171,6.643,,,,0.833
+other:left for reasons other than relapse,"mental illness, tables with a threshold included",1,86,69,24,20,27.907,28.986,0.963,0.583,1.59,,,,-1.079
+other:lethargy,"mental illness, all ages",1,100,96,6,1,6.0,1.042,5.76,0.706,46.964,,,,4.958
+other:lethargy,"mental illness, round 1 only",1,100,96,6,1,6.0,1.042,5.76,0.706,46.964,,,,4.958
+other:lethargy,elderly,1,100,96,6,1,6.0,1.042,5.76,0.706,46.964,,,,4.958
+other:lethargy,all trials except the three large stroke trials,1,100,96,6,1,6.0,1.042,5.76,0.706,46.964,,,,4.958
+other:lethargy,"mental illness, tables with a threshold included",1,100,96,6,1,6.0,1.042,5.76,0.706,46.964,,,,4.958
+other:lightheadedness,"mental illness, all ages",1,100,96,5,1,5.0,1.042,4.8,0.571,40.34,,,,3.958
+other:lightheadedness,"mental illness, round 1 only",1,100,96,5,1,5.0,1.042,4.8,0.571,40.34,,,,3.958
+other:lightheadedness,elderly,1,100,96,5,1,5.0,1.042,4.8,0.571,40.34,,,,3.958
+other:lightheadedness,all trials except the three large stroke trials,1,100,96,5,1,5.0,1.042,4.8,0.571,40.34,,,,3.958
+other:lightheadedness,"mental illness, tables with a threshold included",1,100,96,5,1,5.0,1.042,4.8,0.571,40.34,,,,3.958
+other:loose bowels,"physical illness, not the large stroke trials",1,46,39,4,1,8.696,2.564,3.391,0.395,29.097,,,,6.132
+other:loose bowels,all trials except the three large stroke trials,1,46,39,4,1,8.696,2.564,3.391,0.395,29.097,,,,6.132
+other:loose stools,"mental illness, all ages",1,100,96,3,2,3.0,2.083,1.44,0.246,8.43,,,,0.917
+other:loose stools,"mental illness, round 1 only",1,100,96,3,2,3.0,2.083,1.44,0.246,8.43,,,,0.917
+other:loose stools,elderly,1,100,96,3,2,3.0,2.083,1.44,0.246,8.43,,,,0.917
+other:loose stools,all trials except the three large stroke trials,1,100,96,3,2,3.0,2.083,1.44,0.246,8.43,,,,0.917
+other:loose stools,"mental illness, tables with a threshold included",1,100,96,3,2,3.0,2.083,1.44,0.246,8.43,,,,0.917
+other:low mood or anxiety,"physical illness, not the large stroke trials",1,14,12,2,0,14.286,0.0,4.333,0.228,82.312,,,,0.0
+other:low mood or anxiety,all trials except the three large stroke trials,1,14,12,2,0,14.286,0.0,4.333,0.228,82.312,,,,0.0
+other:mania scale above warning mark,"mental illness, tables with a threshold included",1,83,153,7,2,8.434,1.307,6.452,1.371,30.355,,,,7.127
+other:mania scale above warning mark,"youth, tables with a threshold included",1,83,153,7,2,8.434,1.307,6.452,1.371,30.355,,,,7.127
+other:memory impairment,"mental illness, all ages",1,34,33,2,2,5.882,6.061,0.971,0.145,6.493,,,,-0.178
+other:memory impairment,"mental illness, round 1 only",1,34,33,2,2,5.882,6.061,0.971,0.145,6.493,,,,-0.178
+other:memory impairment,"mental illness, adults",1,34,33,2,2,5.882,6.061,0.971,0.145,6.493,,,,-0.178
+other:memory impairment,all trials except the three large stroke trials,1,34,33,2,2,5.882,6.061,0.971,0.145,6.493,,,,-0.178
+other:memory impairment,"mental illness, tables with a threshold included",1,34,33,2,2,5.882,6.061,0.971,0.145,6.493,,,,-0.178
+other:menstrual disorders,"physical illness, not the large stroke trials",1,20,20,3,2,15.0,10.0,1.5,0.28,8.036,,,,5.0
+other:menstrual disorders,all trials except the three large stroke trials,1,20,20,3,2,15.0,10.0,1.5,0.28,8.036,,,,5.0
+other:menstrual irregularities,"mental illness, all ages",1,21,22,2,0,9.524,0.0,5.227,0.266,102.876,,,,0.0
+other:menstrual irregularities,"mental illness, round 1 only",1,21,22,2,0,9.524,0.0,5.227,0.266,102.876,,,,0.0
+other:menstrual irregularities,"mental illness, youth",1,21,22,2,0,9.524,0.0,5.227,0.266,102.876,,,,0.0
+other:menstrual irregularities,all trials except the three large stroke trials,1,21,22,2,0,9.524,0.0,5.227,0.266,102.876,,,,0.0
+other:menstrual irregularities,"mental illness, tables with a threshold included",1,21,22,2,0,9.524,0.0,5.227,0.266,102.876,,,,0.0
+other:menstrual irregularities,"youth, tables with a threshold included",1,21,22,2,0,9.524,0.0,5.227,0.266,102.876,,,,0.0
+other:minor cardiovascular symptoms,"mental illness, all ages",1,208,105,15,0,7.212,0.0,15.722,0.95,260.236,,,,0.0
+other:minor cardiovascular symptoms,"mental illness, round 1 only",1,208,105,15,0,7.212,0.0,15.722,0.95,260.236,,,,0.0
+other:minor cardiovascular symptoms,"mental illness, adults",1,208,105,15,0,7.212,0.0,15.722,0.95,260.236,,,,0.0
+other:minor cardiovascular symptoms,all trials except the three large stroke trials,1,208,105,15,0,7.212,0.0,15.722,0.95,260.236,,,,0.0
+other:minor cardiovascular symptoms,"mental illness, tables with a threshold included",1,208,105,15,0,7.212,0.0,15.722,0.95,260.236,,,,0.0
+other:mood change,all trials except the three large stroke trials,1,23,22,0,1,0.0,4.545,0.319,0.014,7.448,,,,-3.093
+other:mood change (activation cluster),"mental illness, all ages",1,78,80,18,27,23.077,33.75,0.684,0.411,1.137,,,,-10.673
+other:mood change (activation cluster),"mental illness, round 1 only",1,78,80,18,27,23.077,33.75,0.684,0.411,1.137,,,,-10.673
+other:mood change (activation cluster),"mental illness, youth",1,78,80,18,27,23.077,33.75,0.684,0.411,1.137,,,,-10.673
+other:mood change (activation cluster),all trials except the three large stroke trials,1,78,80,18,27,23.077,33.75,0.684,0.411,1.137,,,,-10.673
+other:mood change (activation cluster),"mental illness, tables with a threshold included",1,78,80,18,27,23.077,33.75,0.684,0.411,1.137,,,,-10.673
+other:mood change (activation cluster),"youth, tables with a threshold included",1,78,80,18,27,23.077,33.75,0.684,0.411,1.137,,,,-10.673
+other:mood changes,"physical illness, not the large stroke trials",1,14,16,3,2,21.429,12.5,1.714,0.333,8.83,,,,8.929
+other:mood changes,all trials except the three large stroke trials,1,14,16,3,2,21.429,12.5,1.714,0.333,8.83,,,,8.929
+other:muscle cramps,"physical illness, not the large stroke trials",1,16,13,0,1,0.0,7.692,0.275,0.012,6.226,,,,-5.581
+other:muscle cramps,all trials except the three large stroke trials,1,16,13,0,1,0.0,7.692,0.275,0.012,6.226,,,,-5.581
+other:muscle or joint pain,"mental illness, tables with a threshold included",1,17,16,4,0,23.529,0.0,8.5,0.494,146.302,,,,0.0
+other:muscle pain,"mental illness, all ages",3,96,91,12,4,12.5,4.396,2.478,0.676,9.082,2.042,0.0,137678.715,6.498
+other:muscle pain,"mental illness, round 1 only",3,96,91,12,4,12.5,4.396,2.478,0.676,9.082,2.042,0.0,137678.715,6.498
+other:muscle pain,"mental illness, adults",2,75,69,5,3,6.667,4.348,1.407,0.38,5.209,0.0,,,1.768
+other:muscle pain,"mental illness, youth",1,21,22,7,1,33.333,4.545,7.333,0.984,54.632,,,,28.788
+other:muscle pain,"physical illness, not the large stroke trials",1,20,20,1,2,5.0,10.0,0.5,0.049,5.083,,,,-5.0
+other:muscle pain,all trials except the three large stroke trials,4,116,111,13,6,11.207,5.405,1.775,0.292,10.793,11.828,0.077,40.863,4.189
+other:muscle pain,"mental illness, tables with a threshold included",4,392,193,26,16,6.633,8.29,1.328,0.147,12.027,65.667,0.005,323.215,2.721
+other:muscle pain,"youth, tables with a threshold included",1,21,22,7,1,33.333,4.545,7.333,0.984,54.632,,,,28.788
+other:muscle spasms,"physical illness, not the large stroke trials",1,14,12,0,2,0.0,16.667,0.173,0.009,3.292,,,,-13.778
+other:muscle spasms,all trials except the three large stroke trials,1,14,12,0,2,0.0,16.667,0.173,0.009,3.292,,,,-13.778
+other:muscle stiffness or cramps,"mental illness, all ages",1,25,25,4,3,16.0,12.0,1.333,0.332,5.356,,,,4.0
+other:muscle stiffness or cramps,"mental illness, round 1 only",1,25,25,4,3,16.0,12.0,1.333,0.332,5.356,,,,4.0
+other:muscle stiffness or cramps,"mental illness, adults",1,25,25,4,3,16.0,12.0,1.333,0.332,5.356,,,,4.0
+other:muscle stiffness or cramps,all trials except the three large stroke trials,1,25,25,4,3,16.0,12.0,1.333,0.332,5.356,,,,4.0
+other:muscle stiffness or cramps,"mental illness, tables with a threshold included",1,25,25,4,3,16.0,12.0,1.333,0.332,5.356,,,,4.0
+other:myalgia,"physical illness, not the large stroke trials",2,45,50,5,1,11.111,2.0,3.035,0.378,24.386,15.477,,,4.07
+other:myalgia,all trials except the three large stroke trials,2,45,50,5,1,11.111,2.0,3.035,0.378,24.386,15.477,,,4.07
+other:myalgia,"mental illness, tables with a threshold included",1,30,30,1,6,3.333,20.0,0.167,0.021,1.302,,,,-16.667
+other:nasal congestion,"mental illness, all ages",3,139,134,17,14,12.23,10.448,1.128,0.615,2.07,0.0,0.022,57.676,1.339
+other:nasal congestion,"mental illness, round 1 only",3,139,134,17,14,12.23,10.448,1.128,0.615,2.07,0.0,0.022,57.676,1.339
+other:nasal congestion,"mental illness, youth",2,39,38,12,11,30.769,28.947,1.041,0.531,2.041,0.0,,,1.189
+other:nasal congestion,elderly,1,100,96,5,3,5.0,3.125,1.6,0.393,6.512,,,,1.875
+other:nasal congestion,all trials except the three large stroke trials,3,139,134,17,14,12.23,10.448,1.128,0.615,2.07,0.0,0.022,57.676,1.339
+other:nasal congestion,"mental illness, tables with a threshold included",3,139,134,17,14,12.23,10.448,1.128,0.615,2.07,0.0,0.022,57.676,1.339
+other:nasal congestion,"youth, tables with a threshold included",2,39,38,12,11,30.769,28.947,1.041,0.531,2.041,0.0,,,1.189
+other:nasal obstruction,all trials except the three large stroke trials,1,40,40,0,1,0.0,2.5,0.333,0.014,7.946,,,,-1.667
+other:nasopharyngitis,"mental illness, tables with a threshold included",5,592,752,22,26,3.716,3.457,1.113,0.467,2.655,9.353,0.431,2.875,0.391
+other:nasopharyngitis,"youth, tables with a threshold included",5,592,752,22,26,3.716,3.457,1.113,0.467,2.655,9.353,0.431,2.875,0.391
+other:nausea or vomiting,all trials except the three large stroke trials,1,40,40,10,4,25.0,10.0,2.5,0.854,7.314,,,,15.0
+"other:nausea, vomiting or diarrhoea","physical illness, not the large stroke trials",2,23,22,8,7,34.783,31.818,1.152,0.598,2.22,0.0,,,4.836
+"other:nausea, vomiting or diarrhoea",all trials except the three large stroke trials,2,23,22,8,7,34.783,31.818,1.152,0.598,2.22,0.0,,,4.836
+other:neck pain,"mental illness, all ages",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:neck pain,"mental illness, round 1 only",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:neck pain,"mental illness, adults",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:neck pain,all trials except the three large stroke trials,1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:neck pain,"mental illness, tables with a threshold included",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:neck stiffness,"mental illness, all ages",1,21,22,3,2,14.286,9.091,1.571,0.291,8.485,,,,5.195
+other:neck stiffness,"mental illness, round 1 only",1,21,22,3,2,14.286,9.091,1.571,0.291,8.485,,,,5.195
+other:neck stiffness,"mental illness, youth",1,21,22,3,2,14.286,9.091,1.571,0.291,8.485,,,,5.195
+other:neck stiffness,all trials except the three large stroke trials,1,21,22,3,2,14.286,9.091,1.571,0.291,8.485,,,,5.195
+other:neck stiffness,"mental illness, tables with a threshold included",1,21,22,3,2,14.286,9.091,1.571,0.291,8.485,,,,5.195
+other:neck stiffness,"youth, tables with a threshold included",1,21,22,3,2,14.286,9.091,1.571,0.291,8.485,,,,5.195
+"other:needs more stimulation for an erection (men, questionnaire)","mental illness, tables with a threshold included",1,45,48,19,10,42.222,20.833,2.027,1.059,3.878,,,,21.389
+other:neurological complaints other than falls (migraine and similar),"physical illness, not the large stroke trials",1,9,10,3,1,33.333,10.0,3.333,0.418,26.584,,,,23.333
+other:neurological complaints other than falls (migraine and similar),all trials except the three large stroke trials,1,9,10,3,1,33.333,10.0,3.333,0.418,26.584,,,,23.333
+other:neurological events,"mental illness, tables with a threshold included",1,91,49,22,17,24.176,34.694,0.697,0.411,1.183,,,,-10.518
+other:neuropsychiatric complaints,"physical illness, not the large stroke trials",1,45,46,22,16,48.889,34.783,1.406,0.856,2.308,,,,14.106
+other:neuropsychiatric complaints,all trials except the three large stroke trials,1,45,46,22,16,48.889,34.783,1.406,0.856,2.308,,,,14.106
+other:new depression needing treatment,"physical illness, not the large stroke trials",1,17,13,1,1,5.882,7.692,0.765,0.053,11.11,,,,-1.81
+other:new depression needing treatment,all trials except the three large stroke trials,1,17,13,1,1,5.882,7.692,0.765,0.053,11.11,,,,-1.81
+other:new or worse extrapyramidal symptoms,"mental illness, all ages",1,17,17,2,0,11.765,0.0,5.0,0.258,97.002,,,,0.0
+other:new or worse extrapyramidal symptoms,"mental illness, round 1 only",1,17,17,2,0,11.765,0.0,5.0,0.258,97.002,,,,0.0
+other:new or worse extrapyramidal symptoms,"mental illness, adults",1,17,17,2,0,11.765,0.0,5.0,0.258,97.002,,,,0.0
+other:new or worse extrapyramidal symptoms,all trials except the three large stroke trials,1,17,17,2,0,11.765,0.0,5.0,0.258,97.002,,,,0.0
+other:new or worse extrapyramidal symptoms,"mental illness, tables with a threshold included",1,17,17,2,0,11.765,0.0,5.0,0.258,97.002,,,,0.0
+other:numbness,"mental illness, all ages",2,54,46,1,1,1.852,2.174,0.828,0.089,7.679,0.0,,,-0.374
+other:numbness,"mental illness, round 1 only",2,54,46,1,1,1.852,2.174,0.828,0.089,7.679,0.0,,,-0.374
+other:numbness,"mental illness, adults",2,54,46,1,1,1.852,2.174,0.828,0.089,7.679,0.0,,,-0.374
+other:numbness,all trials except the three large stroke trials,2,54,46,1,1,1.852,2.174,0.828,0.089,7.679,0.0,,,-0.374
+other:numbness,"mental illness, tables with a threshold included",2,54,46,1,1,1.852,2.174,0.828,0.089,7.679,0.0,,,-0.374
+other:oedema,"physical illness, not the large stroke trials",3,103,101,2,3,1.942,2.97,0.751,0.153,3.699,0.0,0.0,23132.654,-0.739
+other:oedema,all trials except the three large stroke trials,4,132,130,2,4,1.515,3.077,0.637,0.063,6.425,0.0,0.028,14.494,-1.117
+other:oesophagitis,all trials except the three large stroke trials,1,22,22,2,0,9.091,0.0,5.0,0.254,98.528,,,,0.0
+other:other complaints,"physical illness, not the large stroke trials",1,27,27,17,12,62.963,44.444,1.417,0.849,2.363,,,,18.519
+other:other complaints,all trials except the three large stroke trials,1,27,27,17,12,62.963,44.444,1.417,0.849,2.363,,,,18.519
+other:other gastrointestinal,"mental illness, tables with a threshold included",1,26,28,3,3,11.538,10.714,1.077,0.238,4.869,,,,0.824
+other:other gastrointestinal symptoms,"mental illness, all ages",1,27,13,2,0,7.407,0.0,2.5,0.129,48.626,,,,0.0
+other:other gastrointestinal symptoms,"mental illness, round 1 only",1,27,13,2,0,7.407,0.0,2.5,0.129,48.626,,,,0.0
+other:other gastrointestinal symptoms,"mental illness, adults",1,27,13,2,0,7.407,0.0,2.5,0.129,48.626,,,,0.0
+other:other gastrointestinal symptoms,all trials except the three large stroke trials,1,27,13,2,0,7.407,0.0,2.5,0.129,48.626,,,,0.0
+other:other gastrointestinal symptoms,"mental illness, tables with a threshold included",1,27,13,2,0,7.407,0.0,2.5,0.129,48.626,,,,0.0
+other:outburst of anger,"mental illness, all ages",1,21,22,4,3,19.048,13.636,1.397,0.354,5.51,,,,5.411
+other:outburst of anger,"mental illness, round 1 only",1,21,22,4,3,19.048,13.636,1.397,0.354,5.51,,,,5.411
+other:outburst of anger,"mental illness, youth",1,21,22,4,3,19.048,13.636,1.397,0.354,5.51,,,,5.411
+other:outburst of anger,all trials except the three large stroke trials,1,21,22,4,3,19.048,13.636,1.397,0.354,5.51,,,,5.411
+other:outburst of anger,"mental illness, tables with a threshold included",1,21,22,4,3,19.048,13.636,1.397,0.354,5.51,,,,5.411
+other:outburst of anger,"youth, tables with a threshold included",1,21,22,4,3,19.048,13.636,1.397,0.354,5.51,,,,5.411
+other:overactivity (activation cluster),"mental illness, all ages",1,78,80,14,14,17.949,17.5,1.026,0.524,2.008,,,,0.449
+other:overactivity (activation cluster),"mental illness, round 1 only",1,78,80,14,14,17.949,17.5,1.026,0.524,2.008,,,,0.449
+other:overactivity (activation cluster),"mental illness, youth",1,78,80,14,14,17.949,17.5,1.026,0.524,2.008,,,,0.449
+other:overactivity (activation cluster),all trials except the three large stroke trials,1,78,80,14,14,17.949,17.5,1.026,0.524,2.008,,,,0.449
+other:overactivity (activation cluster),"mental illness, tables with a threshold included",1,78,80,14,14,17.949,17.5,1.026,0.524,2.008,,,,0.449
+other:overactivity (activation cluster),"youth, tables with a threshold included",1,78,80,14,14,17.949,17.5,1.026,0.524,2.008,,,,0.449
+other:oversedation,"mental illness, all ages",1,100,96,5,2,5.0,2.083,2.4,0.477,12.076,,,,2.917
+other:oversedation,"mental illness, round 1 only",1,100,96,5,2,5.0,2.083,2.4,0.477,12.076,,,,2.917
+other:oversedation,elderly,1,100,96,5,2,5.0,2.083,2.4,0.477,12.076,,,,2.917
+other:oversedation,all trials except the three large stroke trials,1,100,96,5,2,5.0,2.083,2.4,0.477,12.076,,,,2.917
+other:oversedation,"mental illness, tables with a threshold included",1,100,96,5,2,5.0,2.083,2.4,0.477,12.076,,,,2.917
+other:overstimulation,"physical illness, not the large stroke trials",1,46,39,3,2,6.522,5.128,1.272,0.224,7.228,,,,1.394
+other:overstimulation,all trials except the three large stroke trials,1,46,39,3,2,6.522,5.128,1.272,0.224,7.228,,,,1.394
+other:pain,"mental illness, all ages",2,421,424,32,39,7.601,9.198,0.827,0.529,1.293,0.0,,,-1.591
+other:pain,"mental illness, round 1 only",2,421,424,32,39,7.601,9.198,0.827,0.529,1.293,0.0,,,-1.591
+other:pain,"mental illness, adults",1,86,88,3,5,3.488,5.682,0.614,0.151,2.49,,,,-2.193
+other:pain,elderly,1,335,336,29,34,8.657,10.119,0.855,0.534,1.371,,,,-1.462
+other:pain,all trials except the three large stroke trials,2,421,424,32,39,7.601,9.198,0.827,0.529,1.293,0.0,,,-1.591
+other:pain,"mental illness, tables with a threshold included",2,421,424,32,39,7.601,9.198,0.827,0.529,1.293,0.0,,,-1.591
+other:pain on urination,"mental illness, all ages",1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+other:pain on urination,"mental illness, round 1 only",1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+other:pain on urination,"mental illness, youth",1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+other:pain on urination,all trials except the three large stroke trials,1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+other:pain on urination,"mental illness, tables with a threshold included",1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+other:pain on urination,"youth, tables with a threshold included",1,21,22,3,1,14.286,4.545,3.143,0.354,27.88,,,,9.74
+other:pallor,"mental illness, all ages",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:pallor,"mental illness, round 1 only",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:pallor,"mental illness, youth",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:pallor,all trials except the three large stroke trials,1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:pallor,"mental illness, tables with a threshold included",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:pallor,"youth, tables with a threshold included",1,21,22,1,0,4.762,0.0,3.136,0.135,72.96,,,,0.0
+other:panic attacks,"mental illness, tables with a threshold included",1,109,112,1,0,0.917,0.0,3.082,0.127,74.844,,,,0.0
+other:panic attacks,"youth, tables with a threshold included",1,109,112,1,0,0.917,0.0,3.082,0.127,74.844,,,,0.0
+other:paraesthesia,"physical illness, not the large stroke trials",1,16,13,1,0,6.25,0.0,2.471,0.109,56.035,,,,0.0
+other:paraesthesia,all trials except the three large stroke trials,1,16,13,1,0,6.25,0.0,2.471,0.109,56.035,,,,0.0
+other:penile tingling,all trials except the three large stroke trials,1,20,20,1,0,5.0,0.0,3.0,0.129,69.519,,,,0.0
+other:pharyngitis,"mental illness, all ages",1,86,88,5,4,5.814,4.545,1.279,0.355,4.604,,,,1.268
+other:pharyngitis,"mental illness, round 1 only",1,86,88,5,4,5.814,4.545,1.279,0.355,4.604,,,,1.268
+other:pharyngitis,"mental illness, adults",1,86,88,5,4,5.814,4.545,1.279,0.355,4.604,,,,1.268
+other:pharyngitis,"physical illness, not the large stroke trials",1,6,7,1,0,16.667,0.0,3.429,0.165,71.365,,,,0.0
+other:pharyngitis,all trials except the three large stroke trials,2,92,95,6,4,6.522,4.211,1.485,0.456,4.832,0.0,,,2.04
+other:pharyngitis,"mental illness, tables with a threshold included",3,219,221,12,8,5.479,3.62,1.506,0.63,3.598,0.0,0.005,426.896,1.831
+other:pharyngitis,"youth, tables with a threshold included",1,112,112,4,2,3.571,1.786,2.0,0.374,10.7,,,,1.786
+other:photophobia,"mental illness, all ages",1,21,22,4,1,19.048,4.545,4.19,0.509,34.501,,,,14.502
+other:photophobia,"mental illness, round 1 only",1,21,22,4,1,19.048,4.545,4.19,0.509,34.501,,,,14.502
+other:photophobia,"mental illness, youth",1,21,22,4,1,19.048,4.545,4.19,0.509,34.501,,,,14.502
+other:photophobia,all trials except the three large stroke trials,1,21,22,4,1,19.048,4.545,4.19,0.509,34.501,,,,14.502
+other:photophobia,"mental illness, tables with a threshold included",1,21,22,4,1,19.048,4.545,4.19,0.509,34.501,,,,14.502
+other:photophobia,"youth, tables with a threshold included",1,21,22,4,1,19.048,4.545,4.19,0.509,34.501,,,,14.502
+other:polyuria,"mental illness, all ages",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:polyuria,"mental illness, round 1 only",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:polyuria,"mental illness, adults",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:polyuria,"physical illness, not the large stroke trials",1,16,13,1,0,6.25,0.0,2.471,0.109,56.035,,,,0.0
+other:polyuria,all trials except the three large stroke trials,3,67,57,4,0,5.97,0.0,3.002,0.507,17.788,0.0,0.0,306906.112,0.0
+other:polyuria,"mental illness, tables with a threshold included",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:poor memory,"physical illness, not the large stroke trials",1,46,39,2,3,4.348,7.692,0.565,0.099,3.213,,,,-3.344
+other:poor memory,all trials except the three large stroke trials,1,46,39,2,3,4.348,7.692,0.565,0.099,3.213,,,,-3.344
+other:postural hypotension judged important,"mental illness, tables with a threshold included",1,112,112,4,0,3.571,0.0,9.0,0.49,165.234,,,,0.0
+other:postural hypotension judged important,"youth, tables with a threshold included",1,112,112,4,0,3.571,0.0,9.0,0.49,165.234,,,,0.0
+other:pruritus,"physical illness, not the large stroke trials",1,39,43,1,3,2.564,6.977,0.368,0.04,3.388,,,,-4.413
+other:pruritus,all trials except the three large stroke trials,1,39,43,1,3,2.564,6.977,0.368,0.04,3.388,,,,-4.413
+other:psychiatric disorders,"mental illness, all ages",1,78,80,32,30,41.026,37.5,1.094,0.742,1.613,,,,3.526
+other:psychiatric disorders,"mental illness, round 1 only",1,78,80,32,30,41.026,37.5,1.094,0.742,1.613,,,,3.526
+other:psychiatric disorders,"mental illness, youth",1,78,80,32,30,41.026,37.5,1.094,0.742,1.613,,,,3.526
+other:psychiatric disorders,"physical illness, not the large stroke trials",1,57,56,3,4,5.263,7.143,0.737,0.173,3.144,,,,-1.88
+other:psychiatric disorders,all trials except the three large stroke trials,2,135,136,35,34,25.926,25.0,1.065,0.732,1.551,0.0,,,1.637
+other:psychiatric disorders,"mental illness, tables with a threshold included",1,78,80,32,30,41.026,37.5,1.094,0.742,1.613,,,,3.526
+other:psychiatric disorders,"youth, tables with a threshold included",1,78,80,32,30,41.026,37.5,1.094,0.742,1.613,,,,3.526
+other:psychotic exacerbation,"mental illness, all ages",1,15,15,2,2,13.333,13.333,1.0,0.161,6.201,,,,0.0
+other:psychotic exacerbation,"mental illness, round 1 only",1,15,15,2,2,13.333,13.333,1.0,0.161,6.201,,,,0.0
+other:psychotic exacerbation,"mental illness, adults",1,15,15,2,2,13.333,13.333,1.0,0.161,6.201,,,,0.0
+other:psychotic exacerbation,all trials except the three large stroke trials,1,15,15,2,2,13.333,13.333,1.0,0.161,6.201,,,,0.0
+other:psychotic exacerbation,"mental illness, tables with a threshold included",1,15,15,2,2,13.333,13.333,1.0,0.161,6.201,,,,0.0
+other:psychotic relapse,"mental illness, all ages",1,17,17,1,0,5.882,0.0,3.0,0.131,68.847,,,,0.0
+other:psychotic relapse,"mental illness, round 1 only",1,17,17,1,0,5.882,0.0,3.0,0.131,68.847,,,,0.0
+other:psychotic relapse,"mental illness, adults",1,17,17,1,0,5.882,0.0,3.0,0.131,68.847,,,,0.0
+other:psychotic relapse,all trials except the three large stroke trials,1,17,17,1,0,5.882,0.0,3.0,0.131,68.847,,,,0.0
+other:psychotic relapse,"mental illness, tables with a threshold included",1,17,17,1,0,5.882,0.0,3.0,0.131,68.847,,,,0.0
+other:psychotic symptoms worse by more than 20%,"mental illness, all ages",1,20,21,4,6,20.0,28.571,0.7,0.231,2.118,,,,-8.571
+other:psychotic symptoms worse by more than 20%,"mental illness, round 1 only",1,20,21,4,6,20.0,28.571,0.7,0.231,2.118,,,,-8.571
+other:psychotic symptoms worse by more than 20%,"mental illness, adults",1,20,21,4,6,20.0,28.571,0.7,0.231,2.118,,,,-8.571
+other:psychotic symptoms worse by more than 20%,all trials except the three large stroke trials,1,20,21,4,6,20.0,28.571,0.7,0.231,2.118,,,,-8.571
+other:psychotic symptoms worse by more than 20%,"mental illness, tables with a threshold included",1,20,21,4,6,20.0,28.571,0.7,0.231,2.118,,,,-8.571
+other:pulmonary embolism,"physical illness, not the large stroke trials",1,28,26,1,0,3.571,0.0,2.793,0.119,65.668,,,,0.0
+other:pulmonary embolism,all trials except the three large stroke trials,1,28,26,1,0,3.571,0.0,2.793,0.119,65.668,,,,0.0
+other:raised blood pressure,"mental illness, all ages",1,100,96,4,5,4.0,5.208,0.768,0.213,2.775,,,,-1.208
+other:raised blood pressure,"mental illness, round 1 only",1,100,96,4,5,4.0,5.208,0.768,0.213,2.775,,,,-1.208
+other:raised blood pressure,elderly,1,100,96,4,5,4.0,5.208,0.768,0.213,2.775,,,,-1.208
+other:raised blood pressure,all trials except the three large stroke trials,1,100,96,4,5,4.0,5.208,0.768,0.213,2.775,,,,-1.208
+other:raised blood pressure,"mental illness, tables with a threshold included",1,100,96,4,5,4.0,5.208,0.768,0.213,2.775,,,,-1.208
+other:raised diastolic blood pressure,"mental illness, tables with a threshold included",2,205,203,18,21,8.78,10.345,0.953,0.195,4.669,82.977,,,-0.482
+other:raised diastolic blood pressure,"youth, tables with a threshold included",2,205,203,18,21,8.78,10.345,0.953,0.195,4.669,82.977,,,-0.482
+other:raised heart rate,"mental illness, all ages",1,119,118,10,10,8.403,8.475,0.992,0.429,2.294,,,,-0.071
+other:raised heart rate,"mental illness, round 1 only",1,119,118,10,10,8.403,8.475,0.992,0.429,2.294,,,,-0.071
+other:raised heart rate,"mental illness, adults",1,119,118,10,10,8.403,8.475,0.992,0.429,2.294,,,,-0.071
+other:raised heart rate,all trials except the three large stroke trials,1,119,118,10,10,8.403,8.475,0.992,0.429,2.294,,,,-0.071
+other:raised heart rate,"mental illness, tables with a threshold included",1,119,118,10,10,8.403,8.475,0.992,0.429,2.294,,,,-0.071
+other:raised liver enzymes,"physical illness, not the large stroke trials",3,149,147,6,11,4.027,7.483,0.553,0.221,1.386,0.0,0.001,213.589,-3.344
+other:raised liver enzymes,all trials except the three large stroke trials,3,149,147,6,11,4.027,7.483,0.553,0.221,1.386,0.0,0.001,213.589,-3.344
+other:raised systolic blood pressure,"mental illness, tables with a threshold included",2,199,188,18,16,9.045,8.511,1.104,0.581,2.095,0.0,,,0.882
+other:raised systolic blood pressure,"youth, tables with a threshold included",2,199,188,18,16,9.045,8.511,1.104,0.581,2.095,0.0,,,0.882
+other:rapid heart rate,"mental illness, all ages",1,21,22,5,2,23.81,9.091,2.619,0.569,12.058,,,,14.719
+other:rapid heart rate,"mental illness, round 1 only",1,21,22,5,2,23.81,9.091,2.619,0.569,12.058,,,,14.719
+other:rapid heart rate,"mental illness, youth",1,21,22,5,2,23.81,9.091,2.619,0.569,12.058,,,,14.719
+other:rapid heart rate,all trials except the three large stroke trials,1,21,22,5,2,23.81,9.091,2.619,0.569,12.058,,,,14.719
+other:rapid heart rate,"mental illness, tables with a threshold included",1,21,22,5,2,23.81,9.091,2.619,0.569,12.058,,,,14.719
+other:rapid heart rate,"youth, tables with a threshold included",1,21,22,5,2,23.81,9.091,2.619,0.569,12.058,,,,14.719
+other:readmission for another disease,"physical illness, not the large stroke trials",1,76,76,1,2,1.316,2.632,0.5,0.046,5.399,,,,-1.316
+other:readmission for another disease,all trials except the three large stroke trials,1,76,76,1,2,1.316,2.632,0.5,0.046,5.399,,,,-1.316
+other:reflux oesophagitis,"physical illness, not the large stroke trials",1,20,22,2,0,10.0,0.0,5.476,0.279,107.624,,,,0.0
+other:reflux oesophagitis,all trials except the three large stroke trials,1,20,22,2,0,10.0,0.0,5.476,0.279,107.624,,,,0.0
+other:respiratory disorder,"mental illness, all ages",1,335,336,0,4,0.0,1.19,0.111,0.006,2.062,,,,-1.058
+other:respiratory disorder,"mental illness, round 1 only",1,335,336,0,4,0.0,1.19,0.111,0.006,2.062,,,,-1.058
+other:respiratory disorder,elderly,1,335,336,0,4,0.0,1.19,0.111,0.006,2.062,,,,-1.058
+other:respiratory disorder,all trials except the three large stroke trials,1,335,336,0,4,0.0,1.19,0.111,0.006,2.062,,,,-1.058
+other:respiratory disorder,"mental illness, tables with a threshold included",1,335,336,0,4,0.0,1.19,0.111,0.006,2.062,,,,-1.058
+other:respiratory group,"mental illness, all ages",1,54,19,7,5,12.963,26.316,0.493,0.177,1.368,,,,-13.353
+other:respiratory group,"mental illness, round 1 only",1,54,19,7,5,12.963,26.316,0.493,0.177,1.368,,,,-13.353
+other:respiratory group,"mental illness, adults",1,54,19,7,5,12.963,26.316,0.493,0.177,1.368,,,,-13.353
+other:respiratory group,all trials except the three large stroke trials,1,54,19,7,5,12.963,26.316,0.493,0.177,1.368,,,,-13.353
+other:respiratory group,"mental illness, tables with a threshold included",1,54,19,7,5,12.963,26.316,0.493,0.177,1.368,,,,-13.353
+other:rhinitis,"mental illness, all ages",4,1007,600,134,87,13.307,14.5,0.902,0.517,1.572,29.456,0.288,2.826,-1.426
+other:rhinitis,"mental illness, round 1 only",4,1007,600,134,87,13.307,14.5,0.902,0.517,1.572,29.456,0.288,2.826,-1.426
+other:rhinitis,"mental illness, adults",3,672,264,104,39,15.476,14.773,1.065,0.758,1.495,0.0,0.118,9.617,0.958
+other:rhinitis,elderly,1,335,336,30,48,8.955,14.286,0.627,0.408,0.964,,,,-5.33
+other:rhinitis,"physical illness, not the large stroke trials",2,26,27,11,8,42.308,29.63,1.314,0.669,2.582,0.0,,,9.305
+other:rhinitis,all trials except the three large stroke trials,6,1033,627,145,95,14.037,15.152,0.961,0.638,1.447,15.277,0.474,1.947,-0.59
+other:rhinitis,"mental illness, tables with a threshold included",6,1099,653,163,104,14.832,15.926,0.935,0.662,1.321,0.0,0.549,1.592,-1.036
+other:rhinitis,"youth, tables with a threshold included",1,71,32,19,8,26.761,25.0,1.07,0.525,2.184,,,,1.761
+other:sadness,"mental illness, all ages",1,21,22,6,4,28.571,18.182,1.571,0.515,4.792,,,,10.39
+other:sadness,"mental illness, round 1 only",1,21,22,6,4,28.571,18.182,1.571,0.515,4.792,,,,10.39
+other:sadness,"mental illness, youth",1,21,22,6,4,28.571,18.182,1.571,0.515,4.792,,,,10.39
+other:sadness,all trials except the three large stroke trials,1,21,22,6,4,28.571,18.182,1.571,0.515,4.792,,,,10.39
+other:sadness,"mental illness, tables with a threshold included",1,21,22,6,4,28.571,18.182,1.571,0.515,4.792,,,,10.39
+other:sadness,"youth, tables with a threshold included",1,21,22,6,4,28.571,18.182,1.571,0.515,4.792,,,,10.39
+other:salty taste,"mental illness, all ages",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:salty taste,"mental illness, round 1 only",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:salty taste,"mental illness, adults",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:salty taste,all trials except the three large stroke trials,1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:salty taste,"mental illness, tables with a threshold included",1,22,15,1,0,4.545,0.0,2.087,0.091,48.045,,,,0.0
+other:second stroke,"physical illness, not the large stroke trials",1,60,30,2,0,3.333,0.0,2.541,0.126,51.318,,,,0.0
+other:second stroke,all trials except the three large stroke trials,1,60,30,2,0,3.333,0.0,2.541,0.126,51.318,,,,0.0
+other:sedation,"mental illness, all ages",1,30,29,1,4,3.333,13.793,0.242,0.029,2.036,,,,-10.46
+other:sedation,"mental illness, round 1 only",1,30,29,1,4,3.333,13.793,0.242,0.029,2.036,,,,-10.46
+other:sedation,"mental illness, adults",1,30,29,1,4,3.333,13.793,0.242,0.029,2.036,,,,-10.46
+other:sedation,all trials except the three large stroke trials,1,30,29,1,4,3.333,13.793,0.242,0.029,2.036,,,,-10.46
+other:sedation,"mental illness, tables with a threshold included",1,30,29,1,4,3.333,13.793,0.242,0.029,2.036,,,,-10.46
+other:sensation disturbance,"physical illness, not the large stroke trials",1,6,7,1,0,16.667,0.0,3.429,0.165,71.365,,,,0.0
+other:sensation disturbance,all trials except the three large stroke trials,1,6,7,1,0,16.667,0.0,3.429,0.165,71.365,,,,0.0
+other:severe adverse event,"mental illness, tables with a threshold included",1,34,33,5,4,14.706,12.121,1.213,0.357,4.128,,,,2.585
+other:severe depression needing emergency treatment,"mental illness, all ages",1,20,20,1,0,5.0,0.0,3.0,0.129,69.519,,,,0.0
+other:severe depression needing emergency treatment,"mental illness, round 1 only",1,20,20,1,0,5.0,0.0,3.0,0.129,69.519,,,,0.0
+other:severe depression needing emergency treatment,"mental illness, adults",1,20,20,1,0,5.0,0.0,3.0,0.129,69.519,,,,0.0
+other:severe depression needing emergency treatment,all trials except the three large stroke trials,1,20,20,1,0,5.0,0.0,3.0,0.129,69.519,,,,0.0
+other:severe depression needing emergency treatment,"mental illness, tables with a threshold included",1,20,20,1,0,5.0,0.0,3.0,0.129,69.519,,,,0.0
+other:severe side effect,"mental illness, all ages",1,31,30,21,13,67.742,43.333,1.563,0.971,2.516,,,,24.409
+other:severe side effect,"mental illness, round 1 only",1,31,30,21,13,67.742,43.333,1.563,0.971,2.516,,,,24.409
+other:severe side effect,"mental illness, adults",1,31,30,21,13,67.742,43.333,1.563,0.971,2.516,,,,24.409
+other:severe side effect,all trials except the three large stroke trials,2,92,80,26,15,28.261,18.75,1.598,1.013,2.522,0.0,,,11.216
+other:severe side effect,"mental illness, tables with a threshold included",2,114,183,22,15,19.298,8.197,1.532,0.961,2.443,0.0,,,4.361
+other:severe side effect,"youth, tables with a threshold included",1,83,153,1,2,1.205,1.307,0.922,0.085,10.014,,,,-0.102
+other:sex drive worse by 2 points or more on ASEX,"mental illness, all ages",1,86,88,14,11,16.279,12.5,1.302,0.627,2.707,,,,3.779
+other:sex drive worse by 2 points or more on ASEX,"mental illness, round 1 only",1,86,88,14,11,16.279,12.5,1.302,0.627,2.707,,,,3.779
+other:sex drive worse by 2 points or more on ASEX,"mental illness, adults",1,86,88,14,11,16.279,12.5,1.302,0.627,2.707,,,,3.779
+other:sex drive worse by 2 points or more on ASEX,all trials except the three large stroke trials,1,86,88,14,11,16.279,12.5,1.302,0.627,2.707,,,,3.779
+other:sex drive worse by 2 points or more on ASEX,"mental illness, tables with a threshold included",1,86,88,14,11,16.279,12.5,1.302,0.627,2.707,,,,3.779
+other:shakiness,"mental illness, all ages",1,100,96,5,0,5.0,0.0,10.564,0.592,188.511,,,,0.0
+other:shakiness,"mental illness, round 1 only",1,100,96,5,0,5.0,0.0,10.564,0.592,188.511,,,,0.0
+other:shakiness,elderly,1,100,96,5,0,5.0,0.0,10.564,0.592,188.511,,,,0.0
+other:shakiness,all trials except the three large stroke trials,1,100,96,5,0,5.0,0.0,10.564,0.592,188.511,,,,0.0
+other:shakiness,"mental illness, tables with a threshold included",1,100,96,5,0,5.0,0.0,10.564,0.592,188.511,,,,0.0
+other:shortness of breath,"mental illness, all ages",1,21,22,5,1,23.81,4.545,5.238,0.666,41.185,,,,19.264
+other:shortness of breath,"mental illness, round 1 only",1,21,22,5,1,23.81,4.545,5.238,0.666,41.185,,,,19.264
+other:shortness of breath,"mental illness, youth",1,21,22,5,1,23.81,4.545,5.238,0.666,41.185,,,,19.264
+other:shortness of breath,all trials except the three large stroke trials,1,21,22,5,1,23.81,4.545,5.238,0.666,41.185,,,,19.264
+other:shortness of breath,"mental illness, tables with a threshold included",1,21,22,5,1,23.81,4.545,5.238,0.666,41.185,,,,19.264
+other:shortness of breath,"youth, tables with a threshold included",1,21,22,5,1,23.81,4.545,5.238,0.666,41.185,,,,19.264
+other:side effect rated severe at least once,"mental illness, all ages",1,21,22,9,8,42.857,36.364,1.179,0.562,2.473,,,,6.494
+other:side effect rated severe at least once,"mental illness, round 1 only",1,21,22,9,8,42.857,36.364,1.179,0.562,2.473,,,,6.494
+other:side effect rated severe at least once,"mental illness, youth",1,21,22,9,8,42.857,36.364,1.179,0.562,2.473,,,,6.494
+other:side effect rated severe at least once,all trials except the three large stroke trials,1,21,22,9,8,42.857,36.364,1.179,0.562,2.473,,,,6.494
+other:side effect rated severe at least once,"mental illness, tables with a threshold included",1,21,22,9,8,42.857,36.364,1.179,0.562,2.473,,,,6.494
+other:side effect rated severe at least once,"youth, tables with a threshold included",1,21,22,9,8,42.857,36.364,1.179,0.562,2.473,,,,6.494
+other:sinusitis,"mental illness, all ages",2,421,424,13,31,3.088,7.311,0.429,0.227,0.813,0.0,,,-4.171
+other:sinusitis,"mental illness, round 1 only",2,421,424,13,31,3.088,7.311,0.429,0.227,0.813,0.0,,,-4.171
+other:sinusitis,"mental illness, adults",1,86,88,2,8,2.326,9.091,0.256,0.056,1.171,,,,-6.765
+other:sinusitis,elderly,1,335,336,11,23,3.284,6.845,0.48,0.238,0.968,,,,-3.562
+other:sinusitis,all trials except the three large stroke trials,2,421,424,13,31,3.088,7.311,0.429,0.227,0.813,0.0,,,-4.171
+other:sinusitis,"mental illness, tables with a threshold included",4,627,722,17,35,2.711,4.848,0.517,0.185,1.444,14.45,0.143,1.867,-2.34
+other:sinusitis,"youth, tables with a threshold included",2,206,298,4,4,1.942,1.342,1.384,0.319,5.999,0.0,,,0.515
+other:skin ulcer,"physical illness, not the large stroke trials",1,6,7,0,1,0.0,14.286,0.381,0.018,7.929,,,,-8.844
+other:skin ulcer,all trials except the three large stroke trials,1,6,7,0,1,0.0,14.286,0.381,0.018,7.929,,,,-8.844
+other:sleep change (activation cluster),"mental illness, all ages",1,78,80,21,14,26.923,17.5,1.538,0.844,2.803,,,,9.423
+other:sleep change (activation cluster),"mental illness, round 1 only",1,78,80,21,14,26.923,17.5,1.538,0.844,2.803,,,,9.423
+other:sleep change (activation cluster),"mental illness, youth",1,78,80,21,14,26.923,17.5,1.538,0.844,2.803,,,,9.423
+other:sleep change (activation cluster),all trials except the three large stroke trials,1,78,80,21,14,26.923,17.5,1.538,0.844,2.803,,,,9.423
+other:sleep change (activation cluster),"mental illness, tables with a threshold included",1,78,80,21,14,26.923,17.5,1.538,0.844,2.803,,,,9.423
+other:sleep change (activation cluster),"youth, tables with a threshold included",1,78,80,21,14,26.923,17.5,1.538,0.844,2.803,,,,9.423
+other:sleep disorder,"mental illness, all ages",1,75,71,13,16,17.333,22.535,0.769,0.399,1.482,,,,-5.202
+other:sleep disorder,"mental illness, round 1 only",1,75,71,13,16,17.333,22.535,0.769,0.399,1.482,,,,-5.202
+other:sleep disorder,"mental illness, youth",1,75,71,13,16,17.333,22.535,0.769,0.399,1.482,,,,-5.202
+other:sleep disorder,all trials except the three large stroke trials,1,75,71,13,16,17.333,22.535,0.769,0.399,1.482,,,,-5.202
+other:sleep disorder,"mental illness, tables with a threshold included",1,75,71,13,16,17.333,22.535,0.769,0.399,1.482,,,,-5.202
+other:sleep disorder,"youth, tables with a threshold included",1,75,71,13,16,17.333,22.535,0.769,0.399,1.482,,,,-5.202
+other:sleep disturbance,"mental illness, all ages",1,24,25,5,2,20.833,8.0,2.604,0.558,12.162,,,,12.833
+other:sleep disturbance,"mental illness, round 1 only",1,24,25,5,2,20.833,8.0,2.604,0.558,12.162,,,,12.833
+other:sleep disturbance,"mental illness, adults",1,24,25,5,2,20.833,8.0,2.604,0.558,12.162,,,,12.833
+other:sleep disturbance,all trials except the three large stroke trials,1,24,25,5,2,20.833,8.0,2.604,0.558,12.162,,,,12.833
+other:sleep disturbance,"mental illness, tables with a threshold included",1,24,25,5,2,20.833,8.0,2.604,0.558,12.162,,,,12.833
+other:sore throat,"mental illness, tables with a threshold included",1,71,32,10,5,14.085,15.625,0.901,0.335,2.424,,,,-1.54
+other:sore throat,"youth, tables with a threshold included",1,71,32,10,5,14.085,15.625,0.901,0.335,2.424,,,,-1.54
+other:stomach pain,"mental illness, all ages",1,18,16,2,5,11.111,31.25,0.356,0.08,1.586,,,,-20.139
+other:stomach pain,"mental illness, round 1 only",1,18,16,2,5,11.111,31.25,0.356,0.08,1.586,,,,-20.139
+other:stomach pain,"mental illness, youth",1,18,16,2,5,11.111,31.25,0.356,0.08,1.586,,,,-20.139
+other:stomach pain,all trials except the three large stroke trials,2,79,66,10,5,12.658,7.576,1.818,0.051,64.967,80.243,,,6.196
+other:stomach pain,"mental illness, tables with a threshold included",1,18,16,2,5,11.111,31.25,0.356,0.08,1.586,,,,-20.139
+other:stomach pain,"youth, tables with a threshold included",1,18,16,2,5,11.111,31.25,0.356,0.08,1.586,,,,-20.139
+other:suicidal behaviour (C-SSRS),"mental illness, tables with a threshold included",1,73,73,9,9,12.329,12.329,1.0,0.421,2.375,,,,0.0
+other:suicidal behaviour (C-SSRS),"youth, tables with a threshold included",1,73,73,9,9,12.329,12.329,1.0,0.421,2.375,,,,0.0
+other:suicidal behaviour on the C-SSRS interview,"mental illness, tables with a threshold included",1,97,186,2,1,2.062,0.538,3.835,0.352,41.767,,,,1.524
+other:suicidal behaviour on the C-SSRS interview,"youth, tables with a threshold included",1,97,186,2,1,2.062,0.538,3.835,0.352,41.767,,,,1.524
+other:suicidal thoughts on the C-SSRS interview,"mental illness, tables with a threshold included",1,97,186,14,25,14.433,13.441,1.074,0.586,1.969,,,,0.992
+other:suicidal thoughts on the C-SSRS interview,"youth, tables with a threshold included",1,97,186,14,25,14.433,13.441,1.074,0.586,1.969,,,,0.992
+other:swelling,"physical illness, not the large stroke trials",1,16,13,0,1,0.0,7.692,0.275,0.012,6.226,,,,-5.581
+other:swelling,all trials except the three large stroke trials,1,16,13,0,1,0.0,7.692,0.275,0.012,6.226,,,,-5.581
+other:tachycardia,"mental illness, tables with a threshold included",2,300,301,7,1,2.333,0.332,5.111,0.893,29.248,0.0,,,1.366
+other:tachycardia,"youth, tables with a threshold included",2,300,301,7,1,2.333,0.332,5.111,0.893,29.248,0.0,,,1.366
+other:tension,"physical illness, not the large stroke trials",1,46,39,5,2,10.87,5.128,2.12,0.435,10.325,,,,5.741
+other:tension,all trials except the three large stroke trials,1,46,39,5,2,10.87,5.128,2.12,0.435,10.325,,,,5.741
+other:tooth infection,"physical illness, not the large stroke trials",1,6,7,1,0,16.667,0.0,3.429,0.165,71.365,,,,0.0
+other:tooth infection,all trials except the three large stroke trials,1,6,7,1,0,16.667,0.0,3.429,0.165,71.365,,,,0.0
+other:twitching,"mental illness, all ages",2,49,48,4,0,8.163,0.0,4.706,0.555,39.91,0.0,,,0.0
+other:twitching,"mental illness, round 1 only",2,49,48,4,0,8.163,0.0,4.706,0.555,39.91,0.0,,,0.0
+other:twitching,"mental illness, adults",1,28,26,1,0,3.571,0.0,2.793,0.119,65.668,,,,0.0
+other:twitching,"mental illness, youth",1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:twitching,all trials except the three large stroke trials,2,49,48,4,0,8.163,0.0,4.706,0.555,39.91,0.0,,,0.0
+other:twitching,"mental illness, tables with a threshold included",2,49,48,4,0,8.163,0.0,4.706,0.555,39.91,0.0,,,0.0
+other:twitching,"youth, tables with a threshold included",1,21,22,3,0,14.286,0.0,7.318,0.401,133.671,,,,0.0
+other:upper abdominal pain,"mental illness, tables with a threshold included",5,592,752,23,24,3.885,3.191,1.209,0.544,2.688,0.0,0.484,3.021,0.669
+other:upper abdominal pain,"youth, tables with a threshold included",5,592,752,23,24,3.885,3.191,1.209,0.544,2.688,0.0,0.484,3.021,0.669
+other:upper respiratory infection,"mental illness, all ages",3,225,219,22,22,9.778,10.046,0.973,0.557,1.7,0.0,0.026,36.213,-0.27
+other:upper respiratory infection,"mental illness, round 1 only",3,225,219,22,22,9.778,10.046,0.973,0.557,1.7,0.0,0.026,36.213,-0.27
+other:upper respiratory infection,"mental illness, adults",1,47,43,5,6,10.638,13.953,0.762,0.251,2.319,,,,-3.315
+other:upper respiratory infection,"mental illness, youth",1,78,80,11,12,14.103,15.0,0.94,0.441,2.003,,,,-0.897
+other:upper respiratory infection,elderly,1,100,96,6,4,6.0,4.167,1.44,0.419,4.945,,,,1.833
+other:upper respiratory infection,"physical illness, not the large stroke trials",2,22,20,1,1,4.545,5.0,0.997,0.084,11.832,22.587,,,-0.015
+other:upper respiratory infection,all trials except the three large stroke trials,5,247,239,23,23,9.312,9.623,0.975,0.453,2.097,0.0,0.405,2.345,-0.24
+other:upper respiratory infection,"mental illness, tables with a threshold included",5,434,517,31,33,7.143,6.383,1.02,0.525,1.982,0.0,0.476,2.184,0.126
+other:upper respiratory infection,"youth, tables with a threshold included",3,287,378,20,23,6.969,6.085,1.022,0.578,1.808,0.0,0.025,41.155,0.137
+other:urinary frequency,"mental illness, all ages",2,125,121,8,5,6.4,4.132,1.565,0.52,4.712,0.0,,,2.333
+other:urinary frequency,"mental illness, round 1 only",2,125,121,8,5,6.4,4.132,1.565,0.52,4.712,0.0,,,2.333
+other:urinary frequency,"mental illness, adults",1,25,25,5,2,20.0,8.0,2.5,0.534,11.7,,,,12.0
+other:urinary frequency,elderly,1,100,96,3,3,3.0,3.125,0.96,0.199,4.64,,,,-0.125
+other:urinary frequency,all trials except the three large stroke trials,2,125,121,8,5,6.4,4.132,1.565,0.52,4.712,0.0,,,2.333
+other:urinary frequency,"mental illness, tables with a threshold included",3,383,250,15,7,3.916,2.8,1.624,0.66,3.994,0.0,0.005,554.697,1.748
+other:urogenital group,"mental illness, all ages",1,54,19,4,3,7.407,15.789,0.469,0.115,1.908,,,,-8.382
+other:urogenital group,"mental illness, round 1 only",1,54,19,4,3,7.407,15.789,0.469,0.115,1.908,,,,-8.382
+other:urogenital group,"mental illness, adults",1,54,19,4,3,7.407,15.789,0.469,0.115,1.908,,,,-8.382
+other:urogenital group,all trials except the three large stroke trials,1,54,19,4,3,7.407,15.789,0.469,0.115,1.908,,,,-8.382
+other:urogenital group,"mental illness, tables with a threshold included",1,54,19,4,3,7.407,15.789,0.469,0.115,1.908,,,,-8.382
+other:verbal aggression,"mental illness, all ages",1,22,15,0,1,0.0,6.667,0.232,0.01,5.338,,,,-5.121
+other:verbal aggression,"mental illness, round 1 only",1,22,15,0,1,0.0,6.667,0.232,0.01,5.338,,,,-5.121
+other:verbal aggression,"mental illness, adults",1,22,15,0,1,0.0,6.667,0.232,0.01,5.338,,,,-5.121
+other:verbal aggression,all trials except the three large stroke trials,1,22,15,0,1,0.0,6.667,0.232,0.01,5.338,,,,-5.121
+other:verbal aggression,"mental illness, tables with a threshold included",1,22,15,0,1,0.0,6.667,0.232,0.01,5.338,,,,-5.121
+other:viral infection,"mental illness, tables with a threshold included",1,83,153,2,0,2.41,0.0,9.167,0.445,188.733,,,,0.0
+other:viral infection,"youth, tables with a threshold included",1,83,153,2,0,2.41,0.0,9.167,0.445,188.733,,,,0.0
+other:visual-sensory group,"mental illness, all ages",1,54,19,4,0,7.407,0.0,3.273,0.184,58.105,,,,0.0
+other:visual-sensory group,"mental illness, round 1 only",1,54,19,4,0,7.407,0.0,3.273,0.184,58.105,,,,0.0
+other:visual-sensory group,"mental illness, adults",1,54,19,4,0,7.407,0.0,3.273,0.184,58.105,,,,0.0
+other:visual-sensory group,all trials except the three large stroke trials,1,54,19,4,0,7.407,0.0,3.273,0.184,58.105,,,,0.0
+other:visual-sensory group,"mental illness, tables with a threshold included",1,54,19,4,0,7.407,0.0,3.273,0.184,58.105,,,,0.0
+other:weakness,"mental illness, all ages",1,21,22,5,1,23.81,4.545,5.238,0.666,41.185,,,,19.264
+other:weakness,"mental illness, round 1 only",1,21,22,5,1,23.81,4.545,5.238,0.666,41.185,,,,19.264
+other:weakness,"mental illness, youth",1,21,22,5,1,23.81,4.545,5.238,0.666,41.185,,,,19.264
+other:weakness,all trials except the three large stroke trials,1,21,22,5,1,23.81,4.545,5.238,0.666,41.185,,,,19.264
+other:weakness,"mental illness, tables with a threshold included",1,21,22,5,1,23.81,4.545,5.238,0.666,41.185,,,,19.264
+other:weakness,"youth, tables with a threshold included",1,21,22,5,1,23.81,4.545,5.238,0.666,41.185,,,,19.264
+other:weight change beyond limits,"mental illness, tables with a threshold included",1,110,112,25,12,22.727,10.714,2.121,1.123,4.007,,,,12.013
+other:weight change beyond limits,"youth, tables with a threshold included",1,110,112,25,12,22.727,10.714,2.121,1.123,4.007,,,,12.013
+other:weight gain of 7% or more,"mental illness, all ages",1,11,13,9,9,81.818,69.231,1.182,0.748,1.867,,,,12.587
+other:weight gain of 7% or more,"mental illness, round 1 only",1,11,13,9,9,81.818,69.231,1.182,0.748,1.867,,,,12.587
+other:weight gain of 7% or more,"mental illness, adults",1,11,13,9,9,81.818,69.231,1.182,0.748,1.867,,,,12.587
+other:weight gain of 7% or more,all trials except the three large stroke trials,1,11,13,9,9,81.818,69.231,1.182,0.748,1.867,,,,12.587
+other:weight gain of 7% or more,"mental illness, tables with a threshold included",1,11,13,9,9,81.818,69.231,1.182,0.748,1.867,,,,12.587
+other:weight gain of more than 4.5 kg,"mental illness, all ages",1,263,88,5,2,1.901,2.273,0.837,0.165,4.235,,,,-0.372
+other:weight gain of more than 4.5 kg,"mental illness, round 1 only",1,263,88,5,2,1.901,2.273,0.837,0.165,4.235,,,,-0.372
+other:weight gain of more than 4.5 kg,"mental illness, adults",1,263,88,5,2,1.901,2.273,0.837,0.165,4.235,,,,-0.372
+other:weight gain of more than 4.5 kg,all trials except the three large stroke trials,1,263,88,5,2,1.901,2.273,0.837,0.165,4.235,,,,-0.372
+other:weight gain of more than 4.5 kg,"mental illness, tables with a threshold included",1,263,88,5,2,1.901,2.273,0.837,0.165,4.235,,,,-0.372
+other:weight loss of 4.5 kg or more,"mental illness, all ages",1,263,88,25,6,9.506,6.818,1.394,0.591,3.287,,,,2.688
+other:weight loss of 4.5 kg or more,"mental illness, round 1 only",1,263,88,25,6,9.506,6.818,1.394,0.591,3.287,,,,2.688
+other:weight loss of 4.5 kg or more,"mental illness, adults",1,263,88,25,6,9.506,6.818,1.394,0.591,3.287,,,,2.688
+other:weight loss of 4.5 kg or more,all trials except the three large stroke trials,1,263,88,25,6,9.506,6.818,1.394,0.591,3.287,,,,2.688
+other:weight loss of 4.5 kg or more,"mental illness, tables with a threshold included",1,263,88,25,6,9.506,6.818,1.394,0.591,3.287,,,,2.688
+other:worsened anxiety (HAM-A up 5 or more points),"mental illness, all ages",1,74,74,2,9,2.703,12.162,0.222,0.05,0.994,,,,-9.459
+other:worsened anxiety (HAM-A up 5 or more points),"mental illness, round 1 only",1,74,74,2,9,2.703,12.162,0.222,0.05,0.994,,,,-9.459
+other:worsened anxiety (HAM-A up 5 or more points),"mental illness, adults",1,74,74,2,9,2.703,12.162,0.222,0.05,0.994,,,,-9.459
+other:worsened anxiety (HAM-A up 5 or more points),all trials except the three large stroke trials,1,74,74,2,9,2.703,12.162,0.222,0.05,0.994,,,,-9.459
+other:worsened anxiety (HAM-A up 5 or more points),"mental illness, tables with a threshold included",1,74,74,2,9,2.703,12.162,0.222,0.05,0.994,,,,-9.459
+other:worsening of HAM-D suicide item,"mental illness, all ages",1,335,336,1,3,0.299,0.893,0.334,0.035,3.198,,,,-0.594
+other:worsening of HAM-D suicide item,"mental illness, round 1 only",1,335,336,1,3,0.299,0.893,0.334,0.035,3.198,,,,-0.594
+other:worsening of HAM-D suicide item,elderly,1,335,336,1,3,0.299,0.893,0.334,0.035,3.198,,,,-0.594
+other:worsening of HAM-D suicide item,all trials except the three large stroke trials,1,335,336,1,3,0.299,0.893,0.334,0.035,3.198,,,,-0.594
+other:worsening of HAM-D suicide item,"mental illness, tables with a threshold included",1,335,336,1,3,0.299,0.893,0.334,0.035,3.198,,,,-0.594
+other:worsening of depression,"mental illness, tables with a threshold included",1,109,112,1,1,0.917,0.893,1.028,0.065,16.223,,,,0.025
+other:worsening of depression,"youth, tables with a threshold included",1,109,112,1,1,0.917,0.893,1.028,0.065,16.223,,,,0.025
+other:yawning,"mental illness, all ages",1,208,105,7,0,3.365,0.0,7.608,0.439,131.942,,,,0.0
+other:yawning,"mental illness, round 1 only",1,208,105,7,0,3.365,0.0,7.608,0.439,131.942,,,,0.0
+other:yawning,"mental illness, adults",1,208,105,7,0,3.365,0.0,7.608,0.439,131.942,,,,0.0
+other:yawning,all trials except the three large stroke trials,2,231,127,8,0,3.463,0.0,4.906,0.592,40.646,0.0,,,0.0
+other:yawning,"mental illness, tables with a threshold included",4,1418,669,120,3,8.463,0.448,11.721,2.304,59.628,0.0,1.3,105.711,4.808
+palpitations,"mental illness, all ages",5,136,134,11,8,8.088,5.97,1.362,0.22,8.447,32.091,0.047,39.881,2.163
+palpitations,"mental illness, round 1 only",5,136,134,11,8,8.088,5.97,1.362,0.22,8.447,32.091,0.047,39.881,2.163
+palpitations,"mental illness, adults",4,115,112,7,8,6.087,7.143,0.924,0.122,6.964,17.659,0.031,27.324,-0.546
+palpitations,"mental illness, youth",1,21,22,4,0,19.048,0.0,9.409,0.537,164.747,,,,0.0
+palpitations,"physical illness, not the large stroke trials",3,57,53,3,1,5.263,1.887,1.656,0.28,9.795,0.0,0.0,167157.058,1.238
+palpitations,all trials except the three large stroke trials,9,222,216,15,9,6.757,4.167,1.448,0.494,4.245,0.0,0.323,6.484,1.867
+palpitations,"mental illness, tables with a threshold included",7,1050,596,46,13,4.381,2.181,2.049,0.685,6.129,26.205,0.296,14.18,2.288
+palpitations,"youth, tables with a threshold included",1,21,22,4,0,19.048,0.0,9.409,0.537,164.747,,,,0.0
+rash,"mental illness, all ages",4,122,104,8,6,6.557,5.769,1.539,0.077,30.688,45.335,0.002,1257.797,3.108
+rash,"mental illness, round 1 only",4,122,104,8,6,6.557,5.769,1.539,0.077,30.688,45.335,0.002,1257.797,3.108
+rash,"mental illness, adults",3,101,82,4,5,3.96,6.098,0.971,0.08,11.728,53.614,0.0,203780026204.154,-0.174
+rash,"mental illness, youth",1,21,22,4,1,19.048,4.545,4.19,0.509,34.501,,,,14.502
+rash,"physical illness, not the large stroke trials",3,35,33,3,1,8.571,3.03,1.882,0.35,10.134,0.0,0.0,103293.575,2.674
+rash,all trials except the three large stroke trials,9,207,187,12,9,5.797,4.813,1.427,0.479,4.251,0.0,0.466,4.37,2.055
+rash,"mental illness, tables with a threshold included",7,281,265,19,8,6.762,3.019,2.342,0.61,9.001,22.558,0.418,13.118,4.052
+rash,"youth, tables with a threshold included",2,133,134,8,1,6.015,0.746,5.452,0.989,30.059,0.0,,,3.322
+restlessness,"mental illness, all ages",1,27,13,7,2,25.926,15.385,1.685,0.405,7.01,,,,10.541
+restlessness,"mental illness, round 1 only",1,27,13,7,2,25.926,15.385,1.685,0.405,7.01,,,,10.541
+restlessness,"mental illness, adults",1,27,13,7,2,25.926,15.385,1.685,0.405,7.01,,,,10.541
+restlessness,"physical illness, not the large stroke trials",1,11,8,1,1,9.091,12.5,0.727,0.053,9.969,,,,-3.409
+restlessness,all trials except the three large stroke trials,2,38,21,8,3,21.053,14.286,1.391,0.398,4.863,0.0,,,5.58
+restlessness,"mental illness, tables with a threshold included",4,319,269,18,4,5.643,1.487,2.086,0.4,10.885,0.0,0.224,19.47,1.615
+restlessness,"youth, tables with a threshold included",3,292,256,11,2,3.767,0.781,2.604,0.609,11.132,0.0,0.0,32037.473,1.253
+seizure,"physical illness, not the large stroke trials",2,73,71,2,1,2.74,1.408,1.509,0.194,11.718,0.0,,,0.717
+seizure,all trials except the three large stroke trials,2,73,71,2,1,2.74,1.408,1.509,0.194,11.718,0.0,,,0.717
+self-harm,"mental illness, all ages",6,839,599,32,18,3.814,3.005,1.494,0.524,4.266,15.584,0.27,8.287,1.486
+self-harm,"mental illness, round 1 only",3,505,271,22,12,4.356,4.428,1.728,0.922,3.237,0.0,0.03,101.044,3.223
+self-harm,"mental illness, adults",1,323,88,1,0,0.31,0.0,0.824,0.034,20.057,,,,-0.0
+self-harm,"mental illness, youth",5,516,511,31,18,6.008,3.523,1.53,0.411,5.692,30.303,0.152,15.348,1.866
+self-harm,all trials except the three large stroke trials,6,839,599,32,18,3.814,3.005,1.494,0.524,4.266,15.584,0.27,8.287,1.486
+self-harm,"mental illness, tables with a threshold included",6,839,599,32,18,3.814,3.005,1.494,0.524,4.266,15.584,0.27,8.287,1.486
+self-harm,"youth, tables with a threshold included",5,516,511,31,18,6.008,3.523,1.53,0.411,5.692,30.303,0.152,15.348,1.866
+serious side effect,"mental illness, all ages",17,1856,1744,44,31,2.371,1.778,1.289,0.748,2.221,2.312,0.75,2.213,0.513
+serious side effect,"mental illness, round 1 only",8,781,522,11,11,1.408,2.107,0.686,0.237,1.983,0.0,0.228,2.058,-0.663
+serious side effect,"mental illness, adults",7,828,570,18,15,2.174,2.632,0.945,0.392,2.28,0.0,0.375,2.384,-0.144
+serious side effect,"mental illness, youth",10,1028,1174,26,16,2.529,1.363,1.722,0.694,4.276,17.681,0.442,6.716,0.984
+serious side effect,"physical illness, not the large stroke trials",6,272,282,23,26,8.456,9.22,1.014,0.314,3.279,40.588,0.114,9.059,0.129
+serious side effect,all trials except the three large stroke trials,23,2128,2026,67,57,3.148,2.813,1.157,0.735,1.821,13.234,0.471,2.844,0.442
+serious side effect,"mental illness, tables with a threshold included",17,1856,1744,44,31,2.371,1.778,1.289,0.748,2.221,2.312,0.75,2.213,0.513
+serious side effect,"youth, tables with a threshold included",10,1028,1174,26,16,2.529,1.363,1.722,0.694,4.276,17.681,0.442,6.716,0.984
+sexual dysfunction,"mental illness, all ages",6,623,576,85,30,13.644,5.208,2.449,1.504,3.988,0.0,1.446,4.147,7.545
+sexual dysfunction,"mental illness, round 1 only",5,610,563,82,29,13.443,5.151,2.433,1.425,4.154,0.0,1.318,4.492,7.382
+sexual dysfunction,"mental illness, adults",5,288,240,81,30,28.125,12.5,2.397,1.409,4.076,0.0,1.304,4.405,17.456
+sexual dysfunction,elderly,1,335,336,4,0,1.194,0.0,9.027,0.488,167.015,,,,0.0
+sexual dysfunction,"physical illness, not the large stroke trials",1,76,76,2,1,2.632,1.316,2.0,0.185,21.596,,,,1.316
+sexual dysfunction,all trials except the three large stroke trials,8,722,674,88,32,12.188,4.748,2.396,1.544,3.718,0.0,1.521,3.775,6.628
+sexual dysfunction,"mental illness, tables with a threshold included",7,640,592,88,31,13.75,5.236,2.459,1.556,3.885,0.0,1.52,3.976,7.639
+somnolence,"mental illness, all ages",17,1461,898,230,61,15.743,6.793,2.312,1.636,3.268,9.554,1.177,4.544,8.915
+somnolence,"mental illness, round 1 only",17,1461,898,230,61,15.743,6.793,2.312,1.636,3.268,9.554,1.177,4.544,8.915
+somnolence,"mental illness, adults",14,1322,764,214,55,16.188,7.199,2.321,1.599,3.369,7.124,1.141,4.72,9.51
+somnolence,"mental illness, youth",2,39,38,14,3,35.897,7.895,3.968,1.228,12.824,0.0,,,23.433
+somnolence,elderly,1,100,96,2,3,2.0,3.125,0.64,0.109,3.747,,,,-1.125
+somnolence,"physical illness, not the large stroke trials",5,184,181,28,14,15.217,7.735,1.901,0.867,4.169,0.0,0.773,4.677,6.972
+somnolence,all trials except the three large stroke trials,25,1746,1168,266,80,15.235,6.849,2.105,1.611,2.752,0.0,1.344,3.298,7.571
+somnolence,"mental illness, tables with a threshold included",25,2801,2008,405,123,14.459,6.125,2.011,1.607,2.516,5.332,1.42,2.846,6.19
+somnolence,"youth, tables with a threshold included",6,545,637,25,18,4.587,2.826,1.469,0.495,4.36,32.326,0.195,11.067,1.325
+suicidal event,"mental illness, all ages",9,1084,832,38,18,3.506,2.163,1.767,0.908,3.439,0.0,0.892,3.498,1.659
+suicidal event,"mental illness, round 1 only",6,674,419,20,9,2.967,2.148,1.693,0.568,5.049,0.0,0.52,5.51,1.489
+suicidal event,"mental illness, adults",2,409,157,6,1,1.467,0.637,1.078,0.086,13.534,28.674,,,0.05
+suicidal event,"mental illness, youth",7,675,675,32,17,4.741,2.519,1.829,0.879,3.807,0.0,0.847,3.95,2.088
+suicidal event,all trials except the three large stroke trials,9,1084,832,38,18,3.506,2.163,1.767,0.908,3.439,0.0,0.892,3.498,1.659
+suicidal event,"mental illness, tables with a threshold included",9,1084,832,38,18,3.506,2.163,1.767,0.908,3.439,0.0,0.892,3.498,1.659
+suicidal event,"youth, tables with a threshold included",7,675,675,32,17,4.741,2.519,1.829,0.879,3.807,0.0,0.847,3.95,2.088
+suicidal thoughts,"mental illness, all ages",12,1123,1025,75,68,6.679,6.634,1.129,0.766,1.665,23.498,0.8,1.593,0.857
+suicidal thoughts,"mental illness, round 1 only",6,509,259,36,37,7.073,14.286,0.65,0.183,2.312,34.515,0.058,7.281,-5.001
+suicidal thoughts,"mental illness, adults",6,535,282,8,15,1.495,5.319,0.371,0.106,1.302,0.0,0.096,1.439,-3.344
+suicidal thoughts,"mental illness, youth",6,588,743,67,53,11.395,7.133,1.278,0.828,1.971,6.758,0.813,2.008,1.982
+suicidal thoughts,"physical illness, not the large stroke trials",2,68,65,0,2,0.0,3.077,0.318,0.034,2.976,0.0,,,-2.1
+suicidal thoughts,all trials except the three large stroke trials,14,1191,1090,75,70,6.297,6.422,1.104,0.768,1.585,16.62,0.791,1.54,0.666
+suicidal thoughts,"mental illness, tables with a threshold included",12,1123,1025,75,68,6.679,6.634,1.129,0.766,1.665,23.498,0.8,1.593,0.857
+suicidal thoughts,"youth, tables with a threshold included",6,588,743,67,53,11.395,7.133,1.278,0.828,1.971,6.758,0.813,2.008,1.982
+suicide,"mental illness, all ages",1,127,128,0,1,0.0,0.781,0.336,0.014,8.17,,,,-0.519
+suicide,"mental illness, round 1 only",1,127,128,0,1,0.0,0.781,0.336,0.014,8.17,,,,-0.519
+suicide,"mental illness, adults",1,127,128,0,1,0.0,0.781,0.336,0.014,8.17,,,,-0.519
+suicide,"physical illness, not the large stroke trials",1,40,41,0,1,0.0,2.439,0.341,0.014,8.142,,,,-1.606
+suicide,all trials except the three large stroke trials,2,167,169,0,2,0.0,1.183,0.339,0.036,3.212,0.0,,,-0.783
+suicide,"mental illness, tables with a threshold included",1,127,128,0,1,0.0,0.781,0.336,0.014,8.17,,,,-0.519
+suicide attempt,"mental illness, all ages",14,1543,1411,16,11,1.037,0.78,1.191,0.509,2.785,0.0,0.506,2.805,0.149
+suicide attempt,"mental illness, round 1 only",4,527,331,8,6,1.518,1.813,1.071,0.098,11.737,20.872,0.011,108.117,0.129
+suicide attempt,"mental illness, adults",5,620,419,9,2,1.452,0.477,1.943,0.326,11.594,0.0,0.251,15.054,0.45
+suicide attempt,"mental illness, youth",9,923,992,7,9,0.758,0.907,0.889,0.283,2.796,0.0,0.275,2.879,-0.1
+suicide attempt,all trials except the three large stroke trials,14,1543,1411,16,11,1.037,0.78,1.191,0.509,2.785,0.0,0.506,2.805,0.149
+suicide attempt,"mental illness, tables with a threshold included",14,1543,1411,16,11,1.037,0.78,1.191,0.509,2.785,0.0,0.506,2.805,0.149
+suicide attempt,"youth, tables with a threshold included",9,923,992,7,9,0.758,0.907,0.889,0.283,2.796,0.0,0.275,2.879,-0.1
+sweating,"mental illness, all ages",8,844,729,73,22,8.649,3.018,2.408,1.361,4.258,0.0,1.335,4.344,4.248
+sweating,"mental illness, round 1 only",8,844,729,73,22,8.649,3.018,2.408,1.361,4.258,0.0,1.335,4.344,4.248
+sweating,"mental illness, adults",5,388,275,41,8,10.567,2.909,2.619,0.915,7.501,0.0,0.784,8.749,4.711
+sweating,"mental illness, youth",1,21,22,4,2,19.048,9.091,2.095,0.428,10.26,,,,9.957
+sweating,elderly,2,435,432,28,12,6.437,2.778,2.306,1.187,4.48,0.0,,,3.629
+sweating,"physical illness, not the large stroke trials",6,140,146,39,22,27.857,15.068,1.764,1.071,2.905,0.0,1.029,3.023,11.507
+sweating,all trials except the three large stroke trials,16,1053,944,114,45,10.826,4.767,1.985,1.442,2.73,0.0,1.44,2.736,4.693
+sweating,"mental illness, tables with a threshold included",15,2304,1540,207,39,8.984,2.532,3.03,2.089,4.397,0.0,2.083,4.409,5.142
+sweating,"youth, tables with a threshold included",2,130,134,5,2,3.846,1.493,2.262,0.546,9.378,0.0,,,1.884
+tremor,"mental illness, all ages",13,1137,837,113,18,9.938,2.151,4.07,2.091,7.922,0.0,1.334,12.42,6.603
+tremor,"mental illness, round 1 only",13,1137,837,113,18,9.938,2.151,4.07,2.091,7.922,0.0,1.334,12.42,6.603
+tremor,"mental illness, adults",10,681,383,77,5,11.307,1.305,5.398,2.311,12.608,0.0,2.274,12.817,5.742
+tremor,"mental illness, youth",1,21,22,4,0,19.048,0.0,9.409,0.537,164.747,,,,0.0
+tremor,elderly,2,435,432,32,13,7.356,3.009,2.877,0.691,11.975,32.905,,,5.649
+tremor,"physical illness, not the large stroke trials",6,120,132,26,14,21.667,10.606,1.772,0.875,3.588,0.0,0.827,3.797,8.184
+tremor,all trials except the three large stroke trials,22,1369,1070,155,38,11.322,3.551,2.745,1.821,4.138,0.0,1.387,5.431,6.196
+tremor,"mental illness, tables with a threshold included",23,2894,1926,331,40,11.437,2.077,4.55,3.054,6.779,0.0,2.177,9.509,7.373
+tremor,"youth, tables with a threshold included",2,130,134,6,0,4.615,0.0,7.069,0.884,56.541,0.0,,,0.0
+vomiting,"mental illness, all ages",5,334,334,17,17,5.09,5.09,0.998,0.383,2.599,0.0,0.333,2.99,-0.013
+vomiting,"mental illness, round 1 only",5,334,334,17,17,5.09,5.09,0.998,0.383,2.599,0.0,0.333,2.99,-0.013
+vomiting,"mental illness, adults",2,135,136,7,4,5.185,2.941,1.723,0.503,5.904,0.0,,,2.127
+vomiting,"mental illness, youth",2,99,102,8,11,8.081,10.784,0.756,0.31,1.845,0.298,,,-2.627
+vomiting,elderly,1,100,96,2,2,2.0,2.083,0.96,0.138,6.68,,,,-0.083
+vomiting,"physical illness, not the large stroke trials",2,16,15,4,3,25.0,20.0,1.282,0.429,3.83,0.0,,,5.637
+vomiting,all trials except the three large stroke trials,7,350,349,21,20,6.0,5.731,1.069,0.521,2.192,0.0,0.503,2.273,0.396
+vomiting,"mental illness, tables with a threshold included",14,1334,1417,56,43,4.198,3.035,1.306,0.833,2.047,0.0,0.83,2.055,0.928
+vomiting,"youth, tables with a threshold included",8,800,966,31,32,3.875,3.313,1.161,0.639,2.111,0.0,0.626,2.155,0.535
+weight gain,"mental illness, all ages",2,48,48,2,2,4.167,4.167,0.955,0.147,6.211,0.0,,,-0.186
+weight gain,"mental illness, round 1 only",2,48,48,2,2,4.167,4.167,0.955,0.147,6.211,0.0,,,-0.186
+weight gain,"mental illness, adults",1,27,26,1,0,3.704,0.0,2.893,0.123,67.962,,,,0.0
+weight gain,"mental illness, youth",1,21,22,1,2,4.762,9.091,0.524,0.051,5.356,,,,-4.329
+weight gain,"physical illness, not the large stroke trials",1,16,13,0,1,0.0,7.692,0.275,0.012,6.226,,,,-5.581
+weight gain,all trials except the three large stroke trials,3,64,61,2,3,3.125,4.918,0.687,0.138,3.421,0.0,0.0,22739.972,-1.54
+weight gain,"mental illness, tables with a threshold included",4,228,387,6,6,2.632,1.55,1.313,0.201,8.554,0.0,0.104,16.546,0.485
+weight gain,"youth, tables with a threshold included",3,201,361,5,6,2.488,1.662,1.162,0.336,4.016,16.097,0.0,3606.34,0.269
+weight loss,"mental illness, all ages",3,152,132,15,1,9.868,0.758,6.422,1.523,27.076,0.0,0.001,72211.842,4.108
+weight loss,"mental illness, round 1 only",3,152,132,15,1,9.868,0.758,6.422,1.523,27.076,0.0,0.001,72211.842,4.108
+weight loss,"mental illness, adults",1,31,14,2,0,6.452,0.0,2.344,0.12,45.86,,,,0.0
+weight loss,"mental illness, youth",1,21,22,7,1,33.333,4.545,7.333,0.984,54.632,,,,28.788
+weight loss,elderly,1,100,96,6,0,6.0,0.0,12.485,0.713,218.657,,,,0.0
+weight loss,"physical illness, not the large stroke trials",2,63,52,5,0,7.937,0.0,4.426,0.53,36.938,0.0,,,0.0
+weight loss,all trials except the three large stroke trials,6,276,234,25,2,9.058,0.855,5.273,1.352,20.561,0.0,1.213,22.928,3.652
+weight loss,"mental illness, tables with a threshold included",6,461,505,43,12,9.328,2.376,2.913,1.321,6.423,0.0,1.24,6.843,4.546
+weight loss,"youth, tables with a threshold included",4,330,395,35,12,10.606,3.038,2.741,0.985,7.63,0.0,0.687,10.94,5.29

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "Relapse prevention, depression :: Jarrett 2013",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1001--jamapsychiatry.2013.1969",
+  "trial": "Jarrett 2013",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Relapse/recurrence of major depression (DSM-IV, blinded evaluator) over the 8 treatment months",
+  "weeks": "35"
+ },
+ {
+  "id": "Stroke, prevention of depression :: FOCUS 2019",
+  "pool": "Stroke, prevention of depression",
+  "paper": "10.1016--s0140-6736(18)32823-x",
+  "trial": "FOCUS 2019",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "New depression by 6 months (clinician diagnosis and new antidepressant; secondary outcome). Declared primary was disability (modified Rankin Scale).",
+  "weeks": "26"
+ },
+ {
+  "id": "Stroke, prevention of depression :: EFFECTS 2020",
+  "pool": "Stroke, prevention of depression",
+  "paper": "10.1016--s1474-4422(20)30219-2",
+  "trial": "EFFECTS 2020",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "New depression by 6 months (DSM-IV criteria and MADRS at face-to-face visits; secondary outcome). Declared primary was disability (modified Rankin Scale).",
+  "weeks": "26"
+ },
+ {
+  "id": "Stroke, prevention of depression :: AFFINITY 2020",
+  "pool": "Stroke, prevention of depression",
+  "paper": "10.1016--s1474-4422(20)30207-6",
+  "trial": "AFFINITY 2020",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "New depression needing antidepressant treatment by 6 months (secondary outcome). Declared primary was disability (modified Rankin Scale).",
+  "weeks": "26"
+ },
+ {
+  "id": "Stroke, prevention of depression :: FLAME 2011 (Chollet)",
+  "pool": "Stroke, prevention of depression",
+  "paper": "10.1016--s1474-4422(10)70314-8",
+  "trial": "FLAME 2011 (Chollet)",
+  "comparison": "fluoxetine v placebo; stroke-unit care and physiotherapy",
+  "outcome": "MADRS, change from day 0 to day 90. SECONDARY: the primary outcome was motor recovery (Fugl-Meyer)",
+  "weeks": "13"
+ },
+ {
+  "id": "Relapse prevention, other :: Romano 2001",
+  "pool": "Relapse prevention, other",
+  "paper": "10.1097--00004714-200102000-00009",
+  "trial": "Romano 2001",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Time to relapse (Y-BOCS and CGI criteria)",
+  "weeks": "52"
+ },
+ {
+  "id": "Relapse prevention, other :: Romano 2002",
+  "pool": "Relapse prevention, other",
+  "paper": "10.1176--appi.ajp.159.1.96",
+  "trial": "Romano 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Vomiting episodes per week, change after randomisation",
+  "weeks": "52"
+ },
+ {
+  "id": "Aggression :: Coccaro 1997",
+  "pool": "Aggression",
+  "paper": "10.1001--archpsyc.1997.01830240035005",
+  "trial": "Coccaro 1997",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "OAS-M Aggression at end point (first named of two primary measures; the other is OAS-M Irritability)",
+  "weeks": "12"
+ },
+ {
+  "id": "Aggression :: New 2004",
+  "pool": "Aggression",
+  "paper": "10.1007--s00213-004-1913-8",
+  "trial": "New 2004",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "OAS-M Aggression, mean of weeks 10-12 (tested as change from baseline)",
+  "weeks": "12"
+ },
+ {
+  "id": "Smoking :: Blondal 1999",
+  "pool": "Smoking",
+  "paper": "10.1046--j.1360-0443.1999.94710076.x",
+  "trial": "Blondal 1999",
+  "comparison": "fluoxetine v placebo; nicotine inhaler and group support",
+  "outcome": "Sustained abstinence 6 months after the quit date (the time point of the sample size calculation)",
+  "weeks": "15"
+ }
+]

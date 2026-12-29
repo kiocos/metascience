@@ -1,0 +1,30 @@
+row,paper,term,events_flx,n_flx,events_cmp,n_cmp,page,note
+1129,10.1001--archpsyc.1994.03950070051010,headache,86,266,21,89,7,"Figure 4 only (bar chart, no printed numbers). Bars measured: 20 mg 30.1% of 87 = 26, 40 mg 28.2% of 89 = 25, 60 mg 38.9% of 90 = 35; placebo 23.6% of 89 = 21. n = randomised per arm"
+1133,10.1001--archpsyc.1994.03950070051010,decreased appetite,44,266,9,89,7,"Paper's term is anorexia. Figure 4 only, bars measured: 20 mg 12.7% of 87 = 11, 40 mg 13.7% of 89 = 12, 60 mg 23.6% of 90 = 21; placebo 10.1% of 89 = 9. n = randomised per arm"
+948,10.1001--jamapsychiatry.2013.1969,suicidal event,0,86,1,69,,"XML text, no pages. 8-month (35-week) drug phase: 1 placebo patient hospitalised for suicidal ideation, none mentioned on fluoxetine. Later drug-free follow-up: one more per arm hospitalised for worsening depression and/or suicidal ideation (would give 1/86 vs 2/69)"
+3509,10.1002--j.1550-8528.1996.tb00247.x,left because of side effects,1,39,1,43,4,"Table 4, adverse event 1 vs 1. n = randomised (39 and 43)"
+352,10.1007--s00406-004-0532-z,left for any reason,8,56,5,57,3,"Flow diagram: after first dose 2+6 vs 2+3 dropped out, counted to week 6 (diagram gives no week-4 count). n = safety population. One more per arm was excluded in the placebo run-in, not counted"
+3517,10.1016--0026-0495(95)90077-2,other:gastroenteritis,3,20,0,20,3,"Table 3: 3 on fluoxetine, placebo cell blank, read as 0 (the table lists events with n>=3). 20 per arm from the NIDDM + IGT counts in Table 1"
+1771,10.1016--j.drugalcdep.2010.05.010,serious side effect,0,34,0,36,3,Text: no serious adverse events occurred during the study
+2060,10.1016--s0002-9343(01)01089-0,left because of no effect,0,30,5,30,3,Text: 17% [n=5] of placebo vs 0% of fluoxetine subjects
+124,10.1016--s0165-0327(99)00067-1,left because of no effect,7,103,11,98,5,"Table 2, unsatisfactory response, percentages only: 7% of 103 and 11% of 98"
+547,10.1016--s1474-4422(10)70314-8,other:any digestive disorder,14,57,6,56,5,"Abstract: transient digestive disorders 14 (25%) vs 6 (11%); equals the sum of nausea, diarrhoea and abdominal pain in Table 5 (5+7+2 and 0+4+2)"
+1350,10.1037--0022-006x.71.6.1058,left because of side effects,1,20,1,20,4,"Text: 2 withdrew because of side-effects, 1 per arm. A further fluoxetine patient withdrawn for severe depression is not counted. Both arms also had self-exposure"
+2043,10.1046--j.1526-4610.1999.3910716.x,fatigue,3,32,2,20,3,Paper's term is asthenia: 3 (9.4%) vs 2 (10%)
+1991,10.1093--ajcn--62.6.1181,left for any reason,28,49,21,48,3,Dropouts 28/49 (57.1%) vs 21/48 (43.8%)
+1382,10.1097--00004583-199409000-00010,left for any reason,0,6,0,9,4,Text: all 15 subjects entering phase 2 completed 12 weeks
+1384,10.1097--00004583-199409000-00010,other:dose reduced because of side effects,0,6,2,9,6,Text: dose reduced for two of nine on placebo and none of six on fluoxetine
+50,10.1097--00004850-198904000-00004,blurred vision,2,61,5,59,6,Paper's term is visual disturbance. Figure 2 only (bar chart): about 3.3% of 61 and 8.5% of 59
+48,10.1097--00004850-198904000-00004,nervousness,6,61,10,59,6,Figure 2 only (bar chart): about 9.8% of 61 and 17% of 59
+492,10.1097--00006842-200011000-00007,left for any reason,5,27,9,27,3,Flow chart: 2+3 vs 5+4 withdrawn over 25 weeks (first 9 weeks only: 2 vs 5)
+1908,10.1111--j.1365-2036.2005.02566.x,diarrhoea,3,22,1,22,4,Table 2 counts; 22 per arm from the sex split in Table 1
+385,10.1111--j.1600-0447.1996.tb09850.x,left because of side effects,7,45,0,46,3,"Fluoxetine: 7 with side-effects. Placebo reasons list no side-effects, but 2 left for 'concomitant events' (would give 2/46 if counted)"
+3054,10.1136--jnnp.2007.139345,insomnia,2,20,2,20,4,Table 5: 2 (10%) vs 2 (10%)
+1501,10.1176--ajp.147.7.876,left because of no effect,3,21,3,21,3,"Table 2, inadequate response. Fluoxetine includes patient 47 ('personal reasons, inadequate response'); without that patient 2. n = 21 per arm after 3 early leavers were excluded by the authors"
+1149,10.1176--ajp.154.9.1261,left for any reason,3,22,1,19,2,"Of those who entered after washout (22 and 19), 19 and 18 completed. Counted from randomisation it would be 4/23 vs 3/21"
+361,10.1176--ajp.161.10.1864,left because of no effect,6,81,9,81,4,"Text: lack of efficacy 6 vs 9 of 81. One more placebo patient left with a major depressive episode, not counted"
+673,10.1176--jnp.9.4.591,left for any reason,0,5,1,5,2,"3 of 15 stopped early: 2 haloperidol, 1 placebo. Paper prints n=6 per group but enrolled 15 (df 2,12), so 5 per arm assumed"
+674,10.1176--jnp.9.4.591,left because of side effects,0,5,1,5,2,"The placebo patient stopped for parkinsonism and akathisia. Paper prints n=6 per group but enrolled 15 (df 2,12), so 5 per arm assumed"
+1534,10.1192--bjp.166.5.660,left for any reason,120,296,53,102,3,Completion 59.5% of 296 = 176 and 48.0% of 102 = 49 (sum 225 matches the abstract); the rest left
+1386,10.1192--bjp.175.1.17,left for any reason,6,27,11,27,2,"Text: 17 early drop-outs, 6 fluoxetine and 11 placebo, of 54 entering treatment"
+2015,10.3109--03009749409103725,rash,1,21,1,21,4,"Text: a rash in one participant in each group. The same page says 2 placebo patients withdrew for rash, which contradicts it (would give 2/21 on placebo)"

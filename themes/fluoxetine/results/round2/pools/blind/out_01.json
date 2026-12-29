@@ -1,0 +1,133 @@
+[
+ {
+  "id": "Panic disorder :: Michelson 1998 acute phase", "found": "yes",
+  "outcome_used": "Change from baseline to end point (LOCF, week 10) in total panic attacks per week, 20 mg arm v placebo", "same_as_task": true,
+  "n_flx": 81, "n_cmp": 78, "better": "lower", "kind": "change",
+  "mean_flx": -3.6, "sd_flx": 6.4, "na_flx": 74, "mean_cmp": -2.5, "sd_cmp": 3.6, "na_cmp": 72, "sd_source": "printed",
+  "resp_flx": 41, "resp_n_flx": 81, "resp_cmp": 33, "resp_n_cmp": 78,
+  "resp_def": "Clinician CGI-I score 1 or 2 at the end of the acute phase (count given in the text for a post hoc subgroup); people without a rating counted as non-responders. Alternative, completely panic-free at last visit: 13/74 v 11/72.",
+  "p_printed": "0.12 for 20 mg v placebo (rank-based ANOVA); 0.006 for 10 mg; 0.02 for 10+20 mg pooled (F=6.08)",
+  "quote": "Table 2, p 1573 (checked on the page image): Total number of panic attacks(b): placebo 72, -2.5, 3.6; 10 mg 80, -4.1, 8.4; 20 mg 74, -3.6, 6.4; p 0.006, 0.12; 'b Rank-based analyses'. p 1573: 'among 51 patients given 10 mg/day of fluoxetine ... among 41 patients given 20 mg/day of fluoxetine ... among 33 patients given placebo' (all with CGI improvement 1 or 2). p 1572: '13 (17.6%) of the 74 patients in the 20-mg fluoxetine group; 11 (15.3%) of the 72'.",
+  "note": "Three arms: placebo 78, 10 mg 84, 20 mg 81. Only the 20 mg arm is used, by the 20 mg rule. If both doses are pooled: 165 randomised, change -3.86 (SD 7.49, N 154, computed by me), CGI response 92/165. The choice matters: only 10 mg and the post hoc pooled comparison are significant on this primary. Attack counts are very skewed and were tested on ranks; a t test on the printed mean and SD gives p=0.20 for 20 mg (printed 0.12) and 0.14 for 10 mg (printed 0.006), so mean and SD understate what the ranks show. The other primary, CGI-I at end point: 2.4 (1.2) N 74 v 2.7 (1.4) N 73, printed p=0.02 but p=0.16 from the printed numbers; the 10 mg arm has the same mean and SD (N 79) with printed p=0.19, so the result depends on the model (investigator and interaction terms). Placebo responders were removed in a lead-in."
+ },
+ {
+  "id": "Panic disorder :: Michelson 2001", "found": "yes",
+  "outcome_used": "Response: free of full panic attacks at end point (primary). Means: change in PDSS total, baseline to end point (12 weeks, last visit)", "same_as_task": true,
+  "n_flx": 90, "n_cmp": 90, "better": "lower", "kind": "change",
+  "mean_flx": -11.5, "sd_flx": 6.5, "na_flx": 90, "mean_cmp": -7.6, "sd_cmp": 6.3, "na_cmp": 90, "sd_source": "printed",
+  "resp_flx": 38, "resp_n_flx": 90, "resp_cmp": 25, "resp_n_cmp": 90,
+  "resp_def": "Panic-free (full panic attacks, patient diary) at end point; counts computed from the printed 42% and 28% of 90. At least 50% fewer attacks: 82% v 61% (74 v 55).",
+  "p_printed": "Panic-free p=0.02 (adjusted OR 2.29, 95% CI 1.14-4.59); PDSS F=6.93, p=0.009",
+  "quote": "Table 2, p 516 (checked on the page image): 'Proportion panic free ... 42% 28% 0.02'; 'PDSS overall score (reduction) ... -11.5 (6.5) -7.6 (6.3) 6.93 0.009'; 'Values are mean change from baseline (s.d.)'. p 515: 180 'were randomised to either fluoxetine (n=90) or placebo (n=90), had at least one visit following randomisation and were included in outcome analyses'.",
+  "note": "The PDSS numbers do not fit their own test: mean and SD give t=4.09, F=16.7, p=0.00007 (d=-0.61), while the paper prints F=6.93, p=0.009 (d about -0.39 if F is right). HAM-A likewise: F about 12 from the numbers, 2.23 printed, and F=2.23 cannot give the printed p=0.043. The printed SDs cannot be SEs (baseline SD is 3.4). A possible cause is the two-way ANOVA with site; the paper does not settle it. Treat d=-0.61 as possibly too large and test about -0.39 in a sensitivity analysis. The crude OR for panic-free is 1.90, below the printed adjusted 2.29. Dose 20 mg, up to 60 mg after week 6 for non-responders. Lilly trial, separate from Michelson 1998."
+ },
+ {
+  "id": "Social anxiety, adults :: Kobak 2002", "found": "yes",
+  "outcome_used": "Change in LSAS total, baseline to end point (last visit up to week 14)", "same_as_task": true,
+  "n_flx": 30, "n_cmp": 30, "better": "lower", "kind": "change",
+  "mean_flx": -22.60, "sd_flx": 23.25, "na_flx": 30, "mean_cmp": -23.37, "sd_cmp": 24.31, "na_cmp": 30, "sd_source": "printed",
+  "resp_flx": 12, "resp_n_flx": 30, "resp_cmp": 9, "resp_n_cmp": 30,
+  "resp_def": "CGI-I much or very much improved at end point (40% v 30%; the subgroup counts in the text also add to 12 and 9)",
+  "p_printed": "LSAS 0.901 (t[58]=0.12); CGI-I 0.417",
+  "quote": "Table 1, p 259: LSAS 81.90 (21.99), 59.30 (27.16), 22.60 (23.25) | 81.63 (17.47), 58.27 (24.01), 23.37 (24.31) | 0.77, 0.12, 0.901. p 260: 'much or very much improved at endpoint on fluoxetine (40%) or placebo (30%)'.",
+  "note": "The paper prints improvement as a positive number; the sign is reversed here. Placebo is slightly better. My numbers reproduce t=0.12, p=0.90, so these are SDs. Fluoxetine is two randomised arms of 15 (they differed only in the later continuation phase) treated as one. End-point scores: 59.30 (27.16) v 58.27 (24.01). LSAS and CGI-I response point in opposite directions, neither significant. High placebo response, single site, dropouts 5 v 7."
+ },
+ {
+  "id": "Social anxiety, adults :: Clark 2003", "found": "yes",
+  "outcome_used": "ADIS fear and avoidance, mean rating by independent assessor, post-treatment (16 weeks, LOCF)", "same_as_task": true,
+  "n_flx": 20, "n_cmp": 20, "better": "lower", "kind": "endpoint",
+  "mean_flx": 2.33, "sd_flx": 1.33, "na_flx": 19, "mean_cmp": 2.60, "sd_cmp": 1.57, "na_cmp": 20, "sd_source": "printed",
+  "resp_flx": null, "resp_n_flx": null, "resp_cmp": null, "resp_n_cmp": null, "resp_def": null,
+  "p_printed": "None for this pair. The three-group ANCOVA F(2, 55)=5.6, p<.01 is driven by cognitive therapy; fluoxetine and placebo share a subscript, i.e. no significant difference",
+  "quote": "Table 1, p 1062 (checked on the page image): 'Anxiety Disorders Interview Schedule, Fear and Avoidance' Pretreatment: fluoxetine 20, 3.07, 1.07; placebo 20, 3.10, 1.38. Posttreatment: cognitive therapy 20, 1.58a, 1.23; fluoxetine 19, 2.33b, 1.33; placebo 20, 2.60b, 1.57; F(2, 55) = 5.6**. p 1061: 'FLU + SE did not differ from PLA + SE.'",
+  "note": "Do not use the p<.01 in this row for fluoxetine v placebo. From my numbers p=0.57, d=-0.19. The third arm (cognitive therapy, 20) is left out. The paper gives no responder counts. One fluoxetine patient has no post-treatment ADIS (N 19). Both arms had weekly self-exposure homework. On the patient-rated LSAS there is no difference (56.16 (30.61) v 55.34 (31.17)). The authors developed the cognitive therapy that was tested."
+ },
+ {
+  "id": "Social anxiety, adults :: Davidson 2004 fluoxetine v placebo", "found": "yes",
+  "outcome_used": "BSPS by blinded independent evaluator, raw score at week 14, patients still in treatment", "same_as_task": true,
+  "n_flx": 57, "n_cmp": 60, "better": "lower", "kind": "endpoint",
+  "mean_flx": 20.8, "sd_flx": 13.2, "na_flx": 39, "mean_cmp": 26.7, "sd_cmp": 13.5, "na_cmp": 36, "sd_source": "printed",
+  "resp_flx": 29, "resp_n_flx": 57, "resp_cmp": 19, "resp_n_cmp": 60,
+  "resp_def": "CGI-I 1 or 2 by the independent evaluator, all randomised",
+  "p_printed": "BSPS week 14 P<.05 (mixed model, no exact p); response chi2(1)=4.46, P=.03",
+  "quote": "Table 2, p 1007 (checked on the page image): No. of subjects week 0: 57 (FLU), 60 (PBO); week 14: 39, 36. BSPS week 14: 20.8 (13.2), 26.7 (13.5). 'ITT sample, %' 50.9, 31.7. Abstract: '29 (50.9%) (FLU) ... 19 (31.7%) (PBO)'.",
+  "note": "The response counts reproduce the printed chi2 (4.46, p=0.035). The completer means give p=0.06, d=-0.44; the printed intention-to-treat effect size is 0.40 (95% CI 0.02 to 0.77) in favour of fluoxetine and may be the better number to pool. Heavy dropout: 39/57 and 36/60 left at week 14. The text says the ITT sample was n=265 but its arms add to 295. Completer response differs between table and text (placebo 38.9% v 40.5%). At baseline the fluoxetine arm was lower on the self-rated SPAI (97.5 v 112.0, P<.05), not on BSPS (38.4 v 37.3). Five-arm trial; these arms are not shared with the CBT comparison."
+ },
+ {
+  "id": "Social anxiety, adults :: Davidson 2004 fluoxetine added to group CBT", "found": "yes",
+  "outcome_used": "BSPS by blinded independent evaluator, raw score at week 14, patients still in treatment (CCBT/FLU v CCBT/PBO)", "same_as_task": true,
+  "n_flx": 59, "n_cmp": 59, "better": "lower", "kind": "endpoint",
+  "mean_flx": 21.6, "sd_flx": 12.6, "na_flx": 42, "mean_cmp": 20.5, "sd_cmp": 12.1, "na_cmp": 46, "sd_source": "printed",
+  "resp_flx": 32, "resp_n_flx": 59, "resp_cmp": 30, "resp_n_cmp": 59,
+  "resp_def": "CGI-I 1 or 2 by the independent evaluator, all randomised",
+  "p_printed": "None for this pair; at the final visit all active treatments 'did not differ from each other'",
+  "quote": "Table 2, p 1007 (checked on the page image): week 0: 59, 59; week 14: 42 (CCBT/FLU), 46 (CCBT/PBO). BSPS week 14: 21.6 (12.6), 20.5 (12.1). 'ITT sample, %' 54.2, 50.8. Abstract: '32 (54.2%) (CCBT/FLU), 30 (50.8%) (CCBT/PBO)'.",
+  "note": "The P values in the table compare each arm with placebo alone, not this pair. My p: BSPS 0.68 (d=+0.09, slightly against fluoxetine), response 0.71 (slightly for fluoxetine). The printed ITT effect sizes v placebo alone are 0.24 for CCBT/FLU and 0.52 for CCBT/PBO, i.e. about 0.28 against adding fluoxetine, more than the completer means suggest. The CBT-alone arm (no pill, 60) is not used. Baseline BSPS 39.1 v 37.6. Independent arms from the fluoxetine v placebo row, so no double counting."
+ },
+ {
+  "id": "Childhood anxiety :: Birmaher 2003", "found": "yes",
+  "outcome_used": "Response: CGI-I 1 or 2 at end of treatment (primary, LOCF). Means: PARS (5 items, clinician) at week 12, observed patients", "same_as_task": true,
+  "n_flx": 37, "n_cmp": 37, "better": "lower", "kind": "endpoint",
+  "mean_flx": 7.1, "sd_flx": 5.9, "na_flx": 28, "mean_cmp": 9.3, "sd_cmp": 4.8, "na_cmp": 31, "sd_source": "printed",
+  "resp_flx": 22, "resp_n_flx": 37, "resp_cmp": 13, "resp_n_cmp": 37,
+  "resp_def": "CGI-I 2 or less at end of treatment, LOCF; the paper uses 22/36 v 13/37 (one fluoxetine patient is missing from its denominator; counted here as non-responder)",
+  "p_printed": "Response chi2(1)=4.93, p=.03 (with 36); PARS time x treatment p=.05 in the text, 0.04 in Table 2; PARS main effect of treatment p=0.5",
+  "quote": "p 418: '61% (22/36) of patients taking fluoxetine and 35% (13/37) taking placebo had CGI-I <=2 (chi2 = 4.93, p = .03)'. Table 2, p 419 (checked on the page image): PARS fluoxetine 15.6 +/- 3.5 at week 0, 7.1 +/- 5.9 at week 12; placebo 14.9 +/- 3.5, 9.3 +/- 4.8.",
+  "note": "The N at week 12 is not printed beside the PARS means. 28 and 31 are the completers (Table 1), and the week 12 CGI-I percentages in the same table (75.0% = 21/28, 38.7% = 12/31) fit them exactly. With these N the PARS difference has p=0.12 (d=-0.41): the printed p is for the slope over time, not for week 12. With 22/37 the response p is 0.036, with 22/36 it is 0.026 as printed. The completer response (75% v 38.7%) must not be used as intention to treat. Baseline imbalance: separation anxiety 35% v 60% (p=.04), a subgroup that showed little benefit. Five fluoxetine patients and no placebo patient left for disinhibition. The same nurses rated outcome and side effects."
+ },
+ {
+  "id": "Childhood anxiety :: Beidel 2007", "found": "yes",
+  "outcome_used": "CGI-I 1 or 2 by blinded independent evaluator at week 12 (LOCF)", "same_as_task": true,
+  "n_flx": 41, "n_cmp": 37, "better": "lower", "kind": "endpoint",
+  "mean_flx": null, "sd_flx": null, "na_flx": null, "mean_cmp": null, "sd_cmp": null, "na_cmp": null, "sd_source": "none",
+  "resp_flx": 12, "resp_n_flx": 33, "resp_cmp": 2, "resp_n_cmp": 32,
+  "resp_def": "CGI-I 1 or 2 (responding is good); counts computed from 36.4% and 6.3%. Denominator = children who had at least one treatment session, NOT everyone randomised",
+  "p_printed": "chi2(1)=8.72, p<.005",
+  "quote": "p 1627: treatment responders 'fluoxetine (36.4% ...) or placebo (6.3% ...) ... significantly more treatment responders for fluoxetine than placebo (chi2[df = 1] = 8.72; p < .005)'. p 1624: '33 received fluoxetine, and 32 received pill placebo'; 'Fifteen subjects (11%) dropped out after randomization but before the first treatment session, including five children randomized to placebo and eight to fluoxetine'.",
+  "note": "Randomised numbers are not printed by arm. 41 and 37 are minimum counts (33+8, 32+5); two more children in the pill groups refused the capsules and were removed, arm not stated, so the true totals are 41-43 and 37-39. With everyone randomised: about 12/41 v 2/37. The follow-up section speaks of 'all 35 youths randomized to placebo', which contradicts both 32 and 37 or more. Parents withdrew children after learning they were in a pill group. My chi2 is 8.72, as printed. With 2 placebo responders the OR (8.6) is very imprecise. No CGI-I mean is printed. Continuous measures if wanted (Table 2, post-treatment, N 33/32): CGI-Severity 3.7 (1.1) v 4.1 (0.9), significant by the table letters but 'not significant' in the text (my p=0.11); child-rated SPAI-C 15.6 (11.0) v 19.5 (11.0), my p=0.16, printed p<.05 after adjustment. Third arm (behaviour therapy, 57) not used; six children were placed in it without randomisation. Stopped early."
+ },
+ {
+  "id": "Childhood anxiety :: Black 1994", "found": "yes",
+  "outcome_used": "Clinician CGI change in mutism, overall, week 12: responders (much or markedly improved)", "same_as_task": true,
+  "n_flx": 6, "n_cmp": 9, "better": "lower", "kind": "endpoint",
+  "mean_flx": null, "sd_flx": null, "na_flx": null, "mean_cmp": null, "sd_cmp": null, "na_cmp": null, "sd_source": "none",
+  "resp_flx": 3, "resp_n_flx": 6, "resp_cmp": 4, "resp_n_cmp": 9,
+  "resp_def": "Clinician mutism change rated markedly or much improved at end of treatment (responding is good)",
+  "p_printed": "chi2=0.05, NS; repeated-measures drug x time F(2,26)=0.46, NS",
+  "quote": "Table 3, p 1004 (checked on the page image): 'Clinician mutism change' fluoxetine (N = 6) 3, placebo (N = 9) 4, 0.05, NS. Table 2, p 1003: 'Mutism CGI change, overall' 15, 0.46, 2,26, NS.",
+  "note": "No end-of-treatment means or SDs are printed for the efficacy ratings. The rater matters: parents rated mutism response 4/6 v 1/9 (printed p=.03, but Fisher exact p=0.09), clinician 3/6 v 4/9, teacher 4/6 v 4/9; clinician global change 5/6 v 4/9. The abstract leads with the parent result. My chi2 is 0.045, as printed. Only 15 children with selective mutism, all also with social phobia or avoidant disorder. Dose 0.6 mg/kg/day (mean 21.4 mg, range 12-27), so some were below 20 mg. No primary outcome named among 29 rating scales. Change is rated from before a 2-week placebo lead-in. The fluoxetine group was somewhat more severe at baseline."
+ },
+ {
+  "id": "Bulimia :: FBNC 1992", "found": "partly",
+  "outcome_used": "Binge-eating episodes per week at end point (LOCF, 8 weeks): people with at least 50% fewer episodes, 20 mg and 60 mg arms combined", "same_as_task": true,
+  "n_flx": 258, "n_cmp": 129, "better": "lower", "kind": "change",
+  "mean_flx": null, "sd_flx": null, "na_flx": null, "mean_cmp": null, "sd_cmp": null, "na_cmp": null, "sd_source": "none",
+  "resp_flx": 143, "resp_n_flx": 258, "resp_cmp": 55, "resp_n_cmp": 129,
+  "resp_def": "At least 50% fewer binge-eating episodes per week at last visit. Counts computed from printed percentages: 60 mg 63% of 127 = 80, 20 mg 49% of 128 = 63, placebo 43% of 127 = 55 (54 also rounds to 43%); people without a follow-up visit counted as non-responders",
+  "p_printed": "Binge eating: 60 mg v placebo P<.001; 20 mg v placebo P=.538 (percentage change) and P=.453 (response grade); 60 v 20 mg P=.003. No test of the two doses combined",
+  "quote": "p 141: 'median reductions of 67%, 45%, and 33%, respectively, in binge-eating episodes per week'; 'responders (>=50% improvement) in the 60-mg/d fluoxetine, 20-mg/d fluoxetine, and placebo treatment groups were 63%, 49%, and 43%, respectively, for binge-eating episodes per week, and 57%, 45%, and 26%, respectively, for vomiting episodes per week'. N analysed 127 (placebo), 128 (20 mg), 127 (60 mg): Table 2, p 143, and Fig 1, p 142 (page image).",
+  "note": "No post-treatment mean or SD is printed, only median percentage changes and percentages of responders; the Cochrane review on file (10.1002/14651858.cd003391) also says this trial reported only medians and left it out of its analysis of means. The dose choice matters: 60 mg alone 80/129 v 55/129 (OR about 2.2), 20 mg alone 63/129 v 55/129 (OR about 1.3). Combined, my p is 0.02. The other co-primary, vomiting, shows more: 60 mg 72, 20 mg 58, placebo 33 responders (of 127, 128, 127), although 67 people who did not vomit at baseline could not improve. Fewer binges at baseline in the 20 mg arm (8 v 11 v 11 a week). Left early: placebo 48, 20 mg 30, 60 mg 39. At week 8 itself binge eating did not differ for 60 mg (P=.189). Placebo responders were removed before randomisation."
+ },
+ {
+  "id": "Bulimia :: Goldstein 1995", "found": "partly",
+  "outcome_used": "Vomiting episodes per week, change from baseline to end point (LOCF, 16 weeks): printed only as medians; responders with at least 50% fewer episodes", "same_as_task": true,
+  "n_flx": 296, "n_cmp": 102, "better": "lower", "kind": "change",
+  "mean_flx": null, "sd_flx": null, "na_flx": 290, "mean_cmp": null, "sd_cmp": null, "na_cmp": 100, "sd_source": "none",
+  "resp_flx": 154, "resp_n_flx": 296, "resp_cmp": 35, "resp_n_cmp": 102,
+  "resp_def": "At least 50% fewer vomiting episodes per week at last visit; counts computed from 53.1% of 290 and 35.0% of 100; people without a follow-up visit counted as non-responders",
+  "p_printed": "Absolute change F(1,360)=12.47, P<0.0005 (ranks); percentage change F=14.73, P<0.0001; response chi2=9.737, P=0.002",
+  "quote": "p 663 (checked on the page image): 'The 290 fluoxetine-treated and 100 placebo-treated patients ... had an absolute median change (and range) in number of vomiting episodes per week from baseline to endpoint of -4 (-64, 34) and -2 (-55, 58) [F(1,360) = 12.47, P<0.0005]'; 'at least a 50% improvement in number of vomiting (53.1 v. 35.0%, chi2 = 9.737, d.f. = 1, P = 0.002)'; odds ratio '2.10 (1.31, 3.37) for vomiting'.",
+  "note": "No mean or SD is printed. The medians (-4 v -2) must not be entered as means: the data are very skewed and the test is on ranks. If a standardised difference is needed, F(1,360)=12.47 with N 290/100 gives d of about -0.41 on ranked data (derived by me, not printed). My chi2 for 154/290 v 35/100 is 9.76 and the OR 2.10, matching the paper. Remission of vomiting 19.0% v 12.0%. Binge-eating response 51.4% v 36.0%. Allocation 3:1, 60 mg only. Many and uneven dropouts: completed 59.5% v 48.0%; left for lack of effect 7.8% v 25.5%. Placebo responders were removed in a 2-week lead-in. The Cochrane review on file (cd003391) appears to list this trial as 'Wheadon 1992a' (its arm totals fit 296 and 102): avoid counting it twice."
+ },
+ {
+  "id": "Relapse prevention, other :: Michelson 1998 continuation phase", "found": "yes",
+  "outcome_used": "Relapse over the 24-week continuation phase (CGI-I 4 or more at two consecutive visits), acute-phase fluoxetine responders randomised again", "same_as_task": true,
+  "n_flx": 38, "n_cmp": 50, "better": "lower", "kind": "endpoint",
+  "mean_flx": null, "sd_flx": null, "na_flx": null, "mean_cmp": null, "sd_cmp": null, "na_cmp": null, "sd_source": "none",
+  "resp_flx": 1, "resp_n_flx": 38, "resp_cmp": 4, "resp_n_cmp": 50,
+  "resp_def": "RELAPSED (fewer is better): CGI-I worsened to 4 or more at two consecutive visits",
+  "p_printed": "Relapse: 'the difference was not statistically significant', no p printed. CGI-I repeated measures: group p=0.20, group x week p=0.05",
+  "quote": "p 1574: 'Eighty-eight patients who responded to fluoxetine treatment entered the continuation phase (38 were randomly assigned to continued fluoxetine and 50 to placebo) ... Four patients randomly reassigned to placebo treatment and one patient in the continued fluoxetine group relapsed during continuation treatment.'",
+  "note": "Only 5 events: OR 0.31, Fisher p=0.38. The 32 placebo responders who stayed on placebo (1 relapse) were not randomised again and must not be added to the placebo arm. The fluoxetine arm mixes 10 mg and 20 mg (people kept their acute dose) with no split given, so the 20 mg rule cannot be applied. Dropout is reported by arm only for adverse events (2/38 v 4/50), so relapses may be undercounted. Same people as the acute-phase row in the panic pool, selected as responders. CGI-I at week 34 (least-square mean, SE): fluoxetine 1.75 (0.22) v placebo 2.23 (0.20), p=0.11. The text calls the group-by-week interaction not significant; Table 4 prints p=0.05."
+ }
+]

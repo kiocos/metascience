@@ -1,0 +1,53 @@
+id,outcome
+A01,Adult depression: symptoms after 6 to 12 weeks
+A02,Depression in children and teenagers: symptoms
+A03,Depression over 60: symptoms
+A04,Dysthymia and minor depression: symptoms
+A05,Depression with physical illness: symptoms
+A06,Depression with alcohol or drug problems: mood
+A07,"Staying well after depression: relapse, responders randomised to go on or stop"
+A08,Bipolar depression: fluoxetine added to olanzapine v olanzapine alone
+A09,Bipolar depression: fluoxetine alone
+A10,"OCD, adults and children: symptoms"
+A11,Body dysmorphic disorder: symptoms
+A12,Panic disorder: symptoms or attacks
+A13,Social anxiety in adults: symptoms
+A14,PTSD: symptoms
+A15,Staying well after PTSD: relapse
+A16,Childhood anxiety: symptoms
+A17,Hypochondriasis: responders
+A18,"Bulimia: binges, vomiting or response"
+A19,Binge eating disorder: binges
+A20,Anorexia: weight and staying well
+A21,Premenstrual dysphoria: symptoms
+A22,Autism: repetitive behaviour
+A23,"Schizophrenia: negative symptoms, added to other drugs"
+A24,Alcohol: drinking
+A25,Impulsive aggression: symptoms
+B01,"After a stroke, given to everyone: independence at 6 months"
+B02,"After a stroke, given to everyone: new depression by 6 months"
+B03,After a stroke: fractures within 6 months
+B04,Fibromyalgia: pain or well-being
+B05,Premature ejaculation: time
+B06,Migraine: attacks or pain
+B07,Chronic fatigue syndrome: fatigue
+B08,Stopping smoking: abstinent at 6 months or later
+B09,Obesity: weight after 6 months or more
+B10,"Quality of life or daily functioning, judged by patients or parents, all conditions"
+B11,"Daily functioning, judged by clinicians, all conditions"
+B12,Leaving because of side effects
+B13,Leaving for any reason (fluoxetine v placebo)
+B14,Nausea
+B15,Insomnia
+B16,Sleepiness
+B17,Sexual problems in adults
+B18,Suicidal thoughts or acts under 18 (trials of depression mostly)
+B19,"Serious adverse events under 18 with depression, double-blind phase"
+B20,Suicidal thoughts or acts in adults
+B21,Pregnancy: heart defects in the child
+B22,Bleeding in the gut
+B23,Low blood sodium
+B24,Fluoxetine v venlafaxine in adult depression: response
+B25,Fluoxetine v sertraline: response
+B26,Fluoxetine v escitalopram: response
+B27,Fluoxetine v amitriptyline: leaving because of side effects

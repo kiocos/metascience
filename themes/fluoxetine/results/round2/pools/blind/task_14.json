@@ -1,0 +1,92 @@
+[
+ {
+  "id": "Pain and fibromyalgia :: 10.1097--00000539-199608000-00029 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1097--00000539-199608000-00029",
+  "trial": "Rani 1996",
+  "comparison": "fluoxetine v placebo; ibuprofen or diclofenac, physiotherapy; chloroquine or sulfasalazine in rheumatoid arthritis",
+  "outcome": "pain intensity score 0-3",
+  "weeks": "4"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1097--jcp.0b013e3180333ed5 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1097--jcp.0b013e3180333ed5",
+  "trial": "Atkinson 2007",
+  "comparison": "fluoxetine v placebo; non-opioid painkillers allowed",
+  "outcome": "pain intensity, Descriptor Differential Scale, mean of weeks 4-12",
+  "weeks": "12"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.3109--03009749409103725 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.3109--03009749409103725",
+  "trial": "Wolfe 1994",
+  "comparison": "fluoxetine v placebo; NSAIDs and paracetamol allowed",
+  "outcome": "pain, self-rated 0-3",
+  "weeks": "6"
+ },
+ {
+  "id": "Premature ejaculation :: 10.1016--s0022-5347(01)62078-0 :: 0",
+  "pool": "Premature ejaculation",
+  "paper": "10.1016--s0022-5347(01)62078-0",
+  "trial": "Yilmaz 1999",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "intravaginal ejaculation latency, minutes",
+  "weeks": "4"
+ },
+ {
+  "id": "Premature ejaculation :: 10.1016--s0022-5347(01)63940-5 :: 0",
+  "pool": "Premature ejaculation",
+  "paper": "10.1016--s0022-5347(01)63940-5",
+  "trial": "Kim 1998",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "intravaginal ejaculation latency, minutes",
+  "weeks": "4"
+ },
+ {
+  "id": "Premature ejaculation :: 10.1159--000112607 :: 0",
+  "pool": "Premature ejaculation",
+  "paper": "10.1159--000112607",
+  "trial": "Mattos 2008",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "intravaginal ejaculation latency, seconds (stopwatch, mean of weeks 3-12)",
+  "weeks": "12"
+ },
+ {
+  "id": "Premature ejaculation :: PMID8863556 :: 0",
+  "pool": "Premature ejaculation",
+  "paper": "PMID8863556",
+  "trial": "Kara 1996",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "time to ejaculation during intercourse",
+  "weeks": ""
+ },
+ {
+  "id": "Premature ejaculation :: PMID9472846 :: 0",
+  "pool": "Premature ejaculation",
+  "paper": "PMID9472846",
+  "trial": "Haensel 1998",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "latency to ejaculation, men with premature ejaculation (with or without erection problems)",
+  "weeks": "4"
+ },
+ {
+  "id": "Premature ejaculation :: PMID9690692 :: 0",
+  "pool": "Premature ejaculation",
+  "paper": "PMID9690692",
+  "trial": "Waldinger 1998",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "time to ejaculation by stopwatch (geometric mean, seconds)",
+  "weeks": "6"
+ },
+ {
+  "id": "Premenstrual dysphoria :: 10.1007--s43032-019-00080-x :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1007--s43032-019-00080-x",
+  "trial": "Shehata 2020",
+  "comparison": "fluoxetine v placebo; drospirenone 3 mg + ethinylestradiol 0.03 mg contraceptive, 21/7",
+  "outcome": "improved PMS in the 6th cycle (primary); means are the premenstrual DRSP total in the same cycle",
+  "weeks": "26"
+ }
+]

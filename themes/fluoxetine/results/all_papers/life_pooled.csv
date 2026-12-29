@@ -1,0 +1,14 @@
+rated_by,who,trials,g,lo,hi,i2,names
+patients or parents,all,22,0.2696,0.165,0.3741,31.6138,"McGrath 2000; Nemeroff & Thase 2007; Tollefson 1995 (SF-36: Heiligenstein 1995); TADS 2004 (reanalysis 2025); YoDA-C 2019; Judd 2004; Rabkin 1999; Fisch 2003; Razavi 1996; Kobak 2002; Connor 1999; Hertzberg 2000; Martenyi 2002, veterans only; Michelson 1998; Michelson 2001; Geller 2001; Liebowitz 2002; Phillips 2002; Miner 2002; Cohen 2002; Walsh 2006; Devlin 2005"
+patients or parents,"all, without selectively printed results",20,0.2263,0.1433,0.3092,0.0,Nemeroff & Thase 2007; Tollefson 1995 (SF-36: Heiligenstein 1995); TADS 2004 (reanalysis 2025); YoDA-C 2019; Judd 2004; Rabkin 1999; Fisch 2003; Razavi 1996; Kobak 2002; Connor 1999; Hertzberg 2000; Michelson 1998; Michelson 2001; Geller 2001; Liebowitz 2002; Phillips 2002; Miner 2002; Cohen 2002; Walsh 2006; Devlin 2005
+patients or parents,depression,5,0.1935,0.0296,0.3574,0.0,Nemeroff & Thase 2007; Tollefson 1995 (SF-36: Heiligenstein 1995); TADS 2004 (reanalysis 2025); YoDA-C 2019; Judd 2004
+patients or parents,physical illness,3,0.1318,-0.1225,0.3861,0.0,Rabkin 1999; Fisch 2003; Razavi 1996
+patients or parents,"anxiety, OCD, PTSD",8,0.3678,0.1721,0.5634,0.0,Kobak 2002; Connor 1999; Hertzberg 2000; Michelson 1998; Michelson 2001; Geller 2001; Liebowitz 2002; Phillips 2002
+patients or parents,premenstrual dysphoria,2,0.324,0.1227,0.5252,0.0,Miner 2002; Cohen 2002
+patients or parents,eating disorders,2,-0.0739,-0.3521,0.2042,0.0,Walsh 2006; Devlin 2005
+"clinicians (GAF, CGAS and similar)",all,13,0.3161,0.1547,0.4776,30.8766,Emslie 1997; Emslie 2002; TADS 2004 (reanalysis 2025); YoDA-C 2019; Judd 2004; Vanelle 1997; Cornelius 1997; Findling 2009; Phillips 2002; Kobak 2002; Birmaher 2003; Beidel 2007; Goff 1995
+"clinicians (GAF, CGAS and similar)","all, without selectively printed results",13,0.3161,0.1547,0.4776,30.8766,Emslie 1997; Emslie 2002; TADS 2004 (reanalysis 2025); YoDA-C 2019; Judd 2004; Vanelle 1997; Cornelius 1997; Findling 2009; Phillips 2002; Kobak 2002; Birmaher 2003; Beidel 2007; Goff 1995
+"clinicians (GAF, CGAS and similar)",depression,8,0.2473,0.0892,0.4055,0.0,Emslie 1997; Emslie 2002; TADS 2004 (reanalysis 2025); YoDA-C 2019; Judd 2004; Vanelle 1997; Cornelius 1997; Findling 2009
+"clinicians (GAF, CGAS and similar)","anxiety, OCD, PTSD",4,0.5602,-0.118,1.2384,63.0007,Phillips 2002; Kobak 2002; Birmaher 2003; Beidel 2007
+"clinicians (GAF, CGAS and similar)",schizophrenia,1,0.0274,-0.585,0.6398,,Goff 1995
+patients: 'much or very much better' (risk ratio),all,7,1.4512,1.1705,1.7992,21.4938,Byerley 1988; Heiligenstein 1994; Nemeroff & Thase 2007; Tollefson 1995; Kobak 2002; Phillips 2002; Geller 2001 | 292/634 v 184/596

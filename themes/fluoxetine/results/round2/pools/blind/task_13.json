@@ -1,0 +1,119 @@
+[
+ {
+  "id": "Youth depression :: 10.1089--cap.2013.0096 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.1089--cap.2013.0096",
+  "trial": "Emslie 2014 (duloxetine fixed dose, F1J-MC-HMCL)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "CDRS-R total",
+  "weeks": "10"
+ },
+ {
+  "id": "Youth depression :: 10.1089--cap.2013.0146 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.1089--cap.2013.0146",
+  "trial": "Atkinson 2014 (duloxetine flexible dose, F1J-MC-HMCK)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "CDRS-R total",
+  "weeks": "10"
+ },
+ {
+  "id": "Youth depression :: 10.1089--cap.2017.0100 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.1089--cap.2017.0100",
+  "trial": "Weihs 2018",
+  "comparison": "fluoxetine v placebo; none (formal psychotherapy not allowed)",
+  "outcome": "CDRS-R total",
+  "weeks": "8"
+ },
+ {
+  "id": "Youth depression :: 10.1089--cap.2019.0176 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.1089--cap.2019.0176",
+  "trial": "Findling 2020 (vilazodone)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "CDRS-R total, change to week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Youth depression :: 10.1016--j.jaacop.2024.11.002 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.1016--j.jaacop.2024.11.002",
+  "trial": "Huss 2025 (vortioxetine, children)",
+  "comparison": "fluoxetine v placebo; brief psychosocial intervention in all",
+  "outcome": "CDRS-R total, change from randomisation to week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Youth depression :: 10.1089--cap.2023.0080 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.1089--cap.2023.0080",
+  "trial": "LVM-MD-11",
+  "comparison": "fluoxetine v placebo; none; psychotherapy stopped a month before",
+  "outcome": "CDRS-R total, change to week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Youth depression :: 10.1089--cap.2023.0080 :: 1",
+  "pool": "Youth depression",
+  "paper": "10.1089--cap.2023.0080",
+  "trial": "LVM-MD-14",
+  "comparison": "fluoxetine v placebo; none; psychotherapy stopped a month before",
+  "outcome": "CDRS-R total, change to week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1002--art.1780391111 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1002--art.1780391111",
+  "trial": "Goldenberg 1996",
+  "comparison": "fluoxetine v placebo; none; paracetamol allowed",
+  "outcome": "patient global well-being VAS (0-100, high = worse), the measure of the sample size calculation",
+  "weeks": "6"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1002--art.1780391111 :: 1",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1002--art.1780391111",
+  "trial": "Goldenberg 1996",
+  "comparison": "fluoxetine v placebo; amitriptyline 25 mg in both",
+  "outcome": "patient global well-being VAS (0-100, high = worse)",
+  "weeks": "6"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1016--j.pnpbp.2009.08.013 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1016--j.pnpbp.2009.08.013",
+  "trial": "Luo 2009",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "MOSPM total pain score (Medical Outcomes Study Pain Measures)",
+  "weeks": "8"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1016--s0002-9343(01)01089-0 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1016--s0002-9343(01)01089-0",
+  "trial": "Arnold 2002 (fibromyalgia)",
+  "comparison": "fluoxetine v placebo; paracetamol and NSAIDs continued",
+  "outcome": "FIQ total score, 0-80 (first of two primary outcomes)",
+  "weeks": "12"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1016--s0002-9343(01)01089-0 :: 1",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1016--s0002-9343(01)01089-0",
+  "trial": "Arnold 2002 (fibromyalgia)",
+  "comparison": "fluoxetine v placebo; paracetamol and NSAIDs continued",
+  "outcome": "FIQ pain item, 0-10 (second primary outcome)",
+  "weeks": "12"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1056--nejm199205073261904 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1056--nejm199205073261904",
+  "trial": "Max 1992",
+  "comparison": "fluoxetine v placebo; usual diabetes treatment",
+  "outcome": "Pain diary score, change to week 6",
+  "weeks": "6"
+ }
+]

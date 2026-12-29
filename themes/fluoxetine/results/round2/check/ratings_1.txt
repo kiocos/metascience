@@ -1,0 +1,24 @@
+10.1097--00004850-199300840-00026	ROBINS-I	Three types of early termination of antidepressant drug treatment.
+10.1089--cap.2014.0076	RoB2	Acute and longer-term safety results from a pooled analysis of duloxetine studies for the 
+10.1007--s11064-020-03225-6	AMSTAR2	The Association Between Antidepressant Effect of SSRIs and Astrocytes: Conceptual Overview
+10.18502--fid.v16i4.2084	RoB2	A Comparative Study of Low-Level Laser Therapy and Transcutaneous Electrical Nerve Stimula
+10.1176--ajp.154.9.1293	RoB2	Addition of desipramine to serotonin reuptake inhibitors in treatment-resistant obsessive-
+10.1176--appi.ajp.2009.08111620	RoB2	The Treatment for Adolescents With Depression Study (TADS): outcomes over 1 year of natura
+10.1176--appi.ajp.2008.08070976	RoB2	Predictors of spontaneous and systematically assessed suicidal adverse events in the treat
+10.1097--00002826-199417001-00007	RoB2	Moclobemide versus fluoxetine for major depressive episodes.
+10.1177--00912700122009746	RoB2	Effect of fluoxetine on carvedilol pharmacokinetics, CYP2D6 activity, and autonomic balanc
+10.1016--s0893-133x(01)00314-1	ROBINS-I	Fluoxetine and sleep EEG: effects of a single dose, subchronic treatment, and discontinuat
+10.1186--s12872-024-04280-5	ROBINS-I	The association between the fluoxetine use and the occurrence of coronary heart disease: a
+10.1016--s0895-4356(02)00568-1	AMSTAR2	Systematic review of the epidemiologic and trial evidence of an association between antide
+10.1038--s41380-021-01021-4	ROBINS-I	Association between antidepressant use and reduced risk of intubation or death in hospital
+10.1080--10673220303950	RoB2	Efficacy of combined therapy and pharmacotherapy for depressed patients with or without pe
+10.1007--bf03327538	ROBINS-I	Temperament and character inventory and pharmacotherapeutic outcome in bulimia nervosa.
+10.1111--j.1600-0447.1993.tb03370.x	RoB2	A comparison of fluoxetine and imipramine in the treatment of outpatients with major depre
+10.2105--ajph.2011.300422	RoB2	Directly observed antidepressant medication treatment and HIV outcomes among homeless and 
+10.2165--00003495-200161150-00006	AMSTAR2	Once-weekly fluoxetine.
+10.1007--s00228-022-03303-4	AMSTAR2	Selective serotonin reuptake inhibitors in the treatment of depression, anxiety, and post-
+10.3389--fneur.2017.00307	AMSTAR2	Adverse Effects of Antidepressants for Chronic Pain: A Systematic Review and Meta-analysis
+10.1016--j.jad.2023.07.082	AMSTAR2	Effectiveness of atypical antipsychotics for unipolar and bipolar depression in adolescent
+10.1016--j.drugalcdep.2020.108193	AMSTAR2	A systematic review and meta-analysis of medications for stimulant use disorders in patien
+10.1016--0278-5846(88)90045-0	ROBINS-I	Effects of antidepressants on thinking styles in depressed inpatients.
+10.1176--ajp.143.11.1496a	RoB2	Fluoxetine-induced weight loss in overweight, nondepressed subjects.

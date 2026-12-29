@@ -1,0 +1,33 @@
+row,paper,trial,population,comparator,dose_mg,weeks,term
+1778,10.1001--archpedi.161.11.1026,Riggs 2007,youth,placebo,20,16,suicide attempt
+1746,10.1001--archpsyc.1997.01830200024004,Cornelius 1997,adults,placebo,20-40,12,left because of side effects
+242,10.1001--jamapsychiatry.2015.2235,Lam 2016,adults,placebo,20,8,other:irritability
+2622,10.1002--mds.870120319,Como 1997,physical illness,placebo,20,17,insomnia
+2619,10.1002--mds.870120319,Como 1997,physical illness,placebo,20,17,left for any reason
+1314,10.1016--0924-977x(93)90266-o,Montgomery 1993,adults,placebo,"20, 40 and 60",8,anxiety
+184,10.1016--j.jpsychires.2005.07.009,Nemeroff & Thase 2007,adults,placebo,20-60 (mean 41),6,fatigue
+3350,10.1016--s0022-5347(01)62078-0,Yilmaz 1999,adults,placebo,20,4,left because of side effects
+3040,10.1016--s0140-6736(96)91345-8,Vercoulen 1996,physical illness,placebo,20,8,tremor
+1784,10.1016--s0376-8716(00)00208-8,Schmitz 2001,adults,placebo,40,12,left for any reason
+729,10.1016--s1474-4422(20)30207-6,AFFINITY 2020,physical illness,placebo,20,26,other:symptomatic hypoglycaemia
+1392,10.1023--a~1009076231175,Hertzberg 2000,adults,placebo,10-60 (mean 48),12,other:activation leading to leaving
+1562,10.1038--oby.2005.126,Devlin 2005,adults,placebo,60 (mean 52),20,left because of side effects
+1505,10.1055--s-2007-1014424,Fichter 1991,adults,placebo,60,5,left because of no effect
+3048,10.1093--europace--euj041,Theodorakis 2006,physical illness,placebo,20,26,left for any reason
+790,10.1097--00004583-200210000-00010,Emslie 2002,youth,placebo,20 (10 in week 1),9,mania
+3595,10.1097--00042192-200512010-00006,Suvanto-Luukkonen 2005,adults,placebo,10-30,39,left because of no effect
+456,10.1097--01.jcp.0000132442.35478.3c,Rabkin 2004,physical illness,placebo,20-60 (mean 34),8,left for any reason
+440,10.1097--01.jcp.0000132442.35478.3c,Rabkin 2004,physical illness,placebo,20-60 (mean 34),8,nausea
+3434,10.1111--j.1464-5491.1995.tb00505.x,Connolly 1995,elderly,placebo,60,26,left because of side effects
+2937,10.1111--nmo.12313,Ostovaneh 2014,physical illness,placebo,20,6,left because of side effects
+531,10.1161--01.str.0000190892.93663.e2,Choi-Kwon 2006,physical illness,placebo,20,13,fatigue
+736,10.1176--ajp.152.12.1765,Lam 1995,adults,placebo,20,5,left because of side effects
+1328,10.1176--ajp.155.11.1570,Michelson 1998 acute phase,adults,placebo,20,10,left because of no effect
+164,10.1176--appi.ajp.157.3.344,McGrath 2000,adults,placebo,20-60 (mean 51),10,left for any reason
+374,10.1192--bjp.170.4.345,Vanelle 1997,adults,placebo,20,13,left for any reason
+1442,10.1192--bjp.185.1.31,Simeon 2004,adults,placebo,10-60 (mean 48),10,dizziness
+1438,10.1192--bjp.185.1.31,Simeon 2004,adults,placebo,10-60 (mean 48),10,nausea
+420,10.2190--wq33-m54t-xn7l-v8mx,Blumenfield 1997,physical illness,placebo,20,8,other:rhinitis
+405,10.2190--wq33-m54t-xn7l-v8mx,Blumenfield 1997,physical illness,placebo,20,8,dizziness
+1550,10.4088--jcp.v63n1113,Arnold 2002,adults,placebo,20-80 (mean final 71),6,left for any reason
+1552,10.4088--jcp.v63n1113,Arnold 2002,adults,placebo,20-80 (mean final 71),6,left because of no effect

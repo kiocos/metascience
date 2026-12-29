@@ -1,0 +1,30 @@
+row,paper,trial,population,comparator,dose_mg,weeks,term
+1129,10.1001--archpsyc.1994.03950070051010,Tollefson 1994 (two trials pooled),adults,placebo,"20, 40 and 60",13,headache
+1133,10.1001--archpsyc.1994.03950070051010,Tollefson 1994 (two trials pooled),adults,placebo,"20, 40 and 60",13,decreased appetite
+948,10.1001--jamapsychiatry.2013.1969,Jarrett 2013,adults,placebo,10-40,35,suicidal event
+3509,10.1002--j.1550-8528.1996.tb00247.x,Daubresse 1996,physical illness,placebo,60,8,left because of side effects
+352,10.1007--s00406-004-0532-z,Bjerkenstedt 2005,adults,placebo,20,4,left for any reason
+3517,10.1016--0026-0495(95)90077-2,Breum 1995,physical illness,placebo,60,52,other:gastroenteritis
+1771,10.1016--j.drugalcdep.2010.05.010,Cornelius 2010,youth,placebo,10-20,12,serious side effect
+2060,10.1016--s0002-9343(01)01089-0,Arnold 2002,adults,placebo,"10-80, mean 45",12,left because of no effect
+124,10.1016--s0165-0327(99)00067-1,Rudolph & Feiger 1999,adults,placebo,20-60 (mean 47),8,left because of no effect
+547,10.1016--s1474-4422(10)70314-8,FLAME 2011 (Chollet),physical illness,placebo,20,13,other:any digestive disorder
+1350,10.1037--0022-006x.71.6.1058,Clark 2003,adults,placebo,60 (all but one patient),16,left because of side effects
+2043,10.1046--j.1526-4610.1999.3910716.x,d'Amato 1999,adults,placebo,20,26,fatigue
+1991,10.1093--ajcn--62.6.1181,Spring 1995,adults,placebo,40,14,left for any reason
+1382,10.1097--00004583-199409000-00010,Black 1994,youth,placebo,0.6 mg/kg (mean maximum 21.4),12,left for any reason
+1384,10.1097--00004583-199409000-00010,Black 1994,youth,placebo,0.6 mg/kg (mean maximum 21.4),12,other:dose reduced because of side effects
+50,10.1097--00004850-198904000-00004,Feighner 1989,adults,placebo,20-80,6,blurred vision
+48,10.1097--00004850-198904000-00004,Feighner 1989,adults,placebo,20-80,6,nervousness
+492,10.1097--00006842-200011000-00007,Strik 2000,physical illness,placebo,20-60 (mean 47),25,left for any reason
+1908,10.1111--j.1365-2036.2005.02566.x,Vahedi 2005,adults,placebo,20,12,diarrhoea
+385,10.1111--j.1600-0447.1996.tb09850.x,Razavi 1996,physical illness,placebo,20,5,left because of side effects
+3054,10.1136--jnnp.2007.139345,Mostert 2008,physical illness,placebo,20,24,insomnia
+1501,10.1176--ajp.147.7.876,Marcus 1990,adults,placebo,60,52,left because of no effect
+1149,10.1176--ajp.154.9.1261,Jenike 1997,adults,placebo,80 (mean maximum 77.9),10,left for any reason
+361,10.1176--ajp.161.10.1864,Judd 2004,adults,placebo,10-20,12,left because of no effect
+673,10.1176--jnp.9.4.591,Auchus 1997,elderly,placebo,20,6,left for any reason
+674,10.1176--jnp.9.4.591,Auchus 1997,elderly,placebo,20,6,left because of side effects
+1534,10.1192--bjp.166.5.660,Goldstein 1995,adults,placebo,60,16,left for any reason
+1386,10.1192--bjp.175.1.17,Connor 1999,adults,placebo,10-60 (median 30),12,left for any reason
+2015,10.3109--03009749409103725,Wolfe 1994,adults,placebo,20,6,rash

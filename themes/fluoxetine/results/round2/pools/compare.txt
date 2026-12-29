@@ -1,0 +1,210 @@
+found
+yes       165
+partly     53
+no          8
+means in both 136, within 0.05 SD 134 | counts in both 126, within 0.1 ln OR 116
+
+* OCD | Montgomery 1993 | lnOR 0.70 v 0.84
+   1: -5.33/6.73/158 v -3.7/5.98/56; R 52/160 v 11/57 | Y-BOCS total, change from baseline to endpoint
+   2: -5.33/6.73/158.0 v -3.7/5.98/56.0; R 61.0/160.0 v 12.0/57.0 | Y-BOCS total, change from baseline to endpoint (LOCF), week 8; 20, 40 and 60 mg combined
+   note: Arms combined from n 52/52/54 with the standard formula. My p: combined v placebo .11 (d = -0.25); 60 mg v placebo .057 (printed .059), so true SDs. RESPONDERS: only percentages are printed, with the denominator "patients who remained in therapy for 8 weeks". They do not fit the 42/39/39/41 completers of Table 1. They do fit 12/46, 18/50, 20/42 and about 23/49, and 12, 18, 20, 23 are the numbers who entered the respo
+
+* PTSD | Martenyi 2002 acute phase | only second has means
+   1: // v //; R 131/226 v 31/75 | Responders at week 12. The declared primary, change in TOP-8, is only in the main report.
+   2: -34.6/28.1/226.0 v -26.8/26.1/75.0; R 131.0/226.0 v 31.0/75.0 | Responders at week 12 (from this paper). Means: CAPS total, change to week 12, taken from a review
+   note: MEANS ARE CAPS, NOT THE DECLARED PRIMARY TOP-8, and come from a review; Martenyi 2007 (p4) repeats 34.6 and 26.8 as the CAPS changes of this trial. The review lists the randomised n, so the analysed n may be a little lower. My p = .035 (d = -0.28); responders p = .012. Responder counts are those who agreed to continue (58.0% v 41.3%); Martenyi 2007 gives 59.9% v 43.8%, which fits 133/222 and 32/73. The main report (J
+
+* Panic disorder | Michelson 1998 acute phase | lnOR 0.15 v 0.33
+   1: -3.6/6.4/74 v -2.5/3.6/72; R 13/81 v 11/78 | Change in total panic attacks per week (first of two declared primaries; the other is the 
+   2: -3.6/6.4/74.0 v -2.5/3.6/72.0; R 41.0/81.0 v 33.0/78.0 | Change from baseline to end point (LOCF, week 10) in total panic attacks per week, 20 mg arm v placebo
+   note: Three arms: placebo 78, 10 mg 84, 20 mg 81. Only the 20 mg arm is used, by the 20 mg rule. If both doses are pooled: 165 randomised, change -3.86 (SD 7.49, N 154, computed by me), CGI response 92/165. The choice matters: only 10 mg and the post hoc pooled comparison are significant on this primary. Attack counts are very skewed and were tested on ranks; a t test on the printed mean and SD gives p=0.20 for 20 mg (prin
+
+* Bulimia | FBNC 1992 | lnOR 0.79 v 0.51
+   1: //127 v //127; R 80/129 v 55/129 | Binge-eating episodes per week (co-primary with vomiting episodes per week)
+   2: nan/nan/nan v nan/nan/nan; R 143.0/258.0 v 55.0/129.0 | Binge-eating episodes per week at end point (LOCF, 8 weeks): people with at least 50% fewer episodes, 20 mg and 60 mg ar
+   note: No post-treatment mean or SD is printed, only median percentage changes and percentages of responders; the Cochrane review on file (10.1002/14651858.cd003391) also says this trial reported only medians and left it out of its analysis of means. The dose choice matters: 60 mg alone 80/129 v 55/129 (OR about 2.2), 20 mg alone 63/129 v 55/129 (OR about 1.3). Combined, my p is 0.02. The other co-primary, vomiting, shows m
+
+* Premenstrual dysphoria | Menkes 1992 | lnOR 2.71 v 4.17
+   1: 171/42.5/16 v 239/107/16; R 15/21 v 3/21 | Premenstrual Assessment Form total score (called the main measure of severity)
+   2: 171.0/42.0/16.0 v 238.0/108.0/16.0; R 15.0/16.0 v 3.0/16.0 | Premenstrual Assessment Form total score after three months of each treatment (both crossover periods combined)
+   note: CROSSOVER, 21 women randomised, 16 completed: the same 16 women are in both columns, so do not count 32 people. No means are printed anywhere; means and SDs read from figure (bar and error-bar heights measured on an enlarged scan, error about 2 points; baseline 290, SD about 76). Error bars are labelled SD and that is credible: as SEs they would give SDs of about 170 and 430, impossible on this 96-576 scale. Unpaired
+
+* Premenstrual dysphoria | Su 1997 | g 1.28 v 1.35; lnOR 2.70 v 2.13
+   1: 8.4/5.5/17 v 16.8/7.2/17; R 14/19 v 3/19 | Premenstrual Tension Syndrome Scale, observer-rated, late luteal, mean of three cycles
+   2: 8.4/5.4/17.0 v 16.9/6.8/17.0; R 9.0/17.0 v 2.0/17.0 | Premenstrual Tension Syndrome Scale, observer-rated (PMTS-Rater), late luteal, mean of three cycles (both crossover peri
+   note: CROSSOVER, 19 enrolled, 17 completed (both dropouts while on fluoxetine): the same 17 women are in both columns, do not count 34 people. No means are printed for this scale; read from figure. Error bars measured 1.66 (placebo) and 1.32 (fluoxetine). They are NOT labelled. They must be SEs: read as SDs they give an unpaired t of about 17, whereas the paper prints paired t16 between about 3 and 4.8 for these scales; re
+
+* Dysthymia, minor depression | Judd 2004 | only first has counts
+   1: 12.3/9.2/77 v 15.6/9.2/77; R 32/81 v 19/81 | Inventory of Depressive Symptomatology, clinician-rated (IDS-C30), last observation
+   2: 12.3/9.2/77.0 v 15.6/9.2/77.0; R nan/nan v nan/nan | IDS-C30, last observation carried forward to week 12
+   note: My p from the endpoint means is 0.028; the printed <0.02 tests change (-7.6 v -3.9), so no clash. Every measure in Table 2 has the same SD in both arms, so the printed SD is a pooled SD, not each arm's own. SD of change not printed. The printed 'effect sizes' (-1.19 and -0.61) are within-group change / baseline SD, not drug v placebo; drug v placebo is about d=0.36 at endpoint. HAM-D-17 is weaker: 7.1 (5.0) n=78 v 8.
+
+* Dysthymia, minor depression | Vanelle 1997 | lnOR 0.92 v 1.48
+   1: -10.2/7.3/72 v -7.7/7.6/39; R 42/72 v 14/39 | response at 3 months, more than 50% fall in HAM-D21 with CGI improvement 1 or 2 (declared 
+   2: -10.2/7.3/72.0 v -7.7/7.6/39.0; R 60.0/91.0 v 15.0/49.0 | Response at 3 months (HAM-D-21 fall over 50% and CGI improvement 1 or 2, dropouts as non-responders); means are HAM-D-21
+   note: Response and means are on DIFFERENT people. After seeing the data the authors dropped one centre (response 94.7% v 10%, i.e. 18/19 v 1/10; the paper says it 'recruited 37 patients', but 140 - 111 leaves 29 randomised there). Without it: 42/72 v 14/39, p=0.03; this is their main analysis and the cautious choice, and it matches the means. I give all randomised (60/91 v 15/49), as asked. The abstract joins '42/72 v 14/3
+
+* Anorexia | Kaye 2001 | lnOR -2.18 v 1.84
+   1: //16 v //19; R 6/16 v 16/19 | Staying in the study for 1 year (used by the authors as a stand-in for no relapse)
+   2: nan/nan/nan v nan/nan/nan; R 10.0/19.0 v 3.0/20.0 | Stayed in the study on the assigned treatment for 1 year (stand-in for no relapse)
+   note: My Fisher p on 10/16 v 3/19 = .006 = printed; on everyone randomised 10/19 v 3/20 p = .019. Left out after randomisation: 3 on fluoxetine who were doing well when the blind was broken and the data analysed early (counting them as failures is harsh; as successes 13/19 v 3/20, p = .001), and 1 on placebo who left at day 15. One of the 10 "completers" stopped at day 213 after a car accident. Outcome is staying in, not m
+
+* PTSD | van der Kolk 2007 | only second has means
+   1: // v //; R / v / | CAPS total
+   2: 42.67/22.11/30.0 v 43.55/22.6/29.0; R nan/nan v nan/nan | CAPS total at end of 8 weeks (endpoint score), from the forest plots of two reviews
+   note: Same review group gives two versions of the same trial: endpoint 42.67 v 43.55 with n 26/26 (SMD -0.04), and change -33.23 v -30.95 with n 30/29 (SMD -0.10), with the SAME SDs in both. The SDs (22.11, 22.6) can only belong to one of them; since they appear with the endpoint means in both 2021 plots they are most likely endpoint SDs, so I use the endpoint means. The number analysed is 30/29 in two of the three plots a
+
+* Bulimia | Walsh 2004 (primary care) | only second has counts
+   1: 20.5/26.21/44 v 34.51/45.12/47; R / v / | vomiting episodes per month, Eating Disorder Examination interview (second declared primar
+   2: 20.5/26.21/44.0 v 34.51/45.12/47.0; R 7.0/44.0 v 3.0/47.0 | Episodes of vomiting per month, Eating Disorder Examination interview, end of treatment (about 16 weeks, last observatio
+   note: Same people as the binge task: do not count both in one pool, and the remission counts are the same ones. Plain t-test on the combined raw values gives p = 0.07 against the printed 0.002 (baseline-adjusted, square-root values). The raw difference comes almost wholly from the self-help half, where placebo patients started higher (44.2, SD 56.1) and ended at 46.1; in the pills-only half the raw end values are nearly eq
+
+* Childhood anxiety | Melvin 2017 | lnOR 0.47 v 0.63
+   1: 0.56/0.36/20 v 0.44/0.35/17; R 7/21 v 5/21 | proportion of school attended in the prior 4 weeks (0-1), after acute treatment
+   2: 0.56/0.36/20.0 v 0.44/0.35/17.0; R 9.0/21.0 v 6.0/21.0 | Proportion of school attended in the prior 4 weeks (0-1), after acute treatment (on average 137 days, about 20 weeks, fr
+   note: Own p = 0.31, in line with 'not significant'. The numbers analysed are from the flow chart (20 and 17) and fit the 80% counts (7/20, 5/17). HIGHER is better here, the opposite of the anxiety scales in this pool: flip the sign. School attendance is not an anxiety measure; the child-rated anxiety scale (RCMAS, lower is better) after treatment points the other way: 46.5 (16.4) v 43.9 (14.2), with baseline 51.3 (12.1) v 
+
+* Aggression | Coccaro 2009 | only second has means
+   1: // v //; R / v / | OAS-M aggression score (declared primary)
+   2: 0.76/0.51/34.0 v 1.04/0.51/23.0; R nan/nan v nan/nan | log-transformed OAS-M aggression at endpoint (up to 12 weeks), in the 57 of 100 patients who also had EPQ personality da
+   note: Only the abstract is on file; it gives no means, no arm sizes (100 randomised in all) and no counts. The means come from a SUBSAMPLE of the same trial (57/100, those with EPQ data; the paper says they did not differ from the rest). My t test: t=-2.03, p=0.047, d=-0.55, agrees with printed 0.05. Coccaro 2015 (10.1016/j.psychres.2015.07.078, Discussion) also re-cuts the earlier positive study: d=0.60, n=67, p=0.008 in 
+
+* Aggression | Salzman 1995 (author named from Constantino 1997, which cite | only second has means; only second has counts
+   1: //13 v //9; R / v / | anger (scale not named in the abstract)
+   2: 40.31/5.07/13.0 v 44.89/8.67/9.0; R 10.0/13.0 v 2.0/9.0 | POMS anger at end of treatment, completers (review says 12 weeks after a 1-week placebo run-in; abstract says a 13-week 
+   note: Paper is an abstract only; all numbers come from the two Cochrane reviews. 27 were randomised, 22 finished; the 5 dropouts are not split by arm, so n randomised per arm is null and everything is completers only. Endpoint means do NOT differ significantly (my t=-1.57, p=0.13, d=-0.68) although the abstract claims a significant drop in anger; baseline values are not on file. The dichotomised result is significant (my c
+
+* Aggression | Fluoxetine with dialectical behaviour therapy in borderline  | only second has means
+   1: //9 v //11; R / v / | self-rated depression (one of five scales, none named as main)
+   2: 25.0/18.04/9.0 v 13.91/9.54/11.0; R nan/nan v nan/nan | Beck Depression Inventory at the end (week 10 or 11 of a 12-week trial), completers
+   note: Abstract only on file; numbers from the Cochrane review. The trial is Simpson 2004. This is DEPRESSION, not aggression, although the pool is Aggression. The same review (PDF page 25, Figure 4) gives OAS-M aggression: fluoxetine 2.56 (3.81), n=9 v placebo 7.45 (10.05), n=11, SMD -0.59 [-1.50, 0.31]. That points the OTHER way (favours fluoxetine) and is the outcome that fits an aggression pool. Endpoint scores of compl
+
+* Youth depression | Arango 2022 | only second has means
+   1: //99 v //101; R / v / | CDRS-R raw score, change
+   2: 43.3/12.6/99.0 v 47.9/15.4/101.0; R nan/nan v nan/nan | CDRS-R raw score at week 12 (endpoint score, not change)
+   note: SECOND-HAND: the means are not in the abstract; they come from the spreadsheet behind a review, not from a forest plot page. They look like raw week-12 scores, not adjusted changes; baseline by arm is not on file, so change cannot be worked out. Unadjusted difference -4.6, my p = 0.022, in line with 'similar effect' to agomelatine's 4.22. The extension paper supports them (week-12 scores of those who went on: fluoxet
+
+* Youth depression | Findling 2022 | only second has counts
+   1: -21.95/13.5/154 v -18.22/13.5/154; R / v / | CDRS-R total, change to week 8
+   2: -21.95/13.4/153.0 v -18.22/13.4/154.0; R 32.0/153.0 v 20.0/154.0 | CDRS-R total, change from randomisation to week 8
+   note: Placebo mean = -21.95 + 3.73. Means are model-adjusted. SD worked out from p = 0.015 with 153 and 154 people (SE of the difference 1.52); the numbers analysed are not in the abstract, I used those randomised. WARNING: the dataset of Ploederl 2025 (osf.io/wux24) gives arm SEs of 1.2, which means SD = 14.8 and 14.9, but lists SD = 10.51: a conversion error (it multiplied by the root of n1 n2/(n1+n2) instead of the root
+
+* Youth depression | Emslie 2014 (duloxetine fixed dose, F1J-MC-HMCL) | only second has counts
+   1: -22.6/10.1/112 v -21.6/9.4/117; R / v / | CDRS-R total
+   2: -22.6/10.1/112.0 v -21.6/9.4/117.0; R 68.0/112.0 v 70.0/117.0 | CDRS-R total, LS mean change from baseline to week 10 (MMRM)
+   note: THE PAPER PRINTS NO SD, SE, CI OR EXACT p FOR THE CHANGE. The SDs here are the BASELINE SDs, which are cut by the entry score and are too small: other youth trials with a fluoxetine arm in this task file have SD of change 12-15, so an SD near 13 is more realistic. Mean difference -1.0 (MMRM), -1.7 (LOCF); p from my numbers 0.44 with the baseline SD, 0.58 with SD 13.5, consistent with "not significant". Endpoint means
+
+* Youth depression | Atkinson 2014 (duloxetine flexible dose, F1J-MC-HMCK) | only second has counts
+   1: -23.7/10.6/113 v -24.3/11.7/103; R / v / | CDRS-R total
+   2: -23.7/10.6/113.0 v -24.3/11.7/103.0; R 71.0/113.0 v 64.0/103.0 | CDRS-R total, LS mean change from baseline to week 10 (MMRM)
+   note: THE PAPER PRINTS NO SD, SE, CI OR EXACT p FOR THE CHANGE. The SDs here are the BASELINE SDs and are probably too small (other youth trials in this file: 12-15). Table 1 labels the baseline spread "mean (SE)" but 10.6 and 11.7 can only be SDs. Direction favours placebo by 0.6 (0.7 by LOCF); p from my numbers 0.69. Endpoint means at week 10 (MMRM): 35.6 v 35.0. Remission 33% v 41%; Cochrane CD013674.pub2 lists 37/113 v
+
+* Pain and fibromyalgia | Atkinson 2007 | g -0.18 v -0.23
+   1: 7.5/3.9/43 v 6.8/3.8/26; R / v / | pain intensity, Descriptor Differential Scale, mean of weeks 4-12
+   2: 7.71/3.93/29.0 v 6.8/3.8/26.0; R nan/nan v nan/nan | pain intensity, Descriptor Differential Scale, mean of weeks 4-12, intention to treat with last observation carried forw
+   note: ALL THREE ARMS, as the paper prints it: fluoxetine 7.5 (SD 3.9), n = 43, v placebo 6.8 (3.8), n = 26. That is the alternative row if the 10 mg arm is to be included. I left out the low arm (modal dose 10 mg) because of the 20 mg rule; the two other arms were combined with the usual formula. Arms were randomised to target blood levels, not doses, and the levels overlapped. Unadjusted p from the printed all-arm numbers
+
+* Premature ejaculation | Kara 1996 | only second has means
+   1: // v //; R / v / | time to ejaculation during intercourse
+   2: 2.58/1.66/7.0 v 0.5/0.72/7.0; R nan/nan v nan/nan | intravaginal ejaculation latency, minutes, change from baseline at 4 weeks, as given in a review
+   note: The review calls Figure 8 "end of study values", but for the two trials I can check (Mattos, Yilmaz) it holds CHANGE from baseline, with SDs that equal the formula for baseline-endpoint correlation 0.5. So these are almost surely changes with an assumed-correlation SD; do not enter them as endpoints. My p = 0.010, consistent with "significant". Second review (Liu 2022, 10.1111/and.14500, Figure 2, PDF p5) gives SMD 1
+
+* Premature ejaculation | Waldinger 1998 | only second has means
+   1: 110// v 20//; R / v / | time to ejaculation by stopwatch (geometric mean, seconds)
+   2: 3.17/4.09/10.0 v 0.17/0.36/9.0; R nan/nan v nan/nan | IELT by stopwatch, minutes, arithmetic mean change from baseline at 6 weeks, as given in a review
+   note: TASK OUTCOME (geometric mean at 6 weeks): fluoxetine about 110 s, placebo about 20 s, no spread printed, so it cannot be pooled as it stands. Fold increase from baseline 6.6 v 1.5 (Waldinger and Olivier 1998, 10.1097/00004850-199807006-00006, PDF p4); baseline about 20 s. The filled numbers are a different thing: arithmetic means in minutes, probably change (that figure holds changes for the trials I could check). Ne
+
+* Premenstrual dysphoria | Ozeren 1997 | only second has counts
+   1: 30.85/9.6/15 v 58.2/17.2/15; R / v / | Calendar of Premenstrual Experiences, luteal score after three cycles
+   2: 30.85/9.6/15.0 v 58.22/17.2/15.0; R 12.0/18.0 v 4.0/17.0 | Calendar of Premenstrual Experiences, total luteal phase score after three treated cycles
+   note: Post-treatment means and SDs are not printed as numbers. Means = Table 1 baseline minus printed mean difference. SDs solved from the printed unpaired t with baseline n = 18/17 and post n = 15/15; the printed CIs give the same (9.6 and 17.0), the implied one-tailed F tests (0.061 and 0.46) match the printed 0.055 and 0.47, and Fig. 1 (mean and SD bars) shows about 31 (9) and 58 (17). Cochrane 2024 (10.1002/14651858.CD
+
+* Premenstrual dysphoria | Yonkers 2013 | only second has means
+   1: 10.3//8 v 14.7//12; R 8/13 v 2/13 | Premenstrual Tension Scale, observer rated, visit 5
+   2: 10.2/5.4/8.0 v 14.6/6.62/12.0; R 8.0/13.0 v 2.0/13.0 | Premenstrual Tension Scale, observer rated, visit 5 (about 4 cycles)
+   note: Read from figure: no visit 5 mean or SD is printed. SDs entered are BASELINE SDs and are probably too small. The printed d (change difference / placebo SD at visit 5) implies a placebo visit 5 SD of about 7.3, which would be the better choice for both arms (SMD about -0.6 instead of -0.7). Do NOT use the figure's error bars: they have the same width at every visit and equal the spread of the five plotted means (Excel
+
+* Premenstrual dysphoria | Yonkers 2013 | lnOR 1.16 v 1.28; only second has means
+   1: 10.3//8 v 12.0//11; R 8/13 v 4/12 | Premenstrual Tension Scale, observer rated, visit 5
+   2: 10.2/5.4/8.0 v 11.9/3.73/11.0; R 8.0/13.0 v 4.0/13.0 | Premenstrual Tension Scale, observer rated, visit 5 (about 4 cycles)
+   note: Read from figure: no visit 5 mean or SD is printed. SDs entered are BASELINE SDs; the calcium one (3.73) is surely too small for visit 5. About 7.3 (placebo SD at visit 5 implied by the printed effect size 1.06; the calcium row implies 9.3) is more realistic and gives SMD about -0.2. Error bars in the figure are not patients' SEs (same width at every visit). Paper never tests fluoxetine against calcium. Shares the fl
+
+* Premenstrual dysphoria | Pearlstein 1997 | only second has counts
+   1: //10 v //12; R / v / | Clinical Global Impressions, rated premenstrually
+   2: nan/nan/nan v nan/nan/nan; R 10.0/11.0 v 2.0/13.0 | Clinical Global Impressions improvement, rated premenstrually at the end of two treated cycles: responders
+   note: The paper on file is only an abstract with no numbers; counts come from the reviews. 37 randomised (11 fluoxetine, 13 bupropion, 13 placebo), 34 completed (10, 12, 12). No CGI mean or SD anywhere on file. Fisher on completers p = 0.0001, agrees with <0.001. Zero cell among completers, so the odds ratio is extreme and unstable. Third arm is bupropion. Placebo responders were removed in a single-blind lead-in cycle. Co
+
+* Relapse prevention, depression | Schmidt 2000 | only second has counts
+   1: // v //; R / v / | relapse (declared primary)
+   2: nan/nan/nan v nan/nan/nan; R 49.0/189.0 v 61.0/122.0 | relapse during 25 weeks of double-blind continuation treatment (primary); fluoxetine 20 mg daily arm v placebo
+   note: Three arms. Filled numbers are the 20 mg daily arm only; the 90 mg once-weekly arm (about 13 mg a day) is left out as below 20 mg a day. Weekly arm 70/190; both fluoxetine arms together 119/379 v 61/122 (RR 0.63) - decide which to pool and do not count placebo twice. The percentages are CUMULATIVE relapse rates (by the abstract, Kaplan-Meier estimates), so the review counts look like rate x n, not observed relapses: 
+
+* Smoking | Spring 2007 | only second has counts
+   1: //124 v //123; R / v / | point prevalence abstinence, 2 weeks to 6 months after quit day (GEE model)
+   2: nan/nan/nan v nan/nan/nan; R 26.0/124.0 v 26.0/123.0 | Counts: prolonged abstinence at end of treatment (8 weeks after quit day), both depression-history strata added. The nam
+   note: The paper gives two different pictures. The point-prevalence GEE on available data (missing data assumed random, covariates include time to dropout) says fluoxetine harms abstinence, growing after the drug stops; the count-based prolonged abstinence shows no effect at end of treatment (21.0% v 21.1%). For the named outcome, to enter as an effect: log OR for ABSTINENCE at 6 months = -1.203, SE about 0.517 (from OR 3.3
+
+* Stroke, motor recovery | Marquez-Romero 2020 (FMRICH) | only second has means
+   1: //14 v //16; R / v / | Fugl-Meyer motor score, total (0-100), change from day 0 to day 90
+   2: 48.0/15.57/14.0 v 23.0/25.95/16.0; R nan/nan v nan/nan | Fugl-Meyer motor score, total, change from day 0 to day 90 (MEDIANS, not means)
+   note: Only medians and interquartile ranges are printed. mean_* holds the MEDIAN and sd_* is IQR / 1.349: an approximation that needs a symmetric distribution, doubtful with 14 and 16 people. My t test on these values gives p 0.003 (SMD 1.15) v printed 0.001 from the rank test, so roughly in line. n randomised 15 and 17 is worked out from 32 enrolled minus one excluded in each group. Stopped early (32 patients, slow recrui
+
+* Stroke, motor recovery | Dam 1996 | only second has means
+   1: // v //; R / v / | patients with good recovery (activities of daily living, walking); definition not in the a
+   2: 61.9/13.0/16.0 v 54.1/21.1/16.0; R nan/nan v nan/nan | Barthel Index at end of treatment (3 months), taken from Cochrane reviews; the number with good recovery is not given an
+   note: Only the abstract is on file. Means give p = 0.22, so the Barthel difference is NOT significant although the abstract stresses the significant responder result. Completers only (2 fluoxetine patients out for seizures, 1 placebo for a second stroke). Other values from the same Cochrane review: MOTOR score of the stroke scale (Analysis 1.16, lower is better as plotted) 32.4 (3.8) v 31.6 (5.0), i.e. no motor benefit, SM
+
+* Weight | Goldstein 1995 (four Lilly obesity trials) | only first has counts
+   1: -2.28/7.27/522 v -1.58/6.34/504; R 45/522 v 27/504 | Weight change (kg) to the last visit, people treated for at least 6 months
+   2: -3.17/7.85/519.0 v -2.5/6.85/501.0; R nan/nan v nan/nan | Weight change (kg), last measurement after at least 6 months, from the weight + uric acid analysis (Table 1), which hold
+   note: The last-visit means are only in Figure 2 and carry no SD: read from figure, about -2.26 (n 522) v -1.58 (n 504). Difference is the same (-0.68 v -0.67 in Table 1), but the absolute losses are 0.9 kg smaller; unexplained by the paper. Placebo N "591" is a misprint for 501 (only 504 exist). A t-test gives p = 0.15, NOT the printed .028, which comes from rank-transformed data (skewed) with investigators in the model. N
+
+* Weight | Daubresse 1996 | only second has means
+   1: -3.1//31 v -0.9//37; R / v / | Weight change (kg)
+   2: -3.1/2.54/31.0 v -0.9/2.54/37.0; R nan/nan v nan/nan | Weight change (kg) after 8 weeks
+   note: No SD or SE of the change is printed. PRINTED P CLASHES WITH ITSELF: 0.0007 (abstract, text) v 0.007 (table footnote). SD 2.54 is a common SD from p = 0.0007, two-sided t, df 66 (SE of difference 0.62); with p = 0.007 it is 3.25 (SE 0.79). Because p is given as "<" these SDs are upper limits. The p is from a repeated-measures ANOVA, so this is approximate. The ± values in the table are SE (stated in Methods), i.e. we
+
+* Weight | O'Kane 1994 | only second has means
+   1: -4.3//7 v 1.5//9; R / v / | Weight change (kg)
+   2: -6.33/6.89/7.0 v 1.2/5.86/9.0; R nan/nan v nan/nan | Weight change (kg) from baseline at 12 months, completers; paper prints median and interquartile range only
+   note: NO MEAN OR SD IS PRINTED. Printed medians: fluoxetine -4.3, placebo +1.5 (difference -5.8 kg). My estimated means differ by -7.5 kg because the fluoxetine spread is very skewed, so the choice of median or estimated mean moves the result by 1.7 kg. With SD = IQR/1.35 the SDs are 5.56 and 4.96. My p from the estimates = 0.03, agrees with p < 0.05. Completers only, 16 of 20 randomised: one fluoxetine patient was removed
+
+* Weight | Connolly 1995 | lnOR 2.46 v 1.10; only second has means
+   1: -3.9//11 v 0//13; R 10/11 v 6/13 | weight (kg)
+   2: -3.9/5.09/11.0 v -0.2/1.66/13.0; R 10.0/15.0 v 6.0/15.0 | Weight change (kg) from baseline at 6 months, completers; paper prints median and interquartile range only
+   note: NO MEAN OR SD IS PRINTED. Printed medians: -3.9 v 0.0 (difference -3.9 kg). With SD = IQR/1.35 the SDs are 4.44 and 1.48. My p from the estimates = 0.02 (0.04 with unequal variances), near the printed p < 0.02. The two arms have very different spread. Numbers randomised are the 11 + 4 and 13 + 2 withdrawn on p2 (total 30, stated). Withdrawn patients are left out of the main analysis; the paper says intention to treat
+
+* Weight | Guimaraes 2006 | only second has means
+   1: -9.3//9 v -1.0//10; R / v / | body weight change (kg) at 90 days
+   2: -9.3/10.07/9.0 v -1.0/9.975/10.0; R nan/nan v nan/nan | Body weight change (kg) at 90 days, computed as after minus before from the printed group means
+   note: THE SD OF THE CHANGE IS NOT PRINTED. The SDs given here are the baseline SDs and are surely much larger than the true SD of a weight change (3 to 5 kg in similar trials), so this trial gets too little weight if they are used. Endpoint values: fluoxetine 83.0 (SD 9.016) v placebo 77.7 (SD 10.657). DO NOT POOL THE ENDPOINTS: fluoxetine patients were 13.6 kg heavier at the start (p = 0.009), so the endpoint favours plac
+
+* Weight | Levine 1989 (obesity, dose-response) | only second has means
+   1: -4.0/3.9/ v -0.6/2.3/; R / v / | body weight, kg
+   2: -2.74/3.35/393.0 v -0.6/2.3/131.0; R nan/nan v nan/nan | Change in body weight (kg) at 8 weeks, fluoxetine 20, 40 and 60 mg combined
+   note: Only the abstract is on file; it has no numbers for 20 and 40 mg. I worked them back from the review: 20 mg -1.99 (SD 3.09), 40 mg -2.22 (SD 2.57), taking placebo as -0.6 (SD 2.3) and 131 per arm. Check: the same step gives -3.97 (SD 3.86) for 60 mg, against 4.0 ± 3.9 printed, and Fig. 1 of 10.1093--ajcn--55.1.181s p2 shows about -2.0, -2.2 and -3.9 at week 8. 60 mg ALONE: -4.0 (SD 3.9, n 131) v -0.6 (SD 2.3, n 131),
+
+* Weight | Goldstein 1994 | only second has means
+   1: // v //; R / v / | Weight loss at the end of the trial
+   2: -1.4/7.1/217.0 v -1.2/5.7/217.0; R nan/nan v nan/nan | Weight change (kg) at the end of the 52-week trial, as 'end of trial weight' in the Cochrane review (n=217 per arm, so a
+   note: The same review prints a SECOND 52-week row, Analysis 1.2.3 (PDF p75, 7 to 12 months): -1.7 (8.7) v -2.1 (6.8), n=217 each, difference +0.4 [-1.07, 1.87], favouring placebo; and at 4-6 months -5.1 (6.9) v -2.4 (5.4), difference -2.7 [-3.87, -1.53]. The result depends entirely on the time point: a clear effect at 6 months, none at 52 weeks. My p: 0.75 for the row used, 0.59 for the other, both agreeing with 'no differ
+
+* Weight | Kutnowski 1992 | only second has means
+   1: //47 v //50; R / v / | Weight loss
+   2: -2.6/2.19/22.0 v -1.22/2.04/25.0; R nan/nan v nan/nan | Weight change (kg) at 8 weeks, in a SUBGROUP of 47 of the 97 patients (apparently those with type 2 diabetes)
+   note: The abstract on file has no weight figures. The review's 22 v 25 is only half the trial: 10.1097--psy.0000000000000707 (Table 1) lists 25 v 25 patients with impaired glucose tolerance from the same report, and 22+25=47 and 25+25=50 are exactly the randomised arms, so 22 v 25 must be the diabetic stratum (my inference). Do not weight this as 97 people; no weight figures for the other 50 are on file. The review pooled 
+
+* Migraine and headache | Steiner 1998 | only second has means
+   1: -1.7//16 v -1.1//17; R / v / | migraine attacks per 28 days
+   2: 1.6/1.88/16.0 v 3.0/1.88/17.0; R nan/nan v nan/nan | Migraine attacks per 28 days, month 4 (third month of treatment, about 12 weeks)
+   note: No SD is printed. SD 1.88 is back-calculated from F=4.55 applied to the ENDPOINT difference of 1.4 (n 16 and 17), so p=0.041 is reproduced by construction. Month 2 treated the same way gives 1.96, which is consistent. But the paper says the test compared DECLINE FROM BASELINE, 1.7 v 1.1, a difference of only 0.6; that would need an SD of change of 0.81, implausibly small, so the F seems to test final frequencies, con
+
+* Migraine and headache | Adly 1992 | only second has counts
+   1: 6.2/5.3/9 v 24.0/32.7/9; R / v / | headache score over two weeks (diary: intensity, duration, medication), weeks 9-10 of the 
+   2: 6.22/5.29/9.0 v 24.0/32.68/9.0; R 8.0/16.0 v 4.0/16.0 | Headache score summed over two weeks, weeks 9-10 of the study (weeks 7-8 of treatment)
+   note: Placebo mean and SD are driven by one patient scoring 105 (82 at baseline); without that patient the placebo mean is 13.9. t test p=0.13. Mann-Whitney from the printed patient data gives two-sided p=0.051-0.057, not <.05 (one-sided 0.026-0.028), and 0.052 for weeks 7-10, not <.04; the printed p values look one-sided or slightly off. Completers only: 9 of 16 in each arm. Baseline 31.8 v 35.2. Change from the patient d
+
+* Chronic fatigue | Vercoulen 1996 | only second has means
+   1: //45 v //51; R 3/54 v 6/53 | daily observed fatigue score (first-listed of nine primary outcomes)
+   2: -0.096/1.17/45.0 v -0.26/1.17/51.0; R 3.0/54.0 v 6.0/53.0 | daily observed fatigue score (self-observation list, 4 ratings a day), change from pretreatment to the last 12 days of 8
+   note: Only the DIFFERENCE and its CI are printed; it is in units of IMPROVEMENT, so -0.164 means fluoxetine improved LESS: the sign must be flipped to +0.164 for a lower-is-better score. Result slightly favours placebo (SMD about 0.14 against fluoxetine). The placebo mean change (-0.26) is read from figure (Fig. 2, strata weighted by n); the fluoxetine mean is that value plus the printed 0.164, so the arm means are not ind

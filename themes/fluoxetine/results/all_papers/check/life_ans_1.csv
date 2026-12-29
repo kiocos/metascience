@@ -1,0 +1,11 @@
+row,paper,instrument,mean_flx,sd_flx,n_flx,mean_cmp,sd_cmp,n_cmp,page,note
+258,10.1001--archpsyc.1997.01830200024004,GAS,16.8,14.5,25,5.2,17.0,26,4,"Table 2 ""Change in GAS""; higher = better."
+59,10.1007--s00415-003-1014-3,Barthel Index at 1 month,15.6,,26,15.9,,24,3,SD at 1 month not given (only baseline SD 5.0 and 5.9). n = per-protocol patients.
+15,10.1016--j.jpsychires.2005.07.009,Cognitive functioning (MOS),27.2,5.5,87,27.1,6.1,81,7,Table 5; higher = better.
+172,10.1016--s0149-2918(04)90013-6,Quality of Life in Depression Scale (QLDS),-11.3,10.59,56,-6.26,10.06,238,7,"Fluoxetine arm is the olanzapine-fluoxetine combination. Comparator chosen = olanzapine alone, which isolates fluoxetine. Placebo: -5.52 (10.10), n 252. Lower = better."
+164,10.1016--s0149-2918(04)90013-6,SF-36 social functioning,29.31,28.44,58,20.85,30.03,250,7,"Fluoxetine arm is the olanzapine-fluoxetine combination. Comparator chosen = olanzapine alone. Placebo: 14.29 (27.53), n 265. Higher = better."
+121,10.1016--s1474-4422(20)30207-6,SIS memory,,,642,,,638,40,"Only median (IQR) given: fluoxetine 89.3 (78.6-100.0), placebo 89.3 (75.0-100.0). n = allocated; number with a score is not given."
+224,10.1023--a~1009076231175,SDS total,24,6,6,25,5,6,3,"Table 1, SDS at week 12; includes one fluoxetine patient who left at week 2. Higher = worse."
+206,10.1097--00004714-200206000-00005,GAF,4.8,6.96,30,5.33,8.01,30,3,"Table 1, change baseline to endpoint, gain on both arms; higher = better."
+241,10.1097--00004850-199300820-00003,PAF impaired social functioning subscale,17.9,,16,27.1,,16,3,"Only in Figure 1 (bars, no numbers, no error bars): means measured off the page image against the axis, about +/-0.3; baseline 34.8. SD not given. Crossover, same 16 women on both. Higher = worse."
+139,10.1177--09246479251337879,ADS function item,1.6,1.8,78,2.4,2.3,67,51,"Appendix 8, Table 6a (PDF p51, printed 42): observed mean (SD) at week 12, n seen at week 12. The ITT table (PDF p45) prints the same means and SDs with baseline n 104 and 104. Higher = worse."

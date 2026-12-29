@@ -1,0 +1,70 @@
+0	10.1002--(sici)1520-6394(1999)9~2<70~~aid-da4>3.0.co;2-l	Schwartz 1999	fluoxetine v desipramine	somnolence
+1	10.1002--da.20222	Mao 2008	fluoxetine v escitalopram	dizziness
+2	10.1002--mds.28569	Rascol 2021 (MSA-FLUO)	fluoxetine v placebo	left because of no effect
+3	10.1007--pl00014164	Tiller 1999 (International Panic Disorder Study Group)	fluoxetine v moclobemide	left because of side effects
+4	10.1007--s10578-016-0675-y	Melvin 2017	fluoxetine v placebo	left because of side effects
+5	10.1007--s43032-019-00080-x	Shehata 2020	fluoxetine v placebo	left for any reason
+6	10.1016--0165-1781(94)90078-7	Heiligenstein 1994	fluoxetine v placebo	suicide attempt
+7	10.1016--0278-5846(94)90030-2	Hellerstein 1994	fluoxetine v trazodone	left because of side effects
+8	10.1016--j.ajp.2012.05.011	Jangid 2013	fluoxetine v 5-hydroxytryptophan	any side effect
+9	10.1016--j.biopsych.2007.04.040	Keller 2007 (PREVENT)	fluoxetine v venlafaxine	serious side effect
+10	10.1016--j.biopsych.2007.04.040	Keller 2007 (PREVENT)	fluoxetine v venlafaxine	fatigue
+11	10.1016--j.eurpsy.2005.03.007	Onder 2006	fluoxetine v tianeptine	left because of side effects
+12	10.1016--j.ijgo.2008.12.013	Serafini 2009	fluoxetine v placebo	suicidal thoughts
+13	10.1016--j.jad.2007.03.014	Tohen 2003	fluoxetine v olanzapine	diarrhoea
+14	10.1016--j.jep.2021.114549	Hu 2021 (Shen Zhi Ling v fluoxetine)	fluoxetine v shen zhi ling (herbal tablet)	dizziness
+15	10.1016--j.pnpbp.2007.09.014	Han 2008 (somatoform)	fluoxetine v sertraline	nausea
+16	10.1016--s0278-5846(01)00282-2	Connor 1999 + Hertzberg 2000	fluoxetine v placebo	orgasm delay
+17	10.1016--s0278-5846(01)00282-2	Connor 1999 + Hertzberg 2000	fluoxetine v placebo	left for any reason
+18	10.1038--ijo.2013.225	Suplicy 2014	fluoxetine v placebo	serious side effect
+19	10.1038--ijo.2013.225	Suplicy 2014	fluoxetine v placebo	left for any reason
+20	10.1046--j.1360-0443.1998.9357399.x	Landabaso 1998	fluoxetine v no added drug	left for any reason
+21	10.1055--s-2007-979331	Marchesi 1998	fluoxetine v amitriptyline	sweating
+22	10.1089--cap.2017.0100	Weihs 2018	fluoxetine v desvenlafaxine	insomnia
+23	10.1089--cap.2017.0100	Weihs 2018	fluoxetine v placebo	suicide attempt
+24	10.1089--cap.2017.0100	Weihs 2018	fluoxetine v desvenlafaxine	suicidal thoughts
+25	10.1089--cap.2019.0176	Findling 2020 (vilazodone)	fluoxetine v vilazodone	diarrhoea
+26	10.1089--cap.2019.0176	Findling 2020 (vilazodone)	fluoxetine v placebo	somnolence
+27	10.1089--cap.2019.0176	Findling 2020 (vilazodone)	fluoxetine v vilazodone	weight gain
+28	10.1089--cap.2023.0080	Radecki 2024 (two trials: LVM-MD-11 and LVM-MD-14)	fluoxetine v placebo	nausea
+29	10.1089--cap.2023.0080	Radecki 2024 (two trials: LVM-MD-11 and LVM-MD-14)	fluoxetine v levomilnacipran	somnolence
+30	10.1097--00004850-198801000-00006	South Wales Group 1988	fluoxetine v dothiepin	somnolence
+31	10.1097--00004850-198801000-00006	South Wales Group 1988	fluoxetine v dothiepin	insomnia
+32	10.1097--00004850-199911000-00001	Versiani 1999	fluoxetine v amitriptyline	nausea
+33	10.1097--00004850-199911000-00001	Versiani 1999	fluoxetine v amitriptyline	left for any reason
+34	10.1097--01.chi.0000240840.63737.1d	TADS 2004	fluoxetine v no drug (CBT in both arms)	headache
+35	10.1097--01.chi.0000240840.63737.1d	TADS 2004	fluoxetine v no drug (CBT in both arms)	suicidal event
+36	10.1097--jcp.0b013e3180333ed5	Atkinson 2007	fluoxetine v placebo	constipation
+37	10.1097--jcp.0b013e3180333ed5	Atkinson 2007	fluoxetine v desipramine	sexual dysfunction
+38	10.1097--jcp.0b013e31814b98c1	Mowla 2007 (Alzheimer, rivastigmine plus fluoxetine)	fluoxetine v placebo	left for any reason
+39	10.1097--yic.0b013e32831980f2	Sheehan 2009 (EPIC 016, Wyeth 95-016-MA)	fluoxetine v placebo	left because of no effect
+40	10.1111--j.1365-2710.2004.00585.x	Amini 2005	fluoxetine v mirtazapine	left because of side effects
+41	10.1111--j.1600-0447.1988.tb06353.x	Muijen 1988	fluoxetine v placebo	somnolence
+42	10.1111--j.1600-0447.1988.tb06353.x	Muijen 1988	fluoxetine v placebo	left because of no effect
+43	10.1111--j.1600-0447.1988.tb06353.x	Muijen 1988	fluoxetine v mianserin	dry mouth
+44	10.1111--j.1600-0447.1995.tb09765.x	Lonnqvist 1994	fluoxetine v moclobemide	headache
+45	10.1136--bmjment-2026-302953	Savard 2026	fluoxetine v naltrexone	any side effect
+46	10.1161--strokeaha.120.033070	AFFINITY 2020	fluoxetine v placebo	death
+47	10.1176--appi.ajp.2014.12091165	Sharma 2007	fluoxetine v desipramine	left for any reason
+48	10.1177--0269215518777791	Asadollahi 2018	fluoxetine v placebo	dizziness
+49	10.1177--0269215518777791	Asadollahi 2018	fluoxetine v placebo	left for any reason
+50	10.1177--0269215518777791	Asadollahi 2018	fluoxetine v citalopram	restlessness
+51	10.1177--026988110201600406	Wilson 2002	fluoxetine v dothiepin	anxiety
+52	10.1177--026988110201600406	Wilson 2002	fluoxetine v placebo	left for any reason
+53	10.1177--026988110201600406	Wilson 2002	fluoxetine v dothiepin	dizziness
+54	10.1177--026988119400800205	Robertson (fluoxetine v lofepramine)	fluoxetine v lofepramine	dizziness
+55	10.1185--030079905x59166	Lee MS 2005 (milnacipran, Korea)	fluoxetine v milnacipran	diarrhoea
+56	10.1192--bjp.150.5.653	Levine 1987	fluoxetine v imipramine	nausea
+57	10.1192--s0007125000297365	Feighner 1988 (pooled patients aged 60+ from fluoxetine v tricyclic trials)	fluoxetine v tricyclic antidepressants	headache
+58	10.1371--journal.pone.0340669	Taher 2026	fluoxetine v placebo	death
+59	10.1590--s1677-5538.ibju.2019.0121	Siroosbakht 2019 (four SSRIs, Tehran)	fluoxetine v sertraline	headache
+60	10.2147--cia.s58830	Liu 2014	fluoxetine v no treatment	nausea
+61	10.2147--cpaa.s23831	Hashemi 2012	fluoxetine v nortriptyline	somnolence
+62	10.2147--ndt.s167608	Che 2018	fluoxetine v agomelatine	left for any reason
+63	10.2165--00044011-200323110-00006	Blake 2003	fluoxetine v venlafaxine	headache
+64	10.2165--00044011-200323110-00006	Blake 2003	fluoxetine v venlafaxine	nausea
+65	10.2165--00044011-200323110-00006	Blake 2003	fluoxetine v venlafaxine	decreased appetite
+66	10.2337--db08-0236	Briscoe 2008 (healthy)	fluoxetine v placebo	sexual dysfunction
+67	10.3109--00048679309072123	Judd 1993	fluoxetine v amitriptyline	headache
+68	10.3109--00048679709065073	Beumont 1997	fluoxetine v placebo	left because of side effects
+69	10.4103--abr.abr_49_20	Rajabi 2020	fluoxetine v saffron	anxiety

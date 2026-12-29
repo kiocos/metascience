@@ -1,0 +1,92 @@
+[
+ {
+  "id": "Weight :: 10.1038--ijo.2013.225 :: 0",
+  "pool": "Weight",
+  "paper": "10.1038--ijo.2013.225",
+  "trial": "Suplicy 2014",
+  "comparison": "fluoxetine v placebo; diet with 800 kcal deficit and exercise advice",
+  "outcome": "body weight (kg)",
+  "weeks": "52"
+ },
+ {
+  "id": "Weight :: 10.1038--npp.1993.56 :: 0",
+  "pool": "Weight",
+  "paper": "10.1038--npp.1993.56",
+  "trial": "Wurtman 1993",
+  "comparison": "fluoxetine v placebo; food plan",
+  "outcome": "Change in body weight (kg)",
+  "weeks": "12"
+ },
+ {
+  "id": "Weight :: 10.1111--j.1464-5491.1994.tb00238.x :: 0",
+  "pool": "Weight",
+  "paper": "10.1111--j.1464-5491.1994.tb00238.x",
+  "trial": "O'Kane 1994",
+  "comparison": "fluoxetine v placebo; usual diabetes treatment and diet",
+  "outcome": "Weight change (kg)",
+  "weeks": "52"
+ },
+ {
+  "id": "Weight :: 10.1111--j.1464-5491.1995.tb00505.x :: 0",
+  "pool": "Weight",
+  "paper": "10.1111--j.1464-5491.1995.tb00505.x",
+  "trial": "Connolly 1995",
+  "comparison": "fluoxetine v placebo; diet advice 1200-1600 kcal",
+  "outcome": "weight (kg)",
+  "weeks": "26"
+ },
+ {
+  "id": "Weight :: 10.1159--000177857 :: 0",
+  "pool": "Weight",
+  "paper": "10.1159--000177857",
+  "trial": "Fernandez-Soto 1995",
+  "comparison": "fluoxetine v placebo; 1,200 kcal diet, psychotherapeutic support",
+  "outcome": "weight change (kg) at the end of period 1",
+  "weeks": "12"
+ },
+ {
+  "id": "Weight :: 10.1590--s0004-27302006000600007 :: 0",
+  "pool": "Weight",
+  "paper": "10.1590--s0004-27302006000600007",
+  "trial": "Guimaraes 2006",
+  "comparison": "fluoxetine v placebo; 1,500 kcal diet in all arms",
+  "outcome": "body weight change (kg) at 90 days",
+  "weeks": "13"
+ },
+ {
+  "id": "Weight :: PMID1317828 :: 0",
+  "pool": "Weight",
+  "paper": "PMID1317828",
+  "trial": "Gray 1992",
+  "comparison": "fluoxetine v placebo; insulin and 1200 kcal diet",
+  "outcome": "Change in body weight (kg)",
+  "weeks": "24"
+ },
+ {
+  "id": "Weight :: PMID1646182 :: 0",
+  "pool": "Weight",
+  "paper": "PMID1646182",
+  "trial": "Pijl 1991",
+  "comparison": "fluoxetine v placebo; no diet prescribed",
+  "outcome": "Change in body weight (kg)",
+  "weeks": "6"
+ },
+ {
+  "id": "Weight :: PMID2583918 :: 0",
+  "pool": "Weight",
+  "paper": "PMID2583918",
+  "trial": "Levine 1989 (obesity, dose-response)",
+  "comparison": "fluoxetine v placebo; none; diet and activity not controlled",
+  "outcome": "body weight, kg",
+  "weeks": "8"
+ },
+ {
+  "id": "Weight :: PMID3501994 :: 0",
+  "pool": "Weight",
+  "paper": "PMID3501994",
+  "trial": "Levine 1987 (obesity)",
+  "comparison": "fluoxetine v placebo; minimal dietary advice",
+  "outcome": "body weight, kg",
+  "weeks": "8"
+ }
+]

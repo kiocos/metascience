@@ -1,0 +1,10 @@
+row,paper,instrument,mean_flx,sd_flx,n_flx,mean_cmp,sd_cmp,n_cmp,page,note
+255,10.1001--archpsyc.1997.01830240035005,Hassles Scale (daily irritants),32.1,20.6,27,18.7,14.8,13,5,"Table 2, Hassles end point, mean and SD. n not in the table; randomised n used (end point is last visit carried forward)"
+270,10.1002--14651858.cd005332.pub2,LIFE-RIFT (Range of Impaired Functioning Tool),9.6,3.6,34,12.6,3.3,33,31,"Cochrane review, Analysis 2.3 (Phillips 2002)"
+257,10.1007--bf02246213,Global Assessment Scale (0-100),44.8,7.0,20,44.6,7.3,21,3,"Table 1, GAS week 6"
+109,10.1016--s1474-4422(20)30219-2,SIS memory,,,,,,,,"File is the accepted manuscript without its tables; the Table 2 legend (p20) says SIS scores are median (IQR), so mean and SD are not reported. Text only says fluoxetine scored lower on memory"
+194,10.1097--01.chi.0000037049.04952.9f,CGAS,70.3,15.0,28,61.2,10.9,31,5,"Table 2, week 12. n = week-12 completers (Table 1), matches the table percentages (75.0% = 21/28, 38.7% = 12/31); randomised 37 and 37"
+45,10.1161--01.str.31.8.1829,Functional Independence Measure,87.4,22.8,16,88.7,25.3,15,3,"Table 2, FIM day 45"
+46,10.1161--01.str.31.8.1829,Motricity Index,48.5,24.6,16,55.3,26.5,15,3,"Table 2, MI day 45"
+42,10.1176--ajp.156.1.101,Q-LES-Q short form,51.0,12.2,28,49.5,8.7,17,4,"Table 1, week 8. Table header n is 57 and 30, but this scale was completed by fewer: the printed df column (28 and 17) equals n, since the between-group df in Table 2 is 43 = 28+17-2"
+260,10.1186--1753-2000-3-11,CGAS,16.56,14.0,16,14.71,14.03,14,10,"Table 3, change. Printed values are SE (3.50, 3.75); SD = SE x sqrt(n)"

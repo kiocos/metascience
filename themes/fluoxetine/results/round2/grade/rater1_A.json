@@ -1,0 +1,902 @@
+[
+ {
+  "id": "A01",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "any -1: most adult placebo trials rated in papers2.csv are at high risk, mainly from missing data (about 3 in 10 left); matters 0: such bias would more likely enlarge the effect, so it does not weaken a 'no'",
+   "inconsistency": "0: I2 60 and the prediction interval crosses nil, but the average is stable in every sensitivity test (0.21 to 0.25)",
+   "indirectness": "0: the people, dose and comparator asked about",
+   "imprecision": "any 0: 8616 people, interval well clear of nil; matters -1: points lie below 3 throughout or just reach it, but the gain in responders (6 to 13 per 100) spans the bar of 10",
+   "publication_bias": "0: unpublished trials are in the pool, including the largest negative one",
+   "up": "not used: randomised trials"
+  },
+  "bar": "3 HAM-D points; 10 more responders per 100 (mcid.md)",
+  "verdict": "probably works",
+  "plain": "About 48 in 100 people improve clearly on fluoxetine against 38 in 100 on placebo, a real but small average gain of 1 to 2 points on the Hamilton scale.",
+  "doubt": "86% of the pooled weight has 'not rated here' for risk of bias, so that step rests on papers2.csv, not the packet. Responders sit almost exactly on the bar: 'no' is by points and SD. An odds ratio of 1.44 from 38 per 100 gives 47, not 48. NCT01808612 alone lowers the average only slightly. Certainty under 'matters' is certainty in the yes/no given, or in the best estimate where the answer is 'cannot tell'."
+ },
+ {
+  "id": "A02",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "0: papers2.csv rates most of these trials 'some'; Emslie 2002 and Simeon 1990 are high (about 10% of weight)",
+   "inconsistency": "0: I2 0; trials built to test fluoxetine give 0.32, comparator trials 0.16, intervals overlap",
+   "indirectness": "0: one trial is of ages 15 to 25 with CBT, small weight",
+   "imprecision": "0: 2878 people; interval excludes nil, and in points (1.3 to 3.9) stays under the bar of 5",
+   "publication_bias": "0: most data come from registered rival-maker trials that report fluoxetine whatever the result",
+   "up": "not used: randomised trials"
+  },
+  "bar": "5 CDRS-R points (mcid.md)",
+  "verdict": "works",
+  "plain": "Fluoxetine eases depression in children and teenagers slightly more than placebo, about 2.6 points on the rating scale, which is about half of what is thought to matter.",
+  "doubt": "'Works' here means a real effect that is on average too small to matter by the bar. Risk of bias is 'not rated here' for all 14 pooled trials; papers2.csv was used. Most of the single trials were not significant on their registered main outcome. mcid.md prints 2.5 (1.2 to 3.9), the packet 2.61 (1.34 to 3.88). No per-100 figures in the packet."
+ },
+ {
+  "id": "A03",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "0: 27% of weight is high risk; without it the result is still about nil (-0.07)",
+   "inconsistency": "-1: I2 76; the largest trial favours fluoxetine, two others favour placebo",
+   "indirectness": "0: one trial in dysthymia and one in ill inpatients, both small",
+   "imprecision": "-1: the interval runs from -0.33 to 0.39, nearly to the bar, and past it (0.64) without high-risk trials",
+   "publication_bias": "0: no silent trial known; one is an abstract only",
+   "up": "not used: randomised trials"
+  },
+  "bar": "3 HAM-D points; 10 more responders per 100 (as adults, mcid.md)",
+  "verdict": "unclear",
+  "plain": "In people over 60 the trials disagree: 37 v 27 in 100 responded in one large trial and 38 v 42 in another, so a useful benefit has not been shown.",
+  "doubt": "Kasper 2005 is -0.23 here (from responders) but -0.02 in A01 (from means), for the same 344 people; with -0.02 the average here would be somewhat better for fluoxetine. Schatzberg is -0.25 here and -0.17 in A01. Three of the five trials are also in A01, and the other two in A04 and A05."
+ },
+ {
+  "id": "A04",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "0: only 16% of weight is high risk and the result holds without it; the rest is 'some'",
+   "inconsistency": "0: I2 0, all four trials point the same way",
+   "indirectness": "0: dysthymia and minor depression together, one trial in the elderly",
+   "imprecision": "any -1: 386 people, and the lower limit is close to nil; matters -2: few people and an interval (0.06 to 0.78) from almost nothing to well over the bar",
+   "publication_bias": "0: none known, though all trials are small",
+   "up": "not used: randomised trials"
+  },
+  "bar": "3 HAM-D points, about 0.4 SD (mcid.md)",
+  "verdict": "probably works",
+  "plain": "Fluoxetine probably eases long-lasting mild depression more than placebo, but whether by enough to matter is not settled.",
+  "doubt": "Without Devanand, or without Hellerstein, the Hartung-Knapp interval crosses nil. Devanand 2005 is also counted in A03. No per-100 figures in the packet."
+ },
+ {
+  "id": "A05",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "-1: 45% of weight is high risk, mostly from people leaving, and the rest is 'some' with old small trials",
+   "inconsistency": "0: I2 47 comes from one trial (Li 2008); without it I2 is 0 and the gain 0.33",
+   "indirectness": "0: many different illnesses, but similar results",
+   "imprecision": "any 0: 935 people, clear of nil; matters -1: 0.21 to 0.64 SD, or 0.3 to 3.4 HAM-D points, spans the bar",
+   "publication_bias": "0: one trial without numbers changes little when entered as nil (0.39)",
+   "up": "not used: randomised trials"
+  },
+  "bar": "3 HAM-D points (mcid.md)",
+  "verdict": "probably works",
+  "plain": "In people who are depressed and physically ill, fluoxetine probably helps somewhat more than placebo, though perhaps not by enough to matter.",
+  "doubt": "The average leans on Li 2008 (1.40 SD); without it 0.33. mcid.md puts the average at 1.9 HAM-D points, below the bar, while 0.42 SD is just above 0.4: the two yardsticks disagree. The large Navari trial (1.32) is rightly kept out of the main pool. Evans 1997 is also in A03."
+ },
+ {
+  "id": "A06",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "-1: 36% of weight is high risk and the result moves from 0.06 to 0.26 without it",
+   "inconsistency": "0: I2 38; only Riggs 2007 clearly favours fluoxetine",
+   "indirectness": "0: mixed alcohol, opioid, cocaine and cannabis problems, teenagers and adults",
+   "imprecision": "-1: 424 people; -0.26 to 0.38, or -2.3 to 3.8 HAM-D points, does not rule out a useful effect",
+   "publication_bias": "0: none known that tested fluoxetine against placebo",
+   "up": "not used: randomised trials"
+  },
+  "bar": "3 HAM-D points (mcid.md)",
+  "verdict": "unclear",
+  "plain": "In people with depression and an alcohol or drug problem, fluoxetine has not been shown to lift mood more than placebo, and a modest benefit is not ruled out.",
+  "doubt": "Riggs 2007 is entered as 0.47, but registry_silent.csv quotes an effect size of 0.78 for the same trial on the CDRS-R; its response result was not significant (76% v 67%). Worth checking."
+ },
+ {
+  "id": "A07",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": -1,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": -1,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "risk_of_bias": "0: papers2.csv rates five of the seven trials 'some' and two small ones (Emslie 2004, Jarrett 2013) high; all agree",
+   "inconsistency": "0: I2 0",
+   "indirectness": "-1: only people who did well on the drug were randomised, and placebo meant stopping it, often at once, so withdrawal effects may add to relapse",
+   "imprecision": "0: 456 relapses; the whole interval (about 14 to 24 fewer per 100) passes the bar",
+   "publication_bias": "0: none known",
+   "up": "not used: randomised trials"
+  },
+  "bar": "10 fewer relapses per 100 (mcid.md, borrowed)",
+  "verdict": "probably works",
+  "plain": "Among people who got well on fluoxetine, about 26 in 100 relapse if they stay on it against about 45 in 100 who are switched to placebo.",
+  "doubt": "Risk of bias is 'not rated here' for every trial; papers2.csv was used. Counts and totals check (210/822 v 246/541). The per-100 figure applies the risk ratio 0.57 to the crude 45% on placebo; mcid.md gives 18 fewer (9 to 28). Jarrett 2013 followed people after cognitive therapy, and its later results (month 20 onward) were weaker."
+ },
+ {
+  "id": "A08",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "-1: both trials at high risk; 36% v 52% left early, for lack of effect 9% v 20%",
+   "inconsistency": "0: the two trials give the same 0.37",
+   "indirectness": "0: the question is fluoxetine added to olanzapine",
+   "imprecision": "any -1: only 86 people took the combination; matters -2: the same, and 0.6 to 6.4 MADRS points spans the bar of 3",
+   "publication_bias": "0: none known",
+   "up": "not used: randomised trials"
+  },
+  "bar": "3 MADRS points (mcid.md)",
+  "verdict": "may work",
+  "plain": "In bipolar depression, adding fluoxetine to olanzapine may help: about 53 in 100 responded against 37 in 100 on olanzapine alone, from only 86 people on the combination.",
+  "doubt": "'About 6 in 10 left early' fits only the placebo arm (232 of 377); 36% v 52% left in the two arms compared here, 55% over all three. These are pooled figures repeated for both trials. The 433 people include only 86 on the combination. mcid.md speaks of one trial and 3.5 MADRS points (0.27 SD), the packet of two trials and 0.37 SD. Says nothing on fluoxetine alone. Response counts (46/86 v 137/370) are from papers2.csv."
+ },
+ {
+  "id": "A09",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "-1: 43% v 66% left early, response defined only for those treated 3 weeks or more, no named primary outcome",
+   "inconsistency": "0: cannot be judged, one trial",
+   "indirectness": "0: some patients also took lithium",
+   "imprecision": "-2: 59 people and 23 responders in one trial",
+   "publication_bias": "0: none known beyond a 12-person trial that is not in the packet",
+   "up": "not used: randomised trials"
+  },
+  "bar": "3 MADRS points; here 10 more responders per 100 (mcid.md has no bar for responders in bipolar depression)",
+  "verdict": "unclear",
+  "plain": "One small old trial found that about 60 in 100 improved on fluoxetine against 17 in 100 on placebo in bipolar depression, but too few people were studied and too many left to rely on it.",
+  "doubt": "The per-100 figures are 18/30 v 5/29 over all randomised (papers2.csv). papers2.csv also holds a 12-person placebo trial of fluoxetine alone in bipolar II (10.1097/01.yic.0000171519.64080.c9) that the packet does not mention."
+ },
+ {
+  "id": "A10",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "-1: 41% of weight is high risk and the rest 'some', mostly old maker trials; the result does not shrink without them",
+   "inconsistency": "0: I2 0, all trials favour fluoxetine",
+   "indirectness": "0: adults and children give similar results",
+   "imprecision": "any 0: over 700 people, clear of nil; matters -1: points (1.4 to 5.5) mostly fall short of 5, responders pass 10 per 100",
+   "publication_bias": "0: the main maker trials are taken from the FDA review",
+   "up": "not used: randomised trials"
+  },
+  "bar": "5 Y-BOCS points (mcid.md); responders 10 per 100 as a second look",
+  "verdict": "probably works",
+  "plain": "Fluoxetine probably eases OCD: 29 v 8 in 100 responded in the adult trials and 49 v 25 in 100 in the children's trial, but the average gain of 3 to 4 points is below the 5 that patients asked for.",
+  "doubt": "The two yardsticks disagree: points mostly 'no', responders 'yes'. Riddle 1992 shows 0 people, so the total of 746 is too low. The effect relies in part on the two Tollefson trials; without the stronger one it is 0.42. Prediction interval is wider than I2 0 suggests, probably because a different estimate of spread was used."
+ },
+ {
+  "id": "A11",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "0: the larger trial is 'some' with few dropouts; the other is not rated",
+   "inconsistency": "0: same direction, I2 0",
+   "indirectness": "0: one trial in adults, one in children",
+   "imprecision": "-2: 110 people in two trials; even the plain interval (0.07 to 0.84), which is too narrow, runs from almost nothing to large",
+   "publication_bias": "0: the unpublished trial is in the pool",
+   "up": "not used: randomised trials"
+  },
+  "bar": "0.4 SD (no bar in mcid.md, default used)",
+  "verdict": "may work",
+  "plain": "Fluoxetine may ease the distress of body dysmorphic disorder, but only 110 people have been studied.",
+  "doubt": "The unpublished trial in children has no risk-of-bias rating. The published trial is stronger (0.60) than the unpublished one (0.23). No per-100 figures in the packet."
+ },
+ {
+  "id": "A12",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": -1,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": -1,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "0: 31% of weight is high risk and the result holds without it",
+   "inconsistency": "0: I2 0 among trials with numbers",
+   "indirectness": "0: attacks and symptom scores are mixed",
+   "imprecision": "any -1: three trials, Hartung-Knapp interval crosses nil; matters -1: gains of 2, 14 and 18 per 100 lie on both sides of the bar",
+   "publication_bias": "-1: an unpublished maker trial (HCHQ, 130 people) found no significant difference and gives no numbers; as nil it brings the average to 0.25 and across nil",
+   "up": "not used: randomised trials"
+  },
+  "bar": "14 more people free of attacks per 100 (mcid.md)",
+  "verdict": "may work",
+  "plain": "Fluoxetine may help in panic disorder: in one trial 62 in 100 were free of attacks against 44 in 100 on placebo, but other trials showed less and one was never published.",
+  "doubt": "The most favourable result comes from an unpublished trial with no risk-of-bias rating (HCJB). mcid.md does not use it: it lists 42 v 28 and 16 v 14 free of attacks. Entering HCHQ as exactly nil is an assumption."
+ },
+ {
+  "id": "A13",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "-1: 66% of weight comes from one trial at high risk; without it the gain falls from 0.18 to 0.05",
+   "inconsistency": "0: I2 0",
+   "indirectness": "0: one comparison is on top of group therapy",
+   "imprecision": "-1: 334 people; the interval crosses nil and reaches past the bar",
+   "publication_bias": "0: none known",
+   "up": "not used: randomised trials"
+  },
+  "bar": "10 LSAS points, about 0.4 SD (mcid.md)",
+  "verdict": "unclear",
+  "plain": "In adults with social anxiety a benefit of fluoxetine over placebo has not been shown, and a small one is not ruled out.",
+  "doubt": "Two of the four rows are arms of one trial (Davidson 2004), so there are really three trials. The only trial using the LSAS found 0.8 points worse on fluoxetine. No per-100 figures in the packet."
+ },
+ {
+  "id": "A14",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "0: the two largest trials are 'some'; the high-risk Connor trial is the outlier and is counted under inconsistency",
+   "inconsistency": "-1: I2 76; one small trial finds 1.18, the largest finds -0.02; without the outlier the average is 0.11",
+   "indirectness": "0: civilians and veterans both studied",
+   "imprecision": "-1: the interval (-0.43 to 0.97) includes nil and effects well over the bar",
+   "publication_bias": "0: the silent trials are small and would not change the picture",
+   "up": "not used: randomised trials"
+  },
+  "bar": "0.4 SD (mcid.md)",
+  "verdict": "unclear",
+  "plain": "Whether fluoxetine helps in PTSD is not clear: one large trial found a modest gain, a larger one found none.",
+  "doubt": "A null trial in soldiers (NCT00633685, 18 people, responders 0 of 8 v 2 of 10) is in registry_silent.csv but not in the packet. mcid.md still quotes an older pool of 0.32 (-0.71 to 1.36). Martenyi 2002's 301 people are entered by responders, the others by means."
+ },
+ {
+  "id": "A15",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": -1,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": -1,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "0: papers2.csv rates both trials 'some'",
+   "inconsistency": "0: both trials agree",
+   "indirectness": "-1: only people who did well on fluoxetine, and placebo meant stopping it",
+   "imprecision": "any -1: 35 relapses in 193 people; matters -2: the same, and the interval (about 6 to 21 fewer per 100) crosses the bar",
+   "publication_bias": "0: none known",
+   "up": "not used: randomised trials"
+  },
+  "bar": "10 fewer relapses per 100 (taken from depression in mcid.md; none given for PTSD)",
+  "verdict": "may work",
+  "plain": "Among people whose PTSD improved on fluoxetine, about 10 in 100 relapsed if they stayed on it against 27 in 100 who switched to placebo, but the trials are small.",
+  "doubt": "Per-100 figures are crude totals (10/99 v 25/94). Risk of bias is 'not rated here'. The Hartung-Knapp interval (0.01 to 27) is uninformative with two trials. A14 does not show that the drug works in the first place, so 'responders' may include many who would have recovered anyway."
+ },
+ {
+  "id": "A16",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "0: 29% of weight is high risk; the largest trials are 'some' and the average is similar without high risk",
+   "inconsistency": "0: I2 52, but the outlier (Melvin) added fluoxetine to therapy and used a child-rated scale; not counted again beside imprecision",
+   "indirectness": "0: anxiety disorders, mutism and school refusal together",
+   "imprecision": "-2: 208 people in five trials; -0.21 to 1.26 runs from slight harm to a very large gain",
+   "publication_bias": "0: none known",
+   "up": "not used: randomised trials"
+  },
+  "bar": "10 more responders per 100; 3 PARS points (mcid.md)",
+  "verdict": "may work",
+  "plain": "Fluoxetine may help anxious children: 59 v 35 and 36 v 6 in 100 improved in the two larger trials, but these are small.",
+  "doubt": "The plain interval just excludes nil (about 0.02 to 1.03, my recalculation) and the Hartung-Knapp one does not. Responders point to a benefit that matters, but the points on the PARS (2.2, -0.6 to 5.0) do not show it. Other trials used responders, Melvin a child-rated scale."
+ },
+ {
+  "id": "A17",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "-1: 66% of weight is at high risk (29% v 43% left early)",
+   "inconsistency": "0: same direction",
+   "indirectness": "0: the people asked about",
+   "imprecision": "-2: 134 people and two trials; each trial alone includes nil and the pooled lower limit is 0.07",
+   "publication_bias": "0: none known",
+   "up": "not used: randomised trials"
+  },
+  "bar": "10 more responders per 100 (no bar in mcid.md, default used)",
+  "verdict": "unclear",
+  "plain": "Two small trials suggest that more people with severe health anxiety improve on fluoxetine, about 44 v 30 in 100 in the larger one, but the evidence is too thin to be sure.",
+  "doubt": "In the larger trial no single comparison with placebo was significant (registry_v_paper.csv), only a trend across groups; papers2.csv notes that interviewers saw no benefit. Per-100 figures are 20/45 v 13/44."
+ },
+ {
+  "id": "A18",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "risk_of_bias": "-1: 81% of weight is high risk, with 27 to 77% leaving early; the trials at lower risk give a similar 0.40, so not -2",
+   "inconsistency": "0: I2 0",
+   "indirectness": "0: binges, vomiting and response are mixed",
+   "imprecision": "0: 964 people, clear of nil; 18 more per 100 is well over the bar",
+   "publication_bias": "0: none known that points the other way",
+   "up": "not used: randomised trials"
+  },
+  "bar": "10 more responders per 100 (mcid.md, borrowed)",
+  "verdict": "probably works",
+  "plain": "Vomiting is halved in about 52 of 100 people with bulimia on fluoxetine against 34 of 100 on placebo.",
+  "doubt": "'Yes' is by responders. By episodes (about 2 fewer a week against a bar of 3) and by SD (0.36, interval 0.18 to 0.55) it is borderline or no. Halving is not stopping. The interval of the 18 per 100 is not in the packet."
+ },
+ {
+  "id": "A19",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "-1: 65% of weight is high risk; the one trial at lower risk points the other way",
+   "inconsistency": "-1: I2 70; results run from 0.78 to -0.18",
+   "indirectness": "0: the people asked about",
+   "imprecision": "-1: 284 people; the interval includes nil and the bar",
+   "publication_bias": "0: none known",
+   "up": "not used: randomised trials"
+  },
+  "bar": "1 binge day a week, about 0.6 SD (mcid.md)",
+  "verdict": "unclear",
+  "plain": "Three small trials of fluoxetine in binge eating disorder disagree, so we cannot say whether it helps.",
+  "doubt": "The only trial at lower risk of bias found slightly more binges on fluoxetine. In Arnold 2002, 57% of the placebo group left. No per-100 figures in the packet."
+ },
+ {
+  "id": "A20",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "0: papers2.csv rates the two null trials 'some'; the positive one (Kaye) is high and carries little weight",
+   "inconsistency": "0: Kaye 2001 disagrees with the larger, better Walsh 2006, which its high risk of bias may explain",
+   "indirectness": "0: weight gain in hospital and staying well later are different questions",
+   "imprecision": "-2: about 160 people in three trials; hazard ratio in the largest 1.12 (0.65 to 2.01)",
+   "publication_bias": "0: none known",
+   "up": "not used: randomised trials"
+  },
+  "bar": "10 fewer relapses per 100 (no bar in mcid.md, default used)",
+  "verdict": "unclear",
+  "plain": "Fluoxetine has not been shown to help in anorexia: in the largest trial 57 in 100 relapsed with or without it.",
+  "doubt": "Kaye 2001: the packet says 35 people but gives 10 of 19 v 3 of 20, which is 39. papers2.csv: 39 randomised; the paper printed 10 of 16 v 3 of 19 (35), and the counts over all 39 are the reviewer's own, not 'from the paper'. Its outcome is staying in the trial, not measured relapse. No pooled estimate, so I rated the claim 'no important effect'."
+ },
+ {
+  "id": "A21",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "yes"
+  },
+  "why": {
+   "risk_of_bias": "-1: 42% of weight is high risk, and without it the interval just reaches nil (-0.02 to 1.50)",
+   "inconsistency": "any 0: I2 77, but every trial favours fluoxetine; matters -1: sizes run from 0.11 to over 2 SD",
+   "indirectness": "0: daily, half-cycle and weekly dosing together",
+   "imprecision": "0: 924 people; the lower limit (0.42) stays above 0.4 SD",
+   "publication_bias": "0: a trial without numbers entered as nil leaves 0.80; very large effects in tiny trials are a warning",
+   "up": "not used: randomised trials"
+  },
+  "bar": "10 more responders per 100; 7.5 DRSP points (mcid.md)",
+  "verdict": "probably works",
+  "plain": "In severe premenstrual distress, symptoms were halved in about 46 of 100 women on fluoxetine against 20 of 100 on placebo in the largest trial.",
+  "doubt": "Steiner 1995 is marked 'some' for missing data although 38% v 50% left; papers2.csv says that this holds for cycle 1 only and that the six-cycle result would be high risk. The average of 0.88 is pushed up by tiny trials (1.9 to 2.2 SD); the three largest give 0.11, 0.47 and 0.87. On the DRSP the gain (5.0, -1.0 to 11.0) is not shown to reach the bar. Pearlstein: FDA primary p = .074."
+ },
+ {
+  "id": "A22",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "0: the high-risk trial (29% of weight) is one side of the disagreement and is counted there; without it the average is 0.00",
+   "inconsistency": "-1: I2 67; the two largest trials point in opposite directions (0.38 and -0.32)",
+   "indirectness": "0: children and adults together",
+   "imprecision": "-1: 337 people; -0.51 to 0.74 includes useful benefit and harm",
+   "publication_bias": "0: the large negative trial is published and included",
+   "up": "not used: randomised trials"
+  },
+  "bar": "2 CYBOCS-PDD points, about 0.5 SD (mcid.md)",
+  "verdict": "unclear",
+  "plain": "Fluoxetine has not been shown to reduce repetitive behaviour in autism: one larger trial leaned for it and another against it.",
+  "doubt": "The favourable larger trial (Reddihough) lost 41% v 30% of its people; the unfavourable one (SOFIA) lost fewer. No per-100 figures in the packet."
+ },
+ {
+  "id": "A23",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "0: all three trials 'some', few dropouts",
+   "inconsistency": "-1: I2 75; one trial finds a very large gain, one a small loss",
+   "indirectness": "0: the question is fluoxetine added to other drugs",
+   "imprecision": "-2: about 100 people or fewer; -0.42 to 1.25",
+   "publication_bias": "0: none known",
+   "up": "not used: randomised trials"
+  },
+  "bar": "0.4 SD (no between-group bar in mcid.md, default used)",
+  "verdict": "unclear",
+  "plain": "Three very small trials disagree, so we cannot say whether adding fluoxetine helps the lack of drive and feeling in schizophrenia.",
+  "doubt": "Goff 1995 shows 0 people, so the total of 63 is too low (its standard error suggests about 40 more). Its effect was built from change scores with the end-of-trial spread. All of the apparent benefit comes from Spina 1994."
+ },
+ {
+  "id": "A24",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "0: 37% of weight is high risk; the result is similar without it (0.33, still crossing nil)",
+   "inconsistency": "-1: I2 64; from 0.75 to -0.27",
+   "indirectness": "0: two of the five trials are in people who were also depressed",
+   "imprecision": "-2: 275 people; -0.37 to 0.80 includes useful benefit and harm",
+   "publication_bias": "0: none known",
+   "up": "not used: randomised trials"
+  },
+  "bar": "0.4 SD (no bar in mcid.md, default used)",
+  "verdict": "unclear",
+  "plain": "Whether fluoxetine cuts drinking is unknown: the trials are small and point in different directions.",
+  "doubt": "The benefit rests on Cornelius 1997, in people with severe depression as well; without it the average is 0.06. The largest trial (Kranzler) found more drinking days on fluoxetine (3.2 in 60 days, mcid.md). Drinking was measured in different ways."
+ },
+ {
+  "id": "A25",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": -1,
+   "up": 0,
+   "certainty": "very low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": -1,
+   "up": 0,
+   "certainty": "very low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "-1: 65% of weight is high risk, with up to half leaving early",
+   "inconsistency": "0: I2 0",
+   "indirectness": "0: personality disorder, intermittent anger and volunteers together",
+   "imprecision": "-1: 169 people; the lower limit is 0.06, and the interval includes the bar",
+   "publication_bias": "-1: the main result of a 90-person trial is unpublished, and three small placebo trials, one of them null, are missing from the pool",
+   "up": "not used: randomised trials"
+  },
+  "bar": "0.4 SD (no bar in mcid.md, default used)",
+  "verdict": "unclear",
+  "plain": "Small trials suggest that fluoxetine calms impulsive aggression, but many people left and some results are missing, so we cannot be sure.",
+  "doubt": "Three placebo trials in papers2.csv are not in the packet: 10.1097/yic.0b013e32830fbdd2 (2008, 26 men, no benefit, nearly three quarters left), 10.1007/s00213-004-1913-8 (2004, 20 people, 13 analysed, mixed) and NCT00011765 (10.4088/jcp.09m05256gry, 60 people, own-rated irritability better, partners saw no difference). They should be pooled or listed as left out. Coccaro 2009 gives results for 57 of 100 people."
+ }
+]

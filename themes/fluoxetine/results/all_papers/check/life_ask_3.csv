@@ -1,0 +1,12 @@
+row,paper,trial,weeks,instrument,domain,kind
+299,10.1016--s0002-9343(01)01089-0,Arnold 2002,12,"Fibromyalgia Impact Questionnaire, physical impairment (0-10)",functioning,change
+349,10.1016--s0140-6736(96)08007-5,Pérez 1997,6,Patient Global Impression (PGI),satisfaction,endpoint
+248,10.1016--s0149-2918(02)85043-3,Miner 2002,12 (3 cycles),"Sheehan Disability Scale, work (0-10)",work or school,change
+145,10.1016--s2215-0366(19)30215-9,YoDA-C 2019,12,SOFAS,functioning,change
+183,10.1097--00004714-200102000-00009,Romano 2001,52,SF-36 role-emotional,functioning,change
+147,10.1097--01.chi.0000140453.89323.57,Emslie 2004 (relapse phase),32,GAF,functioning,change
+30,10.1176--ajp.161.10.1864,Judd 2004,12,SF-36 social function,social,endpoint
+31,10.1176--ajp.161.10.1864,Judd 2004,12,SF-36 emotional role function,functioning,endpoint
+35,10.1200--jco.2003.08.025,Fisch 2003 (Hoosier Oncology Group),12,FACT-G total (primary outcome of the trial),quality of life,endpoint
+290,10.3109--03009749409103725,Wolfe 1994,6,Global severity rated by the patient (0-100),satisfaction,endpoint
+289,10.3109--03009749409103725,Wolfe 1994,6,Health Assessment Questionnaire disability (0-3),functioning,endpoint

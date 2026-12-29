@@ -1,0 +1,141 @@
+[
+ {
+  "paper": "10.1002--14651858.cd008851.pub2",
+  "short": "Guaiana, agomelatine v other antidepressants (Cochrane), 2013",
+  "paper_says": "Agomelatine v fluoxetine: response RR 1.01 (0.92 to 1.11, 4 trials, 1862 people); remission RR 0.76 (0.55 to 1.05); nausea RR 1.54 (0.30 to 7.90).",
+  "problem": "Two trials were entered wrongly. Remission in Hale 2010 is 173/252 v 190/263, but the trial reports 79 v 73 remitters: the people who did not remit were entered (252-79=173, 263-73=190); corrected pool 0.79 (0.54 to 1.16). Nausea in Shu is 22/310 v 6/310, but the trial reports 7.1% v 11.0% of 310 = 22 v 34; corrected pool 0.67 (0.46 to 0.97), I2 0%, so less nausea on agomelatine.",
+  "verdict": "holds",
+  "matters": "No for the main claim: response is unaffected and remission stays non-significant. Yes for nausea: 'no difference shown' becomes less nausea than on fluoxetine.",
+  "innocent": "Transcription slips. The authors themselves warn of unpublished, maker-sponsored trials of modest quality.",
+  "quote": "fluoxetine (RR 0.76, 95% CI 0.55 to 1.05, P value 0.10, I² = 84%; four trials, 1862 participants)",
+  "page": "PDF p77 (Analysis 1.2) and p86 (Analysis 1.15); Hale 2010 Table 3; Shu Table 5",
+  "fix_our_text": "Say 'no difference in response was found', not 'works as well as'. The slips 2457+2048=4495 (should be 4505) and RR 0.90 (0.67 to 1.21) with P 0.02 are confirmed."
+ },
+ {
+  "paper": "10.1007--s00228-022-03303-4",
+  "short": "SSRIs in substance use disorders, Bayesian meta-analysis, 2022",
+  "paper_says": "Fluoxetine had the highest antidepressant effect of the SSRIs; the text gives no effect size or interval for it and points to Supplementary Figure 11.",
+  "problem": "Table 1 lists six reports of one 51-patient trial (Cornelius; n = 21, 25, 51, 31, 17, 22) as separate studies: 167 patients listed, 116 of them repeats. No number or test against the other SSRIs is printed for the claim that fluoxetine is best.",
+  "verdict": "holds in part",
+  "matters": "Yes: the claim that fluoxetine has the highest effect cannot be relied on. The direction of the bias is not known.",
+  "innocent": "The six reports have different titles, outcomes and subgroups (smoking, cocaine, marijuana, follow-up). The review did exclude 3 articles for using data from previous trials, so it tried to remove duplicates.",
+  "quote": "Fluoxetine showed the highest antidepressant effect (Supp Fig. 11).",
+  "page": "PDF p5-6 (Table 1); supplement not on file",
+  "fix_our_text": "Drop 'which favours fluoxetine': we cannot see which of the six reports entered the depression result, and the cocaine subset and the preliminary report were not positive. Drop 'risk of bias did not enter the result' for dropout: attrition was tested by meta-regression (29 studies, beta 0.308, BF 0.568, no effect)."
+ },
+ {
+  "paper": "10.1016--j.clinthera.2014.06.001",
+  "short": "Qin, SSRIs v tricyclics in young people, 2014",
+  "paper_says": "Fluoxetine beat nortriptyline by SMD -0.82 (-1.34 to -0.29); fluoxetine should remain the first choice in young depressed patients.",
+  "problem": "The advantage rests on three trials with 113 people (40, 11 and 62). Two of the three are age slices of adult trials: the 62 come from an unblinded trial, the 11 are the under-20s of a 120-person trial of people aged 15 to 60. Fluoxetine and paroxetine did not differ significantly (P = 0.12), and no suicide data came from the fluoxetine trials.",
+  "verdict": "holds",
+  "matters": "Yes: the first-choice advice is not supported by this review's own data, though the estimate itself recalculates (-0.84, -1.35 to -0.32).",
+  "innocent": "'Should remain' leans on existing guidelines and placebo trials outside this review, and the authors say the result does not prove that fluoxetine and paroxetine differ.",
+  "quote": "thus, fluoxetine should remain the antidepressant of first choice in the treatment of young depressed patients.",
+  "page": "PDF p4 (table), p6 (Fig 3), p8 (conclusion)",
+  "fix_our_text": "Remove 'no analysis by risk of bias': the authors re-ran the overall SSRI result without the unblinded trial (-0.57, -0.95 to -0.19)."
+ },
+ {
+  "paper": "10.1089--jwh.2018.7319",
+  "short": "Ng, SSRIs in pregnancy and lung hypertension of the newborn, 2018",
+  "paper_says": "Pooled OR 1.516 (1.035 to 1.997), p < 0.001, eight studies.",
+  "problem": "The odds ratios were averaged on the raw scale: doing that with the eight printed values gives exactly 1.516 (1.035 to 1.997). On the correct log scale the seven usable studies give 1.90 (1.38 to 2.60), I2 85%. The printed p < 0.001 does not fit the interval (p = 0.035 against OR 1).",
+  "verdict": "holds in part",
+  "matters": "No for the direction: the association stays. Yes for the size, which the paper probably understates. There is no figure for fluoxetine itself.",
+  "innocent": "Odds ratios entered as plain effects in the software without taking logs.",
+  "quote": "pooled OR 1.516, 95% CI: 1.035-1.997, p < 0.001",
+  "page": "PDF p6 (Fig 3)",
+  "fix_our_text": "Two of our statements are wrong. Six of eight studies point to higher risk, not seven (Andrade 0.79, Wilson 0). The three largest are not all significant: the largest, Huybrechts, is 1.10 (0.94 to 1.29). Our '0.6 extra cases per 1000' uses the faulty OR; with 1.90 it is about 1.1 per 1000 (baseline 1.2 per 1000)."
+ },
+ {
+  "paper": "10.1136--bmjopen-2017-016499",
+  "short": "Sun, antidepressants after stroke, network meta-analysis, 2017",
+  "paper_says": "Fluoxetine might be the worst choice for depression after stroke; efficacy ranking 2.3%, placebo 16.3%.",
+  "problem": "Fluoxetine did not differ significantly from placebo. Its place rests on three small trials that disagree: Wiart (16 v 15) for fluoxetine, Fruehwald (28 v 26) and Robinson (23 v 17) no benefit. The network has 12 studies and 707 people, 12 comparisons rest on one study each, and reboxetine's effect of -6.54 SD is not credible.",
+  "verdict": "holds",
+  "matters": "Yes: 'worst choice' is not supported; 'no clear benefit shown' is.",
+  "innocent": "The authors write 'might be' and say the ranking is only for reference because the trials were small.",
+  "quote": "paroxetine might be the best choice when starting acute treatment for PSD, and fluoxetine might be the worst choice.",
+  "page": "Abstract, Results and Discussion (XML only; Fig 5 with the fluoxetine estimate could not be read)",
+  "fix_our_text": "Remove 'The file shows no statement on conflicts of interest': the paper prints 'Competing interests: None declared.' The three fluoxetine trials can be named."
+ },
+ {
+  "paper": "10.1185--03007990903416853",
+  "short": "Uthman, drugs for child anxiety, network meta-analysis, 2010",
+  "paper_says": "Response v placebo RR 3.35 (2.11 to 5.07) for fluoxetine; fluoxetine had a higher acceptability than placebo, RR 15.27 (0.41 to 82.39).",
+  "problem": "Acceptability was measured as withdrawal for adverse events, so a ratio above 1 means more people left on the drug, not fewer; for fluoxetine it is 2 v 0 people. The response figure is not a risk ratio: 90/177 v 32/137 gives a pooled RR of 2.06 (1.49 to 2.85) and an OR of 3.99 (2.30 to 6.91).",
+  "verdict": "holds",
+  "matters": "Yes: the tolerability claim is backwards (for fluoxetine without statistical significance) and the size of benefit is overstated. That fluoxetine beats placebo stands.",
+  "innocent": "Probably odds ratios from the model labelled as risk ratios, and the direction of the withdrawal outcome misread.",
+  "quote": "Fluoxetine, fluvoxamine, paroxetine, and sertraline had higher acceptability profile than placebo.",
+  "page": "PDF p3 (Table 1), p4 (Figs 2-3)",
+  "fix_our_text": "None needed."
+ },
+ {
+  "paper": "10.1186--s12888-025-06941-x",
+  "short": "Wu, antidepressants for adolescent depression, network meta-analysis, 2025",
+  "paper_says": "15 trials with 12,258 participants; sertraline and escitalopram advised; fluoxetine v placebo on CDRS-R MD -0.31 (-0.42 to -0.21).",
+  "problem": "The arms in Table 1 add up to 3,894 people, not 12,258, and to 3,362 once the TADS trial and one escitalopram trial are counted once each. Sertraline is given as 4.39 points better than placebo on CGI-S, a scale that runs from 1 to 7.",
+  "verdict": "holds",
+  "matters": "Yes for the rankings and the advice to prefer sertraline and escitalopram. No for the direction of fluoxetine v placebo on CDRS-R, which agrees with other evidence.",
+  "innocent": "Reports counted instead of trials, and perhaps standard errors read as standard deviations. The 'MD' values may be standardised differences, but 4.39 SD would not be credible either.",
+  "quote": "Our network meta-analysis(NMA) included 15 RCTs involving 12,258 participants.",
+  "page": "Abstract; PDF p5 (Table 1); Results, CGI-S",
+  "fix_our_text": "Use 3,362, not 3,364, for the total without duplicates. Confirmed: fluoxetine's CGI-S result (+0.20, -0.17 to 0.56) is called better efficacy than placebo, and Davey 2019 (ages 15 to 25, all with CBT) breaks the paper's 6 to 18 age rule."
+ },
+ {
+  "paper": "10.3310--hta17540",
+  "short": "Edwards, lithium or antipsychotic added to an SSRI (HTA report), 2013",
+  "paper_says": "Adding lithium or an atypical antipsychotic to an SSRI is likely to help; olanzapine plus fluoxetine response OR 1.48 (1.13 to 1.94); olanzapine significantly reduces dizziness, OR 0.31 (0.13 to 0.73).",
+  "problem": "Percentages from Corya 2006 were entered as numbers of people. Dizziness was 14% v 10% (p = .526) but went in as 14/243 v 10/60, which turns no difference into a benefit; from the percentages the OR is about 1.46 (0.59 to 3.67). The same slip in dry mouth, appetite, somnolence and headache understates olanzapine's side effects (dry mouth OR 2.46 becomes 3.59).",
+  "verdict": "holds in part",
+  "matters": "No for fluoxetine itself, which the report does not test. Yes for the olanzapine side-effect figures.",
+  "innocent": "Corya prints only percentages, and some rows were swapped (Shelton 2001 and 2005; two Katona rows).",
+  "quote": "Augmentation of SSRIs with lithium or AAP is likely to be beneficial in people with TRD.",
+  "page": "PDF p49 (Fig 2), p53 (Fig 8), Table 4; Corya 2006 Table 4",
+  "fix_our_text": "The entry errors hold; our lithium criticism is too strong. The 33 fluoxetine patients give OR 1.48 (0.37 to 5.95), but we left out the report's primary analysis, OR 3.85 (0.80 to 18.62), also not significant. The authors also cite the whole Katona trial, OR 3.21 (1.09 to 9.48), and a 10-trial meta-analysis, OR 3.11 (1.80 to 5.37), and call the cost result not definitive. Say: benefit of lithium added to fluoxetine is not shown by this review's own trial."
+ },
+ {
+  "paper": "10.3389--fneur.2021.749322",
+  "short": "Su, SSRIs for movement after stroke, 2021",
+  "paper_says": "Fluoxetine improves movement after stroke: Fugl-Meyer +21.17 points (14.13 to 28.21).",
+  "problem": "The gain comes from three small trials with 203 people. In the same paper about 6,000 people in five trials show no gain in independence: 1493/3016 v 1529/3012, OR 1.00 (0.79 to 1.27). Harms are clear: fractures 92 v 40, OR 2.34 (1.61 to 3.40); low sodium 38 v 19; seizures 77 v 53.",
+  "verdict": "holds",
+  "matters": "Yes: the abstract's conclusion that fluoxetine promotes recovery is not confirmed by the large trials, and the paper's own practice section does not support routine use.",
+  "innocent": "Movement and independence are different outcomes, and the large trials did not use the Fugl-Meyer scale. The paper reports the null independence result openly.",
+  "quote": "Our meta-analysis can not provide sufficient evidence for the routine use of SSRIs in patients not clinically diagnosed with depression following acute stroke.",
+  "page": "PDF p6 (Fig 3), p7 (Fig 4), p10 (Fig 6), p11 (Fig 7); Implications for Practice",
+  "fix_our_text": "Write 'not confirmed' instead of 'should not be believed'. The authors did a leave-one-out analysis, but none by trial quality. The impossible 'P = 1.38' in the text is confirmed (Fig 6: 0.90 to 1.38, P 0.33)."
+ },
+ {
+  "paper": "10.3389--fphar.2022.949823",
+  "short": "Duan, SSRIs for binge eating disorder, network meta-analysis, 2022",
+  "paper_says": "Fluoxetine significantly reduces binge frequency v placebo: MD -1.75 (-3.77 to -0.02); fluoxetine might be the best choice.",
+  "problem": "The interval is lopsided. The review's own Table 2 gives a half-width of 2.02 by two separate routes, so the upper limit should be about +0.27: not significant. The only direct placebo evidence is one trial (30 v 30); Grilo 2005, where binge eating was no better on fluoxetine (11.0 v 7.4 episodes a month, not significant), was used only for dropouts.",
+  "verdict": "holds",
+  "matters": "Yes: the significant effect on binge frequency and 'best choice' are not supported. The effect on depression score (-2.90, -5.45 to -0.35) stays significant.",
+  "innocent": "A typing error in one limit. Grilo reports episodes per month and the others per week. The authors ask for caution.",
+  "quote": "fluoxetine (MD −1.75, 95% CI −3.77 to −0.02)",
+  "page": "Results text and Table 2 (XML only); Grilo 2005 Table 3",
+  "fix_our_text": "Say 'misprinted upper limit', not 'lost sign': the correct limit is about +0.27, not +0.02. This is derived from the paper's table, not confirmed by its authors."
+ },
+ {
+  "paper": "FACT 1: pools/serious_youth.csv",
+  "short": "Serious adverse events in 8 youth trials with posted results",
+  "paper_says": "Our figure: 28/979 on fluoxetine v 9/1,131 on placebo.",
+  "problem": "All 8 rows match the registry (people, not events; right arms and period). Mantel-Haenszel RR 3.86 (1.81 to 8.24), random effects 3.31 (1.51 to 7.23), I2 0%. The placebo count is 1 too low in MD-14: the paper reports 2, one of them in the taper, which other rows include. That gives 28 v 10, RR 3.41 (1.66 to 7.04).",
+  "verdict": "holds in part",
+  "matters": "Yes: it supports an excess of serious events in young people, but not a precise size.",
+  "innocent": "Few events, trials chosen only because results were posted, 'serious' judged by investigators, and fluoxetine was the reference drug in most trials.",
+  "quote": "22 patients (14 duloxetine, 6 fluoxetine, 2 placebo) experienced 28 SAEs [Emslie 2014, over the whole 36-week study]; 14 patients (7 duloxetine, 6 fluoxetine, 1 placebo) experienced 20 SAEs [Atkinson 2014, whole study; the pool uses the acute period, 2 fluoxetine v 1 placebo]",
+  "page": "ctgov JSON for the 8 trials and their papers; Findling 2022 checked against the registry only (abstract on file)",
+  "how_firmly": "Moderate certainty that there is an excess, low certainty about its size. Suggested wording: 'In eight youth trials with posted results, serious events were rare but about two to four times as frequent on fluoxetine (about 3 v 1 in 100).' Do not extend it to all youth trials.",
+  "checks": [
+   "Windows are the same for both arms within each trial, but differ between trials: several include taper or up to 30 days after the last dose.",
+   "Findling 2020: registry 6 fluoxetine patients; the paper's wording allows 5 or 6. Weihs 2018: one of the 2 fluoxetine events happened after the study. Strictest count 26 v 10, RR 3.15 (1.51 to 6.56).",
+   "Leave-one-out RR 3.12 (1.35 to 7.23) to 5.05.",
+   "Older trials outside the set lower it: Emslie 2002 1/109 v 4/110, TADS as first published 1/109 v 1/112. With both, RR 2.52 (1.34 to 4.72); strictest count plus both, 2.17 (1.16 to 4.03). The TADS reanalysis (2025) found more events on fluoxetine: 20 v 10 people, all four arms.",
+   "Suicidal events 17 v 4 are less firm: one Emslie 2014 fluoxetine patient is probably counted twice (16 likely) and one placebo event there was non-suicidal cutting. RR 4.99 (1.70 to 14.63) Mantel-Haenszel, 3.14 (0.94 to 10.54) random effects. Systematic questioning in four of the trials shows no clear gap, RR 1.12 (0.76 to 1.65)."
+  ]
+ }
+]

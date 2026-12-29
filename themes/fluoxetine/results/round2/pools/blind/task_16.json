@@ -1,0 +1,119 @@
+[
+ {
+  "id": "Relapse prevention, depression :: PMID11105738 :: 0",
+  "pool": "Relapse prevention, depression",
+  "paper": "PMID11105738",
+  "trial": "Schmidt 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "relapse (declared primary)",
+  "weeks": "25"
+ },
+ {
+  "id": "Smoking :: 10.1037--0022-006x.75.1.85 :: 0",
+  "pool": "Smoking",
+  "paper": "10.1037--0022-006x.75.1.85",
+  "trial": "Spring 2007",
+  "comparison": "fluoxetine v placebo; group cognitive-behavioural stop-smoking treatment",
+  "outcome": "point prevalence abstinence, 2 weeks to 6 months after quit day (GEE model)",
+  "weeks": "12"
+ },
+ {
+  "id": "Smoking :: 10.1037--0022-006x.75.1.85 :: 1",
+  "pool": "Smoking",
+  "paper": "10.1037--0022-006x.75.1.85",
+  "trial": "Spring 2007",
+  "comparison": "fluoxetine v placebo; group cognitive-behavioural stop-smoking treatment",
+  "outcome": "prolonged abstinence at 6 months after quit day",
+  "weeks": "12"
+ },
+ {
+  "id": "Smoking :: 10.1037--a0037156 :: 0",
+  "pool": "Smoking",
+  "paper": "10.1037--a0037156",
+  "trial": "Minami 2014 (placebo-controlled trial of sequential fluoxetine, Butler Hospital)",
+  "comparison": "fluoxetine v placebo; nicotine patch from quit day and brief counselling",
+  "outcome": "abstinence on the target quit date",
+  "weeks": "8"
+ },
+ {
+  "id": "Smoking :: 10.1080--10550490490512762 :: 0",
+  "pool": "Smoking",
+  "paper": "10.1080--10550490490512762",
+  "trial": "Saules 2004",
+  "comparison": "fluoxetine v placebo; nicotine patch for 10 weeks and six sessions of group cognitive behavioural therapy",
+  "outcome": "documented non-smoking at the end of treatment",
+  "weeks": "14"
+ },
+ {
+  "id": "Smoking :: 10.1093--ajcn--62.6.1181 :: 0",
+  "pool": "Smoking",
+  "paper": "10.1093--ajcn--62.6.1181",
+  "trial": "Spring 1995",
+  "comparison": "fluoxetine v placebo; group behavioural stop-smoking treatment",
+  "outcome": "weight gain in kg, 3 months after quitting",
+  "weeks": "14"
+ },
+ {
+  "id": "Smoking :: 10.1093--ajcn--62.6.1181 :: 1",
+  "pool": "Smoking",
+  "paper": "10.1093--ajcn--62.6.1181",
+  "trial": "Spring 1995",
+  "comparison": "fluoxetine v placebo; group behavioural stop-smoking treatment",
+  "outcome": "not relapsed to smoking at end of treatment",
+  "weeks": "14"
+ },
+ {
+  "id": "Smoking :: 10.1093--ntr--ntt134 :: 0",
+  "pool": "Smoking",
+  "paper": "10.1093--ntr--ntt134",
+  "trial": "Brown 2014",
+  "comparison": "fluoxetine v no added drug (open, no placebo); nicotine patch for 8 weeks and brief counselling",
+  "outcome": "7-day point prevalence abstinence at 6 months after quit day",
+  "weeks": "10 or 16"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1016--j.clineuro.2019.105656 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1016--j.clineuro.2019.105656",
+  "trial": "Marquez-Romero 2020 (FMRICH)",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "Fugl-Meyer motor score, total (0-100), change from day 0 to day 90",
+  "weeks": "13"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1016--j.clineuro.2019.105656 :: 1",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1016--j.clineuro.2019.105656",
+  "trial": "Marquez-Romero 2020 (FMRICH)",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "independent (modified Rankin 0-2) at day 90",
+  "weeks": "13"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1016--j.conctc.2021.100800 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1016--j.conctc.2021.100800",
+  "trial": "Krishnan 2021",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "Barthel Index at day 90",
+  "weeks": "13"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1097--wnf.0b013e3181633482 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1097--wnf.0b013e3181633482",
+  "trial": "Berends 2009",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "mean grip strength of the weak hand, percent change 5 hours after the dose",
+  "weeks": "0"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1177--0269215518777791 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1177--0269215518777791",
+  "trial": "Asadollahi 2018",
+  "comparison": "fluoxetine v placebo; physiotherapy 1 hour a day, 5 days a week",
+  "outcome": "Fugl-Meyer Motor Scale at day 90",
+  "weeks": "13"
+ }
+]

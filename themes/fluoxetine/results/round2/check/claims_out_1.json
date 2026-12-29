@@ -1,0 +1,200 @@
+[
+ {
+  "paper": "10.1002--npr2.70008",
+  "short": "Urata, drugs and supplements for milder depression, 2025",
+  "paper_says": "Abstract: St John's wort v fluoxetine, response RR 0.96 (0.78-1.18), dropout RR 1.08 (0.62-1.88). Results section, same two trials: response RR 0.66 (0.24-1.84), dropout RR 0.54 (0.26-1.09).",
+  "problem": "The abstract and the Results print different numbers for the same two trials. Recomputed from the review's own table and Harrer 1999 (8/77 v 16/84 dropouts; Moreno 2/20 v 4/20), dropout is RR 0.54 (0.26-1.09), so the Results figure is right and the abstract's 1.08 points the other way. For response, random effects gives 0.67 to 0.69 with wide intervals (I2 75-78%), and the two trials disagree (Harrer 71.4% v 72.2%; Moreno 20% v 55%).",
+  "verdict": "holds in part",
+  "matters": "Yes for the abstract's dropout number (it hides that the herb had about half the dropouts of fluoxetine). No for 'no significant difference': both versions say that. An interval of 0.24 to 1.84 does not show equivalence.",
+  "innocent": "Response: the abstract may give an earlier fixed-effect run; fixed effect on these trials gives 0.95 (0.78-1.16), close to its 0.96. OUR quality note must be corrected: 76.9% and 81.8% are not invented, they are Harrer's responders in the 'mild episode' subgroup, a fair choice for a review of mild depression. The 25.2 baseline and 17.2 fall come from reading Harrer's Fig. 1, a stacked bar that itself labels 17.18 as 'improvement' on top of 8.11; the trial's text says the score fell from 17.18 to 8.11. The original figure is the source of the confusion.",
+  "quote": "RR: 0.66, 95% CI: 0.24–1.84, p = 0.43 [...] dropout rates for all reasons during the study period (RR: 0.54, 95% CI: 0.26–1.09, p = 0.08)",
+  "page": "Abstract and section 3.5 (XML, no page numbers); Harrer 1999 p. 292 (PDF p4) Figs 1-2, Table 1 and p5"
+ },
+ {
+  "paper": "10.1007--s40261-017-0558-4",
+  "short": "Yeo, brain drugs after stroke, 2017",
+  "paper_says": "Fluoxetine: disability SMD 0.41 (0.22-0.60), 9 trials, 440 v 440; movement SMD 0.64 (0.31-0.98), 2 trials; quality of life with SSRIs MD 6.46 (4.71-8.22), 'Total 928 v 928'.",
+  "problem": "He 2016 (177 on fluoxetine) and Guo 2016 (92) are both counted, but Guo's two fluoxetine arms (92+85=177) match He's 177 in seizure, insomnia, diabetes and plaque counts and in mean scores, although the papers have different registry numbers and do not say so. The quality of life total adds eight SF-36 subscales of the same 116 v 116 people as if they were 928 v 928.",
+  "verdict": "holds in part",
+  "matters": "No for the size of the disability result: leaving out Guo gives 0.39 (0.16-0.62), leaving out He 0.45 (0.23-0.67). Yes for quality of life, where the interval is far too narrow. The movement result rests on FLAME (0.75, n=113) and Wiart (0.27, n=31).",
+  "innocent": "The overlap is our inference; the review authors could not know it, because the two trial papers do not mention each other. Eight subscales in one plot can be meant as a summary picture. OUR text must be corrected: 0.56 (Chinese) and 0.29 (white patients) are for all SSRIs together, not fluoxetine; and not all Chinese fluoxetine trials were open, Kong 2007 was placebo-controlled with Jadad 5. 'Counting some patients twice or more' fits disability and quality of life, not movement.",
+  "quote": "The three included studies [48, 58, 66] used the SF-36 [87] and all participants were Chinese (Table 1 lists Choi-Kwon [66] as Korean)",
+  "page": "PDF p15 (Fig. 2), p18-19 (Fig. 4), p17 (text), p24 (Fig. 9b); He 2016 Tables 1-3; Guo 2016 Table 1"
+ },
+ {
+  "paper": "10.1016--j.psychres.2024.115917",
+  "short": "Li, SSRIs and suicide network, 2024",
+  "paper_says": "Week 2 suicidal thoughts v placebo: fluoxetine SMD -1.96 (-2.65 to -1.26), paroxetine -2.26, non-SSRI -2.01, escitalopram -1.18, sertraline -0.04. Week 8 fluoxetine -0.27 (-0.67 to 0.13). Suicidal behaviour: fluoxetine OR 2.30 (0.77-6.86).",
+  "problem": "The only week-2 fluoxetine-placebo link is one trial of 67 people with body dysmorphic disorder (Phillips 2009, data imputed by the reviewers). An SMD of -1.96 means t of about 8 there, while the trial's own week-2 result was worsening in 0 of 34 v 5 (17%), chi2 6.01, p = .014, roughly an SMD of -0.6.",
+  "verdict": "holds in part",
+  "matters": "Yes: the 'short-term protection' by fluoxetine, and the figures for paroxetine and non-SSRI drugs that reach placebo only through it, have no sound size. The authors themselves rate the evidence very low and found no effect at week 8 or on behaviour.",
+  "innocent": "The direction is real in that trial, and our note hid this by quoting only the non-significant 4 v 6 new cases (p = .43); the trial also reports significantly less worsening at week 2 (p = .014) and at the end (p = .010). So write 'the size is not believable', not 'the claim is an error'. Imputing an SD from few data, or using a standard error as SD, could produce it; we cannot see which. Also wrong in our note: escitalopram does not hang on this trial, it is linked through sertraline. The swap in Heiligenstein 1993 holds (trial: fluoxetine -14.61, placebo -7.18).",
+  "quote": "fluoxetine (SMD = −1.96, 95 % CI −2.65 to −1.26); two utilized imputed data for the week 2 outcome (Moller et al., 1994; Phillips et al., 2009)",
+  "page": "p3 (imputed data), p6 Fig. 2A-B, p7; Phillips 2009 Table 1; Heiligenstein 1993 PDF p4-5"
+ },
+ {
+  "paper": "10.1097--md.0000000000019133",
+  "short": "Guo, SSRI nausea in older Chinese patients, 2020",
+  "paper_says": "Says fluoxetine is most likely to cause nausea among single drugs; fluvoxamine v fluoxetine OR 0.16 (0.03-0.62). 151 people on fluoxetine in 4 trials.",
+  "problem": "The labels are truly muddled: figure legends call both 'Flo' and 'Flu' fluvoxamine, Table 3 calls 'Flu' fluoxetine, and Table 1 lists one trial (Liang 2010) as Flo/Flu with nausea 14/30 v 4/30. Which drug had the 14 cannot be read from the table.",
+  "verdict": "holds in part",
+  "matters": "Partly: the one direct fluvoxamine comparison is unsafe. But in the other three trials fluoxetine also had more nausea each time (9/47 v 6/48 sertraline, 9/31 v 2/31 escitalopram, 9/43 v 8/43 citalopram; pooled OR about 1.9, 0.8-4.3), so the direction does not depend on the muddled trial. The evidence is weak, not reversed.",
+  "innocent": "Our claim that the drugs were 'probably swapped' is not shown. The network itself is consistent: in Fig. 3 'Flo' has the four links (escitalopram, citalopram, sertraline, Flu), so Flo = fluoxetine there ('Floxetine' is their own spelling in the search terms) and the text reads Flo as fluoxetine. Then Liang's 14/30 is fluoxetine and OR 0.16 agrees with the table (raw 0.18). A mixed abbreviation in Table 1 explains everything. The sum of 151 proves nothing, since both arms of Liang had 30.",
+  "quote": "Fluvoxamine was associated with a lower risk of nausea reaction compared with Fluoxetine (OR=0.16, 95%CI=0.03–0.62)",
+  "page": "p4 Table 1; p5 Fig. 3, Table 3 and section 3.5; p6 Table 4, Fig. 4"
+ },
+ {
+  "paper": "10.1177--0706743720970857",
+  "short": "Bahji, add-on drugs for bipolar depression, 2021",
+  "paper_says": "Fluoxetine as add-on v placebo: response RR 1.51 (1.11-2.06). Table 1 lists Detke 2015 170 v 85, Brown 2006 205 v 205, Tohen 2003 86 v 370, Cohn 1989 and Amsterdam as fluoxetine v placebo.",
+  "problem": "The labels are wrong for 375 of 499 fluoxetine patients (75%): Detke was olanzapine+fluoxetine v plain placebo (78.2% v 59.2% response) and Brown was olanzapine+fluoxetine v lamotrigine (68.8% v 59.7%). But 'cannot be credited to fluoxetine' and 'may well be olanzapine's' go too far. In Tohen the 370 'placebo' patients took olanzapine alone, which is a fair test of adding fluoxetine: 46/82 (56%) v 137/351 (39%), RR 1.44 (1.14-1.81). Tohen plus Cohn alone give 1.50 (1.20-1.87) fixed, 1.57 (1.11-2.20) random, the same as the printed 1.51.",
+  "verdict": "holds in part",
+  "matters": "Partly. The pooled number is built on mislabelled arms, but the correctly matched trials give about the same benefit, from far fewer people. Say 'rests mainly on one trial', not 'may well be olanzapine's'.",
+  "innocent": "The review set out to study add-on use, and olanzapine+fluoxetine may have been entered as 'fluoxetine added to olanzapine'. That fits Tohen, but not Detke (no olanzapine in the control arm) or Brown (lamotrigine control).",
+  "quote": "FLX (205) vs. PBO (205)",
+  "page": "PDF p7 (Table 1), p9 (Fig. 3); Tohen 2003, Detke 2015 and Brown 2006 checked in the trial papers"
+ },
+ {
+  "paper": "10.1185--03007995.2013.860020",
+  "short": "Ma, depression in children and teenagers (network), 2014",
+  "paper_says": "Direct data on leaving the trial: sertraline 92/378 v placebo 59/371, OR 1.70 (1.18-2.45); fluoxetine 42/266 v placebo 67/270, OR 0.56 (0.37-0.87). Text on Figure 2: sertraline more acceptable than placebo, placebo better tolerated than fluoxetine.",
+  "problem": "Right: the direct data say the reverse of the ranking text, and the network figures (1.79 and 0.59) are 1/0.56 and 1/1.70, so they were read the wrong way round. The TADS study is listed under five names, Mayes 2007 is the sum of Emslie 1997 and 2002, and Donnelly 2006 is Wagner 2003. Two fixes to our text: '12% v 17%' on fluoxetine are misprinted percentages, 42/266 v 67/270 is 16% v 25%; and the sertraline figure counts one trial twice (once: 24% v 17%, OR 1.62, 0.97-2.69).",
+  "verdict": "holds",
+  "matters": "Yes for the ranking and the advice for sertraline or mirtazapine. No for fluoxetine beating placebo: the three separate trials give 150/266 (56%) v 95/270 (35%), OR 2.38 (1.68-3.37); TADS is counted once in that sum.",
+  "innocent": "The row and column order of the league table was probably misread. The authors themselves note that fluoxetine v placebo for acceptability was the only inconsistent result. Follow-up papers of TADS may have been entered because each reports another time point.",
+  "quote": "Sertraline was more acceptable than a placebo, whereas placebo treatment was better tolerated than fluoxetine and CBT (Figure 2)",
+  "page": "PDF p4-5 (Table 1), p6-7 (Table 2), p8 (Fig. 2)"
+ },
+ {
+  "paper": "10.1186--s40360-023-00713-7",
+  "short": "Yu, drugs for bulimia, 2023",
+  "paper_says": "Fluoxetine and vomiting: SMD -0.18 (-0.35 to -0.01), 5 trials, 411 v 222. SSRIs and binge eating: -0.01 (-0.17 to 0.14), 8 trials, 472 v 281. Stopping for side effects, SSRIs v placebo: RR 1.68 (1.11-2.54), 7 trials.",
+  "problem": "Right: an interval of 1.11-2.54 is significant, though the authors call it not significant, and the 1992 multicentre trial (129 on 60 mg v 129 on placebo; median fall in binges 67% v 33%) is missing from the binge and vomiting sums. Too strong: the review does give a general rule that trials printing only medians or no SD were left out, though it does not name this trial there. The larger Goldstein 1995 trial (296 v 102), also favourable in its own paper, is in the sum, so the null result is not explained by the missing trial alone.",
+  "verdict": "holds in part",
+  "matters": "Partly. A small effect on vomiting stands; 'better acceptability' than placebo does not. The binge-eating result stays uncertain, not disproved.",
+  "innocent": "Medians cannot be pooled as means, so leaving the trial out follows their rule. 'Better acceptability' may mean better than older drug classes (side-effect stopping RR 2.24 for MAO inhibitors, 2.0 for tricyclics).",
+  "quote": "its reduced frequency of vomiting episodes, weight loss and better acceptability may justify its use as a first-line antidepressant in BN",
+  "page": "XML, no page numbers: Methods, Results, Table 1, Conclusion"
+ },
+ {
+  "paper": "10.3310--hta19210",
+  "short": "Cooper, premature ejaculation (HTA), 2015",
+  "paper_says": "Fluoxetine v placebo: 2.41 minutes longer (2.10-2.73), 6 trials, 88 v 82 men, I2 0%. Yoga 1.07 min v fluoxetine 1.88 min, 0.81 min in favour of fluoxetine.",
+  "problem": "Right on both points. Kim 1998 (crossover, 36 men) found 2.30 v 2.27 minutes; it was left out of the sum and appears only in the clomipramine section. Adding it as if parallel gives 2.23 (1.63-2.84), I2 59%. In Dhikav 2007 group 1 is fluoxetine (30 men, 64.1 s = 1.07 min) and group 2 yoga (38 men, 112.8 s = 1.88 min), so the arms were swapped.",
+  "verdict": "holds",
+  "matters": "No for the main claim: about two minutes' gain stands with or without Kim 1998. Yes for the yoga comparison, which turns round.",
+  "innocent": "Crossover trials were kept apart by a stated rule, and one week between periods is short for fluoxetine, so carry-over could hide a difference in Kim 1998. Dhikav's table labels the groups only '1' and '2', which invites the swap.",
+  "quote": "MD 2.41 minutes, 95% CI 2.10 to 2.73 minutes; p < 0.00001",
+  "page": "PDF p83 (Fig. 8), p119 (Kim 1998), p169 (yoga); Dhikav 2007 Table 5"
+ },
+ {
+  "paper": "10.3389--fphar.2022.1035895",
+  "short": "Zhang, depression after stroke (network), 2022",
+  "paper_says": "Week 4: acupuncture+fluoxetine v placebo, MD -8.9 (-15 to -2.9); 50% response OR 100 (25-490). Fluoxetine alone is not in the list of drugs better than placebo at week 4.",
+  "problem": "Right: 31 + 35 = 66 people had the combination, only one trial (26 v 24) compared fluoxetine with placebo directly, and an odds ratio of 100 is not believable. Table 1 marks the response outcome only for the trial with 31, so that figure seems to rest on even fewer. Wrong in our notes: a conflict-of-interest statement IS in the file. Also missing from our text: at week 8 every treatment except amitriptyline and venlafaxine, so fluoxetine too, was called better than placebo, and all beat placebo on 50% response.",
+  "verdict": "holds in part",
+  "matters": "Yes for the ranking, which cannot guide treatment. But 'not shown to beat placebo' is true for week 4 only.",
+  "innocent": "Very large odds ratios are common in thin networks where a few people on placebo respond. The authors say themselves that acupuncture could not be blinded and that more data are needed. '8 months' for 8 weeks and 'griseofulvin' look like slips.",
+  "quote": "acupuncture combined with fluoxetine treatment was more effective in the treatment of post-stroke depression at week 4",
+  "page": "XML, no page numbers: Results, Table 1, Figs 3-5, Conflict of interest"
+ },
+ {
+  "paper": "FACT 2: 10.1186--s12916-018-1193-5",
+  "short": "Gao, first-trimester SSRIs and malformations, 2018",
+  "paper_says": "Fluoxetine v all unexposed women: major malformations RR 1.17 (1.07-1.28), 11 studies; heart defects RR 1.30 (1.12-1.53), 14 studies, I2 29%. Only women with a psychiatric diagnosis: malformations RR 0.84 (0.67-1.05), 2 studies; heart defects RR 0.94 (0.65-1.37), 3 studies, I2 42%.",
+  "problem": "Numbers found as asked. The excess is no longer seen when the women compared also had a psychiatric diagnosis, but only 2 and 3 studies allow that comparison.",
+  "verdict": "holds",
+  "matters": "Yes: the small excess cannot be pinned on fluoxetine, and the intervals do not rule out a small risk (heart defects up to 1.37).",
+  "innocent": "The illness itself, smoking, other drugs and closer scanning may explain the excess in the wider comparison.",
+  "quote": "(MCAs, RR 1.17, 95% CI 1.07 to 1.28; CHD, 1.30, 95% CI 1.12 to 1.53)",
+  "page": "XML, no page numbers: Abstract; Results, Fluoxetine"
+ },
+ {
+  "paper": "FACT 3: 10.1002--bcp.70432",
+  "short": "Gomez-Lumbreras, gut bleeding by single SSRI/SNRI, 2026",
+  "paper_says": "Fluoxetine and bleeding in the gut: OR 1.38 (1.26-1.51), 19 studies. Venlafaxine highest 1.50 (1.32-1.70), paroxetine lowest 1.31 (1.07-1.62). Background rate about 78 per 100,000 person-years (15-172).",
+  "problem": "Numbers found. 17 of the 20 studies in the review are observational; the 3 randomised trials are the stroke trials FOCUS, AFFINITY and EFFECTS.",
+  "verdict": "holds",
+  "matters": "Yes, as a harm: a raised relative risk of a rare event. Fluoxetine is not clearly worse or better than the other drugs, as the intervals overlap.",
+  "innocent": "People given antidepressants may differ in age, illness and painkiller use, so part of the excess may not be the drug.",
+  "quote": "fluoxetine (OR 1.38, 95% CI 1.26–1.51)",
+  "page": "XML, no page numbers: Abstract, section 3.3, Fig. 2D, Discussion"
+ },
+ {
+  "paper": "FACT 4: 10.1016--s2215-0366(26)00326-3",
+  "short": "van Haaren, long-term treatment (network), 2026",
+  "paper_says": "Against fluoxetine (OR above 1 = other drug better), sustained response, 32 trials, 9,116 people: escitalopram 1.62 (1.21-2.18), duloxetine 1.57 (1.08-2.26), agomelatine 1.40 (1.06-1.85), citalopram 1.32 (0.94-1.85), sertraline 1.06 (0.84-1.33), paroxetine 1.00 (0.76-1.31), venlafaxine 0.88 (0.68-1.15), bupropion 0.66 (0.39-1.11). Stopping for any reason, 32 trials, 9,171 people (below 1 = fewer stop than on fluoxetine): escitalopram 0.60 (0.43-0.83), duloxetine 0.64 (0.44-0.95), others not clearly different. Antidepressants together v placebo, in people who had already responded: sustained response OR 1.87 (1.58-2.20), 61.5% v 44.7%; stopping OR 0.54 (0.46-0.65).",
+  "problem": "No figure for fluoxetine alone v placebo is printed in the article; 1.87 and 0.54 are for all drugs together. A wider second network (80-81 trials) also puts desvenlafaxine 1.51, escitalopram 1.46, vortioxetine 1.46 and agomelatine 1.31 above fluoxetine, and bupropion below (0.46, 0.34-0.62).",
+  "verdict": "holds in part",
+  "matters": "Yes: fluoxetine keeps fewer people well than escitalopram, duloxetine and agomelatine, and is level with sertraline, paroxetine and venlafaxine. Do not print 1.87 as a fluoxetine result.",
+  "innocent": "Fluoxetine figures against placebo may be in the appendix, which we did not read. People who left were counted as not staying well, so the two outcomes overlap.",
+  "quote": "Forest plots for network meta-analysis of efficacy (A) and acceptability (B)",
+  "page": "p9 (Fig. 4), p8 (second network), p1-2 and p6 (v placebo)"
+ },
+ {
+  "paper": "FACT 5: 10.1159--000477770",
+  "short": "Dold, raising the dose after no response, 2017",
+  "paper_says": "Fluoxetine, higher v same dose: g 0.03 (-0.48 to 0.55), p=.90, 2 trials (below 0 favours the higher dose): Dornseif 1989 -0.19 (-0.40 to 0.01), n 369; Schweizer 1990 0.34 (-0.11 to 0.78), n 77. All drugs: g -0.04 (-0.20 to 0.12), 7 trials, 999 people; response 48.2% v 49.3%, RR 0.98 (0.87-1.12); stopping for side effects 9.2% v 5.6%, RR 1.79 (1.04-3.10).",
+  "problem": "Numbers found. The text gives n=466 for fluoxetine, the figure 446; 369+77 = 446, so 446 is right. The side-effect figure is for all drugs, not fluoxetine alone.",
+  "verdict": "holds",
+  "matters": "Yes: no sign that raising the dose helps after no response. For fluoxetine the interval is wide, so a small gain or loss is not ruled out.",
+  "innocent": "Fluoxetine builds up over weeks, so people staying on 20 mg may still have been improving.",
+  "quote": "Fluoxetine pooled 0.03 –0.48 0.55 0.90 446",
+  "page": "p287 (PDF p5), Fig. 1 and text; response rates PDF p4"
+ },
+ {
+  "paper": "FACT 6: 10.1186--s40360-025-00977-1",
+  "short": "Li, low blood sodium on SSRIs/SNRIs, 2025 (source of OR 3.58)",
+  "paper_says": "Fluoxetine, any low blood sodium: OR 3.579 (1.380-9.281), p=.009, 4 studies, I2 65%; share affected 6.51% (2.79-14.43), 10 studies. All SSRIs: OR 2.158 (1.890-2.463), 8 studies; share 5.98% (3.60-9.76).",
+  "problem": "Source found: it is printed as 3.579. The interval is very wide and overlaps every other SSRI (2.1 to 2.5), so 'highest risk' is not shown. It is in facts2.csv under this paper, also as 3.579.",
+  "verdict": "holds",
+  "matters": "Yes, as a harm. But the authors rate the certainty as low. The randomised stroke trials give a smaller figure: 38/3013 (1.3%) v 19/3007 (0.6%), OR 2.01 (1.16-3.50) (Su 2021, 10.3389--fneur.2021.749322).",
+  "innocent": "All 38 studies are observational, mostly in older or psychiatric patients, some comparing with other antidepressants instead of no drug; 4 small samples can give a high value by chance.",
+  "quote": "fluoxetine among SSRIs demonstrating the highest risk profile (event rate: 6.51%, OR = 3.579; P < 0.01)",
+  "page": "XML, no page numbers: Results (class-specific antidepressants), Table 2"
+ },
+ {
+  "paper": "FACT 7: 10.1111--acps.13235",
+  "short": "Braun, SSRI dose comparisons, 2020 (with Papakostas 2010 and Johnson 2022)",
+  "paper_says": "Fluoxetine 40 v 20 mg: SMD printed as 0.06 (-0.25 to 0.12), p=.489, 7 trials, 427 v 514, 'in favor of the higher dose'. 60 v 20 mg: SMD 0.20 (0.01-0.39), p=.043, 3 trials, 206 v 208, favouring 20 mg. Leaving the trial, 20 v 60 mg: OR 0.25 (0.14-0.44), 3 trials.",
+  "problem": "Numbers found. The 0.06 lacks its minus sign (the middle of -0.25 to 0.12 is -0.06). Papakostas 2010 (10.3109--15622970701432528) gives all SSRIs together: usual v higher starting dose, response 50.8% v 54.8%, RR 0.9, p=.04, stopping for side effects 9.8% v 16.5%; that is not a fluoxetine result. Johnson 2022 (10.1136--bmjmed-2021-000017) names 20 mg of fluoxetine as the standard dose with a favourable balance of benefit and side effects.",
+  "verdict": "holds",
+  "matters": "Yes: above 20 mg fluoxetine brings no clear gain on average, 60 mg was slightly worse than 20 mg, and more people left.",
+  "innocent": "All three 60 mg trials were rated at high risk of bias, and people who leave early on 60 mg pull its result down. Fixed-dose trials do not show whether some individuals gain from more.",
+  "quote": "20 mg of fluoxetine consistently caused fewer drop-outs for any reason or drop-outs due to side effects than 60 mg",
+  "page": "p14 (text), p29 (Table 3); Papakostas abstract; Johnson abstract and summary box"
+ },
+ {
+  "paper": "FACT 8: 10.1016--j.biopsych.2007.06.027",
+  "short": "Nemeroff, COMPARE pooled analysis, 2008",
+  "paper_says": "Remission, venlafaxine v fluoxetine: 6.6 points more on venlafaxine (3.0-9.5), 20 trials, mean fluoxetine dose 37 mg. v placebo, nine trials: SSRIs together +6 points (2-9), venlafaxine +13 points (9-16).",
+  "problem": "No pooled fluoxetine v placebo figure is printed; +6 is for all SSRIs. Our own sum of the six fluoxetine trials with placebo in Table 1: about 169/663 (25.5%) v 137/655 (20.9%), difference 4.3 points (-0.2 to 8.8), so not clearly different from zero.",
+  "verdict": "holds in part",
+  "matters": "Yes: a small gain in remission over placebo, and less than on venlafaxine. Mark the 4.3 points as our calculation.",
+  "innocent": "Remission is a strict goal, and the six placebo trials ran 6 to 12 weeks. The analysis covers trials run by the maker of venlafaxine, which may favour that drug through dose and trial choice.",
+  "quote": "the difference versus fluoxetine (mean dose 37 mg/day; 20 studies) was significant (6.6% [95% CI: .030–.095])",
+  "page": "p424 (abstract), p426 (Table 1), p427-428"
+ },
+ {
+  "paper": "FACT 9: 10.3310--hta25690",
+  "short": "ANTLER trial, stopping after long use, 2021",
+  "paper_says": "478 people, almost three quarters on antidepressants for more than 3 years. Relapse within 52 weeks: 56% after stopping v 39% continuing, HR 2.06 (1.56-2.70). On fluoxetine: 77/238 + 83/240 = 160/478 (33%). Fluoxetine part: HR 1.70 (1.05-2.76); sertraline 2.41 (1.20-4.82), citalopram 2.14 (1.44-3.18), p for difference between drugs .60.",
+  "problem": "Numbers found. No relapse percentages are printed for fluoxetine alone, so 56% v 39% must be given as all drugs together. The lower HR for fluoxetine is not a proven difference (p=.60).",
+  "verdict": "holds",
+  "matters": "Yes: people on fluoxetine who stop also relapse more often than those who go on, though 39% relapsed even while continuing.",
+  "innocent": "Withdrawal symptoms can be mistaken for relapse; fluoxetine leaves the body slowly, which may make its early figures look milder.",
+  "quote": "Fluoxetine 1.70 (1.05 to 2.76)",
+  "page": "p30 (PDF p58), Table 10; abstract and plain summary"
+ },
+ {
+  "paper": "FACT 10: 10.1089--jwh.2018.7319",
+  "short": "Ng, SSRIs and lung hypertension of the newborn (PPHN), 2019",
+  "paper_says": "Any SSRI in pregnancy: pooled OR 1.516 (1.035-1.997), 8 studies. Baseline 1.2 per 1000 live births, extra 0.619 per 1000, one extra case per 1,615 women treated.",
+  "problem": "Numbers found, but for SSRIs as a group, not fluoxetine alone, and this paper has nothing on seizures. For newborn seizures the source on file is Uguz 2019 (10.1097--jcp.0000000000001093): 0 to 0.72% after SSRIs v 0.10 to 0.30% without; adjusted risk 1.39 to 4.90 times higher in six studies. In the one study with untreated depressed mothers: 0.14% v 0.09%, not significant.",
+  "verdict": "holds",
+  "matters": "Yes, as a rare harm: a raised relative risk, but well under 1 in 1000 extra for PPHN. Write 'SSRIs', not 'fluoxetine'.",
+  "innocent": "The mother's illness, smoking and preterm birth also raise these risks and were not fully accounted for.",
+  "quote": "an absolute risk difference of 0.619 per 1000 livebirths and a number needed to harm of 1615 women",
+  "page": "p1 (abstract), p2 (results); Uguz 2019 p1-2"
+ }
+]

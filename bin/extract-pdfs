@@ -1,0 +1,64 @@
+#!/Users/kio/metascience/.venv/bin/python -W ignore
+"""extract-pdfs <corpus dir> [--dry-run] [--include-scans] [--max-papers N]
+
+Fill the toolkit's PDF cache for every paper folder in <corpus dir>, in one warm process. `metascience batch` then finds
+everything cached. Resumable. Same extractor and output as `metascience extract-tables`, but:
+- models load once, not once per paper; one inference thread (faster than four here, and leaves the CPU free);
+- the article PDF is skipped when there is an XML, whose tables are already marked up;
+- PDFs that `results/pdf_identity.csv` marks as another article, or as scans, are skipped and listed;
+- PDFs that could not be read are listed in <corpus dir>_failed.txt.
+Exit code 1 if any PDF could not be read.
+"""
+import os
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("METASCIENCE_IMAGE_CPU_BUDGET", "1")
+import argparse, csv, json, sys, time
+from pathlib import Path
+
+ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+ap.add_argument("corpus", type=Path); ap.add_argument("--dry-run", action="store_true")
+ap.add_argument("--include-scans", action="store_true"); ap.add_argument("--max-papers", type=int)
+a = ap.parse_args()
+
+from forensic_metascience_ai_toolkit import supplements
+from forensic_metascience_ai_toolkit.extraction import docling_tables as dt
+
+papers = sorted({p.resolve() for p in a.corpus.iterdir() if p.is_dir() and p.name.startswith("10.")})
+verdict = {}
+for p in {q.parent.parent for q in papers}:
+    f = p / "results/pdf_identity.csv"
+    if f.exists():
+        verdict.update({r["DOI"].lower().replace("/", "--").replace(":", "~"): r["verdict"] for r in csv.DictReader(f.open())})
+todo, held, cached = [], [], 0
+for d in papers:
+    has_xml = any(d.glob("*.xml"))
+    for f in supplements.classify_inputs(d)["files"]:
+        pdf = d / f["name"]
+        if pdf.suffix.lower() != ".pdf" or f["role"] not in ("article", "supplement", "dataset"): continue
+        if f["role"] == "article":
+            if has_xml: continue
+            v = verdict.get(d.name.lower(), "ok")
+            if v in ("check", "unreadable") or (v == "no_text" and not a.include_scans):
+                held.append(f"{d.name} ({v})"); break
+        if dt.cache_status(pdf)[0]: cached += 1; continue
+        todo.append((d, pdf, f["role"]))
+if a.max_papers:
+    keep = list(dict.fromkeys(d for d, _, _ in todo))[:a.max_papers]; todo = [t for t in todo if t[0] in keep]
+print(f"{len(papers)} papers: {cached} PDFs cached, {len(todo)} to extract", flush=True)
+for h in held: print("  held:", h)
+if a.dry_run or not todo: sys.exit(0)
+
+todo.sort(key=lambda t: (t[2] != "article", t[1].stat().st_size))      # articles first, big supplements last
+failed, bad, t0 = 0, set(), time.time()
+for i, (d, pdf, role) in enumerate(todo, 1):
+    t = time.time()
+    for _ in range(30):                                          # a busy machine is not an unreadable PDF: wait for a free slot
+        r = dt.extract_pdf_tables(pdf); err = r.get("error")
+        if not err or "admission timed out" not in err: break
+    failed += bool(err)
+    if err: bad.add(d.name)
+    dev = (r.get("execution") or {}).get("device", "?")
+    print(f"[{i}/{len(todo)}] {time.time()-t:6.1f}s {dev} {pdf.name[:70]}: " + (f"FAILED {err[:200]}" if err else f"{len(r['tables'])} tables, {r.get('num_pages')} pages"), flush=True)
+Path(str(a.corpus).rstrip("/") + "_failed.txt").write_text("".join(n + "\n" for n in sorted(bad)))
+print(f"done: {len(todo)-failed} ok, {failed} failed, {(time.time()-t0)/len(todo):.1f} s per PDF")
+sys.exit(failed > 0)

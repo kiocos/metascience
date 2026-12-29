@@ -1,0 +1,92 @@
+[
+ {
+  "id": "Depression with addiction :: Cornelius 2010",
+  "pool": "Depression with addiction",
+  "paper": "10.1016--j.drugalcdep.2010.05.010",
+  "trial": "Cornelius 2010",
+  "comparison": "fluoxetine v placebo; cognitive behaviour therapy and motivation enhancement therapy",
+  "outcome": "HAM-D-27 at week 12",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression with addiction :: Findling 2009",
+  "pool": "Depression with addiction",
+  "paper": "10.1186--1753-2000-3-11",
+  "trial": "Findling 2009",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CDRS-R total, change from baseline to end of study",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression with addiction :: Petrakis 1998",
+  "pool": "Depression with addiction",
+  "paper": "10.1016--s0376-8716(98)00032-5",
+  "trial": "Petrakis 1998",
+  "comparison": "fluoxetine v placebo; methadone maintenance and counselling",
+  "outcome": "HAM-D at week 12 or last value",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression with addiction :: Riggs 2007",
+  "pool": "Depression with addiction",
+  "paper": "10.1001--archpedi.161.11.1026",
+  "trial": "Riggs 2007",
+  "comparison": "fluoxetine v placebo; weekly cognitive behaviour therapy for substance use",
+  "outcome": "CDRS-R t score at week 16, mixed-model estimate (one of two declared depression outcomes)",
+  "weeks": "16"
+ },
+ {
+  "id": "Dysthymia, minor depression :: Hellerstein 1993",
+  "pool": "Dysthymia, minor depression",
+  "paper": "10.1176--ajp.150.8.1169",
+  "trial": "Hellerstein 1993",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D24, week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Dysthymia, minor depression :: Judd 2004",
+  "pool": "Dysthymia, minor depression",
+  "paper": "10.1176--ajp.161.10.1864",
+  "trial": "Judd 2004",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Inventory of Depressive Symptomatology, clinician-rated (IDS-C30), last observation",
+  "weeks": "12"
+ },
+ {
+  "id": "Dysthymia, minor depression :: Vanelle 1997",
+  "pool": "Dysthymia, minor depression",
+  "paper": "10.1192--bjp.170.4.345",
+  "trial": "Vanelle 1997",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "response at 3 months, more than 50% fall in HAM-D21 with CGI improvement 1 or 2 (declared primary); means are HAM-D21 change",
+  "weeks": "13"
+ },
+ {
+  "id": "Bipolar depression :: Cohn 1989",
+  "pool": "Bipolar depression",
+  "paper": "10.1097--00004850-198910000-00006",
+  "trial": "Cohn 1989",
+  "comparison": "fluoxetine v placebo; none required; lithium allowed (few patients)",
+  "outcome": "HAM-D total, change from baseline to last visit",
+  "weeks": "6"
+ },
+ {
+  "id": "Bipolar depression :: Tohen 2003",
+  "pool": "Bipolar depression",
+  "paper": "10.1001--archpsyc.60.11.1079",
+  "trial": "Tohen 2003",
+  "comparison": "fluoxetine v placebo; olanzapine (5-20 mg alone; 6 or 12 mg in the combination)",
+  "outcome": "MADRS total, change from baseline to week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Schizophrenia, negative symptoms (add-on) :: Buchanan 1996",
+  "pool": "Schizophrenia, negative symptoms (add-on)",
+  "paper": "10.1176--ajp.153.12.1625",
+  "trial": "Buchanan 1996",
+  "comparison": "fluoxetine v placebo; Clozapine (at least 6 months)",
+  "outcome": "SANS total (negative symptoms) at week 8, one of two declared primary measures",
+  "weeks": "8"
+ }
+]

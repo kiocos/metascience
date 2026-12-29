@@ -1,0 +1,974 @@
+[
+ {
+  "id": "B01",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "three large registered trials, central randomisation, nearly complete follow-up",
+   "inconsistency": "large trials agree; only small early trials were positive",
+   "indirectness": "no step",
+   "imprecision": "any = no important effect. Raw counts 49.5 v 50.8 per 100, risk ratio 0.98 (0.93 to 1.03), exclude a gain of 10 per 100; the wider 0.79 to 1.27 comes from mixing in small trials",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "none in mcid.md for this condition; default 10 more people in 100",
+  "verdict": "no benefit",
+  "plain": "About 50 in 100 people were independent six months after a stroke with fluoxetine and about 51 in 100 with placebo, so giving it to everyone does not help recovery.",
+  "doubt": "The odds ratio 1.00 (0.79 to 1.27) is a random-effects result from five trials (I2 67% in papers2.csv), not from the three large trials; the printed counts themselves give about 0.95. The patient-level pool in papers2.csv is sharper: 0.96 (0.87 to 1.05), 5,833 people. Counts belong to 6,028 people, not 5,907; another review gives denominators 2,985 and 2,999 for the same counts."
+ },
+ {
+  "id": "B02",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": -1,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "large blinded trials; secondary outcome but the three large trials agree (I2 0% in papers2.csv)",
+   "inconsistency": "no step",
+   "indirectness": "matters only: the bar is borrowed from treatment response, not set for preventing depression",
+   "imprecision": "about 690 events; interval excludes no effect and excludes 10 fewer per 100",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "none in mcid.md (it calls this a value judgement); default 10 fewer per 100",
+  "verdict": "works",
+  "plain": "Out of 100 people given fluoxetine after a stroke, about 10 became depressed within six months, against 13 to 14 on placebo: about 3 to 4 fewer.",
+  "doubt": "The answer to 'matters' depends wholly on the bar: with 3 per 100 it would be yes. It must be read beside about 2 more fractures per 100 (B03). The packet's 0.68 (0.52 to 0.90) is looser than Cochrane 2021 in papers2.csv, 0.75 (0.65 to 0.86); the patient-level difference is 3.4 per 100 (1.7 to 5.0)."
+ },
+ {
+  "id": "B03",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "risk_of_bias": "no step",
+   "inconsistency": "no step",
+   "indirectness": "no step",
+   "imprecision": "any: 134 events, risk ratio 2.26 (1.57 to 3.26), clear. Matters: 1.8 more per 100, lower limit about 1.0 (or 0.8 from the ratio), right at the bar",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "default for a serious harm: 1 in 100",
+  "verdict": "more",
+  "plain": "About 3 in 100 people on fluoxetine broke a bone in the six months after a stroke, against 1 to 2 in 100 on placebo: about 2 more per 100.",
+  "doubt": "Packet gives no interval; I calculated it from the counts. Applies to older people after a stroke, and may not carry over to younger people. '12 months in one trial' is a separate count and partly the same people."
+ },
+ {
+  "id": "B04",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "two of three trials at high risk, heavy or uneven loss",
+   "inconsistency": "effects 0.90, 0.63 and 0.00, within chance (I2 35%)",
+   "indirectness": "no step",
+   "imprecision": "116 people; the Hartung-Knapp interval (-0.48 to 1.66) covers harm and a large gain",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "none in mcid.md for this condition; default 0.4 SD",
+  "verdict": "unclear",
+  "plain": "Three very small trials hint that fluoxetine may ease fibromyalgia, but with only 116 people nobody can say whether it does.",
+  "doubt": "Goldenberg 1996 is entered with 41 people, but papers2.csv (Cochrane 2018) says 31 were randomised in this crossover trial, so people appear to be counted more than once. Arnold 2002 lost 37% and 40% yet is rated only 'some' for missing data, while Goldenberg (15% and 5%) is 'high'; the two sensitivity rows depend on this. Pain and well-being are mixed in one outcome. The registry file lists an N-of-1 trial of 58 people (NCT00000428, in favour of fluoxetine) that is not mentioned."
+ },
+ {
+  "id": "B05",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "no trial at low risk, randomisation poorly described; one at high risk",
+   "inconsistency": "any: four of five trials clearly positive, one nil, already reflected in the wide interval. Matters: size runs from 0 to 2 SD (I2 79%)",
+   "indirectness": "no step",
+   "imprecision": "175 men; interval 0.00 to 2.00 touches no effect and crosses 0.4 SD",
+   "publication_bias": "small positive trials and a suspicion of missing negative ones in one review, but the nil trial is in the pool; no step",
+   "up": "no step"
+  },
+  "bar": "none in mcid.md for this condition; default 0.4 SD",
+  "verdict": "may work",
+  "plain": "Fluoxetine may delay ejaculation, by about two minutes in one review, but the trials are tiny and one found no gain at all.",
+  "doubt": "The whole doubt hangs on Kim 1998, a crossover with an effect of 0.01; without it the estimate is 1.29 (0.40 to 2.18). The packet quotes 2.41 minutes with six trials but pools only five, two of them with numbers taken from a review. A 2022 meta-analysis in papers2.csv gives 1.34 (0.36 to 2.32), I2 89%, and about three times as many side effects."
+ },
+ {
+  "id": "B06",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "all four trials at high overall risk; they agree in direction, so one step",
+   "inconsistency": "no step",
+   "indirectness": "one trial used S-fluoxetine and one mixed in chronic daily headache; not counted because the level is already the lowest",
+   "imprecision": "161 people; interval -0.07 to 1.01 crosses both no effect and 0.4 SD",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "none in mcid.md for this condition; default 0.4 SD",
+  "verdict": "unclear",
+  "plain": "Four small, weak trials lean towards fewer migraines on fluoxetine, but the result could be chance.",
+  "doubt": "Every trial is at high overall risk, so no 'without high risk' row can exist; the packet leaves this out without saying so. Saper 1994 is entered as +0.37 from responders, while a paper in papers2.csv describes it as showing no effect on migraine: check whether the entry is for chronic daily headache. The most favourable trial used S-fluoxetine, which is not the marketed drug."
+ },
+ {
+  "id": "B07",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "some concerns only, but more people left early on fluoxetine in both trials (17% v 4%, 35% v 24%); not enough for a step",
+   "inconsistency": "both trials near nil",
+   "indirectness": "no step",
+   "imprecision": "232 people in two trials; the plain interval -0.30 to 0.22 excludes 0.4 SD but is too narrow",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "none in mcid.md for this condition; default 0.4 SD",
+  "verdict": "probably little or no benefit",
+  "plain": "Two trials with 232 people found no less tiredness on fluoxetine than on placebo, so it probably does not help chronic fatigue syndrome.",
+  "doubt": "Any is rated as 'no important effect' because the estimate is about nil. The Hartung-Knapp interval (-1.71 to 1.63) is an artefact of having two trials and is not a sign that they disagree."
+ },
+ {
+  "id": "B08",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "much loss to follow-up; no step because no estimate favours fluoxetine at 6 months or later",
+   "inconsistency": "no step",
+   "indirectness": "no step",
+   "imprecision": "risk ratio 0.65 to 1.30 leaves room for a third more or a third fewer quitters",
+   "publication_bias": "one finished trial is missing according to notes in papers2.csv; no step",
+   "up": "no step"
+  },
+  "bar": "none in mcid.md for this condition; default 10 more people in 100. For quitting smoking even 2 or 3 in 100 would matter, which is why imprecision is taken down",
+  "verdict": "probably little or no benefit",
+  "plain": "Fluoxetine probably does not help people stop smoking: long-term quitting was no more common than on placebo in about 1,200 smokers, and in the smaller trials 27 v 32 and 9 v 12 per 100 had quit.",
+  "doubt": "Any is rated as 'no important effect'. Saules 2004 is an end-of-treatment count and does not belong to this outcome. Spring 2007 is listed as a 'later or other' count, but may already be one of the two Cochrane trials: check for double counting. The registry file adds that Spring's depression-prone smokers did worse on fluoxetine at 6 months (odds ratio for smoking 3.33, 1.21 to 9.20), and that 350 were registered but 247 published. A later Cochrane row with nicotine replacement gives 0.70 (0.48 to 1.03)."
+ },
+ {
+  "id": "B09",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "often more than 40% left early, and weight of those who left is unknown",
+   "inconsistency": "early loss fades with time; that is time, not disagreement between trials",
+   "indirectness": "60 mg is the dose in question here; no step",
+   "imprecision": "the packet gives no interval; Cochrane 2019 in papers2.csv gives -1.3 kg (-5.7 to 3.0) at 7 to 12 months",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "none in mcid.md for this condition; default 0.4 SD; a gain of 0.7 kg is far below it on any plausible spread of weight change (about 2 kg)",
+  "verdict": "probably little or no benefit",
+  "plain": "People lose about 2 to 4 kg more on fluoxetine in the first months, but after six months or more the difference is under about 1 kg, too little to matter.",
+  "doubt": "No interval, number of people or I2 is given for the pooled -0.7 kg, and it is not said which four trials were pooled. The packet does not mention the Cochrane 2019 review in papers2.csv (-2.7 kg overall, -4.0 to -1.4), whose late figure is larger and very uncertain. The verdict is about lasting weight loss; short-term loss is real."
+ },
+ {
+  "id": "B10",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": -1,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "any: self-rated outcome in old trials without tested blinding, and few trials report it. Matters: these biases would enlarge the effect, so they do not weaken a 'no'",
+   "inconsistency": "I2 33%; anxiety, OCD and PTSD somewhat higher (0.37), eating disorders nil",
+   "indirectness": "matters only: mixed scales and conditions, borrowed bar",
+   "imprecision": "0.16 to 0.35 excludes no effect and 0.4 SD",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "mcid.md: 9 SF-36 points, a within-person value; between groups I used the default 0.4 SD",
+  "verdict": "probably works",
+  "plain": "People on fluoxetine rate their daily life slightly better than people on placebo, but the average gain is small and probably below what most would notice.",
+  "doubt": "The packet's 0.26 differs from the 0.23 SD in mcid.md: two versions of the pool. The packet gives neither the number of people nor the placebo rate for 'much or very much better' (risk ratio 1.40), so no figure per 100 can be worked out; that result sounds more favourable than the mean. Only 26 of well over 100 trials report this outcome. For anxiety, OCD and PTSD alone the interval (0.17 to 0.56) does reach 0.4."
+ },
+ {
+  "id": "B11",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "clinician ratings, blinding never tested, few trials report it",
+   "inconsistency": "I2 21%; no clear conflict",
+   "indirectness": "no step",
+   "imprecision": "any: 0.17 to 0.43 excludes no effect. Matters: the interval crosses 0.4 SD",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "none in mcid.md for this condition; default 0.4 SD",
+  "verdict": "probably works",
+  "plain": "Clinicians rate daily functioning slightly better on fluoxetine than on placebo; whether the gain is large enough to matter is not settled.",
+  "doubt": "The row 'without selectively printed results' is identical to the main row, so that test removed nothing. Clinicians' ratings are close to patients' own (0.30 v 0.26). No numbers of people are given."
+ },
+ {
+  "id": "B12",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "blinding may slip because of side effects, but the result is large and the same in 111 trials",
+   "inconsistency": "no step",
+   "indirectness": "no step",
+   "imprecision": "any: over 1,000 events. Matters: 3.2 more per 100 (2.1 to 4.6), close under the bar; the raw rates give 4.7",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "default for a mild harm: 5 in 100; leaving because of a side effect is taken as mostly mild. With the bar for a serious harm (1 in 100) the answer is yes",
+  "verdict": "more",
+  "plain": "About 7 to 9 in 100 people stop fluoxetine because of side effects, against about 4 in 100 on placebo.",
+  "doubt": "The risk ratio (1.76) and the raw rates (9.00 v 4.26, ratio 2.11) do not match, because arm sizes and rates differ between trials; use the ratio on the placebo rate, not the raw gap. Rows overlap and must not be added."
+ },
+ {
+  "id": "B13",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "no step",
+   "inconsistency": "I2 19%",
+   "indirectness": "a mixture: more leave for side effects, fewer for lack of effect; stated, no step",
+   "imprecision": "0.89 to 1.02 is 3 fewer to 0.5 more per 100, about 4,400 events",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "default for a mild harm: 5 in 100",
+  "verdict": "no important difference",
+  "plain": "About 28 in 100 people leave the trials early on fluoxetine and about 27 in 100 on placebo: no real difference.",
+  "doubt": "Any is rated as 'no important effect'. The null hides two opposite effects (see B12). In older people the estimate points the other way (1.23, 0.91 to 1.66), uncertain. The raw rates are equal while the ratio is 0.95, again because of uneven arms."
+ },
+ {
+  "id": "B14",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "risk_of_bias": "side effects mostly collected by open report; would not create a difference this consistent",
+   "inconsistency": "no step",
+   "indirectness": "no step",
+   "imprecision": "any: 787 events, 1.37 to 1.99. Matters: 6.9 more per 100 (3.9 to 10.4), crosses the bar",
+   "publication_bias": "only 42 of about 150 trials give a count; large and consistent, no step",
+   "up": "no step"
+  },
+  "bar": "default for a mild harm: 5 in 100",
+  "verdict": "more",
+  "plain": "About 17 to 18 in 100 people feel sick on fluoxetine, against 10 to 11 in 100 on placebo: about 7 more per 100.",
+  "doubt": "Only 42 trials report nausea while 150 report leaving early, so the rate per 100 may be off. Trials in young people are too few to say anything."
+ },
+ {
+  "id": "B15",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "no step",
+   "inconsistency": "no step",
+   "indirectness": "no step",
+   "imprecision": "any: 703 events, 1.17 to 1.73, no doubt about direction. Matters: 4.6 more per 100 (1.9 to 8.0), sits on the bar with wide room on both sides",
+   "publication_bias": "reported by 41 trials only; no step",
+   "up": "no step"
+  },
+  "bar": "default for a mild harm: 5 in 100",
+  "verdict": "more",
+  "plain": "About 15 to 17 in 100 people sleep badly on fluoxetine, against about 11 in 100 on placebo: about 5 more per 100.",
+  "doubt": "In mental illness only, the ratio is higher (1.52, about 5.3 more per 100) and just over the bar, so 'matters' turns on which row is used."
+ },
+ {
+  "id": "B16",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "risk_of_bias": "no step",
+   "inconsistency": "no step",
+   "indirectness": "no step",
+   "imprecision": "any: 346 events, 1.61 to 2.75. Matters: 7.5 more per 100 (4.2 to 12.0), just crosses the bar",
+   "publication_bias": "reported by 25 trials only; no step",
+   "up": "no step"
+  },
+  "bar": "default for a mild harm: 5 in 100",
+  "verdict": "more",
+  "plain": "About 14 to 15 in 100 people are sleepy on fluoxetine, against about 7 in 100 on placebo: about 7 to 8 more per 100.",
+  "doubt": "Only 25 trials report it; trials that saw none may have left it out, which would inflate the rate."
+ },
+ {
+  "id": "B17",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": -1,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": -1,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "risk_of_bias": "mostly not asked for directly, which hides events in both groups",
+   "inconsistency": "no step",
+   "indirectness": "no step",
+   "imprecision": "about 110 to 120 events; adults 17.5 more per 100, lower limit about 5",
+   "publication_bias": "only 5 adult trials of dozens report it, probably those that saw it",
+   "up": "no step"
+  },
+  "bar": "default for a mild harm: 5 in 100",
+  "verdict": "probably more",
+  "plain": "In the adult trials that reported it, about 28 to 30 in 100 people had sexual problems on fluoxetine, against about 12 in 100 on placebo.",
+  "doubt": "Two tables have no title: the reader cannot tell what the second one counts (2.91, 2 trials). The row 'all ages' adds one trial with about 670 people and only 4 events, probably young people, which halves the rate; use the adult row. The true rate when people are asked is likely higher: one meta-analysis in papers2.csv reads about 70% v 14%."
+ },
+ {
+  "id": "B18",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "counts rest largely on open reports; the answer changes with how events are defined",
+   "inconsistency": "1.83, 1.28 and 0.89 are different outcomes, not trials that disagree; no step",
+   "indirectness": "no step",
+   "imprecision": "every fluoxetine interval includes no effect; 1 in 100 lies inside them",
+   "publication_bias": "regulator's data include unpublished trials",
+   "up": "no step"
+  },
+  "bar": "default for a serious harm: 1 in 100",
+  "verdict": "may be more",
+  "plain": "Among young people, about 5 in 100 on fluoxetine had suicidal thoughts or acts reported, against 2 to 3 in 100 on placebo, but this could be chance.",
+  "doubt": "The three tables have no titles, so it cannot be seen which outcome gives 1.83, 1.28 or 0.89; this must be fixed. Antidepressants as a class do show a rise (1.95, 1.28 to 2.98), and the fluoxetine figures fit with that. The trials overlap with B19 and are not separate evidence."
+ },
+ {
+  "id": "B19",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "yes"
+  },
+  "why": {
+   "risk_of_bias": "blinded trials; events classed by rival makers, for whom fluoxetine was the comparison drug, but the coding was done under blinding; no step",
+   "inconsistency": "matters only: the pool of published reports is much smaller (1.72, 0.69 to 4.28)",
+   "indirectness": "no step",
+   "imprecision": "only 37 events; random effects 1.29 to 8.49, about 0.2 to 6 more per 100",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "default for a serious harm: 1 in 100",
+  "verdict": "probably more",
+  "plain": "In eight newer trials about 3 in 100 young people on fluoxetine had a serious medical or psychiatric event, against about 1 in 100 on placebo.",
+  "doubt": "I could reproduce the totals and the Mantel-Haenszel ratios (3.86 and 4.99). The random-effects interval for suicidal events includes no effect (0.94 to 10.54), and suicidal thoughts asked by interview were balanced, so the suicidal part is weaker than the total. The published pool may contain some of the same trials. Findling 2020 alone gives 6 of the 28 events. The suicidal count is an upper count and may count one person twice."
+ },
+ {
+  "id": "B20",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "events not asked for systematically, suicidal people often kept out, main pools made by the maker",
+   "inconsistency": "1.08, 0.37 and 1.94 point both ways, all within chance",
+   "indirectness": "no step",
+   "imprecision": "a handful of events; intervals from 0.1 to 13. Only one step because the maker's patient-level pools in papers2.csv narrow the difference to within 1 per 100",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "default for a serious harm: 1 in 100",
+  "verdict": "unclear",
+  "plain": "Suicidal events were rare in adult trials, about 1 to 2 in 100 or fewer, and there is no clear sign that fluoxetine raises or lowers them.",
+  "doubt": "Any is rated as 'no important effect'. The three tables have no titles. The packet leaves out the maker's pool in papers2.csv (all suicidal events 22 v 29, difference +0.05 per 100, -0.69 to 0.78); from the packet alone the certainty would be very low. The nil average must not be applied to people aged 18 to 24, where the class figure leans towards more (1.62, 0.97 to 2.71)."
+ },
+ {
+  "id": "B21",
+  "any": {
+   "start": "low",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low"
+  },
+  "matters": {
+   "start": "low",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "any: the rise (1.30 to 1.36) is against women without the illness and vanishes against women with the same diagnosis (0.94, 0.65 to 1.37). Matters: such bias would enlarge the risk, so it does not weaken a 'no'",
+   "inconsistency": "no step",
+   "indirectness": "no step",
+   "imprecision": "matched comparison rests on 2 studies; its interval includes the whole rise; not counted again",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "default for a serious harm: 1 in 100. Heart defects occur in about 1 in 100 births (papers2.csv), so a ratio of 1.3 is about 0.3 more per 100",
+  "verdict": "unclear",
+  "plain": "Heart defects are found in about 1 in 100 babies, and perhaps 0.3 more per 100 after fluoxetine; this may come from the mothers' illness and not from the drug.",
+  "doubt": "The packet gives no baseline rate. Different reviews pool the same registers, so they are not separate confirmations; papers2.csv also has a higher figure (1.6, 1.31 to 1.95) that the packet omits. The matched comparison cannot rule out a rise of 30%. With a stricter bar than 1 in 100 for a serious birth defect, the answer to 'matters' could change."
+ },
+ {
+  "id": "B22",
+  "any": {
+   "start": "low",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "low",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "unadjusted figures used in part; interval narrow and class effect consistent, start at low already covers it",
+   "inconsistency": "no step",
+   "indirectness": "stroke trials counted all major bleeding, not the gut",
+   "imprecision": "stroke trials 55 v 48, ratio 1.15 (0.78 to 1.68), 0.2 more per 100 (-0.4 to 1.1)",
+   "publication_bias": "no step",
+   "up": "no large effect"
+  },
+  "bar": "default for a serious harm: 1 in 100",
+  "verdict": "may be more",
+  "plain": "Bleeding in the gut may be about a third more common on fluoxetine, but it is rare, so for most people this is well under 1 extra case per 100.",
+  "doubt": "The packet calls the 19 studies observational; papers2.csv says that review (published 2026, not 2025) mixes in three trials and does not separate them. No baseline rate is given. People with high bleeding risk or on blood thinners could pass the bar."
+ },
+ {
+  "id": "B23",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": -1,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "no step",
+   "inconsistency": "no step",
+   "indirectness": "matters only: rates after a stroke may not hold for other older people, where observational rates are higher",
+   "imprecision": "54 events; ratio 2.0 (1.1 to 3.5), 0.6 more per 100 (0.1 to 1.5), crosses the bar",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "default for a serious harm: 1 in 100",
+  "verdict": "probably more",
+  "plain": "After a stroke about 1.2 in 100 people on fluoxetine had low blood sodium, against 0.6 in 100 on placebo.",
+  "doubt": "Rated from the randomised trials, with observational data as support. The packet prints 3.58 without its interval (1.38 to 9.28 in papers2.csv); between-study differences there are very large. How low the sodium was, and whether anyone felt ill, is not stated."
+ },
+ {
+  "id": "B24",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "most trials run by the maker of venlafaxine; allocation poorly described",
+   "inconsistency": "no step",
+   "indirectness": "no step",
+   "imprecision": "0.72 to 0.97; about 4 fewer responders per 100 (0.7 to 8), under the bar",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "10 more responders per 100 (mcid.md, adult depression; made for placebo comparisons)",
+  "verdict": "probably less",
+  "plain": "Slightly fewer people get clearly better on fluoxetine than on venlafaxine, about 4 fewer per 100, but fewer stop because of side effects (9 v 14 per 100).",
+  "doubt": "The raw rates (57% v 65%, 8 points) and the odds ratio (0.83, about 4 points) do not match; arm sizes differ between trials, so the raw gap overstates it. The maker's interest would favour venlafaxine. The advantage in tolerability goes the other way and belongs in any reading."
+ },
+ {
+  "id": "B25",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "risk_of_bias": "most trials run by the maker of sertraline; allocation unclear in nearly all",
+   "inconsistency": "trials agree; the wider network in papers2.csv is weaker (0.89, 0.76 to 1.05)",
+   "indirectness": "no step",
+   "imprecision": "any: 0.56 to 0.97. Matters: about 7 fewer per 100 (0.7 to 14), crosses the bar",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "10 more responders per 100 (mcid.md, adult depression; made for placebo comparisons)",
+  "verdict": "probably less",
+  "plain": "About 50 in 100 people get clearly better on fluoxetine and 57 in 100 on sertraline in head-to-head trials, mostly paid for by the maker of sertraline.",
+  "doubt": "Network evidence in papers2.csv, which adds indirect comparisons, does not show a clear difference. Remission in the Cochrane review did not clearly differ either."
+ },
+ {
+  "id": "B26",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "three trials, all paid for by the maker of escitalopram (papers2.csv); allocation not described",
+   "inconsistency": "no step",
+   "indirectness": "the 6-month result is from a network, a different outcome and time; used as support only",
+   "imprecision": "0.65 to 1.17 crosses no effect and just reaches 10 fewer per 100",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "10 more responders per 100 (mcid.md, adult depression; made for placebo comparisons)",
+  "verdict": "unclear",
+  "plain": "About 55 in 100 people get clearly better on fluoxetine and 58 in 100 on escitalopram, a difference that could be chance.",
+  "doubt": "The packet mixes two directions: 0.87 is fluoxetine v escitalopram, 1.62 is escitalopram v fluoxetine; turned round, the second is about 0.62 (0.46 to 0.83). Network results in papers2.csv favour escitalopram also in the short term (1.34, 1.11 to 1.61), so a real small advantage is likely missed by three trials."
+ },
+ {
+  "id": "B27",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "risk_of_bias": "old trials with allocation seldom described, and the older drug's side effects give it away; packet gives no ratings per trial",
+   "inconsistency": "no step",
+   "indirectness": "no step",
+   "imprecision": "about 95 to 100 events; about 9 fewer per 100 (5 to 12), all beyond the bar",
+   "publication_bias": "no step",
+   "up": "no step"
+  },
+  "bar": "default for a mild harm: 5 in 100",
+  "verdict": "probably less",
+  "plain": "About 6 in 100 people stop fluoxetine because of side effects, against about 15 in 100 on amitriptyline: about 9 fewer per 100, with about the same number getting better.",
+  "doubt": "No I2 is given for this outcome, although it is the main one here; the I2 of 0 belongs to response. Funding of these trials is not stated, unlike in B24 and B25. Doses are not given."
+ }
+]

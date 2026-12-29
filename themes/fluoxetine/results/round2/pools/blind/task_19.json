@@ -1,0 +1,110 @@
+[
+ {
+  "id": "Weight :: PMID8389333 :: 0",
+  "pool": "Weight",
+  "paper": "PMID8389333",
+  "trial": "Visser 1993",
+  "comparison": "fluoxetine v placebo; diet advice",
+  "outcome": "Change in body weight (kg)",
+  "weeks": "12"
+ },
+ {
+  "id": "Weight :: PMID8186809 :: 0",
+  "pool": "Weight",
+  "paper": "PMID8186809",
+  "trial": "Goldstein 1994",
+  "comparison": "fluoxetine v placebo; differed by centre: diet counselling at one, behaviour therapy at another",
+  "outcome": "Weight loss at the end of the trial",
+  "weeks": "52"
+ },
+ {
+  "id": "Weight :: PMID1319975 :: 0",
+  "pool": "Weight",
+  "paper": "PMID1319975",
+  "trial": "Stinson 1992",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Change in body weight (kg)",
+  "weeks": "2"
+ },
+ {
+  "id": "Weight :: PMID1338388 :: 0",
+  "pool": "Weight",
+  "paper": "PMID1338388",
+  "trial": "Kutnowski 1992",
+  "comparison": "fluoxetine v placebo; calorie-restricted diet",
+  "outcome": "Weight loss",
+  "weeks": ""
+ },
+ {
+  "id": "Migraine and headache :: 10.1046--j.1468-2982.1998.1805283.x :: 0",
+  "pool": "Migraine and headache",
+  "paper": "10.1046--j.1468-2982.1998.1805283.x",
+  "trial": "Steiner 1998",
+  "comparison": "fluoxetine v placebo; usual acute migraine medicines",
+  "outcome": "migraine attacks per 28 days",
+  "weeks": "12"
+ },
+ {
+  "id": "Migraine and headache :: 10.1046--j.1526-4610.1999.3910716.x :: 0",
+  "pool": "Migraine and headache",
+  "paper": "10.1046--j.1526-4610.1999.3910716.x",
+  "trial": "Colucci d'Amato 1999",
+  "comparison": "fluoxetine v placebo; usual acute medicines",
+  "outcome": "total pain index per month (hours x intensity)",
+  "weeks": "26"
+ },
+ {
+  "id": "Migraine and headache :: 10.1111--j.1526-4610.1992.hed3202101.x :: 0",
+  "pool": "Migraine and headache",
+  "paper": "10.1111--j.1526-4610.1992.hed3202101.x",
+  "trial": "Adly 1992",
+  "comparison": "fluoxetine v placebo; usual attack treatment allowed",
+  "outcome": "headache score over two weeks (diary: intensity, duration, medication), weeks 9-10 of the study",
+  "weeks": "8"
+ },
+ {
+  "id": "Migraine and headache :: 10.1111--j.1526-4610.1994.hed3409497.x :: 0",
+  "pool": "Migraine and headache",
+  "paper": "10.1111--j.1526-4610.1994.hed3409497.x",
+  "trial": "Saper 1994",
+  "comparison": "fluoxetine v placebo; rescue painkillers within limits",
+  "outcome": "chronic daily headache: change in headache-free days per week, diary",
+  "weeks": "12"
+ },
+ {
+  "id": "Migraine and headache :: 10.1111--j.1526-4610.1994.hed3409497.x :: 1",
+  "pool": "Migraine and headache",
+  "paper": "10.1111--j.1526-4610.1994.hed3409497.x",
+  "trial": "Saper 1994",
+  "comparison": "fluoxetine v placebo; rescue painkillers within limits",
+  "outcome": "chronic daily headache: judged improved by the blind investigator",
+  "weeks": "12"
+ },
+ {
+  "id": "Migraine and headache :: 10.1111--j.1526-4610.1994.hed3409497.x :: 2",
+  "pool": "Migraine and headache",
+  "paper": "10.1111--j.1526-4610.1994.hed3409497.x",
+  "trial": "Saper 1994",
+  "comparison": "fluoxetine v placebo; rescue painkillers within limits",
+  "outcome": "migraine: judged improved by the blind investigator",
+  "weeks": "12"
+ },
+ {
+  "id": "Migraine and headache :: 10.1590--s0004-282x2005000400001 :: 0",
+  "pool": "Migraine and headache",
+  "paper": "10.1590--s0004-282x2005000400001",
+  "trial": "Gherpelli 2005",
+  "comparison": "fluoxetine v placebo; usual painkillers allowed",
+  "outcome": "headache days per month",
+  "weeks": "13"
+ },
+ {
+  "id": "Hot flushes :: 10.1200--jco.2002.20.6.1578 :: 0",
+  "pool": "Hot flushes",
+  "paper": "10.1200--jco.2002.20.6.1578",
+  "trial": "Loprinzi 2002",
+  "comparison": "fluoxetine v placebo; none; tamoxifen in 53-56%",
+  "outcome": "Hot flashes per day and hot flash score (number x severity)",
+  "weeks": "4"
+ }
+]

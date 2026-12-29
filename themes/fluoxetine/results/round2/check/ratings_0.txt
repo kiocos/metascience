@@ -1,0 +1,24 @@
+10.1007--s00213-018-5158-3	RoB2	Three weeks of SSRI administration enhances the visual perceptual threshold - a randomized
+10.1016--s0009-9236(98)90035-2	RoB2	Pharmacokinetic and pharmacodynamic interactions between fluoxetine and moclobemide in the
+10.1097--00004850-200211000-00002	AMSTAR2	Two items on the Hamilton Depression rating scale are effective predictors of remission: c
+10.1159--000147454	RoB2	Fluoxetine improves the quality of life in patients with poststroke emotional disturbances
+10.3389--frcha.2026.1890788	RoB2	Acceptability and feasibility of the Ushirikiano treatment model for Kenyan adolescents: a
+10.17305--bjbms.2003.3524	RoB2	Clomipramine and fluoxetine effects in the treatment of panic disorder.
+10.1016--s0890-8567(10)80011-5	ROBINS-I	Treatment of ADHD with fluoxetine: a preliminary trial.
+10.1001--archpsyc.1991.01810280019002	ROBINS-I	A preliminary, open study of the combination of fluoxetine and desipramine for rapid treat
+10.1177--0269881103174001	RoB2	Thyroid indices and response to fluoxetine and nortriptyline in major depression.
+10.1007--s00213-006-0542-9	ROBINS-I	fMRI predictors of treatment outcome in pediatric anxiety disorders.
+pmid-24520487	RoB2	The effect of the cognitive behavioral therapy and pharmacotherapy on infertility stress: 
+10.1097--chi.0b013e3181977476	RoB2	Treatment of selective serotonin reuptake inhibitor-resistant depression in adolescents: p
+10.1097--01.jcp.0000088908.24613.db	RoB2	Does nefazodone improve both depression and Parkinson disease? A pilot randomized trial.
+10.1016--j.psychres.2012.01.029	ROBINS-I	Serum cortisol concentration in patients with major depression after treatment with fluoxe
+10.1007--pl00014164	RoB2	Moclobemide and fluoxetine for panic disorder. International Panic Disorder Study Group.
+10.1521--pedi.2011.25.1.1	RoB2	Does personality disorder co-morbidity impact treatment outcome for patients with major de
+10.1097--fpc.0000000000000240	ROBINS-I	Pharmacogenetic study focused on fluoxetine pharmacodynamics in children and adolescent pa
+10.3310--hta17540	AMSTAR2	Lithium or an atypical antipsychotic drug in the management of treatment-resistant depress
+10.1177--0269215518777791	RoB2	The efficacy comparison of citalopram, fluoxetine, and placebo on motor recovery after isc
+10.1097--jcp.0000000000001922	ROBINS-I	Fluoxetine and Sertraline Inhibit Height Growth and Growth Hormone Signaling During Pubert
+10.1016--s0006-3223(98)00147-4	ROBINS-I	Prolactin response to d-fenfluramine in major depression before and after treatment with s
+10.1089--cap.2009.0108	ROBINS-I	A comparison of various methods of measuring antidepressant medication adherence among chi
+10.1002--14651858.cd011003.pub2	AMSTAR2	Desipramine for neuropathic pain in adults.
+10.1007--s11055-007-0046-z	RoB2	Efficacy of neuroprotectors in patients with tension headaches.

@@ -1,0 +1,2036 @@
+[
+ {
+  "id": "OCD :: Geller 2001",
+  "pool": "OCD",
+  "paper": "10.1097--00004583-200107000-00011",
+  "trial": "Geller 2001",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CY-BOCS total, change from baseline to endpoint",
+  "weeks": "13"
+ },
+ {
+  "id": "OCD :: Jenike 1997",
+  "pool": "OCD",
+  "paper": "10.1176--ajp.154.9.1261",
+  "trial": "Jenike 1997",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Y-BOCS total at week 10",
+  "weeks": "10"
+ },
+ {
+  "id": "OCD :: Liebowitz 2002",
+  "pool": "OCD",
+  "paper": "10.1097--00004583-200212000-00014",
+  "trial": "Liebowitz 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CY-BOCS total at week 8 (one of two primary measures)",
+  "weeks": "8"
+ },
+ {
+  "id": "OCD :: Montgomery 1993",
+  "pool": "OCD",
+  "paper": "10.1016--0924-977x(93)90266-o",
+  "trial": "Montgomery 1993",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Y-BOCS total, change from baseline to endpoint",
+  "weeks": "8"
+ },
+ {
+  "id": "OCD :: Riddle 1992",
+  "pool": "OCD",
+  "paper": "10.1097--00004583-199211000-00011",
+  "trial": "Riddle 1992",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CY-BOCS total, change from baseline to week 8 (one of two primary measures)",
+  "weeks": "8 (first period)"
+ },
+ {
+  "id": "OCD :: Tollefson 1994 (two trials pooled)",
+  "pool": "OCD",
+  "paper": "10.1001--archpsyc.1994.03950070051010",
+  "trial": "Tollefson 1994 (two trials pooled)",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Y-BOCS total, change from baseline to last visit",
+  "weeks": "13"
+ },
+ {
+  "id": "PTSD :: Connor 1999",
+  "pool": "PTSD",
+  "paper": "10.1192--bjp.175.1.17",
+  "trial": "Connor 1999",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Duke Global Rating for PTSD, severity (clinician-rated)",
+  "weeks": "12"
+ },
+ {
+  "id": "PTSD :: Hertzberg 2000",
+  "pool": "PTSD",
+  "paper": "10.1023--a~1009076231175",
+  "trial": "Hertzberg 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "SIP (Structured Interview for PTSD), the clinician-rated PTSD scale",
+  "weeks": "12"
+ },
+ {
+  "id": "PTSD :: Martenyi 2007",
+  "pool": "PTSD",
+  "paper": "10.1097--jcp.0b013e31803308ce",
+  "trial": "Martenyi 2007",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Change in TOP-8 total (mixed model, least-squares means)",
+  "weeks": "12"
+ },
+ {
+  "id": "PTSD :: Martenyi 2002 acute phase",
+  "pool": "PTSD",
+  "paper": "10.1192--bjp.181.4.315",
+  "trial": "Martenyi 2002 acute phase",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Responders at week 12. The declared primary, change in TOP-8, is only in the main report.",
+  "weeks": "12"
+ },
+ {
+  "id": "Panic disorder :: Michelson 1998 acute phase",
+  "pool": "Panic disorder",
+  "paper": "10.1176--ajp.155.11.1570",
+  "trial": "Michelson 1998 acute phase",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Change in total panic attacks per week (first of two declared primaries; the other is the clinician CGI-I)",
+  "weeks": "10"
+ },
+ {
+  "id": "Panic disorder :: Michelson 2001",
+  "pool": "Panic disorder",
+  "paper": "10.1192--bjp.179.6.514",
+  "trial": "Michelson 2001",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Panic-free at end-point (declared primary). The means are change on the PDSS, the clinician-rated panic scale, a secondary outcome.",
+  "weeks": "12"
+ },
+ {
+  "id": "Social anxiety, adults :: Kobak 2002",
+  "pool": "Social anxiety, adults",
+  "paper": "10.1097--00004714-200206000-00005",
+  "trial": "Kobak 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Change in LSAS total",
+  "weeks": "14"
+ },
+ {
+  "id": "Social anxiety, adults :: Clark 2003",
+  "pool": "Social anxiety, adults",
+  "paper": "10.1037--0022-006x.71.6.1058",
+  "trial": "Clark 2003",
+  "comparison": "fluoxetine v placebo; Same self-exposure instructions and homework in both arms",
+  "outcome": "ADIS fear and avoidance rating by an independent assessor (the only clinician-rated social phobia scale)",
+  "weeks": "16"
+ },
+ {
+  "id": "Social anxiety, adults :: Davidson 2004 fluoxetine v placebo",
+  "pool": "Social anxiety, adults",
+  "paper": "10.1001--archpsyc.61.10.1005",
+  "trial": "Davidson 2004 fluoxetine v placebo",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "BSPS by blinded evaluator (one of the declared primaries, with CGI). The means are raw scores of patients still in treatment at week 14; the response counts are all randomised.",
+  "weeks": "14"
+ },
+ {
+  "id": "Social anxiety, adults :: Davidson 2004 fluoxetine added to group CBT",
+  "pool": "Social anxiety, adults",
+  "paper": "10.1001--archpsyc.61.10.1005",
+  "trial": "Davidson 2004 fluoxetine added to group CBT",
+  "comparison": "fluoxetine v placebo; Comprehensive group cognitive behavioural therapy in both arms",
+  "outcome": "BSPS by blinded evaluator (one of the declared primaries, with CGI). The means are raw scores of patients still in treatment at week 14; the response counts are all randomised.",
+  "weeks": "14"
+ },
+ {
+  "id": "Childhood anxiety :: Birmaher 2003",
+  "pool": "Childhood anxiety",
+  "paper": "10.1097--01.chi.0000037049.04952.9f",
+  "trial": "Birmaher 2003",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CGI-I response, 1 or 2 (declared primary). The means are the PARS, the clinician-rated anxiety scale, a secondary outcome in patients still observed at week 12.",
+  "weeks": "12"
+ },
+ {
+  "id": "Childhood anxiety :: Beidel 2007",
+  "pool": "Childhood anxiety",
+  "paper": "10.1097--chi.0b013e318154bb57",
+  "trial": "Beidel 2007",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CGI-I response, 1 or 2",
+  "weeks": "12"
+ },
+ {
+  "id": "Childhood anxiety :: Black 1994",
+  "pool": "Childhood anxiety",
+  "paper": "10.1097--00004583-199409000-00010",
+  "trial": "Black 1994",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Clinician rating of mutism change (CGI)",
+  "weeks": "12"
+ },
+ {
+  "id": "Bulimia :: FBNC 1992",
+  "pool": "Bulimia",
+  "paper": "10.1001--archpsyc.1992.01820020059008",
+  "trial": "FBNC 1992",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Binge-eating episodes per week (co-primary with vomiting episodes per week)",
+  "weeks": "8"
+ },
+ {
+  "id": "Bulimia :: Goldstein 1995",
+  "pool": "Bulimia",
+  "paper": "10.1192--bjp.166.5.660",
+  "trial": "Goldstein 1995",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Vomiting episodes per week, change from baseline",
+  "weeks": "16"
+ },
+ {
+  "id": "Bulimia :: Fichter 1991",
+  "pool": "Bulimia",
+  "paper": "10.1055--s-2007-1014424",
+  "trial": "Fichter 1991",
+  "comparison": "fluoxetine v placebo; Intensive inpatient behavioural psychotherapy in both arms",
+  "outcome": "Urge to binge in the last week, visual analogue scale 0-4 (declared \"pivotal\")",
+  "weeks": "5"
+ },
+ {
+  "id": "Bulimia :: Mitchell 2001",
+  "pool": "Bulimia",
+  "paper": "10.1097--00004714-200106000-00008",
+  "trial": "Mitchell 2001",
+  "comparison": "fluoxetine v placebo; Self-help manual in about half of each arm",
+  "outcome": "Vomiting episodes per week, % change from baseline",
+  "weeks": "16"
+ },
+ {
+  "id": "Bulimia :: Walsh 2000",
+  "pool": "Bulimia",
+  "paper": "10.1176--appi.ajp.157.8.1332",
+  "trial": "Walsh 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Binge episodes in the past 28 days, Eating Disorder Examination (co-primary with purging)",
+  "weeks": "8"
+ },
+ {
+  "id": "Bulimia :: Goldbloom 1997",
+  "pool": "Bulimia",
+  "paper": "10.1016--s0005-7967(97)00041-7",
+  "trial": "Goldbloom 1997",
+  "comparison": "fluoxetine v placebo; Individual cognitive behavioural therapy (CBT) in both arms compared",
+  "outcome": "Objective binge episodes in 4 weeks, Eating Disorder Examination interview",
+  "weeks": "16 (outcome measured 4 weeks later)"
+ },
+ {
+  "id": "Binge eating disorder :: Arnold 2002",
+  "pool": "Binge eating disorder",
+  "paper": "10.4088--jcp.v63n1113",
+  "trial": "Arnold 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Binge episodes per week",
+  "weeks": "6"
+ },
+ {
+  "id": "Binge eating disorder :: Devlin 2005",
+  "pool": "Binge eating disorder",
+  "paper": "10.1038--oby.2005.126",
+  "trial": "Devlin 2005",
+  "comparison": "fluoxetine v placebo; Group behavioural weight control for all; individual cognitive behavioural therapy (CBT) in about half of each arm",
+  "outcome": "Binge days in 4 weeks, Eating Disorder Examination (co-primary with weight)",
+  "weeks": "20"
+ },
+ {
+  "id": "Binge eating disorder :: Grilo 2005",
+  "pool": "Binge eating disorder",
+  "paper": "10.1016--j.biopsych.2004.11.002",
+  "trial": "Grilo 2005",
+  "comparison": "fluoxetine v placebo; Cognitive behavioural therapy (CBT) in about half of each arm",
+  "outcome": "Remission: no binges for 28 days (daily self-monitoring). Means are binge episodes per month, same source",
+  "weeks": "16"
+ },
+ {
+  "id": "Premenstrual dysphoria :: Cohen 2002",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1016--s0029-7844(02)02166-x",
+  "trial": "Cohen 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Daily Record of Severity of Problems total luteal score, change from baseline to mean of three cycles",
+  "weeks": "12 (3 cycles)"
+ },
+ {
+  "id": "Premenstrual dysphoria :: Miner 2002",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1016--s0149-2918(02)85043-3",
+  "trial": "Miner 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Daily Record of Severity of Problems total luteal score, change from baseline to mean of three cycles",
+  "weeks": "12 (3 cycles)"
+ },
+ {
+  "id": "Premenstrual dysphoria :: Steiner 1995",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1056--nejm199506083322301",
+  "trial": "Steiner 1995",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Percent change from baseline in luteal-phase mean of three visual-analogue scales (tension, irritability, dysphoria), after cycle 1",
+  "weeks": "26 (6 cycles); extracted result is after cycle 1, about 4 weeks"
+ },
+ {
+  "id": "Premenstrual dysphoria :: Menkes 1992",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1136--bmj.305.6849.346",
+  "trial": "Menkes 1992",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Premenstrual Assessment Form total score (called the main measure of severity)",
+  "weeks": "12"
+ },
+ {
+  "id": "Premenstrual dysphoria :: Su 1997",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1016--s0893-133x(96)00245-x",
+  "trial": "Su 1997",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Premenstrual Tension Syndrome Scale, observer-rated, late luteal, mean of three cycles",
+  "weeks": "12"
+ },
+ {
+  "id": "Autism, repetitive behaviour :: Hollander 2005",
+  "pool": "Autism, repetitive behaviour",
+  "paper": "10.1038--sj.npp.1300627",
+  "trial": "Hollander 2005",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CY-BOCS compulsions subscale (independent evaluator), week 8 of the first period",
+  "weeks": "8"
+ },
+ {
+  "id": "Autism, repetitive behaviour :: Hollander 2012",
+  "pool": "Autism, repetitive behaviour",
+  "paper": "10.1176--appi.ajp.2011.10050764",
+  "trial": "Hollander 2012",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Y-BOCS compulsion subscale (independent evaluator)",
+  "weeks": "12"
+ },
+ {
+  "id": "Autism, repetitive behaviour :: Reddihough 2019 (FAB)",
+  "pool": "Autism, repetitive behaviour",
+  "paper": "10.1001--jama.2019.14685",
+  "trial": "Reddihough 2019 (FAB)",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CYBOCS-PDD total (0-20) at 16 weeks",
+  "weeks": "16"
+ },
+ {
+  "id": "Autism, repetitive behaviour :: SOFIA (Herscu 2020)",
+  "pool": "Autism, repetitive behaviour",
+  "paper": "10.1007--s10803-019-04120-y",
+  "trial": "SOFIA (Herscu 2020)",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CYBOCS-PDD total (primary analysis: percent change from baseline to week 14 or last assessment)",
+  "weeks": "14"
+ },
+ {
+  "id": "Depression in physical illness :: Lustman 2000",
+  "pool": "Depression in physical illness",
+  "paper": "10.2337--diacare.23.5.618",
+  "trial": "Lustman 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D at week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression in physical illness :: Strik 2000",
+  "pool": "Depression in physical illness",
+  "paper": "10.1097--00006842-200011000-00007",
+  "trial": "Strik 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D (17 items), change at week 9",
+  "weeks": "9"
+ },
+ {
+  "id": "Depression in physical illness :: Wiart 2000",
+  "pool": "Depression in physical illness",
+  "paper": "10.1161--01.str.31.8.1829",
+  "trial": "Wiart 2000",
+  "comparison": "fluoxetine v placebo; stroke rehabilitation",
+  "outcome": "MADRS, change at day 45",
+  "weeks": "6"
+ },
+ {
+  "id": "Depression in physical illness :: Robinson 2000",
+  "pool": "Depression in physical illness",
+  "paper": "10.1176--appi.ajp.157.3.351",
+  "trial": "Robinson 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D (28 items) at week 12",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression in physical illness :: Rabkin 1999",
+  "pool": "Depression in physical illness",
+  "paper": "10.1176--ajp.156.1.101",
+  "trial": "Rabkin 1999",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CGI response at week 8 (the major outcome variable); means are the 21-item HAM-D",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression in physical illness :: Rabkin 2004",
+  "pool": "Depression in physical illness",
+  "paper": "10.1097--01.jcp.0000132442.35478.3c",
+  "trial": "Rabkin 2004",
+  "comparison": "fluoxetine v placebo; placebo injections (double dummy)",
+  "outcome": "CGI mood response at week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression in physical illness :: Razavi 1996",
+  "pool": "Depression in physical illness",
+  "paper": "10.1111--j.1600-0447.1996.tb09850.x",
+  "trial": "Razavi 1996",
+  "comparison": "fluoxetine v placebo; none (a stable benzodiazepine or zolpidem was allowed)",
+  "outcome": "Success = HADS total below 8 at week 5 (means: HADS total)",
+  "weeks": "5"
+ },
+ {
+  "id": "Depression in physical illness :: Targ 1994",
+  "pool": "Depression in physical illness",
+  "paper": "10.1016--s0033-3182(94)71786-2",
+  "trial": "Targ 1994",
+  "comparison": "fluoxetine v placebo; 12 weeks of structured group therapy in both arms",
+  "outcome": "HAM-D at week 12",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression in physical illness :: Fisch 2003 (Hoosier Oncology Group)",
+  "pool": "Depression in physical illness",
+  "paper": "10.1200--jco.2003.08.025",
+  "trial": "Fisch 2003 (Hoosier Oncology Group)",
+  "comparison": "fluoxetine v placebo; usual cancer care",
+  "outcome": "Brief Zung Self-Rating Depression Scale (self-rated), best change during treatment. SECONDARY: the primary outcome was quality of life (FACT-G)",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression in physical illness :: Choi-Kwon 2006",
+  "pool": "Depression in physical illness",
+  "paper": "10.1161--01.str.0000190892.93663.e2",
+  "trial": "Choi-Kwon 2006",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Beck Depression Inventory (self-rated), PERCENT change at 3 months; co-primary with crying/laughing and anger scores",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression in physical illness :: Fruehwald 2003",
+  "pool": "Depression in physical illness",
+  "paper": "10.1007--s00415-003-1014-3",
+  "trial": "Fruehwald 2003",
+  "comparison": "fluoxetine v placebo; inpatient stroke rehabilitation",
+  "outcome": "Hamilton scale, change at week 4",
+  "weeks": "4"
+ },
+ {
+  "id": "Depression in physical illness :: Petracca 2001",
+  "pool": "Depression in physical illness",
+  "paper": "10.1017--s104161020100761x",
+  "trial": "Petracca 2001",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D17 at week 6 (declared primary together with CGI)",
+  "weeks": "6"
+ },
+ {
+  "id": "Depression with addiction :: Cornelius 1997",
+  "pool": "Depression with addiction",
+  "paper": "10.1001--archpsyc.1997.01830200024004",
+  "trial": "Cornelius 1997",
+  "comparison": "fluoxetine v placebo; usual care with weekly supportive psychotherapy",
+  "outcome": "HAM-D-24, change from baseline to week 12",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression with addiction :: Cornelius 2009",
+  "pool": "Depression with addiction",
+  "paper": "10.1016--j.addbeh.2009.03.008",
+  "trial": "Cornelius 2009",
+  "comparison": "fluoxetine v placebo; cognitive behaviour therapy and motivation enhancement therapy",
+  "outcome": "HAM-D-27, change from baseline to week 12 (computed from the printed means)",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression with addiction :: Cornelius 2010",
+  "pool": "Depression with addiction",
+  "paper": "10.1016--j.drugalcdep.2010.05.010",
+  "trial": "Cornelius 2010",
+  "comparison": "fluoxetine v placebo; cognitive behaviour therapy and motivation enhancement therapy",
+  "outcome": "HAM-D-27 at week 12",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression with addiction :: Findling 2009",
+  "pool": "Depression with addiction",
+  "paper": "10.1186--1753-2000-3-11",
+  "trial": "Findling 2009",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CDRS-R total, change from baseline to end of study",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression with addiction :: Petrakis 1998",
+  "pool": "Depression with addiction",
+  "paper": "10.1016--s0376-8716(98)00032-5",
+  "trial": "Petrakis 1998",
+  "comparison": "fluoxetine v placebo; methadone maintenance and counselling",
+  "outcome": "HAM-D at week 12 or last value",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression with addiction :: Riggs 2007",
+  "pool": "Depression with addiction",
+  "paper": "10.1001--archpedi.161.11.1026",
+  "trial": "Riggs 2007",
+  "comparison": "fluoxetine v placebo; weekly cognitive behaviour therapy for substance use",
+  "outcome": "CDRS-R t score at week 16, mixed-model estimate (one of two declared depression outcomes)",
+  "weeks": "16"
+ },
+ {
+  "id": "Dysthymia, minor depression :: Hellerstein 1993",
+  "pool": "Dysthymia, minor depression",
+  "paper": "10.1176--ajp.150.8.1169",
+  "trial": "Hellerstein 1993",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D24, week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Dysthymia, minor depression :: Judd 2004",
+  "pool": "Dysthymia, minor depression",
+  "paper": "10.1176--ajp.161.10.1864",
+  "trial": "Judd 2004",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Inventory of Depressive Symptomatology, clinician-rated (IDS-C30), last observation",
+  "weeks": "12"
+ },
+ {
+  "id": "Dysthymia, minor depression :: Vanelle 1997",
+  "pool": "Dysthymia, minor depression",
+  "paper": "10.1192--bjp.170.4.345",
+  "trial": "Vanelle 1997",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "response at 3 months, more than 50% fall in HAM-D21 with CGI improvement 1 or 2 (declared primary); means are HAM-D21 change",
+  "weeks": "13"
+ },
+ {
+  "id": "Bipolar depression :: Cohn 1989",
+  "pool": "Bipolar depression",
+  "paper": "10.1097--00004850-198910000-00006",
+  "trial": "Cohn 1989",
+  "comparison": "fluoxetine v placebo; none required; lithium allowed (few patients)",
+  "outcome": "HAM-D total, change from baseline to last visit",
+  "weeks": "6"
+ },
+ {
+  "id": "Bipolar depression :: Tohen 2003",
+  "pool": "Bipolar depression",
+  "paper": "10.1001--archpsyc.60.11.1079",
+  "trial": "Tohen 2003",
+  "comparison": "fluoxetine v placebo; olanzapine (5-20 mg alone; 6 or 12 mg in the combination)",
+  "outcome": "MADRS total, change from baseline to week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Schizophrenia, negative symptoms (add-on) :: Buchanan 1996",
+  "pool": "Schizophrenia, negative symptoms (add-on)",
+  "paper": "10.1176--ajp.153.12.1625",
+  "trial": "Buchanan 1996",
+  "comparison": "fluoxetine v placebo; Clozapine (at least 6 months)",
+  "outcome": "SANS total (negative symptoms) at week 8, one of two declared primary measures",
+  "weeks": "8"
+ },
+ {
+  "id": "Schizophrenia, negative symptoms (add-on) :: Goff 1995",
+  "pool": "Schizophrenia, negative symptoms (add-on)",
+  "paper": "10.1007--bf02246213",
+  "trial": "Goff 1995",
+  "comparison": "fluoxetine v placebo; Stable depot antipsychotic (fluphenazine or haloperidol decanoate)",
+  "outcome": "BPRS negative symptom subscale (3 items) at week 6",
+  "weeks": "6"
+ },
+ {
+  "id": "Schizophrenia, negative symptoms (add-on) :: Spina 1994",
+  "pool": "Schizophrenia, negative symptoms (add-on)",
+  "paper": "10.1097--00004850-199400940-00007",
+  "trial": "Spina 1994",
+  "comparison": "fluoxetine v placebo; Stable antipsychotic (mostly haloperidol or fluphenazine)",
+  "outcome": "SANS total (negative symptoms) at week 12",
+  "weeks": "12"
+ },
+ {
+  "id": "Alcohol, drinking :: Cornelius 1997",
+  "pool": "Alcohol, drinking",
+  "paper": "10.1001--archpsyc.1997.01830200024004",
+  "trial": "Cornelius 1997",
+  "comparison": "fluoxetine v placebo; usual care with weekly supportive psychotherapy",
+  "outcome": "Total standard drinks over the 12-week trial (first drinking outcome listed; no primary named)",
+  "weeks": "12"
+ },
+ {
+  "id": "Alcohol, drinking :: Cornelius 2009",
+  "pool": "Alcohol, drinking",
+  "paper": "10.1016--j.addbeh.2009.03.008",
+  "trial": "Cornelius 2009",
+  "comparison": "fluoxetine v placebo; cognitive behaviour therapy and motivation enhancement therapy",
+  "outcome": "Drinks per drinking occasion at week 12 (first of three named drinking outcomes)",
+  "weeks": "12"
+ },
+ {
+  "id": "Alcohol, drinking :: Kranzler 1995",
+  "pool": "Alcohol, drinking",
+  "paper": "10.1176--ajp.152.3.391",
+  "trial": "Kranzler 1995",
+  "comparison": "fluoxetine v placebo; weekly cognitive behavioural relapse prevention",
+  "outcome": "Drinking days in the preceding 60 days, end of treatment (first of three declared drinking outcomes)",
+  "weeks": "12"
+ },
+ {
+  "id": "Alcohol, drinking :: Naranjo 1990",
+  "pool": "Alcohol, drinking",
+  "paper": "10.1038--clpt.1990.62",
+  "trial": "Naranjo 1990",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Total standard drinks per 14 days during treatment",
+  "weeks": "4"
+ },
+ {
+  "id": "Alcohol, drinking :: Gorelick 1992",
+  "pool": "Alcohol, drinking",
+  "paper": "10.1111--j.1530-0277.1992.tb01373.x",
+  "trial": "Gorelick 1992",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Mean daily alcohol intake (ml) in week 4",
+  "weeks": "4"
+ },
+ {
+  "id": "Relapse prevention, depression :: Emslie 2004 (relapse phase)",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1097--01.chi.0000140453.89323.57",
+  "trial": "Emslie 2004 (relapse phase)",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Time to relapse (CDRS-R above 40 with 2 weeks of worsening, or relapse in the opinion of the physician)",
+  "weeks": "32"
+ },
+ {
+  "id": "Relapse prevention, depression :: Emslie 2008",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1176--appi.ajp.2007.07091453",
+  "trial": "Emslie 2008",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Relapse (CDRS-R 40 or more with 2 weeks of worsening, or clinical deterioration as judged by the clinician)",
+  "weeks": "24"
+ },
+ {
+  "id": "Relapse prevention, depression :: Reimherr 1998",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1176--ajp.155.9.1247",
+  "trial": "Reimherr 1998",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Relapse rate in the first 12-week interval after randomisation, weeks 12-24 (first of three declared primary intervals)",
+  "weeks": "12"
+ },
+ {
+  "id": "Relapse prevention, depression :: Gilaberte 2001",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1097--00004714-200108000-00009",
+  "trial": "Gilaberte 2001",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Rate of recurrence of major depression (declared primary)",
+  "weeks": "48"
+ },
+ {
+  "id": "Relapse prevention, depression :: McGrath 2006",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1176--ajp.2006.163.9.1542",
+  "trial": "McGrath 2006",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Time to relapse (at least 2 weeks rated less than much improved on CGI improvement)",
+  "weeks": "52"
+ },
+ {
+  "id": "Relapse prevention, depression :: Jarrett 2013",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1001--jamapsychiatry.2013.1969",
+  "trial": "Jarrett 2013",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Relapse/recurrence of major depression (DSM-IV, blinded evaluator) over the 8 treatment months",
+  "weeks": "35"
+ },
+ {
+  "id": "Stroke, prevention of depression :: FOCUS 2019",
+  "pool": "Stroke, prevention of depression",
+  "paper": "10.1016--s0140-6736(18)32823-x",
+  "trial": "FOCUS 2019",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "New depression by 6 months (clinician diagnosis and new antidepressant; secondary outcome). Declared primary was disability (modified Rankin Scale).",
+  "weeks": "26"
+ },
+ {
+  "id": "Stroke, prevention of depression :: EFFECTS 2020",
+  "pool": "Stroke, prevention of depression",
+  "paper": "10.1016--s1474-4422(20)30219-2",
+  "trial": "EFFECTS 2020",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "New depression by 6 months (DSM-IV criteria and MADRS at face-to-face visits; secondary outcome). Declared primary was disability (modified Rankin Scale).",
+  "weeks": "26"
+ },
+ {
+  "id": "Stroke, prevention of depression :: AFFINITY 2020",
+  "pool": "Stroke, prevention of depression",
+  "paper": "10.1016--s1474-4422(20)30207-6",
+  "trial": "AFFINITY 2020",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "New depression needing antidepressant treatment by 6 months (secondary outcome). Declared primary was disability (modified Rankin Scale).",
+  "weeks": "26"
+ },
+ {
+  "id": "Stroke, prevention of depression :: FLAME 2011 (Chollet)",
+  "pool": "Stroke, prevention of depression",
+  "paper": "10.1016--s1474-4422(10)70314-8",
+  "trial": "FLAME 2011 (Chollet)",
+  "comparison": "fluoxetine v placebo; stroke-unit care and physiotherapy",
+  "outcome": "MADRS, change from day 0 to day 90. SECONDARY: the primary outcome was motor recovery (Fugl-Meyer)",
+  "weeks": "13"
+ },
+ {
+  "id": "Relapse prevention, other :: Romano 2001",
+  "pool": "Relapse prevention, other",
+  "paper": "10.1097--00004714-200102000-00009",
+  "trial": "Romano 2001",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Time to relapse (Y-BOCS and CGI criteria)",
+  "weeks": "52"
+ },
+ {
+  "id": "Relapse prevention, other :: Romano 2002",
+  "pool": "Relapse prevention, other",
+  "paper": "10.1176--appi.ajp.159.1.96",
+  "trial": "Romano 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Vomiting episodes per week, change after randomisation",
+  "weeks": "52"
+ },
+ {
+  "id": "Relapse prevention, other :: Martenyi 2002 relapse prevention",
+  "pool": "Relapse prevention, other",
+  "paper": "10.1192--bjp.181.4.315",
+  "trial": "Martenyi 2002 relapse prevention",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Time to relapse",
+  "weeks": "24"
+ },
+ {
+  "id": "Relapse prevention, other :: Michelson 1998 continuation phase",
+  "pool": "Relapse prevention, other",
+  "paper": "10.1176--ajp.155.11.1570",
+  "trial": "Michelson 1998 continuation phase",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Relapse (CGI-I 4 or more at two visits in a row)",
+  "weeks": "24"
+ },
+ {
+  "id": "Aggression :: Coccaro 1997",
+  "pool": "Aggression",
+  "paper": "10.1001--archpsyc.1997.01830240035005",
+  "trial": "Coccaro 1997",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "OAS-M Aggression at end point (first named of two primary measures; the other is OAS-M Irritability)",
+  "weeks": "12"
+ },
+ {
+  "id": "Aggression :: New 2004",
+  "pool": "Aggression",
+  "paper": "10.1007--s00213-004-1913-8",
+  "trial": "New 2004",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "OAS-M Aggression, mean of weeks 10-12 (tested as change from baseline)",
+  "weeks": "12"
+ },
+ {
+  "id": "Smoking :: Blondal 1999",
+  "pool": "Smoking",
+  "paper": "10.1046--j.1360-0443.1999.94710076.x",
+  "trial": "Blondal 1999",
+  "comparison": "fluoxetine v placebo; nicotine inhaler and group support",
+  "outcome": "Sustained abstinence 6 months after the quit date (the time point of the sample size calculation)",
+  "weeks": "15"
+ },
+ {
+  "id": "Smoking :: Niaura 2002",
+  "pool": "Smoking",
+  "paper": "10.1037----0022-006x.70.4.887",
+  "trial": "Niaura 2002",
+  "comparison": "fluoxetine v placebo; nine sessions of individual cognitive behaviour therapy",
+  "outcome": "Verified 7-day abstinence at the end of treatment (week 8 after quitting); the declared primary is abstinence at every visit",
+  "weeks": "10"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: Appleby 1997",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1136--bmj.314.7085.932",
+  "trial": "Appleby 1997",
+  "comparison": "fluoxetine v placebo; 1 or 6 sessions of cognitive-behavioural counselling in both arms",
+  "outcome": "Revised Clinical Interview Schedule at 12 weeks (general psychiatric symptoms, the principal outcome measure)",
+  "weeks": "12"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: Lam 2016",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1001--jamapsychiatry.2015.2235",
+  "trial": "Lam 2016",
+  "comparison": "fluoxetine v placebo; inactive negative ion generator (sham device)",
+  "outcome": "MADRS change, week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: Rothschild 2004 trial 1",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1097--01.jcp.0000130557.08996.7a",
+  "trial": "Rothschild 2004 trial 1",
+  "comparison": "fluoxetine v placebo; olanzapine 5-20 mg",
+  "outcome": "HAM-D24 total, change from baseline to endpoint",
+  "weeks": "8"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: Rothschild 2004 trial 2",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1097--01.jcp.0000130557.08996.7a",
+  "trial": "Rothschild 2004 trial 2",
+  "comparison": "fluoxetine v placebo; olanzapine 5-20 mg",
+  "outcome": "HAM-D24 total, change from baseline to endpoint",
+  "weeks": "8"
+ },
+ {
+  "id": "Elderly depression :: Tollefson 1995 (Fluoxetine Collaborative geriatric trial)",
+  "pool": "Elderly depression",
+  "paper": "10.1017--s1041610295001888",
+  "trial": "Tollefson 1995 (Fluoxetine Collaborative geriatric trial)",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Response: 50% or greater fall in HAM-D17 after 4 or more weeks of treatment (declared primary). The means are HAM-D17 change, a declared secondary outcome.",
+  "weeks": "6"
+ },
+ {
+  "id": "Elderly depression :: Schatzberg & Roose 2006",
+  "pool": "Elderly depression",
+  "paper": "10.1097--01.jgp.0000194645.70869.3b",
+  "trial": "Schatzberg & Roose 2006",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D21 total at week 8 (one of several co-primary scales in the protocol; the paper focuses on it)",
+  "weeks": "8"
+ },
+ {
+  "id": "Body dysmorphic disorder :: Phillips 2002",
+  "pool": "Body dysmorphic disorder",
+  "paper": "10.1001--archpsyc.59.4.381",
+  "trial": "Phillips 2002",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "BDD-YBOCS total at endpoint",
+  "weeks": "12"
+ },
+ {
+  "id": "Anorexia :: Attia 1998",
+  "pool": "Anorexia",
+  "paper": "10.1176--ajp.155.4.548",
+  "trial": "Attia 1998",
+  "comparison": "fluoxetine v placebo; Structured inpatient weight-gain programme with psychotherapy in both arms",
+  "outcome": "Weight at end of treatment, % of ideal body weight",
+  "weeks": "7"
+ },
+ {
+  "id": "Anorexia :: Kaye 2001",
+  "pool": "Anorexia",
+  "paper": "10.1016--s0006-3223(00)01013-1",
+  "trial": "Kaye 2001",
+  "comparison": "fluoxetine v placebo; None standardised; outside treatment allowed",
+  "outcome": "Staying in the study for 1 year (used by the authors as a stand-in for no relapse)",
+  "weeks": "52"
+ },
+ {
+  "id": "Anorexia :: Walsh 2006",
+  "pool": "Anorexia",
+  "paper": "10.1001--jama.295.22.2605",
+  "trial": "Walsh 2006",
+  "comparison": "fluoxetine v placebo; Individual cognitive behavioural therapy in both arms",
+  "outcome": "Time to relapse (any stop before 1 year counted as relapse)",
+  "weeks": "52"
+ },
+ {
+  "id": "Bipolar depression :: Amsterdam & Shults 2005",
+  "pool": "Bipolar depression",
+  "paper": "10.1097--01.yic.0000171519.64080.c9",
+  "trial": "Amsterdam & Shults 2005",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Relapse of major depression (HAM-D17 of 14 or more plus DSM-IV criteria)",
+  "weeks": "26"
+ },
+ {
+  "id": "PTSD :: PMID17284128 :: 0",
+  "pool": "PTSD",
+  "paper": "PMID17284128",
+  "trial": "van der Kolk 2007",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "CAPS total",
+  "weeks": "8"
+ },
+ {
+  "id": "PTSD :: PMID7814344 :: 0",
+  "pool": "PTSD",
+  "paper": "PMID7814344",
+  "trial": "van der Kolk 1994",
+  "comparison": "fluoxetine v placebo; not stated",
+  "outcome": "Clinician-Administered PTSD Scale (CAPS), total",
+  "weeks": "5"
+ },
+ {
+  "id": "Relapse prevention, other :: 10.1097--01.jcp.0000155817.21467.6c :: 0",
+  "pool": "Relapse prevention, other",
+  "paper": "10.1097--01.jcp.0000155817.21467.6c",
+  "trial": "Davidson 2005 PTSD relapse",
+  "comparison": "fluoxetine v placebo; all had taken open fluoxetine for 24 weeks and had improved at least minimally",
+  "outcome": "relapse on CGI-Improvement",
+  "weeks": "24"
+ },
+ {
+  "id": "Bulimia :: 10.1176--appi.ajp.161.3.556 :: 0",
+  "pool": "Bulimia",
+  "paper": "10.1176--appi.ajp.161.3.556",
+  "trial": "Walsh 2004 (primary care)",
+  "comparison": "fluoxetine v placebo; guided self-help in 24 of 44 and 25 of 47; brief medical visits for all",
+  "outcome": "objective binge episodes per month, Eating Disorder Examination interview (first of two declared primary outcomes)",
+  "weeks": "16"
+ },
+ {
+  "id": "Bulimia :: 10.1176--appi.ajp.161.3.556 :: 1",
+  "pool": "Bulimia",
+  "paper": "10.1176--appi.ajp.161.3.556",
+  "trial": "Walsh 2004 (primary care)",
+  "comparison": "fluoxetine v placebo; guided self-help in 24 of 44 and 25 of 47; brief medical visits for all",
+  "outcome": "vomiting episodes per month, Eating Disorder Examination interview (second declared primary outcome)",
+  "weeks": "16"
+ },
+ {
+  "id": "Bulimia :: 10.3109--00048679709065073 :: 0",
+  "pool": "Bulimia",
+  "paper": "10.3109--00048679709065073",
+  "trial": "Beumont 1997",
+  "comparison": "fluoxetine v placebo; weekly individual nutritional counselling in both arms",
+  "outcome": "Total bulimic episodes per week (diary)",
+  "weeks": "8"
+ },
+ {
+  "id": "Bulimia :: 10.1097--00004850-199300840-00017 :: 0",
+  "pool": "Bulimia",
+  "paper": "10.1097--00004850-199300840-00017",
+  "trial": "Cuzzolaro 1993 (Italian 6-month bulimia trial)",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "response, women with a blood sample only",
+  "weeks": "26"
+ },
+ {
+  "id": "Childhood anxiety :: 10.1007--s10578-016-0675-y :: 0",
+  "pool": "Childhood anxiety",
+  "paper": "10.1007--s10578-016-0675-y",
+  "trial": "Melvin 2017",
+  "comparison": "fluoxetine v placebo; cognitive behavioural therapy in both arms",
+  "outcome": "proportion of school attended in the prior 4 weeks (0-1), after acute treatment",
+  "weeks": "20"
+ },
+ {
+  "id": "Childhood anxiety :: 10.1089--cap.2012.0110 :: 0",
+  "pool": "Childhood anxiety",
+  "paper": "10.1089--cap.2012.0110",
+  "trial": "da Costa 2013",
+  "comparison": "fluoxetine v placebo; none (no psychotherapy)",
+  "outcome": "MASC total (child-rated)",
+  "weeks": "12"
+ },
+ {
+  "id": "Aggression :: 10.4088--jcp.09m05256gry :: 0",
+  "pool": "Aggression",
+  "paper": "10.4088--jcp.09m05256gry",
+  "trial": "George 2011",
+  "comparison": "fluoxetine v placebo; alcohol treatment and individual cognitive-behavioural therapy",
+  "outcome": "MOAS irritability subscale",
+  "weeks": "12"
+ },
+ {
+  "id": "Aggression :: PMID19389333 :: 0",
+  "pool": "Aggression",
+  "paper": "PMID19389333",
+  "trial": "Coccaro 2009",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "OAS-M aggression score (declared primary)",
+  "weeks": ""
+ },
+ {
+  "id": "Aggression :: PMID7714224 :: 0",
+  "pool": "Aggression",
+  "paper": "PMID7714224",
+  "trial": "Salzman 1995 (author named from Constantino 1997, which cites it)",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "anger (scale not named in the abstract)",
+  "weeks": "13"
+ },
+ {
+  "id": "Aggression :: 10.1016--j.psychres.2015.07.078 :: 0",
+  "pool": "Aggression",
+  "paper": "10.1016--j.psychres.2015.07.078",
+  "trial": "Coccaro 2015 (fluoxetine v divalproex v placebo)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "OAS-M aggression (log)",
+  "weeks": "12"
+ },
+ {
+  "id": "Aggression :: PMID15096078 :: 0",
+  "pool": "Aggression",
+  "paper": "PMID15096078",
+  "trial": "Fluoxetine with dialectical behaviour therapy in borderline personality disorder 2004 (authors not printed)",
+  "comparison": "fluoxetine v placebo; dialectical behaviour therapy, individual and group",
+  "outcome": "self-rated depression (one of five scales, none named as main)",
+  "weeks": "12"
+ },
+ {
+  "id": "Hypochondriasis :: 10.1097--jcp.0b013e31818d21cf :: 0",
+  "pool": "Hypochondriasis",
+  "paper": "10.1097--jcp.0b013e31818d21cf",
+  "trial": "Fallon 2008",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "responders on the CGI change rating for hypochondriasis, independent evaluator",
+  "weeks": "12"
+ },
+ {
+  "id": "Hypochondriasis :: 10.1176--appi.ajp.2017.16020189 :: 0",
+  "pool": "Hypochondriasis",
+  "paper": "10.1176--appi.ajp.2017.16020189",
+  "trial": "Fallon 2017",
+  "comparison": "fluoxetine v placebo; monthly to weekly visits with a psychiatrist, no psychotherapy",
+  "outcome": "response on both Whiteley Index and H-YBOCS-M (primary)",
+  "weeks": "24"
+ },
+ {
+  "id": "Depression in physical illness :: 10.1007--s10549-007-9841-z :: 0",
+  "pool": "Depression in physical illness",
+  "paper": "10.1007--s10549-007-9841-z",
+  "trial": "Navari 2008",
+  "comparison": "fluoxetine v placebo; adjuvant cancer treatment (chemotherapy, hormones or both)",
+  "outcome": "Brief Zung Self-Rating Depression Scale, share with 'significant improvement'",
+  "weeks": "26"
+ },
+ {
+  "id": "Depression in physical illness :: 10.1007--s11255-025-04719-4 :: 0",
+  "pool": "Depression in physical illness",
+  "paper": "10.1007--s11255-025-04719-4",
+  "trial": "Askari 2026",
+  "comparison": "fluoxetine v placebo; haemodialysis three times a week",
+  "outcome": "BDI-II (self-rated)",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression in physical illness :: 10.1089--acm.2008.0010 :: 0",
+  "pool": "Depression in physical illness",
+  "paper": "10.1089--acm.2008.0010",
+  "trial": "Li 2008 (post-stroke depression, Jinan)",
+  "comparison": "fluoxetine v placebo; daily rehabilitation; benzodiazepines up to 14 days",
+  "outcome": "Hamilton Depression Scale (number of items not stated)",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression in physical illness :: PMID9632030 :: 0",
+  "pool": "Depression in physical illness",
+  "paper": "PMID9632030",
+  "trial": "Zisook 1998",
+  "comparison": "fluoxetine v placebo; weekly supportive group psychotherapy in both arms",
+  "outcome": "HAM-D17",
+  "weeks": "7"
+ },
+ {
+  "id": "Depression in physical illness :: PMID17274900 :: 0",
+  "pool": "Depression in physical illness",
+  "paper": "PMID17274900",
+  "trial": "Chest pain with normal arteries and depression 2006 (PMID17274900, authors not in the abstract)",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAMD",
+  "weeks": "4"
+ },
+ {
+  "id": "Depression in physical illness :: 10.1002--(sici)1099-1166(199708)12~8<817~~aid-gps645>3.0.co;2-4 :: 0",
+  "pool": "Depression in physical illness",
+  "paper": "10.1002--(sici)1099-1166(199708)12~8<817~~aid-gps645>3.0.co;2-4",
+  "trial": "Evans 1997 (Liverpool medical inpatients)",
+  "comparison": "fluoxetine v placebo; usual medical care with close follow-up visits and informal support",
+  "outcome": "HAM-D17 response",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression with addiction :: 10.1016--s0165-0327(01)00419-0 :: 0",
+  "pool": "Depression with addiction",
+  "paper": "10.1016--s0165-0327(01)00419-0",
+  "trial": "Dean 2002",
+  "comparison": "fluoxetine v placebo; methadone maintenance (mean about 76 mg/day)",
+  "outcome": "MADRS total at 90 days",
+  "weeks": "13"
+ },
+ {
+  "id": "Alcohol, drinking :: 10.1097--00004850-199611020-00005 :: 0",
+  "pool": "Alcohol, drinking",
+  "paper": "10.1097--00004850-199611020-00005",
+  "trial": "Janiri 1996",
+  "comparison": "fluoxetine v placebo; low-dose chlordiazepoxide, weekly psychological interviews, Alcoholics Anonymous",
+  "outcome": "abstinent (no relapse) at 60 days",
+  "weeks": "8.5"
+ },
+ {
+  "id": "Alcohol, drinking :: 10.3109--15622970009150572 :: 0",
+  "pool": "Alcohol, drinking",
+  "paper": "10.3109--15622970009150572",
+  "trial": "Romeo 2000",
+  "comparison": "fluoxetine v placebo; misoprostol in all groups",
+  "outcome": "HAM-D 17 items, day 28",
+  "weeks": "4"
+ },
+ {
+  "id": "Alcohol, drinking :: pmid-21584128 :: 0",
+  "pool": "Alcohol, drinking",
+  "paper": "pmid-21584128",
+  "trial": "Chatterjee 1996",
+  "comparison": "fluoxetine v placebo; inpatient alcohol withdrawal; other withdrawal drugs not mentioned",
+  "outcome": "total craving score, 10 items rated 0-10, daily for 15 days",
+  "weeks": "2"
+ },
+ {
+  "id": "Dysthymia, minor depression :: PMID15653941 :: 0",
+  "pool": "Dysthymia, minor depression",
+  "paper": "PMID15653941",
+  "trial": "Fluoxetine v placebo in elderly dysthymia 2005 (PMID15653941, authors not in the abstract)",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "HAM-D 24 items",
+  "weeks": "12"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1016--0006-3223(91)90294-v :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1016--0006-3223(91)90294-v",
+  "trial": "O'Flynn 1991",
+  "comparison": "fluoxetine v placebo; none (temazepam 10 mg if needed)",
+  "outcome": "HAM-D total, week 4",
+  "weeks": "4"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1016--j.jad.2006.07.012 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1016--j.jad.2006.07.012",
+  "trial": "Song 2007",
+  "comparison": "fluoxetine v placebo; sham electroacupuncture in both arms",
+  "outcome": "HAMD-24",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1016--j.jpsychires.2003.11.006 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1016--j.jpsychires.2003.11.006",
+  "trial": "Evans 2004 (Boehringer flibanserin studies C and D, fluoxetine as check drug)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "HAM-D17, study C, all patients",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1016--j.jpsychires.2003.11.006 :: 1",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1016--j.jpsychires.2003.11.006",
+  "trial": "Evans 2004 (Boehringer flibanserin studies C and D, fluoxetine as check drug)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "HAM-D17, study D, all patients",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1016--s0165-1781(99)00057-8 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1016--s0165-1781(99)00057-8",
+  "trial": "New 1999",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "response on 21-item HAM-D",
+  "weeks": "11"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1016--s0165-1781(99)00010-4 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1016--s0165-1781(99)00010-4",
+  "trial": "Cook 1999",
+  "comparison": "fluoxetine v placebo; weekly 15-25 min supportive talks in both arms",
+  "outcome": "HAM-D17",
+  "weeks": "8"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1097--00004850-198610000-00006 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1097--00004850-198610000-00006",
+  "trial": "Fieve 1986 (5, 20, 40 mg)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "HAM-D21 change",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1111--j.1600-0447.1988.tb06353.x :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1111--j.1600-0447.1988.tb06353.x",
+  "trial": "Muijen 1988",
+  "comparison": "fluoxetine v placebo; none (temazepam allowed)",
+  "outcome": "HAM-D17",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1176--ajp.152.4.616 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1176--ajp.152.4.616",
+  "trial": "Thakore 1995",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Hamilton Depression Rating Scale (version not stated)",
+  "weeks": "4"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1192--s0007125000297304 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1192--s0007125000297304",
+  "trial": "Hall 1988 (overview of Lilly placebo trials)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "HAM-D21 change",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1192--s0007125000297304 :: 1",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1192--s0007125000297304",
+  "trial": "Hall 1988 (overview of Lilly placebo trials)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "HAM-D21 change",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1192--s0007125000297304 :: 2",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1192--s0007125000297304",
+  "trial": "Hall 1988 (overview of Lilly placebo trials)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "HAM-D21 change",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: PMID2236453 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "PMID2236453",
+  "trial": "Dunlop 1990 (mild-depression part of the Lilly fixed-dose trial Wernicke 1987; author named from Hellerstein 1993, which describes the same 372 patients)",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "mean change in treatment measures (HAM-D and others)",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: PMID2236453 :: 1",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "PMID2236453",
+  "trial": "Dunlop 1990 (mild-depression part of the Lilly fixed-dose trial Wernicke 1987; author named from Hellerstein 1993, which describes the same 372 patients)",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "responders",
+  "weeks": "6"
+ },
+ {
+  "id": "Youth depression :: 10.4103--abr.abr_78_24 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.4103--abr.abr_78_24",
+  "trial": "Shakibaei 2026",
+  "comparison": "fluoxetine v placebo; none described; other psychotropic drugs not allowed",
+  "outcome": "PFC-S (Preschool Feelings Checklist-Scale, 16 yes/no questions, about -1 to 15)",
+  "weeks": "8"
+ },
+ {
+  "id": "Youth depression :: PMID34919834 :: 0",
+  "pool": "Youth depression",
+  "paper": "PMID34919834",
+  "trial": "Arango 2022",
+  "comparison": "fluoxetine v placebo; manual-based psychosocial counselling",
+  "outcome": "CDRS-R raw score, change",
+  "weeks": "12"
+ },
+ {
+  "id": "Youth depression :: PMID35033635 :: 0",
+  "pool": "Youth depression",
+  "paper": "PMID35033635",
+  "trial": "Findling 2022",
+  "comparison": "fluoxetine v placebo; Brief Psychosocial Intervention",
+  "outcome": "CDRS-R total, change to week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Youth depression :: 10.1089--cap.2013.0096 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.1089--cap.2013.0096",
+  "trial": "Emslie 2014 (duloxetine fixed dose, F1J-MC-HMCL)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "CDRS-R total",
+  "weeks": "10"
+ },
+ {
+  "id": "Youth depression :: 10.1089--cap.2013.0146 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.1089--cap.2013.0146",
+  "trial": "Atkinson 2014 (duloxetine flexible dose, F1J-MC-HMCK)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "CDRS-R total",
+  "weeks": "10"
+ },
+ {
+  "id": "Youth depression :: 10.1089--cap.2017.0100 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.1089--cap.2017.0100",
+  "trial": "Weihs 2018",
+  "comparison": "fluoxetine v placebo; none (formal psychotherapy not allowed)",
+  "outcome": "CDRS-R total",
+  "weeks": "8"
+ },
+ {
+  "id": "Youth depression :: 10.1089--cap.2019.0176 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.1089--cap.2019.0176",
+  "trial": "Findling 2020 (vilazodone)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "CDRS-R total, change to week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Youth depression :: 10.1016--j.jaacop.2024.11.002 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.1016--j.jaacop.2024.11.002",
+  "trial": "Huss 2025 (vortioxetine, children)",
+  "comparison": "fluoxetine v placebo; brief psychosocial intervention in all",
+  "outcome": "CDRS-R total, change from randomisation to week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Youth depression :: 10.1089--cap.2023.0080 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.1089--cap.2023.0080",
+  "trial": "LVM-MD-11",
+  "comparison": "fluoxetine v placebo; none; psychotherapy stopped a month before",
+  "outcome": "CDRS-R total, change to week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Youth depression :: 10.1089--cap.2023.0080 :: 1",
+  "pool": "Youth depression",
+  "paper": "10.1089--cap.2023.0080",
+  "trial": "LVM-MD-14",
+  "comparison": "fluoxetine v placebo; none; psychotherapy stopped a month before",
+  "outcome": "CDRS-R total, change to week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1002--art.1780391111 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1002--art.1780391111",
+  "trial": "Goldenberg 1996",
+  "comparison": "fluoxetine v placebo; none; paracetamol allowed",
+  "outcome": "patient global well-being VAS (0-100, high = worse), the measure of the sample size calculation",
+  "weeks": "6"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1002--art.1780391111 :: 1",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1002--art.1780391111",
+  "trial": "Goldenberg 1996",
+  "comparison": "fluoxetine v placebo; amitriptyline 25 mg in both",
+  "outcome": "patient global well-being VAS (0-100, high = worse)",
+  "weeks": "6"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1016--j.pnpbp.2009.08.013 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1016--j.pnpbp.2009.08.013",
+  "trial": "Luo 2009",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "MOSPM total pain score (Medical Outcomes Study Pain Measures)",
+  "weeks": "8"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1016--s0002-9343(01)01089-0 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1016--s0002-9343(01)01089-0",
+  "trial": "Arnold 2002 (fibromyalgia)",
+  "comparison": "fluoxetine v placebo; paracetamol and NSAIDs continued",
+  "outcome": "FIQ total score, 0-80 (first of two primary outcomes)",
+  "weeks": "12"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1016--s0002-9343(01)01089-0 :: 1",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1016--s0002-9343(01)01089-0",
+  "trial": "Arnold 2002 (fibromyalgia)",
+  "comparison": "fluoxetine v placebo; paracetamol and NSAIDs continued",
+  "outcome": "FIQ pain item, 0-10 (second primary outcome)",
+  "weeks": "12"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1056--nejm199205073261904 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1056--nejm199205073261904",
+  "trial": "Max 1992",
+  "comparison": "fluoxetine v placebo; usual diabetes treatment",
+  "outcome": "Pain diary score, change to week 6",
+  "weeks": "6"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1097--00000539-199608000-00029 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1097--00000539-199608000-00029",
+  "trial": "Rani 1996",
+  "comparison": "fluoxetine v placebo; ibuprofen or diclofenac, physiotherapy; chloroquine or sulfasalazine in rheumatoid arthritis",
+  "outcome": "pain intensity score 0-3",
+  "weeks": "4"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.1097--jcp.0b013e3180333ed5 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.1097--jcp.0b013e3180333ed5",
+  "trial": "Atkinson 2007",
+  "comparison": "fluoxetine v placebo; non-opioid painkillers allowed",
+  "outcome": "pain intensity, Descriptor Differential Scale, mean of weeks 4-12",
+  "weeks": "12"
+ },
+ {
+  "id": "Pain and fibromyalgia :: 10.3109--03009749409103725 :: 0",
+  "pool": "Pain and fibromyalgia",
+  "paper": "10.3109--03009749409103725",
+  "trial": "Wolfe 1994",
+  "comparison": "fluoxetine v placebo; NSAIDs and paracetamol allowed",
+  "outcome": "pain, self-rated 0-3",
+  "weeks": "6"
+ },
+ {
+  "id": "Premature ejaculation :: 10.1016--s0022-5347(01)62078-0 :: 0",
+  "pool": "Premature ejaculation",
+  "paper": "10.1016--s0022-5347(01)62078-0",
+  "trial": "Yilmaz 1999",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "intravaginal ejaculation latency, minutes",
+  "weeks": "4"
+ },
+ {
+  "id": "Premature ejaculation :: 10.1016--s0022-5347(01)63940-5 :: 0",
+  "pool": "Premature ejaculation",
+  "paper": "10.1016--s0022-5347(01)63940-5",
+  "trial": "Kim 1998",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "intravaginal ejaculation latency, minutes",
+  "weeks": "4"
+ },
+ {
+  "id": "Premature ejaculation :: 10.1159--000112607 :: 0",
+  "pool": "Premature ejaculation",
+  "paper": "10.1159--000112607",
+  "trial": "Mattos 2008",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "intravaginal ejaculation latency, seconds (stopwatch, mean of weeks 3-12)",
+  "weeks": "12"
+ },
+ {
+  "id": "Premature ejaculation :: PMID8863556 :: 0",
+  "pool": "Premature ejaculation",
+  "paper": "PMID8863556",
+  "trial": "Kara 1996",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "time to ejaculation during intercourse",
+  "weeks": ""
+ },
+ {
+  "id": "Premature ejaculation :: PMID9472846 :: 0",
+  "pool": "Premature ejaculation",
+  "paper": "PMID9472846",
+  "trial": "Haensel 1998",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "latency to ejaculation, men with premature ejaculation (with or without erection problems)",
+  "weeks": "4"
+ },
+ {
+  "id": "Premature ejaculation :: PMID9690692 :: 0",
+  "pool": "Premature ejaculation",
+  "paper": "PMID9690692",
+  "trial": "Waldinger 1998",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "time to ejaculation by stopwatch (geometric mean, seconds)",
+  "weeks": "6"
+ },
+ {
+  "id": "Premenstrual dysphoria :: 10.1007--s43032-019-00080-x :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1007--s43032-019-00080-x",
+  "trial": "Shehata 2020",
+  "comparison": "fluoxetine v placebo; drospirenone 3 mg + ethinylestradiol 0.03 mg contraceptive, 21/7",
+  "outcome": "improved PMS in the 6th cycle (primary); means are the premenstrual DRSP total in the same cycle",
+  "weeks": "26"
+ },
+ {
+  "id": "Premenstrual dysphoria :: 10.1016--s0020-7292(98)00035-6 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1016--s0020-7292(98)00035-6",
+  "trial": "Diegoli 1998",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "total premenstrual symptom score (Abraham questionnaire)",
+  "weeks": "12"
+ },
+ {
+  "id": "Premenstrual dysphoria :: 10.1016--s0301-2115(97)02741-3 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1016--s0301-2115(97)02741-3",
+  "trial": "Ozeren 1997",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Calendar of Premenstrual Experiences, luteal score after three cycles",
+  "weeks": "12"
+ },
+ {
+  "id": "Premenstrual dysphoria :: 10.1016--s0301-2115(97)02741-3 :: 1",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1016--s0301-2115(97)02741-3",
+  "trial": "Ozeren 1997",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "responders",
+  "weeks": "12"
+ },
+ {
+  "id": "Premenstrual dysphoria :: 10.1097--jcp.0b013e31829c7697 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1097--jcp.0b013e31829c7697",
+  "trial": "Yonkers 2013",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Premenstrual Tension Scale, observer rated, visit 5",
+  "weeks": "17"
+ },
+ {
+  "id": "Premenstrual dysphoria :: 10.1097--jcp.0b013e31829c7697 :: 1",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.1097--jcp.0b013e31829c7697",
+  "trial": "Yonkers 2013",
+  "comparison": "fluoxetine v calcium; none",
+  "outcome": "Premenstrual Tension Scale, observer rated, visit 5",
+  "weeks": "17"
+ },
+ {
+  "id": "Premenstrual dysphoria :: 10.4103--abr.abr_49_20 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "10.4103--abr.abr_49_20",
+  "trial": "Rajabi 2020",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Daily Record of Severity of Problems, change after two cycles",
+  "weeks": "8"
+ },
+ {
+  "id": "Premenstrual dysphoria :: PMID1495689 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "PMID1495689",
+  "trial": "Wood 1992",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Calendar of Premenstrual Experiences, total score",
+  "weeks": "13"
+ },
+ {
+  "id": "Premenstrual dysphoria :: PMID2071558 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "PMID2071558",
+  "trial": "Stone 1991",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "response of premenstrual symptoms over two menstrual cycles",
+  "weeks": "8"
+ },
+ {
+  "id": "Premenstrual dysphoria :: PMID37572412 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "PMID37572412",
+  "trial": "Maranho 2023",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Daily Record of Severity of Problems, total score on the day before the period",
+  "weeks": "4"
+ },
+ {
+  "id": "Premenstrual dysphoria :: PMID9241004 :: 0",
+  "pool": "Premenstrual dysphoria",
+  "paper": "PMID9241004",
+  "trial": "Pearlstein 1997",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Clinical Global Impressions, rated premenstrually",
+  "weeks": "8"
+ },
+ {
+  "id": "Relapse prevention, depression :: 10.1192--s0007125000297328 :: 0",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1192--s0007125000297328",
+  "trial": "Montgomery 1988",
+  "comparison": "fluoxetine v placebo; all had taken open fluoxetine 40-80 mg for 6 months",
+  "outcome": "recurrence of depression (Hamilton-21 above 18) within one year",
+  "weeks": "52"
+ },
+ {
+  "id": "Relapse prevention, depression :: PMID10917403 :: 0",
+  "pool": "Relapse prevention, depression",
+  "paper": "PMID10917403",
+  "trial": "Burke 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D",
+  "weeks": "7"
+ },
+ {
+  "id": "Relapse prevention, depression :: PMID11105738 :: 0",
+  "pool": "Relapse prevention, depression",
+  "paper": "PMID11105738",
+  "trial": "Schmidt 2000",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "relapse (declared primary)",
+  "weeks": "25"
+ },
+ {
+  "id": "Smoking :: 10.1037--0022-006x.75.1.85 :: 0",
+  "pool": "Smoking",
+  "paper": "10.1037--0022-006x.75.1.85",
+  "trial": "Spring 2007",
+  "comparison": "fluoxetine v placebo; group cognitive-behavioural stop-smoking treatment",
+  "outcome": "point prevalence abstinence, 2 weeks to 6 months after quit day (GEE model)",
+  "weeks": "12"
+ },
+ {
+  "id": "Smoking :: 10.1037--0022-006x.75.1.85 :: 1",
+  "pool": "Smoking",
+  "paper": "10.1037--0022-006x.75.1.85",
+  "trial": "Spring 2007",
+  "comparison": "fluoxetine v placebo; group cognitive-behavioural stop-smoking treatment",
+  "outcome": "prolonged abstinence at 6 months after quit day",
+  "weeks": "12"
+ },
+ {
+  "id": "Smoking :: 10.1037--a0037156 :: 0",
+  "pool": "Smoking",
+  "paper": "10.1037--a0037156",
+  "trial": "Minami 2014 (placebo-controlled trial of sequential fluoxetine, Butler Hospital)",
+  "comparison": "fluoxetine v placebo; nicotine patch from quit day and brief counselling",
+  "outcome": "abstinence on the target quit date",
+  "weeks": "8"
+ },
+ {
+  "id": "Smoking :: 10.1080--10550490490512762 :: 0",
+  "pool": "Smoking",
+  "paper": "10.1080--10550490490512762",
+  "trial": "Saules 2004",
+  "comparison": "fluoxetine v placebo; nicotine patch for 10 weeks and six sessions of group cognitive behavioural therapy",
+  "outcome": "documented non-smoking at the end of treatment",
+  "weeks": "14"
+ },
+ {
+  "id": "Smoking :: 10.1093--ajcn--62.6.1181 :: 0",
+  "pool": "Smoking",
+  "paper": "10.1093--ajcn--62.6.1181",
+  "trial": "Spring 1995",
+  "comparison": "fluoxetine v placebo; group behavioural stop-smoking treatment",
+  "outcome": "weight gain in kg, 3 months after quitting",
+  "weeks": "14"
+ },
+ {
+  "id": "Smoking :: 10.1093--ajcn--62.6.1181 :: 1",
+  "pool": "Smoking",
+  "paper": "10.1093--ajcn--62.6.1181",
+  "trial": "Spring 1995",
+  "comparison": "fluoxetine v placebo; group behavioural stop-smoking treatment",
+  "outcome": "not relapsed to smoking at end of treatment",
+  "weeks": "14"
+ },
+ {
+  "id": "Smoking :: 10.1093--ntr--ntt134 :: 0",
+  "pool": "Smoking",
+  "paper": "10.1093--ntr--ntt134",
+  "trial": "Brown 2014",
+  "comparison": "fluoxetine v no added drug (open, no placebo); nicotine patch for 8 weeks and brief counselling",
+  "outcome": "7-day point prevalence abstinence at 6 months after quit day",
+  "weeks": "10 or 16"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1016--j.clineuro.2019.105656 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1016--j.clineuro.2019.105656",
+  "trial": "Marquez-Romero 2020 (FMRICH)",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "Fugl-Meyer motor score, total (0-100), change from day 0 to day 90",
+  "weeks": "13"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1016--j.clineuro.2019.105656 :: 1",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1016--j.clineuro.2019.105656",
+  "trial": "Marquez-Romero 2020 (FMRICH)",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "independent (modified Rankin 0-2) at day 90",
+  "weeks": "13"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1016--j.conctc.2021.100800 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1016--j.conctc.2021.100800",
+  "trial": "Krishnan 2021",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "Barthel Index at day 90",
+  "weeks": "13"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1097--wnf.0b013e3181633482 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1097--wnf.0b013e3181633482",
+  "trial": "Berends 2009",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "mean grip strength of the weak hand, percent change 5 hours after the dose",
+  "weeks": "0"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1177--0269215518777791 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1177--0269215518777791",
+  "trial": "Asadollahi 2018",
+  "comparison": "fluoxetine v placebo; physiotherapy 1 hour a day, 5 days a week",
+  "outcome": "Fugl-Meyer Motor Scale at day 90",
+  "weeks": "13"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1177--1545968319860483 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1177--1545968319860483",
+  "trial": "Bonin Pinto 2019",
+  "comparison": "fluoxetine v placebo; sham magnetic stimulation, own physiotherapy continued",
+  "outcome": "Fugl-Meyer upper-limb motor score, change to day 90",
+  "weeks": "13"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1177--1545968319860483 :: 1",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1177--1545968319860483",
+  "trial": "Bonin Pinto 2019",
+  "comparison": "fluoxetine v placebo; sham magnetic stimulation, own physiotherapy continued",
+  "outcome": "Jebsen-Taylor hand function test, seconds, change to day 90",
+  "weeks": "13"
+ },
+ {
+  "id": "Stroke, motor recovery :: PMID33373036 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "PMID33373036",
+  "trial": "FOCUS-Poland 2020",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "modified Rankin Scale at six months (0 no symptoms, 6 dead)",
+  "weeks": "26"
+ },
+ {
+  "id": "Stroke, motor recovery :: PMID42155799 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "PMID42155799",
+  "trial": "FLOW 2026",
+  "comparison": "fluoxetine v placebo; 12 weeks of intense task-specific exercise in both groups",
+  "outcome": "Fugl-Meyer Assessment, lower extremity",
+  "weeks": "12"
+ },
+ {
+  "id": "Stroke, motor recovery :: PMID8685930 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "PMID8685930",
+  "trial": "Dam 1996",
+  "comparison": "fluoxetine v placebo; 3 months of physiotherapy in all groups",
+  "outcome": "patients with good recovery (activities of daily living, walking); definition not in the abstract",
+  "weeks": "13"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1097--00005053-200205000-00005 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1097--00005053-200205000-00005",
+  "trial": "Narushima 2002 (non-depressed half of Robinson 2000)",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "new depression (all minor)",
+  "weeks": "12"
+ },
+ {
+  "id": "Weight :: 10.1002--j.1550-8528.1995.tb00160.x :: 0",
+  "pool": "Weight",
+  "paper": "10.1002--j.1550-8528.1995.tb00160.x",
+  "trial": "Lawton 1995",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Weight change (kg)",
+  "weeks": "2"
+ },
+ {
+  "id": "Weight :: 10.1002--j.1550-8528.1995.tb00216.x :: 0",
+  "pool": "Weight",
+  "paper": "10.1002--j.1550-8528.1995.tb00216.x",
+  "trial": "Goldstein 1995 (four Lilly obesity trials)",
+  "comparison": "fluoxetine v placebo; weight programmes that differed by trial",
+  "outcome": "Weight change (kg) to the last visit, people treated for at least 6 months",
+  "weeks": "52"
+ },
+ {
+  "id": "Weight :: 10.1002--j.1550-8528.1996.tb00247.x :: 0",
+  "pool": "Weight",
+  "paper": "10.1002--j.1550-8528.1996.tb00247.x",
+  "trial": "Daubresse 1996",
+  "comparison": "fluoxetine v placebo; diet of 1200-1600 kcal and usual diabetes tablets",
+  "outcome": "Weight change (kg)",
+  "weeks": "8"
+ },
+ {
+  "id": "Weight :: 10.1007--bf03343724 :: 0",
+  "pool": "Weight",
+  "paper": "10.1007--bf03343724",
+  "trial": "Bondi 2000",
+  "comparison": "fluoxetine v placebo; hypocaloric diet with a deficit of about 500 kcal/day",
+  "outcome": "weight change (kg) after 12 weeks",
+  "weeks": "12"
+ },
+ {
+  "id": "Weight :: 10.1016--0026-0495(95)90077-2 :: 0",
+  "pool": "Weight",
+  "paper": "10.1016--0026-0495(95)90077-2",
+  "trial": "Breum 1995",
+  "comparison": "fluoxetine v placebo; 1200 kcal (5.0 MJ) diet with group teaching and behaviour change",
+  "outcome": "Weight change (kg)",
+  "weeks": "52"
+ },
+ {
+  "id": "Weight :: 10.1038--ijo.2013.225 :: 0",
+  "pool": "Weight",
+  "paper": "10.1038--ijo.2013.225",
+  "trial": "Suplicy 2014",
+  "comparison": "fluoxetine v placebo; diet with 800 kcal deficit and exercise advice",
+  "outcome": "body weight (kg)",
+  "weeks": "52"
+ },
+ {
+  "id": "Weight :: 10.1038--npp.1993.56 :: 0",
+  "pool": "Weight",
+  "paper": "10.1038--npp.1993.56",
+  "trial": "Wurtman 1993",
+  "comparison": "fluoxetine v placebo; food plan",
+  "outcome": "Change in body weight (kg)",
+  "weeks": "12"
+ },
+ {
+  "id": "Weight :: 10.1111--j.1464-5491.1994.tb00238.x :: 0",
+  "pool": "Weight",
+  "paper": "10.1111--j.1464-5491.1994.tb00238.x",
+  "trial": "O'Kane 1994",
+  "comparison": "fluoxetine v placebo; usual diabetes treatment and diet",
+  "outcome": "Weight change (kg)",
+  "weeks": "52"
+ },
+ {
+  "id": "Weight :: 10.1111--j.1464-5491.1995.tb00505.x :: 0",
+  "pool": "Weight",
+  "paper": "10.1111--j.1464-5491.1995.tb00505.x",
+  "trial": "Connolly 1995",
+  "comparison": "fluoxetine v placebo; diet advice 1200-1600 kcal",
+  "outcome": "weight (kg)",
+  "weeks": "26"
+ },
+ {
+  "id": "Weight :: 10.1159--000177857 :: 0",
+  "pool": "Weight",
+  "paper": "10.1159--000177857",
+  "trial": "Fernandez-Soto 1995",
+  "comparison": "fluoxetine v placebo; 1,200 kcal diet, psychotherapeutic support",
+  "outcome": "weight change (kg) at the end of period 1",
+  "weeks": "12"
+ },
+ {
+  "id": "Weight :: 10.1590--s0004-27302006000600007 :: 0",
+  "pool": "Weight",
+  "paper": "10.1590--s0004-27302006000600007",
+  "trial": "Guimaraes 2006",
+  "comparison": "fluoxetine v placebo; 1,500 kcal diet in all arms",
+  "outcome": "body weight change (kg) at 90 days",
+  "weeks": "13"
+ },
+ {
+  "id": "Weight :: PMID1317828 :: 0",
+  "pool": "Weight",
+  "paper": "PMID1317828",
+  "trial": "Gray 1992",
+  "comparison": "fluoxetine v placebo; insulin and 1200 kcal diet",
+  "outcome": "Change in body weight (kg)",
+  "weeks": "24"
+ },
+ {
+  "id": "Weight :: PMID1646182 :: 0",
+  "pool": "Weight",
+  "paper": "PMID1646182",
+  "trial": "Pijl 1991",
+  "comparison": "fluoxetine v placebo; no diet prescribed",
+  "outcome": "Change in body weight (kg)",
+  "weeks": "6"
+ },
+ {
+  "id": "Weight :: PMID2583918 :: 0",
+  "pool": "Weight",
+  "paper": "PMID2583918",
+  "trial": "Levine 1989 (obesity, dose-response)",
+  "comparison": "fluoxetine v placebo; none; diet and activity not controlled",
+  "outcome": "body weight, kg",
+  "weeks": "8"
+ },
+ {
+  "id": "Weight :: PMID3501994 :: 0",
+  "pool": "Weight",
+  "paper": "PMID3501994",
+  "trial": "Levine 1987 (obesity)",
+  "comparison": "fluoxetine v placebo; minimal dietary advice",
+  "outcome": "body weight, kg",
+  "weeks": "8"
+ },
+ {
+  "id": "Weight :: PMID8389333 :: 0",
+  "pool": "Weight",
+  "paper": "PMID8389333",
+  "trial": "Visser 1993",
+  "comparison": "fluoxetine v placebo; diet advice",
+  "outcome": "Change in body weight (kg)",
+  "weeks": "12"
+ },
+ {
+  "id": "Weight :: PMID8186809 :: 0",
+  "pool": "Weight",
+  "paper": "PMID8186809",
+  "trial": "Goldstein 1994",
+  "comparison": "fluoxetine v placebo; differed by centre: diet counselling at one, behaviour therapy at another",
+  "outcome": "Weight loss at the end of the trial",
+  "weeks": "52"
+ },
+ {
+  "id": "Weight :: PMID1319975 :: 0",
+  "pool": "Weight",
+  "paper": "PMID1319975",
+  "trial": "Stinson 1992",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Change in body weight (kg)",
+  "weeks": "2"
+ },
+ {
+  "id": "Weight :: PMID1338388 :: 0",
+  "pool": "Weight",
+  "paper": "PMID1338388",
+  "trial": "Kutnowski 1992",
+  "comparison": "fluoxetine v placebo; calorie-restricted diet",
+  "outcome": "Weight loss",
+  "weeks": ""
+ },
+ {
+  "id": "Migraine and headache :: 10.1046--j.1468-2982.1998.1805283.x :: 0",
+  "pool": "Migraine and headache",
+  "paper": "10.1046--j.1468-2982.1998.1805283.x",
+  "trial": "Steiner 1998",
+  "comparison": "fluoxetine v placebo; usual acute migraine medicines",
+  "outcome": "migraine attacks per 28 days",
+  "weeks": "12"
+ },
+ {
+  "id": "Migraine and headache :: 10.1046--j.1526-4610.1999.3910716.x :: 0",
+  "pool": "Migraine and headache",
+  "paper": "10.1046--j.1526-4610.1999.3910716.x",
+  "trial": "Colucci d'Amato 1999",
+  "comparison": "fluoxetine v placebo; usual acute medicines",
+  "outcome": "total pain index per month (hours x intensity)",
+  "weeks": "26"
+ },
+ {
+  "id": "Migraine and headache :: 10.1111--j.1526-4610.1992.hed3202101.x :: 0",
+  "pool": "Migraine and headache",
+  "paper": "10.1111--j.1526-4610.1992.hed3202101.x",
+  "trial": "Adly 1992",
+  "comparison": "fluoxetine v placebo; usual attack treatment allowed",
+  "outcome": "headache score over two weeks (diary: intensity, duration, medication), weeks 9-10 of the study",
+  "weeks": "8"
+ },
+ {
+  "id": "Migraine and headache :: 10.1111--j.1526-4610.1994.hed3409497.x :: 0",
+  "pool": "Migraine and headache",
+  "paper": "10.1111--j.1526-4610.1994.hed3409497.x",
+  "trial": "Saper 1994",
+  "comparison": "fluoxetine v placebo; rescue painkillers within limits",
+  "outcome": "chronic daily headache: change in headache-free days per week, diary",
+  "weeks": "12"
+ },
+ {
+  "id": "Migraine and headache :: 10.1111--j.1526-4610.1994.hed3409497.x :: 1",
+  "pool": "Migraine and headache",
+  "paper": "10.1111--j.1526-4610.1994.hed3409497.x",
+  "trial": "Saper 1994",
+  "comparison": "fluoxetine v placebo; rescue painkillers within limits",
+  "outcome": "chronic daily headache: judged improved by the blind investigator",
+  "weeks": "12"
+ },
+ {
+  "id": "Migraine and headache :: 10.1111--j.1526-4610.1994.hed3409497.x :: 2",
+  "pool": "Migraine and headache",
+  "paper": "10.1111--j.1526-4610.1994.hed3409497.x",
+  "trial": "Saper 1994",
+  "comparison": "fluoxetine v placebo; rescue painkillers within limits",
+  "outcome": "migraine: judged improved by the blind investigator",
+  "weeks": "12"
+ },
+ {
+  "id": "Migraine and headache :: 10.1590--s0004-282x2005000400001 :: 0",
+  "pool": "Migraine and headache",
+  "paper": "10.1590--s0004-282x2005000400001",
+  "trial": "Gherpelli 2005",
+  "comparison": "fluoxetine v placebo; usual painkillers allowed",
+  "outcome": "headache days per month",
+  "weeks": "13"
+ },
+ {
+  "id": "Hot flushes :: 10.1200--jco.2002.20.6.1578 :: 0",
+  "pool": "Hot flushes",
+  "paper": "10.1200--jco.2002.20.6.1578",
+  "trial": "Loprinzi 2002",
+  "comparison": "fluoxetine v placebo; none; tamoxifen in 53-56%",
+  "outcome": "Hot flashes per day and hot flash score (number x severity)",
+  "weeks": "4"
+ },
+ {
+  "id": "Hot flushes :: 10.1097--00042192-200512010-00006 :: 0",
+  "pool": "Hot flushes",
+  "paper": "10.1097--00042192-200512010-00006",
+  "trial": "Suvanto-Luukkonen 2005",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "hot flushes per day (diary)",
+  "weeks": "39"
+ },
+ {
+  "id": "Hot flushes :: 10.1097--00042192-200512010-00006 :: 1",
+  "pool": "Hot flushes",
+  "paper": "10.1097--00042192-200512010-00006",
+  "trial": "Suvanto-Luukkonen 2005",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "modified Kupperman index (0-51)",
+  "weeks": "39"
+ },
+ {
+  "id": "Chronic fatigue :: 10.1016--s0140-6736(96)91345-8 :: 0",
+  "pool": "Chronic fatigue",
+  "paper": "10.1016--s0140-6736(96)91345-8",
+  "trial": "Vercoulen 1996",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "daily observed fatigue score (first-listed of nine primary outcomes)",
+  "weeks": "8"
+ },
+ {
+  "id": "Chronic fatigue :: 10.1192--bjp.172.6.485 :: 0",
+  "pool": "Chronic fatigue",
+  "paper": "10.1192--bjp.172.6.485",
+  "trial": "Wearden 1998",
+  "comparison": "fluoxetine v placebo; graded exercise or appointments only, balanced",
+  "outcome": "fatigue scale, 14 items, Likert scoring",
+  "weeks": "26"
+ }
+]

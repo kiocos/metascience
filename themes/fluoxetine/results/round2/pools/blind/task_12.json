@@ -1,0 +1,119 @@
+[
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1016--s0165-1781(99)00057-8 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1016--s0165-1781(99)00057-8",
+  "trial": "New 1999",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "response on 21-item HAM-D",
+  "weeks": "11"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1016--s0165-1781(99)00010-4 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1016--s0165-1781(99)00010-4",
+  "trial": "Cook 1999",
+  "comparison": "fluoxetine v placebo; weekly 15-25 min supportive talks in both arms",
+  "outcome": "HAM-D17",
+  "weeks": "8"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1097--00004850-198610000-00006 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1097--00004850-198610000-00006",
+  "trial": "Fieve 1986 (5, 20, 40 mg)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "HAM-D21 change",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1111--j.1600-0447.1988.tb06353.x :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1111--j.1600-0447.1988.tb06353.x",
+  "trial": "Muijen 1988",
+  "comparison": "fluoxetine v placebo; none (temazepam allowed)",
+  "outcome": "HAM-D17",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1176--ajp.152.4.616 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1176--ajp.152.4.616",
+  "trial": "Thakore 1995",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Hamilton Depression Rating Scale (version not stated)",
+  "weeks": "4"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1192--s0007125000297304 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1192--s0007125000297304",
+  "trial": "Hall 1988 (overview of Lilly placebo trials)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "HAM-D21 change",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1192--s0007125000297304 :: 1",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1192--s0007125000297304",
+  "trial": "Hall 1988 (overview of Lilly placebo trials)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "HAM-D21 change",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: 10.1192--s0007125000297304 :: 2",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "10.1192--s0007125000297304",
+  "trial": "Hall 1988 (overview of Lilly placebo trials)",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "HAM-D21 change",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: PMID2236453 :: 0",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "PMID2236453",
+  "trial": "Dunlop 1990 (mild-depression part of the Lilly fixed-dose trial Wernicke 1987; author named from Hellerstein 1993, which describes the same 372 patients)",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "mean change in treatment measures (HAM-D and others)",
+  "weeks": "6"
+ },
+ {
+  "id": "Adult depression, outside Cipriani :: PMID2236453 :: 1",
+  "pool": "Adult depression, outside Cipriani",
+  "paper": "PMID2236453",
+  "trial": "Dunlop 1990 (mild-depression part of the Lilly fixed-dose trial Wernicke 1987; author named from Hellerstein 1993, which describes the same 372 patients)",
+  "comparison": "fluoxetine v placebo; none stated",
+  "outcome": "responders",
+  "weeks": "6"
+ },
+ {
+  "id": "Youth depression :: 10.4103--abr.abr_78_24 :: 0",
+  "pool": "Youth depression",
+  "paper": "10.4103--abr.abr_78_24",
+  "trial": "Shakibaei 2026",
+  "comparison": "fluoxetine v placebo; none described; other psychotropic drugs not allowed",
+  "outcome": "PFC-S (Preschool Feelings Checklist-Scale, 16 yes/no questions, about -1 to 15)",
+  "weeks": "8"
+ },
+ {
+  "id": "Youth depression :: PMID34919834 :: 0",
+  "pool": "Youth depression",
+  "paper": "PMID34919834",
+  "trial": "Arango 2022",
+  "comparison": "fluoxetine v placebo; manual-based psychosocial counselling",
+  "outcome": "CDRS-R raw score, change",
+  "weeks": "12"
+ },
+ {
+  "id": "Youth depression :: PMID35033635 :: 0",
+  "pool": "Youth depression",
+  "paper": "PMID35033635",
+  "trial": "Findling 2022",
+  "comparison": "fluoxetine v placebo; Brief Psychosocial Intervention",
+  "outcome": "CDRS-R total, change to week 8",
+  "weeks": "8"
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "Schizophrenia, negative symptoms (add-on) :: Goff 1995",
+  "pool": "Schizophrenia, negative symptoms (add-on)",
+  "paper": "10.1007--bf02246213",
+  "trial": "Goff 1995",
+  "comparison": "fluoxetine v placebo; Stable depot antipsychotic (fluphenazine or haloperidol decanoate)",
+  "outcome": "BPRS negative symptom subscale (3 items) at week 6",
+  "weeks": "6"
+ },
+ {
+  "id": "Schizophrenia, negative symptoms (add-on) :: Spina 1994",
+  "pool": "Schizophrenia, negative symptoms (add-on)",
+  "paper": "10.1097--00004850-199400940-00007",
+  "trial": "Spina 1994",
+  "comparison": "fluoxetine v placebo; Stable antipsychotic (mostly haloperidol or fluphenazine)",
+  "outcome": "SANS total (negative symptoms) at week 12",
+  "weeks": "12"
+ },
+ {
+  "id": "Alcohol, drinking :: Kranzler 1995",
+  "pool": "Alcohol, drinking",
+  "paper": "10.1176--ajp.152.3.391",
+  "trial": "Kranzler 1995",
+  "comparison": "fluoxetine v placebo; weekly cognitive behavioural relapse prevention",
+  "outcome": "Drinking days in the preceding 60 days, end of treatment (first of three declared drinking outcomes)",
+  "weeks": "12"
+ },
+ {
+  "id": "Alcohol, drinking :: Naranjo 1990",
+  "pool": "Alcohol, drinking",
+  "paper": "10.1038--clpt.1990.62",
+  "trial": "Naranjo 1990",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Total standard drinks per 14 days during treatment",
+  "weeks": "4"
+ },
+ {
+  "id": "Alcohol, drinking :: Gorelick 1992",
+  "pool": "Alcohol, drinking",
+  "paper": "10.1111--j.1530-0277.1992.tb01373.x",
+  "trial": "Gorelick 1992",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Mean daily alcohol intake (ml) in week 4",
+  "weeks": "4"
+ },
+ {
+  "id": "Relapse prevention, depression :: Emslie 2004 (relapse phase)",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1097--01.chi.0000140453.89323.57",
+  "trial": "Emslie 2004 (relapse phase)",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Time to relapse (CDRS-R above 40 with 2 weeks of worsening, or relapse in the opinion of the physician)",
+  "weeks": "32"
+ },
+ {
+  "id": "Relapse prevention, depression :: Emslie 2008",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1176--appi.ajp.2007.07091453",
+  "trial": "Emslie 2008",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Relapse (CDRS-R 40 or more with 2 weeks of worsening, or clinical deterioration as judged by the clinician)",
+  "weeks": "24"
+ },
+ {
+  "id": "Relapse prevention, depression :: Reimherr 1998",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1176--ajp.155.9.1247",
+  "trial": "Reimherr 1998",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Relapse rate in the first 12-week interval after randomisation, weeks 12-24 (first of three declared primary intervals)",
+  "weeks": "12"
+ },
+ {
+  "id": "Relapse prevention, depression :: Gilaberte 2001",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1097--00004714-200108000-00009",
+  "trial": "Gilaberte 2001",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Rate of recurrence of major depression (declared primary)",
+  "weeks": "48"
+ },
+ {
+  "id": "Relapse prevention, depression :: McGrath 2006",
+  "pool": "Relapse prevention, depression",
+  "paper": "10.1176--ajp.2006.163.9.1542",
+  "trial": "McGrath 2006",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Time to relapse (at least 2 weeks rated less than much improved on CGI improvement)",
+  "weeks": "52"
+ }
+]

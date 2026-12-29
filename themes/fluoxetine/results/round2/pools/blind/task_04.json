@@ -1,0 +1,110 @@
+[
+ {
+  "id": "Depression in physical illness :: Rabkin 1999",
+  "pool": "Depression in physical illness",
+  "paper": "10.1176--ajp.156.1.101",
+  "trial": "Rabkin 1999",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "CGI response at week 8 (the major outcome variable); means are the 21-item HAM-D",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression in physical illness :: Rabkin 2004",
+  "pool": "Depression in physical illness",
+  "paper": "10.1097--01.jcp.0000132442.35478.3c",
+  "trial": "Rabkin 2004",
+  "comparison": "fluoxetine v placebo; placebo injections (double dummy)",
+  "outcome": "CGI mood response at week 8",
+  "weeks": "8"
+ },
+ {
+  "id": "Depression in physical illness :: Razavi 1996",
+  "pool": "Depression in physical illness",
+  "paper": "10.1111--j.1600-0447.1996.tb09850.x",
+  "trial": "Razavi 1996",
+  "comparison": "fluoxetine v placebo; none (a stable benzodiazepine or zolpidem was allowed)",
+  "outcome": "Success = HADS total below 8 at week 5 (means: HADS total)",
+  "weeks": "5"
+ },
+ {
+  "id": "Depression in physical illness :: Targ 1994",
+  "pool": "Depression in physical illness",
+  "paper": "10.1016--s0033-3182(94)71786-2",
+  "trial": "Targ 1994",
+  "comparison": "fluoxetine v placebo; 12 weeks of structured group therapy in both arms",
+  "outcome": "HAM-D at week 12",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression in physical illness :: Fisch 2003 (Hoosier Oncology Group)",
+  "pool": "Depression in physical illness",
+  "paper": "10.1200--jco.2003.08.025",
+  "trial": "Fisch 2003 (Hoosier Oncology Group)",
+  "comparison": "fluoxetine v placebo; usual cancer care",
+  "outcome": "Brief Zung Self-Rating Depression Scale (self-rated), best change during treatment. SECONDARY: the primary outcome was quality of life (FACT-G)",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression in physical illness :: Choi-Kwon 2006",
+  "pool": "Depression in physical illness",
+  "paper": "10.1161--01.str.0000190892.93663.e2",
+  "trial": "Choi-Kwon 2006",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "Beck Depression Inventory (self-rated), PERCENT change at 3 months; co-primary with crying/laughing and anger scores",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression in physical illness :: Fruehwald 2003",
+  "pool": "Depression in physical illness",
+  "paper": "10.1007--s00415-003-1014-3",
+  "trial": "Fruehwald 2003",
+  "comparison": "fluoxetine v placebo; inpatient stroke rehabilitation",
+  "outcome": "Hamilton scale, change at week 4",
+  "weeks": "4"
+ },
+ {
+  "id": "Depression in physical illness :: Petracca 2001",
+  "pool": "Depression in physical illness",
+  "paper": "10.1017--s104161020100761x",
+  "trial": "Petracca 2001",
+  "comparison": "fluoxetine v placebo; nothing added",
+  "outcome": "HAM-D17 at week 6 (declared primary together with CGI)",
+  "weeks": "6"
+ },
+ {
+  "id": "Depression with addiction :: Cornelius 1997",
+  "pool": "Depression with addiction",
+  "paper": "10.1001--archpsyc.1997.01830200024004",
+  "trial": "Cornelius 1997",
+  "comparison": "fluoxetine v placebo; usual care with weekly supportive psychotherapy",
+  "outcome": "HAM-D-24, change from baseline to week 12",
+  "weeks": "12"
+ },
+ {
+  "id": "Depression with addiction :: Cornelius 2009",
+  "pool": "Depression with addiction",
+  "paper": "10.1016--j.addbeh.2009.03.008",
+  "trial": "Cornelius 2009",
+  "comparison": "fluoxetine v placebo; cognitive behaviour therapy and motivation enhancement therapy",
+  "outcome": "HAM-D-27, change from baseline to week 12 (computed from the printed means)",
+  "weeks": "12"
+ },
+ {
+  "id": "Alcohol, drinking :: Cornelius 1997",
+  "pool": "Alcohol, drinking",
+  "paper": "10.1001--archpsyc.1997.01830200024004",
+  "trial": "Cornelius 1997",
+  "comparison": "fluoxetine v placebo; usual care with weekly supportive psychotherapy",
+  "outcome": "Total standard drinks over the 12-week trial (first drinking outcome listed; no primary named)",
+  "weeks": "12"
+ },
+ {
+  "id": "Alcohol, drinking :: Cornelius 2009",
+  "pool": "Alcohol, drinking",
+  "paper": "10.1016--j.addbeh.2009.03.008",
+  "trial": "Cornelius 2009",
+  "comparison": "fluoxetine v placebo; cognitive behaviour therapy and motivation enhancement therapy",
+  "outcome": "Drinks per drinking occasion at week 12 (first of three named drinking outcomes)",
+  "weeks": "12"
+ }
+]

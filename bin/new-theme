@@ -1,0 +1,7 @@
+#!/bin/bash
+# new-theme <slug>: create themes/<slug> from the template
+set -euo pipefail
+root="${MSO_HOME:-$HOME/metascience}/themes"; slug="${1:?usage: new-theme <slug>}"
+[[ "$slug" =~ ^[a-z0-9][a-z0-9-]*$ ]] || { echo "slug: lowercase letters, digits, hyphens" >&2; exit 1; }
+[ ! -e "$root/$slug" ] || { echo "already exists: $root/$slug" >&2; exit 1; }
+cp -R "$root/_template" "$root/$slug"; echo "$root/$slug"

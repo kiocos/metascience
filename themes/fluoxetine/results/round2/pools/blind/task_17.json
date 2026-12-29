@@ -1,0 +1,101 @@
+[
+ {
+  "id": "Stroke, motor recovery :: 10.1177--1545968319860483 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1177--1545968319860483",
+  "trial": "Bonin Pinto 2019",
+  "comparison": "fluoxetine v placebo; sham magnetic stimulation, own physiotherapy continued",
+  "outcome": "Fugl-Meyer upper-limb motor score, change to day 90",
+  "weeks": "13"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1177--1545968319860483 :: 1",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1177--1545968319860483",
+  "trial": "Bonin Pinto 2019",
+  "comparison": "fluoxetine v placebo; sham magnetic stimulation, own physiotherapy continued",
+  "outcome": "Jebsen-Taylor hand function test, seconds, change to day 90",
+  "weeks": "13"
+ },
+ {
+  "id": "Stroke, motor recovery :: PMID33373036 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "PMID33373036",
+  "trial": "FOCUS-Poland 2020",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "modified Rankin Scale at six months (0 no symptoms, 6 dead)",
+  "weeks": "26"
+ },
+ {
+  "id": "Stroke, motor recovery :: PMID42155799 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "PMID42155799",
+  "trial": "FLOW 2026",
+  "comparison": "fluoxetine v placebo; 12 weeks of intense task-specific exercise in both groups",
+  "outcome": "Fugl-Meyer Assessment, lower extremity",
+  "weeks": "12"
+ },
+ {
+  "id": "Stroke, motor recovery :: PMID8685930 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "PMID8685930",
+  "trial": "Dam 1996",
+  "comparison": "fluoxetine v placebo; 3 months of physiotherapy in all groups",
+  "outcome": "patients with good recovery (activities of daily living, walking); definition not in the abstract",
+  "weeks": "13"
+ },
+ {
+  "id": "Stroke, motor recovery :: 10.1097--00005053-200205000-00005 :: 0",
+  "pool": "Stroke, motor recovery",
+  "paper": "10.1097--00005053-200205000-00005",
+  "trial": "Narushima 2002 (non-depressed half of Robinson 2000)",
+  "comparison": "fluoxetine v placebo; usual stroke care",
+  "outcome": "new depression (all minor)",
+  "weeks": "12"
+ },
+ {
+  "id": "Weight :: 10.1002--j.1550-8528.1995.tb00160.x :: 0",
+  "pool": "Weight",
+  "paper": "10.1002--j.1550-8528.1995.tb00160.x",
+  "trial": "Lawton 1995",
+  "comparison": "fluoxetine v placebo; none",
+  "outcome": "Weight change (kg)",
+  "weeks": "2"
+ },
+ {
+  "id": "Weight :: 10.1002--j.1550-8528.1995.tb00216.x :: 0",
+  "pool": "Weight",
+  "paper": "10.1002--j.1550-8528.1995.tb00216.x",
+  "trial": "Goldstein 1995 (four Lilly obesity trials)",
+  "comparison": "fluoxetine v placebo; weight programmes that differed by trial",
+  "outcome": "Weight change (kg) to the last visit, people treated for at least 6 months",
+  "weeks": "52"
+ },
+ {
+  "id": "Weight :: 10.1002--j.1550-8528.1996.tb00247.x :: 0",
+  "pool": "Weight",
+  "paper": "10.1002--j.1550-8528.1996.tb00247.x",
+  "trial": "Daubresse 1996",
+  "comparison": "fluoxetine v placebo; diet of 1200-1600 kcal and usual diabetes tablets",
+  "outcome": "Weight change (kg)",
+  "weeks": "8"
+ },
+ {
+  "id": "Weight :: 10.1007--bf03343724 :: 0",
+  "pool": "Weight",
+  "paper": "10.1007--bf03343724",
+  "trial": "Bondi 2000",
+  "comparison": "fluoxetine v placebo; hypocaloric diet with a deficit of about 500 kcal/day",
+  "outcome": "weight change (kg) after 12 weeks",
+  "weeks": "12"
+ },
+ {
+  "id": "Weight :: 10.1016--0026-0495(95)90077-2 :: 0",
+  "pool": "Weight",
+  "paper": "10.1016--0026-0495(95)90077-2",
+  "trial": "Breum 1995",
+  "comparison": "fluoxetine v placebo; 1200 kcal (5.0 MJ) diet with group teaching and behaviour change",
+  "outcome": "Weight change (kg)",
+  "weeks": "52"
+ }
+]
