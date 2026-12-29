@@ -30,23 +30,28 @@ for c in C:
     for k in c['papers']: SLUG.setdefault(cond(k), c['slug'])
 PAY = {'maker': 'Maker of Prozac', 'rival maker': 'Maker of a rival drug', 'mixed': 'Company and others', 'public or charity': 'Public, charity or no funding', 'none': 'Public, charity or no funding', 'not stated': 'Funder not known'}
 rows, DOI = [], {}
+# what counts as what (round2/core.py): core = full text, mainly about fluoxetine; abstract and passing = support; dropped = left out everywhere
+KIND = rd(R/'core.csv').set_index('paper').group; CORE = KIND.eq('core')
 # second reading changed these ratings of the first round (REPORT.md counts them the same way)
 CHANGED = {'10.1016--s2215-0366(19)30215-9': 'Lowered from reliable on a second reading: 153 of the 260 planned people took part, and the range still holds a worthwhile benefit.',
  '10.1016--s0029-7844(02)02166-x': 'Lowered from reliable on a second reading: 26% left the 20 mg group, and the lead over placebo shrank by the third cycle.'}
 def put(r, typ, con, src):
+    if KIND[r.paper] == 'dropped': return
     val = 'usable with limits' if r.paper in CHANGED else two.validity.get(r.paper, '') or r.validity; why = CHANGED.get(r.paper) or r.why_validity
     v = RATE.index(val) if val in RATE else 4; b = two.q_overall.get(r.paper, '') if two.q_tool.get(r.paper, '') in ('RoB2', 'ROBINS-I') else ''
     b = {'some': 'some concerns'}.get(b, b); c = cond(con); text = lambda x: re.sub(r'\s+', ' ', x).strip()
-    rows.append([text(html.unescape(re.sub(r'<[^>]+>', '', r.title))).rstrip('.'), r.year, link(r.doi, r.pmid), TYPE[typ], c, v, b, text(r.bottom_line), text(why), 1 if src == 'abstract only' else 0, SLUG.get(c, ''), PAY[two.funding[r.paper]] if two.q_tool.get(r.paper, '') == 'RoB2' else ''])
+    rows.append([text(html.unescape(re.sub(r'<[^>]+>', '', r.title))).rstrip('.'), r.year, link(r.doi, r.pmid), TYPE[typ], c, v, b, text(r.bottom_line), text(why), ['core', 'abstract', 'passing'].index(KIND[r.paper]), SLUG.get(c, ''), PAY[two.funding[r.paper]] if two.q_tool.get(r.paper, '') == 'RoB2' else ''])
 for r in A.itertuples(): put(r, two.design.get(r.paper, '') or r.kind, two.condition.get(r.paper, '') or cond1(r.topic), two.source.get(r.paper, '') or r.source)
 for r in P[P.job.eq('NEW')].itertuples(): put(r, r.design, r.condition, r.source)
 for r in list(A.itertuples()) + list(P.itertuples()): DOI[r.paper] = link(r.doi, r.pmid)
-n = [sum(r[5] == j for r in rows) for j in range(5)]; assert len(rows) == 3549 and n == [42, 1569, 1171, 667, 100], n
+core = [r for r in rows if r[9] == 0]; PC2 = P[P.paper.map(CORE)]; n = [sum(r[5] == j for r in core) for j in range(4)]; assert len(rows) == 3419 and n == [36, 1033, 770, 513] and all(r[5] < 4 for r in rows), n
 FS = rd(F/'missing/fetch_status.csv'); pm, dd = set(P.pmid) | set(A.pmid), {d.lower() for d in list(P.doi) + list(A.doi) if d}
 lost = FS[~FS.pmid.isin(pm) & ~FS.DOI.str.lower().isin(dd)]; src = pd.Series([two.source.get(p, '') or A.set_index('paper').source.get(p, '') for p in set(A.paper) | set(P.paper)]).value_counts()
-full, abst, bad, never = src['full text'], src['abstract only'], src['wrong file'] + src['unreadable'], len(lost); assert full + abst + bad == 3549
-V |= dict(full=num(full), abst=num(abst), bad=num(bad), never=num(never), found=num(3549 + never), never_trials=str(lost.priority.isin(['1', '3']).sum()))
-print('papers', full, abst, bad, never)
+# six records had not even an abstract, so they were never read; four of them are controlled trials by title and by other papers' citations
+NOABS = A[A.validity.str.startswith('cannot be judged')].paper; assert len(NOABS) == 6 and len(set(NOABS) & {'PMID3290940', 'PMID3496625', 'PMID2672072', 'PMID2644343'}) == 4
+k = KIND.value_counts(); full, passing, abst, never, off = k.core, k.passing, k.abstract, len(lost) + 6, k.dropped - 6; assert (full, passing, abst, off) == (2352, 668, 399, 124)
+V |= dict(core=num(full), passing=num(passing), abst=num(abst), support=num(passing + abst), listed=num(len(rows)), off=num(off), never=num(never), never_trials=str(lost.priority.isin(['1', '3']).sum() + 4), n0=str(n[0]))
+print('papers', full, passing, abst, off, never)
 
 # ---------- small drawing helpers ----------
 def track(lo, hi, x, l, u, size=10, d=0, zero=0.0):
@@ -87,6 +92,7 @@ def forest(pool):
     tot = f'<div class="r sum-r"><span>Combined</span>{track(lo, hi, float(r.est), float(r.lo), float(r.hi), 16)}<span class="v"><b>{f2(r.est)}{star(r)}</b> &nbsp;{num(r.n)} people</span><span class="b"></span></div>' if int(r.k) > 1 else ''
     out = [f'{tlink(t.trial, t.paper)}: {e(NOTE.get(t.note, t.note)) or ("no usable numbers printed" if t.status == "silent" else "kept apart")}' for t in T[T.status.ne('main')].itertuples()]
     return f'<div class="fr">{head}{o}{tot}</div>', out, len(m)
+CP = rd(R/'core_pools.csv')
 def tests(pool):
     T = POOL[POOL.pool.eq(pool) & POOL.scale.eq('g')]; o = ''; names = []
     for t in T.itertuples():
@@ -94,6 +100,7 @@ def tests(pool):
         nm = {'main': 'All trials', 'without high overall risk of bias': 'Without trials at high risk of bias', 'with doubtful trials': 'With doubtful trials added', 'missing trials entered as no effect': 'Counting trials without printed numbers as no effect', 'without Cohn 1985': 'Without the most extreme trial (Cohn 1985)',
               'trials with 100 or more people': 'Only trials with 100 or more people', 'with special groups': 'With trials in special groups added', 'Cipriani data only (round 1)': 'Only the open data of the 2018 review', 'trials built to test fluoxetine': 'Only trials built to test fluoxetine', 'trials where fluoxetine was the comparator': 'Only trials where it was the yardstick for another drug'}.get(t.test) or (m and f'Without the most favourable trial ({tname(m[1])})')
         if nm: names.append((nm, t))
+    names += [('Only trials read in full, without abstracts', t) for t in CP[CP.pool.eq(pool)].itertuples()]
     if len(names) < 2: return ''
     lo, hi = min(-.6, *(max(-1.4, float(t.lo)) for _, t in names)), max(1.2, *(min(2.4, float(t.hi)) for _, t in names))
     for i, (nm, t) in enumerate(names): k = int(t.k); o += f'<div class="r"><span>{e(nm)}<small>{k} trial{"s" if k > 1 else ""}, {num(t.n)} people</small></span>{track(lo, hi, float(t.est), float(t.lo), float(t.hi), 12, i*70)}<span class="v"><b>{f2(t.est)}{"*" if k in (2, 3) else ""}</b></span><span class="v">{f2(t.lo)} to {f2(t.hi)}</span></div>'
@@ -156,20 +163,20 @@ def h2h(kind):
 V['h2h_resp'], V['h2h_se'] = h2h('resp'), h2h('drop_se')
 
 # ---------- how good the studies are ----------
-V['tally'] = '<ul class="tally">' + ''.join(f'<li><span><i class="sw c{j}"></i>{t}</span><b>{num(n[j])}</b><em>{100*n[j]/3549:.1f}%</em></li>' for j, t in enumerate(['Reliable', 'Usable, with limits', 'Not reliable', 'Not evidence on patients', 'Not rated'])) + '</ul>'
+V['tally'] = '<ul class="tally">' + ''.join(f'<li><span><i class="sw c{j}"></i>{t}</span><b>{num(n[j])}</b><em>{100*n[j]/2352:.1f}%</em></li>' for j, t in enumerate(['Reliable', 'Usable, with limits', 'Not reliable', 'Not evidence on patients'])) + '</ul>'
 RC = [('Reliable', 'var(--gain)'), ('Usable, with limits', 'var(--warn)'), ('Not reliable', 'var(--harm)')]
 kinds = ['Placebo trial', 'Trial against another treatment', 'Relapse trial', 'Trial without a comparison group', 'Observational study', 'Review with pooled results', 'Systematic review', 'Case report']
-V['by_type'] = stack([({'Placebo trial': 'Placebo trials', 'Trial against another treatment': 'Trials against another treatment', 'Relapse trial': 'Relapse trials', 'Trial without a comparison group': 'Trials without a comparison group', 'Observational study': 'Observational studies', 'Review with pooled results': 'Reviews with pooled results', 'Systematic review': 'Systematic reviews', 'Case report': 'Case reports'}[k], f'{num(sum(x))} papers', x) for k in kinds for x in [[sum(r[3] == k and r[5] == j for r in rows) for j in range(3)]]], RC)
-q = lambda tool, order: [int((P.q_tool.eq(tool) & P.q_overall.eq(o)).sum()) for o in order]
-rob, rev, obs = q('RoB2', ['low', 'some', 'high']), q('AMSTAR2', ['high', 'moderate', 'low', 'critically low']), q('ROBINS-I', ['low', 'moderate', 'serious', 'critical']); assert rob == [8, 475, 664], rob
+V['by_type'] = stack([({'Placebo trial': 'Placebo trials', 'Trial against another treatment': 'Trials against another treatment', 'Relapse trial': 'Relapse trials', 'Trial without a comparison group': 'Trials without a comparison group', 'Observational study': 'Observational studies', 'Review with pooled results': 'Reviews with pooled results', 'Systematic review': 'Systematic reviews', 'Case report': 'Case reports'}[k], f'{num(sum(x))} papers', x) for k in kinds for x in [[sum(r[3] == k and r[5] == j for r in core) for j in range(3)]]], RC)
+q = lambda tool, order: [int((PC2.q_tool.eq(tool) & PC2.q_overall.eq(o)).sum()) for o in order]
+rob, rev, obs = q('RoB2', ['low', 'some', 'high']), q('AMSTAR2', ['high', 'moderate', 'low', 'critically low']), q('ROBINS-I', ['low', 'moderate', 'serious', 'critical']); assert rob == [8, 321, 486], rob
 BC = [('Best rating', 'var(--gain)'), ('Middle rating', 'var(--warn)'), ('Poor rating', 'var(--harm)')]
 V['bias'] = stack([('Randomised trials', 'RoB 2: low, some concerns, high', rob), ('Studies without randomisation', 'ROBINS-I: moderate, serious, critical', obs[1:]), ('Reviews', 'AMSTAR-2: high or moderate, low, critically low', [rev[0]+rev[1], rev[2], rev[3]])], BC); print('bias', rob, obs, rev)
-rt = P[P.q_tool.eq('RoB2')].funding.value_counts(); fund = [rt['maker'], rt['rival maker'], rt['mixed'], rt['public or charity'] + rt['none'], rt['not stated']]; assert sum(fund) == 1147 and sum(fund[:3]) == 403, fund
+T2 = PC2[PC2.q_tool.eq('RoB2')]; rt = T2.funding.value_counts(); fund = [rt['maker'], rt['rival maker'], rt['mixed'], rt['public or charity'] + rt['none'], rt['not stated']]; assert sum(fund) == 815, fund
 PC = list(dict.fromkeys(PAY.values())); bar = lambda n, a, b: f'<span>{n}</span><i style="--w:{100*a/b:.0f}%"></i><b>{100*a/b:.0f}%</b><small>{num(a)} of {num(b)}</small>'
 FU, FM = rd(R/'funding.csv'), rd(R/'funding_model.csv'); FU.index = PC
 for c in FU.columns[1:]: FU[c] = FU[c].astype(float)
 for j, (g, u) in enumerate(FU.iterrows()):
-    mine = [r for r in rows if r[11] == g]; assert len(mine) == u.reports == fund[j] and [sum(r[5] == k for r in mine) for k in range(4)] == [u[x] for x in RATE] and sum(r[6] == 'high' for r in mine) == u.bias_high, g
+    mine = [r for r in core if r[11] == g]; assert len(mine) == u.reports == fund[j] and [sum(r[5] == k for r in mine) for k in range(4)] == [u[x] for x in RATE] and sum(r[6] == 'high' for r in mine) == u.bias_high, g
 pct = lambda a, b: f'{100*a/b:.0f}%'
 V['pay_rate'] = stack([(g, f'{num(u.reports)} reports', [int(u[x]) for x in RATE]) for g, u in FU.iterrows()], RC + [('Not evidence on patients', 'var(--other)')])
 V['pay_bias'] = stack([(g, f'{pct(u.bias_high, u.reports)} at high risk', [int(u[x]) for x in ('bias_low', 'bias_some', 'bias_high')]) for g, u in FU.iterrows()], [('Low', 'var(--gain)'), ('Some concerns', 'var(--warn)'), ('High', 'var(--harm)')])
@@ -178,14 +185,16 @@ def dcell(v): return f'<b>{v:.0f}%</b>' if v >= 30 else f'{v:.0f}%'
 V['pay_dom'] = table(['Source of bias', *PC], [[n, *(dcell(100*u['high_' + k]/u.reports) for _, u in FU.iterrows())] for k, n in DOM], (1, 2, 3, 4, 5))
 orr = lambda o, g, sz=False: (lambda m: f'{f2(m.odds_ratio)} times the odds, {f2(m.lo)} to {f2(m.hi)}')(FM[FM.outcome.eq(o) & FM.group.eq(g) & FM.adjusted_for.str.endswith('and size').eq(sz)].iloc[0])
 for k, g in enumerate(PC):
-    u = FU.loc[g]; V.update({f'p{k}n': num(u.reports), f'p{k}nrp': pct(u['not reliable'], u.reports), f'p{k}hip': pct(u.bias_high, u.reports), f'p{k}nr': num(u['not reliable']), f'p{k}hi': num(u.bias_high), f'p{k}ms': pct(u.high_missing, u.reports), f'p{k}ca': num(u.concealment_adequate), f'p{k}ck': num(u.concealment_known), f'p{k}sz': f'{u.median_size:.0f}', f'p{k}ab': num(u.abstract_only), f'p{k}ft': num(u.reports - u.abstract_only), f'p{k}sm': pct(u.too_small, u.reports), f'p{k}pn': pct(u.primary_named, u.primary_known), f'p{k}fr': num(u.further_reports), f'p{k}duo': '<div class="duo">' + bar('Not reliable', u['not reliable'], u.reports) + bar('High risk of bias', u.bias_high, u.reports) + '</div>'})
+    u = FU.loc[g]; V.update({f'p{k}n': num(u.reports), f'p{k}nrp': pct(u['not reliable'], u.reports), f'p{k}hip': pct(u.bias_high, u.reports), f'p{k}nr': num(u['not reliable']), f'p{k}hi': num(u.bias_high), f'p{k}ms': pct(u.high_missing, u.reports), f'p{k}ca': num(u.concealment_adequate), f'p{k}ck': num(u.concealment_known), f'p{k}sz': f'{u.median_size:.0f}', f'p{k}sm': pct(u.too_small, u.reports), f'p{k}pn': pct(u.primary_named, u.primary_known), f'p{k}fr': num(u.further_reports), f'p{k}duo': '<div class="duo">' + bar('Not reliable', u['not reliable'], u.reports) + bar('High risk of bias', u.bias_high, u.reports) + '</div>'})
+chk = T2.t_concealment.ne(''); V.update(trials=num(len(T2)), hib=num(rob[2]), hid=num(T2.t_concealment.eq('not described').sum()), hidn=num(chk.sum()), guess=num(T2.t_blinding_tested.eq('yes').sum()), comp=num(sum(fund[:3])))
+NW = PC2[PC2.job.eq('NEW')]; prob = lambda s: f"{100*NW.problems.str.contains(s).mean():.0f}%"; V.update(newn=num(len(NW)), b1=prob('too small'), b2=prob('no control group'), b3=prob('multiple outcomes'), b4=prob('numbers contradict'), b5=prob('benefit overstated'), b6=prob('null read as'), b7=prob('harms played down'))
 V.update(paysz=num(FU.size_known.sum()), or_hi_maker=orr('high risk of bias', 'maker'), or_hi_ns=orr('high risk of bias', 'not stated'), or_nr_maker=orr('not reliable', 'maker'), or_nr_maker_sz=orr('not reliable', 'maker', True), or_nr_rival=orr('not reliable', 'rival maker'), or_nr_rival_sz=orr('not reliable', 'rival maker', True))
-sup = lambda v: int(P[P.job.eq('NEW')].supported.eq(v).sum() + A.supported.eq(v).sum()); V['sup'] = stack([('Conclusion supported by the paper’s own data', '3,549 papers', [sup('yes'), sup('partly'), sup('no'), 3549 - sup('yes') - sup('partly') - sup('no')])], [('Yes', 'var(--gain)'), ('Partly', 'var(--warn)'), ('No', 'var(--harm)'), ('Does not apply or cannot be judged', 'var(--mid)')]); print('supported', sup('yes'), sup('partly'), sup('no'))
+sup = lambda v: int(P[P.job.eq('NEW') & P.paper.map(CORE)].supported.eq(v).sum() + A[A.paper.map(CORE)].supported.eq(v).sum()); V['sup'] = stack([('Conclusion supported by the paper’s own data', '2,352 core papers', [sup('yes'), sup('partly'), sup('no'), 2352 - sup('yes') - sup('partly') - sup('no')])], [('Yes', 'var(--gain)'), ('Partly', 'var(--warn)'), ('No', 'var(--harm)'), ('Does not apply or cannot be judged', 'var(--mid)')]); print('supported', sup('yes'), sup('partly'), sup('no'))
 md = (F/'REPORT.md').read_text(); md = md[md.index('### Papers whose main claim should not be reused'):md.index('### Do the weak papers')]
 ml = lambda t: re.sub(r'\[([^\]]+)\]\(([^)\s]*(?:\([^)]*\)[^)\s]*)*)\)', r'<a href="\2">\1</a>', e(t, quote=False))
 fl = [[x.strip() for x in l.strip('|').split('|')] for l in md.splitlines() if l.startswith('| [')]; V['flaws'] = '<div class="flaw">' + ''.join(f'<div><h3>{ml(a)}</h3><p><span>Claims:</span> {ml(b)}<br><span>Problem:</span> {ml(c)}</p></div>' for a, b, c in fl) + '</div>'; V['nflaws'] = str(len(fl))
 V['flaws2'] = '<ul class="pts" style="margin-top:0">' + ''.join(f'<li>{ml(l[2:])}</li>' for l in md.splitlines() if l.startswith('- [')) + '</ul>'
-V['cover'] = stack([('Papers found', f'{num(3549 + never)} in all', [full, abst, bad, never])], [('Full text', 'var(--gain)'), ('Abstract only', 'var(--warn)'), ('Wrong or unreadable file', 'var(--harm)'), ('Never obtained, not read', 'var(--mid)')])
+V['cover'] = stack([('Papers found', f'{num(3549 + never - 6)} in all', [full, passing, abst, off, never])], [('Core: full text, mainly about fluoxetine', 'var(--gain)'), ('Full text, fluoxetine in passing', 'var(--other)'), ('Abstract only', 'var(--warn)'), ('Another subject, or unusable file', 'var(--unknown)'), ('Never obtained, not read', 'var(--mid)')]); V['field'] = ','.join(map(str, n))
 
 # ---------- pages ----------
 NAV = [('conditions.html', 'Conditions'), ('use.html', 'Taking it'), ('compare.html', 'Compared'), ('safety.html', 'Side effects'), ('young-people.html', 'Young people'), ('evidence.html', 'Evidence'), ('papers.html', 'Papers'), ('methods.html', 'Methods')]

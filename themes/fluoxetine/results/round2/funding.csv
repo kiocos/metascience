@@ -1,6 +1,6 @@
-group,reports,abstract_only,further_reports,median_year,size_known,median_size,reliable,usable with limits,not reliable,not evidence on patients,bias_low,bias_some,bias_high,high_randomisation,high_deviations,high_missing,high_measurement,high_selection,concealment_adequate,concealment_known,too_small,primary_named,primary_known
-maker,177,6,62,1998,106,121.0,5,131,39,2,0,66,111,7,25,90,8,24,16,153,82,103,171
-rival maker,105,4,27,2002,70,237.0,4,86,14,1,0,50,55,6,10,37,5,22,14,94,40,68,104
-mixed,121,8,34,2003,78,55.0,4,70,43,4,0,51,70,6,18,57,7,29,21,102,82,70,118
-public or none,351,10,121,2010,289,70.0,14,177,145,15,8,149,194,22,67,114,34,78,101,317,231,190,343
-not stated,393,193,86,2003,294,62.0,1,186,198,8,0,159,234,26,71,106,81,90,15,338,262,93,372
+group,reports,further_reports,median_year,size_known,median_size,reliable,usable with limits,not reliable,not evidence on patients,bias_low,bias_some,bias_high,high_randomisation,high_deviations,high_missing,high_measurement,high_selection,concealment_adequate,concealment_known,too_small,primary_named,primary_known
+maker,159,50,1998,93,114.0,5,118,34,2,0,57,102,7,23,83,7,21,16,140,73,94,154
+rival maker,89,20,2001,57,222.0,4,76,9,0,0,42,47,5,10,32,3,17,12,80,34,58,88
+mixed,104,28,2003,67,54.0,4,58,38,4,0,43,61,5,15,50,7,25,20,91,71,64,103
+public or none,290,97,2010,236,71.0,14,147,117,12,8,122,160,20,57,97,30,61,87,264,192,155,283
+not stated,173,31,2003,140,50.0,1,69,98,5,0,57,116,17,48,70,31,37,13,164,129,61,173

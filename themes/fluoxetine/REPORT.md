@@ -1,6 +1,7 @@
-# Fluoxetine: what 3,549 papers show, and how far to believe them
+# Fluoxetine: what 2,352 papers show, and how far to believe them
 
 > 2026-12-29. Second, fuller analysis: the 756 papers of the first round plus 2,793 found by a wider search. Read, extracted and rated by Claude. **No person has checked it yet.**
+> The counts of study quality use the 2,352 **core papers**: mainly about fluoxetine, with the full text read. Another 1,067 serve as support: 668 mention fluoxetine in passing and 399 are known only from the abstract. The other 130 are left out (another subject, or nothing usable to read).
 > This is a reading of published evidence, not medical advice: nobody should start, change or stop fluoxetine on the strength of it without talking to a doctor.
 > A rating describes what a paper prints. It never says that an author acted wrongly.
 
@@ -28,7 +29,7 @@ The first line comes from depression trials, the others from all trials in adult
 
 So for every 100 people treated, about 10 more respond than would have on placebo. Nobody can yet predict who.
 
-**The literature is weaker than its size suggests.** Only 42 of the 3,549 papers are reliable. Most reliable trials found no benefit on what they set out to test, partly because many tested fluoxetine where it does not work, such as recovery after a stroke.
+**The literature is weaker than its size suggests.** Only 36 of the 2,352 core papers are reliable. Most reliable trials found no benefit on what they set out to test, partly because many tested fluoxetine where it does not work, such as recovery after a stroke.
 
 ## Pros and cons
 
@@ -249,33 +250,32 @@ My reading of the evidence, for discussion with a doctor.
 
 ### The count
 
-| 3,549 papers | Number |
+| 2,352 core papers | Number |
 |---|---|
-| Conclusion supported by the paper's own data | yes 493, partly 2,200, no 534, does not apply or cannot be judged 322 |
-| Validity | reliable 42, usable with limits 1,569, not reliable 1,171, not evidence on patients 667, not rated 100 (84 turned out not to be about fluoxetine; no usable copy of the other 16) |
-| How it was read | full text 3,122, abstract only 415, wrong or unreadable file 12 |
+| Conclusion supported by the paper's own data | yes 324, partly 1,536, no 361, does not apply or cannot be judged 131 |
+| Validity | reliable 36, usable with limits 1,033, not reliable 770, not evidence on patients 513 |
 
 The word "no" is the least firm rating here. In the recheck below, the second reader softened 9 of 13 to "partly".
 
 | Risk of bias, by the standard tools | Result |
 |---|---|
-| 1,147 reports of randomised trials (RoB 2) | high 664, some concerns 475, low 8 |
-| 543 reviews and pooled analyses (AMSTAR-2) | critically low 399, low 85, moderate 27, high 32 |
-| 667 studies without randomisation (ROBINS-I) | critical 397, serious 257, moderate 13 |
-| 494 case reports | the drug a probable cause in 94, possible in 357, unlikely in 43 |
+| 815 reports of randomised trials (RoB 2) | high 486, some concerns 321, low 8 |
+| 184 reviews and pooled analyses (AMSTAR-2) | critically low 129, low 34, moderate 8, high 13 |
+| 500 studies without randomisation (ROBINS-I) | critical 307, serious 183, moderate 10 |
+| 453 case reports | the drug a probable cause in 94, possible in 329, unlikely in 30 |
 
 ### What goes wrong
 
-Counts are out of the 2,793 papers added in this round. The first 756 show the same pattern.
+Counts are out of the 1,819 core papers added in this round.
 
-- **Too small:** 1,685. **No control group:** 1,058.
-- **Many outcomes, the best one highlighted:** 841 tested many outcomes, 579 leaned on a secondary one or a subgroup.
-- **Printed numbers that contradict each other:** 718.
-- **Benefit stated more strongly than the data allow:** 662. Harms played down: 108.
-- **"No significant difference" read as "equally good" or "no effect":** 491 papers. In 98 of 184 trials against another drug it was read as equal.
-- **Same patients reported again:** 306. These were not counted twice in the pools.
-- **How people were assigned is not described** in 823 of 1,147 trial reports (both rounds), so bias there cannot be ruled out.
-- **People may have guessed what they took.** Only 39 of those 1,147 reports say they tested this.
+- **Too small:** 1,213. **No control group:** 856, more than half of them case reports or case series.
+- **Many outcomes, the best one highlighted:** 576 tested many outcomes, 368 leaned on a secondary one or a subgroup.
+- **Printed numbers that contradict each other:** 484.
+- **Benefit stated more strongly than the data allow:** 452. Harms played down: 78.
+- **"No significant difference" read as "equally good" or "no effect":** 314 papers. In 69 of 122 trials against another drug it was read as equal.
+- **Same patients reported again:** 191. These were not counted twice in the pools.
+- **How the assignment to groups was kept hidden is not described** in 581 of 739 trial reports checked for it (both rounds), so bias there cannot be ruled out.
+- **People may have guessed what they took.** Only 31 of the 815 trial reports say they tested this.
 
 ### Registered and unpublished trials
 
@@ -289,15 +289,15 @@ Counts are out of the 2,793 papers added in this round. The first 756 show the s
 
 | Who paid | Trial reports | Not reliable | High risk of bias | High risk from people leaving early or missing results |
 |---|---|---|---|---|
-| Maker of Prozac | 177 | 39 (22%) | 111 (63%) | 90 (51%) |
-| Maker of a rival drug | 105 | 14 (13%) | 55 (52%) | 37 (35%) |
-| Company and others | 121 | 43 (36%) | 70 (58%) | 57 (47%) |
-| Public, charity or no funding | 351 | 145 (41%) | 194 (55%) | 114 (32%) |
-| Not stated | 393 | 198 (50%) | 234 (60%) | 106 (27%) |
+| Maker of Prozac | 159 | 34 (21%) | 102 (64%) | 83 (52%) |
+| Maker of a rival drug | 89 | 9 (10%) | 47 (53%) | 32 (36%) |
+| Company and others | 104 | 38 (37%) | 61 (59%) | 50 (48%) |
+| Public, charity or no funding | 290 | 117 (40%) | 160 (55%) | 97 (33%) |
+| Not stated | 173 | 98 (57%) | 116 (67%) | 70 (40%) |
 
-- After allowing for study type, year and abstract-only reading, high risk of bias is not clearly more common when the maker of Prozac paid than with public funding (odds ratio 1.27, 0.79 to 2.06). It is more common when the funder is unknown (1.77, 1.19 to 2.63).
-- Unreliable conclusions are less common when the maker paid (0.44, 0.27 to 0.73), but not clearly so once trial size is counted (0.60, 0.32 to 1.11).
-- For 193 of the 393 "not stated" reports only the abstract was seen. The ratings were not blind to the funder. Script: `results/round2/funding.py`.
+- After allowing for study type and year, high risk of bias is not clearly more common when the maker of Prozac paid than with public funding (odds ratio 1.17, 0.69 to 1.99). It is more common when the funder is unknown (1.59, 1.03 to 2.45).
+- Unreliable conclusions are less common when the maker paid (0.37, 0.22 to 0.63). Part of that comes from larger trials: once size is counted the gap is smaller and only just clear (0.49, 0.24 to 0.99).
+- The ratings were not blind to the funder. Script: `results/round2/funding.py`.
 
 ### Papers whose main claim should not be reused
 
@@ -357,8 +357,8 @@ gives 0.21 instead of 0.24. Very few trials are at low risk, so nobody can say w
 ## Limits
 
 - **One AI model did all of this.** The second readers were the same model, so a shared misreading would not show, and their agreement flatters the result. A person should check first the serious events in young people, then the tables of unusable claims, then the pooled trials.
-- 415 papers were read only as abstracts, and 12 files could not be read or were the wrong article. The longest papers, mostly reviews, were searched rather than read from start to finish.
-- Another 637 papers were found but never read, because no copy was available. Most are case reports or less direct studies, but 17 look like controlled trials of fluoxetine.
+- 399 supporting papers were read only as abstracts. They supply 12 of the 188 trial results in the main averages. Without them, premenstrual dysphoria goes from 0.88 to 0.73 and impulsive aggression from 0.47 to 0.35, no longer clear; adult depression, OCD and bulimia do not change (`results/round2/core_pools.csv`). The longest papers, mostly reviews, were searched rather than read from start to finish.
+- Another 643 papers were found but never read, because no copy or abstract was available. Most are case reports or less direct studies, but 21 look like controlled trials of fluoxetine.
 - Certainty ratings and "big enough to notice" rest on bars that are mostly convention. No threshold came from asking many patients. See `results/round2/outside/mcid.md`.
 - I judged whether trials are missing mainly from registers and regulator files. Most pools have too few trials for a statistical test of it.
 - Most trials last 6 to 12 weeks, leave out people at risk of suicide, and pick people with one diagnosis. Real patients differ.

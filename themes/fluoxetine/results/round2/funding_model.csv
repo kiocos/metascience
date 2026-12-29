@@ -1,17 +1,17 @@
 outcome,adjusted_for,group,reports,odds_ratio,lo,hi
-high risk of bias,"design, year, abstract only ",maker,1147,1.27,0.79,2.06
-high risk of bias,"design, year, abstract only ",rival maker,1147,0.87,0.53,1.42
-high risk of bias,"design, year, abstract only ",mixed,1147,1.22,0.74,2.03
-high risk of bias,"design, year, abstract only ",not stated,1147,1.77,1.19,2.63
-high risk of bias,"design, year, abstract only and size",maker,837,1.3,0.69,2.43
-high risk of bias,"design, year, abstract only and size",rival maker,837,1.01,0.52,1.96
-high risk of bias,"design, year, abstract only and size",mixed,837,1.03,0.55,1.94
-high risk of bias,"design, year, abstract only and size",not stated,837,1.59,1.0,2.51
-not reliable,"design, year, abstract only ",maker,1117,0.44,0.27,0.73
-not reliable,"design, year, abstract only ",rival maker,1117,0.19,0.1,0.37
-not reliable,"design, year, abstract only ",mixed,1117,0.95,0.54,1.65
-not reliable,"design, year, abstract only ",not stated,1117,1.78,1.15,2.76
-not reliable,"design, year, abstract only and size",maker,811,0.6,0.32,1.11
-not reliable,"design, year, abstract only and size",rival maker,811,0.57,0.25,1.29
-not reliable,"design, year, abstract only and size",mixed,811,0.86,0.39,1.87
-not reliable,"design, year, abstract only and size",not stated,811,2.1,1.26,3.5
+high risk of bias,"design, year ",maker,815,1.17,0.69,1.99
+high risk of bias,"design, year ",rival maker,815,0.84,0.49,1.43
+high risk of bias,"design, year ",mixed,815,1.21,0.7,2.1
+high risk of bias,"design, year ",not stated,815,1.59,1.03,2.45
+high risk of bias,"design, year and size",maker,593,1.02,0.5,2.1
+high risk of bias,"design, year and size",rival maker,593,0.89,0.43,1.85
+high risk of bias,"design, year and size",mixed,593,0.93,0.47,1.83
+high risk of bias,"design, year and size",not stated,593,1.39,0.85,2.28
+not reliable,"design, year ",maker,792,0.37,0.22,0.63
+not reliable,"design, year ",rival maker,792,0.14,0.06,0.3
+not reliable,"design, year ",mixed,792,0.97,0.56,1.67
+not reliable,"design, year ",not stated,792,1.82,1.17,2.83
+not reliable,"design, year and size",maker,571,0.49,0.24,0.99
+not reliable,"design, year and size",rival maker,571,0.4,0.16,0.96
+not reliable,"design, year and size",mixed,571,0.94,0.43,2.05
+not reliable,"design, year and size",not stated,571,2.3,1.32,4.01
