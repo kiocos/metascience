@@ -8,6 +8,7 @@
 !/requirements.lock
 !/bin/
 !/docs/
+!/site/
 
 !/themes/
 /themes/*

@@ -253,7 +253,7 @@ My reading of the evidence, for discussion with a doctor.
 |---|---|
 | Conclusion supported by the paper's own data | yes 493, partly 2,200, no 534, does not apply or cannot be judged 322 |
 | Validity | reliable 42, usable with limits 1,569, not reliable 1,171, not evidence on patients 667, not rated 100 (84 turned out not to be about fluoxetine; no usable copy of the other 16) |
-| Known only from the abstract | 414 |
+| How it was read | full text 3,122, abstract only 415, wrong or unreadable file 12 |
 
 The word "no" is the least firm rating here. In the recheck below, the second reader softened 9 of 13 to "partly".
 
@@ -343,7 +343,8 @@ gives 0.21 instead of 0.24. Very few trials are at low risk, so nobody can say w
 ## Limits
 
 - **One AI model did all of this.** The second readers were the same model, so a shared misreading would not show, and their agreement flatters the result. A person should check first the serious events in young people, then the tables of unusable claims, then the pooled trials.
-- 414 papers were read only as abstracts. About a dozen files could not be read or were the wrong article.
+- 415 papers were read only as abstracts, and 12 files could not be read or were the wrong article. The longest papers, mostly reviews, were searched rather than read from start to finish.
+- Another 637 papers were found but never read, because no copy was available. Most are case reports or less direct studies, but 17 look like controlled trials of fluoxetine.
 - Certainty ratings and "big enough to notice" rest on bars that are mostly convention. No threshold came from asking many patients. See `results/round2/outside/mcid.md`.
 - I judged whether trials are missing mainly from registers and regulator files. Most pools have too few trials for a statistical test of it.
 - Most trials last 6 to 12 weeks, leave out people at risk of suicide, and pick people with one diagnosis. Real patients differ.

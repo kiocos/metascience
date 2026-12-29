@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Methods and limits | Does Prozac work?</title>
+<meta name="claude:search" content="Part of an illustrated website on fluoxetine (Prozac), drawn from 3,549 research papers. Pages cover each condition with trial-by-trial charts, dose, side effects, young people, comparisons, how reliable the studies are, a searchable list of papers, and methods. Science communication, evidence review.">
+<meta name="description" content="How 3,549 papers on fluoxetine were found, read, rated and combined, what was checked twice, and what could be wrong.">
+<meta property="og:title" content="Methods and limits | Does Prozac work?">
+<meta property="og:description" content="How 3,549 papers on fluoxetine were found, read, rated and combined, what was checked twice, and what could be wrong.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kiocos.github.io/metascience/methods.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='9' width='28' height='14' rx='7' fill='%23f4f3f1'/%3E%3Cpath d='M16 9h7a7 7 0 0 1 0 14h-7z' fill='%232fbf95'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0d1220">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;600;700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="in"><a class="brand" href="index.html"><i aria-hidden="true"></i>Does Prozac work?</a><button class="burger" aria-expanded="false" aria-controls="links">Menu</button><nav class="links" id="links" aria-label="Pages"><a href="conditions.html">Conditions</a><a href="use.html">Taking it</a><a href="compare.html">Compared</a><a href="safety.html">Side effects</a><a href="young-people.html">Young people</a><a href="evidence.html">Evidence</a><a href="papers.html">Papers</a><a href="methods.html" aria-current=page>Methods</a></nav></div></div>
+<main id="main">
+<header class="ph wrap"><h1>How we did it, and what could be wrong</h1><p class="lead">An AI model, Claude, did the reading, the ratings and the calculations. <b style="color:var(--ink);font-weight:600">No person has checked the numbers against the papers yet.</b></p><nav class="toc" aria-label="On this page"><a href="#found">Which papers</a><a href="#steps">What was done</a><a href="#twice-s">Checked twice</a><a href="#limits">What could be wrong</a><a href="#gaps">What nobody has tested</a><a href="#data">Data and code</a><a href="#words">Glossary</a><a href="#sources">Key sources</a></nav></header>
+
+<section class="wrap sec" id="found"><h2>Which papers we found and read</h2><p>We searched PubMed for human studies of fluoxetine and for reviews that include it. The search was wide, but we cannot promise that it found every study.</p><div class="lg top"><span><i class="sw" style="background:var(--gain)"></i>Full text</span><span><i class="sw" style="background:var(--warn)"></i>Abstract only</span><span><i class="sw" style="background:var(--harm)"></i>Wrong or unreadable file</span><span><i class="sw" style="background:var(--mid)"></i>Never obtained, not read</span></div><div class="stk"><div class="r"><span>Papers found<small>4,186 in all</small></span><span class="bx" role="img" aria-label="3,122 full text, 415 abstract only, 12 wrong or unreadable file, 637 never obtained, not read"><i style="flex:3122;background:var(--gain)" title="Full text: 3,122">3,122</i><i style="flex:415;background:var(--warn)" title="Abstract only: 415">415</i><i style="flex:12;background:var(--harm)" title="Wrong or unreadable file: 12"></i><i style="flex:637;background:var(--mid)" title="Never obtained, not read: 637">637</i></span></div></div>
+  <ul class="pts" style="margin-top:26px"><li><b>3,122 in full text.</b> Very long papers, mostly reviews, were searched rather than read from start to finish. 102 turned out not to be about fluoxetine, and 668 mention it only in a minor way.</li>
+  <li><b>415 as abstracts only,</b> because we could not get the full paper. Abstracts leave out many flaws and side effects.</li>
+  <li><b>12 not readable:</b> the file was damaged or was a different article.</li>
+  <li><b>637 never read.</b> We found these but had no copy, and did not read their abstracts. Most are case reports and smaller or less direct studies, but 17 look like controlled trials of fluoxetine. They could matter most for rare side effects.</li>
+  <li>We left out comments, animal and laboratory studies, protocols without results, and retracted papers.</li></ul></section>
+<section class="wrap sec" id="steps"><h2>What was done</h2><ul class="six">
+  <li><h4>Reading</h4><p>For each paper: the question, the design, who took part, the results, the side effects, who paid, and whether the conclusion follows from the data.</p></li>
+  <li><h4>Rating each study</h4><p>Published checklists: RoB 2 for randomised trials, ROBINS-I for studies without randomisation and AMSTAR-2 for reviews.</p></li>
+  <li><h4>Combining trials</h4><p>For each condition, trials that compared fluoxetine with placebo were averaged, giving more weight to larger ones (a random-effects meta-analysis).</p></li>
+  <li><h4>Rating the certainty</h4><p>Two raters worked separately on 52 results with the GRADE scale. The lower rating was kept.</p></li>
+  <li><h4>Looking for missing results</h4><p>ClinicalTrials.gov and files from the US drug regulator, for trials that were never published.</p></li>
+  <li><h4>Testing the answers</h4><p>Each average was worked out again without weak trials, without the most favourable trial, and with doubtful ones added.</p></li></ul></section>
+<section class="wrap sec" id="twice-s"><h2>What was checked twice</h2><p>A second reader worked without seeing the first. It was the same AI model, so the agreement flatters the result.</p><ul id="twice" class="six">
+        <li><h4>Average scores in the trials</h4><p><b>134 of 136</b> matched.</p></li>
+        <li><h4>Numbers of people who improved</h4><p><b>116 of 126</b> closely matched. The rest differed because one reading chose a different dose group or counted different people.</p></li>
+        <li><h4>Numbers of people with side effects</h4><p><b>63 of 70</b> matched, in a random sample.</p></li>
+        <li><h4>How certain each result is</h4><p><b>46 of 52</b> got the same rating. The other 6 were one step apart, on a scale of four.</p></li>
+        <li><h4>Risk of bias in each study</h4><p><b>39 of 48</b> got the same rating, in a random sample. This was the lowest agreement of the five.</p></li>
+      <li><h4>How reliable each paper is</h4><p><b>45 of 48</b> got the same label, in a random sample.</p></li></ul></section>
+<section class="wrap sec" id="limits"><h2>What could be wrong</h2><ul class="six">
+  <li><h4>Shared mistakes</h4><p>The second reader was <b>the same AI model</b>. If it misreads something the same way twice, checking twice will not catch it.</p></li>
+  <li><h4>Adult depression</h4><p>Numbers for <b>35 of the 50 trials</b> came from a data set published with a 2018 review. They were not checked against the original papers, and 36 of the 50 were not rated for bias.</p></li>
+  <li><h4>Short trials</h4><p>About <b>7 in 10 placebo trials</b> measured the result within 12 weeks, so they say little about taking the drug for years.</p></li>
+  <li><h4>People left out</h4><p>At least <b>79 of 309 placebo trials</b> excluded people at risk of suicide, and most of the others do not say. Results may be different for those people.</p></li>
+  <li><h4>Judgement calls</h4><p>“Usable”, “noticeable” and the order of the lists rest partly on convention. Other readers could place some papers and conditions differently.</p></li>
+  <li><h4>What a person should check first</h4><p>The count of serious events in young people: <b>28 of 979 on fluoxetine, 10 of 1,131 on placebo</b>. This number matters most, and because events are so few, a handful of miscounted cases would change the estimated risk.</p></li></ul></section>
+<section class="wrap sec txt" id="gaps"><h2>What we could not find in any of these papers</h2><ul class="pts"><li>Fluoxetine against placebo from the start for longer than a year.</li><li>Quality of life or work as the main result, for longer than a few months.</li><li>Fluoxetine against talking therapy in adult depression, in a trial large enough to decide.</li><li>Suicidal thoughts asked about in the same way in every trial.</li><li>Growth and sexual development in children who take it for years.</li></ul></section>
+<section class="wrap sec" id="data"><h2>Data and code</h2><p>Everything needed to check or redo the numbers is public, except the papers themselves, which are under copyright.</p><div class="go2">
+  <a href="https://github.com/kiocos/metascience/blob/main/themes/fluoxetine/REPORT.md"><b>Full report</b>All findings in one document.</a><a href="https://github.com/kiocos/metascience/blob/main/themes/fluoxetine/EFFICACY.md"><b>Placebo trials in detail</b>Every trial and every choice behind the averages.</a><a href="https://github.com/kiocos/metascience/blob/main/themes/fluoxetine/results/round2/papers2.csv"><b>Ratings of papers</b>Rating, reasons and trial details for 3,486 papers.</a><a href="https://github.com/kiocos/metascience/blob/main/themes/fluoxetine/results/round2/pools/pooled2.csv"><b>Combined results</b>Every average and every test of it.</a><a href="https://github.com/kiocos/metascience/blob/main/themes/fluoxetine/results/round2/pools/pool_trials2.csv"><b>Trials used</b>Each trial, its result, and why it is in or out.</a><a href="https://github.com/kiocos/metascience/blob/main/themes/fluoxetine/results/round2/PROTOCOL.md"><b>Reading rules</b>The instructions each reader followed.</a></div>
+  <p class="note" style="margin-top:20px">Method and tools build on the <a href="https://github.com/The-Metascience-Observatory/forensic-metascience-ai-toolkit">Forensic Metascience AI Toolkit</a> of The Metascience Observatory (2026). Most adult depression trial figures come from the <a href="https://doi.org/10.17632/83rthbp8ys.2">open data of Cipriani and colleagues, 2018</a>. Found a mistake? <a href="https://github.com/kiocos/metascience/issues">Tell us on GitHub</a>.</p></section>
+<section class="wrap sec" id="words"><h2>Glossary</h2><dl class="gloss">
+  <div><dt>Placebo</dt><dd>A pill without the drug. People often improve on it too, partly because time passes.</dd></div>
+  <div><dt>Standard deviation</dt><dd>A unit for how spread out scores are. It lets results from different symptom scales be compared.</dd></div>
+  <div><dt>95% range (interval)</dt><dd>The span where the true average is likely to lie, if the trials are sound.</dd></div>
+  <div><dt>Certainty (GRADE)</dt><dd>How sure we can be of a result: high, moderate, low or very low. It drops for flawed, small, conflicting or missing trials.</dd></div>
+  <div><dt>Risk of bias</dt><dd>The chance that the way a study was done pushed its result in one direction.</dd></div>
+  <div><dt>Randomised trial</dt><dd>A study in which chance decides who gets which treatment, so that the groups start out alike.</dd></div>
+  <div><dt>Respond, improve</dt><dd>Usually, a symptom score that falls by half or more.</dd></div>
+  <div><dt>Observational study</dt><dd>A study that watches what people already do. Differences may come from the people and not from the drug.</dd></div></dl></section>
+<section class="wrap sec" id="sources"><h2>Studies behind key figures</h2><div style="margin-top:20px"><ul class="src">
+      <li><a href="https://doi.org/10.1016/S0140-6736(17)32802-7">Largest review of antidepressants in adult depression</a>, 2018</li>
+      <li><a href="https://doi.org/10.1176/ajp.155.9.1247">How long to continue after recovery</a>, 1998</li>
+      <li><a href="https://doi.org/10.1056/NEJMoa2106356">Stopping after years of use (ANTLER trial)</a>, 2021</li>
+      <li><a href="https://doi.org/10.1176/ajp.152.10.1500">Early non-response and the chance of improving</a>, 1995</li>
+      <li><a href="https://doi.org/10.1111/acps.13235">Dose and benefit</a>, 2020</li>
+      <li><a href="https://doi.org/10.1080/00926239708403923">Sexual side effects, asked and unasked</a>, 1997</li>
+      <li><a href="https://doi.org/10.1177/17474930251316164">Fractures after stroke</a>, 2025</li>
+      <li><a href="https://doi.org/10.1001/archpsyc.63.3.332">Suicidal events in children on antidepressants</a>, 2006</li>
+      <li><a href="https://doi.org/10.1089/cap.2014.0076">Suicidal thoughts when every young person is asked, two trials</a>, 2015</li>
+      <li><a href="https://doi.org/10.1177/17474930241242628">Fluoxetine after stroke, three large trials</a>, 2024</li>
+      <li><a href="https://doi.org/10.1097/00004714-200204000-00010">How long the drug keeps interacting</a>, 2002</li>
+    </ul></div></section>
+
+</main>
+<footer><div class="wrap"><div><b>Not medical advice</b><p>Nobody should start, change or stop fluoxetine because of this site. Talk to the prescriber first.</p><p>An AI model, Claude, did the reading, the ratings and the calculations. No person has checked the numbers against the papers yet.</p><p>December 2026. <a href="https://github.com/kiocos/metascience">Full report, data and code on GitHub</a>.</p></div><div><b>The drug</b><ul><li><a href="conditions.html">Conditions</a></li><li><a href="use.html">Taking it</a></li><li><a href="compare.html">Compared</a></li><li><a href="safety.html">Side effects</a></li></ul></div><div><b>The evidence</b><ul><li><a href="young-people.html">Young people</a></li><li><a href="evidence.html">Evidence</a></li><li><a href="papers.html">Papers</a></li><li><a href="methods.html">Methods</a></li></ul></div></div></footer>
+<script src="site.js"></script>
+</body>
+</html>

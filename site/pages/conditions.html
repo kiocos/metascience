@@ -1,0 +1,25 @@
+<!-- title: Conditions
+desc: How much fluoxetine helps in 30 conditions and uses, compared with placebo, and how sure we can be of each result. -->
+<header class="ph wrap"><h1>How much it helps, condition by condition</h1><p class="lead">The likely benefit depends on the condition. This page compares 17 of them, then lists all 30 conditions and uses, each with its own page.</p><nav class="toc" aria-label="On this page"><a href="#chart">Compare</a><a href="#all">All conditions</a><a href="#reading">How to read the numbers</a></nav></header>
+
+<section class="wrap sec" id="chart">
+  <h2>Average gain over placebo</h2>
+  <p>The dot is the average gain; the line shows where the true average is likely to lie. If the line crosses “no gain”, a benefit has not been shown, but it has not been ruled out either. Select a condition to see what its result means.</p>
+  <div class="cond"><div id="rows"><div class="axis" aria-hidden="true"><i></i><div id="axis"></div></div></div><aside class="panel" id="panel" aria-live="polite"></aside></div>
+  <p class="note" style="margin-top:22px">* Based on only two or three trials: the true uncertainty is wider than the line shows.</p>
+  <script type="application/json" id="cdata">{{cdata}}</script>
+</section>
+<section class="wrap sec" id="all">
+  <h2>All conditions and uses</h2>
+  <p>The number is the average gain over placebo, where trials could be combined. Within a group, a bigger number does not mean firmer evidence.</p>
+  {{clist}}
+</section>
+<section class="wrap sec" id="reading">
+  <h2>How to read the numbers</h2>
+  <ul class="pts">
+    <li><b>Gain.</b> Trials use different symptom scales, so gains are given in standard deviations, a common unit. About 0.2 is called small, 0.5 medium and 0.8 large. These labels are a convention, not a measure of what matters to patients.</li>
+    <li><b>Likely range.</b> The 95% interval. If it includes zero, the trials have not shown a benefit.</li>
+    <li><b>Certainty.</b> How sure we can be that the drug helps at all, on the four-step GRADE scale: high, moderate, low or very low. No benefit here is rated high, except preventing depression after a stroke, because nearly all trials have flaws.</li>
+    <li><b>Is it noticeable?</b> There is no agreed answer for any condition. Each page gives the usual bar and says whether the average reaches it.</li>
+  </ul>
+</section>
