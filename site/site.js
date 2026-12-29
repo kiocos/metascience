@@ -89,23 +89,18 @@ function crowd(host,n,k,seed,label){const cols=39,rows=Math.ceil(1131/cols),s=el
   let j=0;for(const i of hit){const c=el('circle',{cx:i%cols*10+5,cy:(i/cols|0)*10+5,r:4.4,class:'hit'},s);c.style.setProperty('--d',.3+j++*.05+'s')}play(s)}
 if($('#crowdF')){crowd('#crowdF',979,28,4711,'979 dots, 28 highlighted');crowd('#crowdP',1131,10,1987,'1,131 dots, 10 highlighted')}
 
-/* ---- every core paper: dots that start mixed and sort themselves by rating ---- */
+/* ---- every core paper: one dot each, grouped by rating ---- */
 if($('#field'))(()=>{const host=$('#field'),cv=h('canvas'),c=cv.getContext('2d'),S=$('#field').dataset.n.split(',').map(Number),K=[[S[0],'gain','reliable'],[S[1],'warn','usable with limits'],[S[2],'harm','not reliable'],[S[3],'other','not evidence on patients']],N=S.reduce((a,b)=>a+b);
   cv.setAttribute('role','img');cv.setAttribute('aria-label',`${N.toLocaleString('en-US')} dots, one per paper: ${K.map(k=>k[0].toLocaleString('en-US')+' '+k[2]).join(', ')}`);host.append(cv);
-  const col=K.map(k=>css('--'+k[1])),grey=css('--unknown'),kind=[];K.forEach(([n],j)=>{for(let i=0;i<n;i++)kind.push(j)});
-  const mix=[...Array(N).keys()];let a=99;const rnd=()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};for(let i=N-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[mix[i],mix[j]]=[mix[j],mix[i]]}
-  const late=mix.map(()=>.5+rnd()*1.1);let W,H,g,cols,rows,T=calm?9:-1,raf=0,t0=0;const dpr=Math.min(2,devicePixelRatio||1);
+  const col=K.map(k=>css('--'+k[1])),kind=[];K.forEach(([n],j)=>{for(let i=0;i<n;i++)kind.push(j)});
+  let W,H,g,cols,rows;const dpr=Math.min(2,devicePixelRatio||1);
   const xy=i=>cols>60?[(i/rows|0)*g+g/2,i%rows*g+g/2]:[i%cols*g+g/2,(i/cols|0)*g+g/2];
   function size(){W=host.clientWidth;cols=W>620?84:42;rows=Math.ceil(N/cols);g=W/cols;H=rows*g;cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+'px';draw()}
   function draw(){c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);
-    K.forEach((_,j)=>{const wait=new Path2D(),done=new Path2D();let w=0;
-      for(let i=0;i<N;i++){if(kind[i]!==j)continue;const d=late[i],k=Math.min(1,Math.max(0,(T-d)/1.1)),e=k<.5?4*k*k*k:1-(-2*k+2)**3/2,p=xy(mix[i]),q=xy(i),x=p[0]+(q[0]-p[0])*e,y=p[1]+(q[1]-p[1])*e-Math.sin(e*Math.PI)*g*3,r=g*(j?.36:.45);
-        const P=k>0||T>.45+j*.1?done:(w++,wait);P.moveTo(x+r,y);P.arc(x,y,r,0,7)}
-      if(w){c.fillStyle=grey;c.fill(wait)}c.fillStyle=col[j];if(!j){c.shadowColor=col[0];c.shadowBlur=14*dpr}c.fill(done);c.shadowBlur=0})}
-  function loop(t){T=T<3?Math.max(T,(t-t0)/1000):9;draw();raf=T<9?requestAnimationFrame(loop):0}
-  const wake=()=>{if(!raf)raf=requestAnimationFrame(loop)};
-  new ResizeObserver(size).observe(host);size();
-  if(!calm)seen(cv,()=>{t0=performance.now();T=0;wake()},'-35%')})();
+    K.forEach((_,j)=>{const dots=new Path2D(),r=g*(j?.36:.45);
+      for(let i=0;i<N;i++){if(kind[i]!==j)continue;const [x,y]=xy(i);dots.moveTo(x+r,y);dots.arc(x,y,r,0,7)}
+      c.fillStyle=col[j];if(!j){c.shadowColor=col[0];c.shadowBlur=14*dpr}c.fill(dots);c.shadowBlur=0})}
+  new ResizeObserver(size).observe(host);size()})();
 
 /* ---- share bars ---- */
 $$('.faults li').forEach(li=>{const n=li.querySelector('.n'),m=h('span','meter');m.style.setProperty('--p',n.textContent);m.append(h('i'));n.before(m);play(m)});
