@@ -156,6 +156,7 @@ def h2h(kind):
 V['h2h_resp'], V['h2h_se'] = h2h('resp'), h2h('drop_se')
 
 # ---------- how good the studies are ----------
+V['tally'] = '<ul class="tally">' + ''.join(f'<li><span><i class="sw c{j}"></i>{t}</span><b>{num(n[j])}</b><em>{100*n[j]/3549:.1f}%</em></li>' for j, t in enumerate(['Reliable', 'Usable, with limits', 'Not reliable', 'Not evidence on patients', 'Not rated'])) + '</ul>'
 RC = [('Reliable', 'var(--gain)'), ('Usable, with limits', 'var(--warn)'), ('Not reliable', 'var(--harm)')]
 kinds = ['Placebo trial', 'Trial against another treatment', 'Relapse trial', 'Trial without a comparison group', 'Observational study', 'Review with pooled results', 'Systematic review', 'Case report']
 V['by_type'] = stack([({'Placebo trial': 'Placebo trials', 'Trial against another treatment': 'Trials against another treatment', 'Relapse trial': 'Relapse trials', 'Trial without a comparison group': 'Trials without a comparison group', 'Observational study': 'Observational studies', 'Review with pooled results': 'Reviews with pooled results', 'Systematic review': 'Systematic reviews', 'Case report': 'Case reports'}[k], f'{num(sum(x))} papers', x) for k in kinds for x in [[sum(r[3] == k and r[5] == j for r in rows) for j in range(3)]]], RC)
