@@ -358,3 +358,8 @@ footer b{display:block;color:var(--ink);font-weight:600;margin-bottom:6px}footer
 @media (max-width:900px){.tally{grid-template-columns:1fr 1fr;justify-content:stretch}}
 @media (max-width:640px){.defs.named li{grid-template-columns:minmax(0,1fr);gap:4px}}
 .defs.named h3 small{display:block;font:400 14px/1.4 var(--body);letter-spacing:0;color:var(--ink3);margin-top:2px}
+.pay{margin-top:34px;gap:34px}.pay .vd{color:var(--ink);font-weight:500;font-size:16.5px}
+.duo{display:grid;grid-template-columns:130px minmax(0,300px) 44px auto;gap:7px 14px;align-items:center;margin:12px 0 10px;font-size:14.5px;color:var(--ink2);justify-content:start}
+.duo i{height:10px;border-radius:9px;background:linear-gradient(90deg,var(--harm) var(--w),rgba(255,255,255,.08) var(--w))}.duo b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}.duo small{font-size:13px;color:var(--ink3)}
+@media (max-width:640px){.duo{grid-template-columns:118px minmax(0,1fr) 40px;gap:8px 10px}.duo small{display:none}}
+.defs.pay h3{display:block}
