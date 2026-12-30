@@ -1,0 +1,156 @@
+[
+ {
+  "paper": "10.1590--s1516-44462003000400007",
+  "supported": "no",
+  "why_supported": "6 of 20 relapsed on risperidone and 3 of 13 on haloperidol; 'similar' rests on 33 people, and the shorter time on haloperidol rests on 3 relapses, with p = .04 in the text but .12 in the table.",
+  "validity": "not reliable",
+  "why_validity": "33 men, assignment by the computer clock (even or odd), an open comparison and only 9 relapses.",
+  "funding": "maker",
+  "q_tool": "RoB2",
+  "q_overall": "high",
+  "main_problem": "too small"
+ },
+ {
+  "paper": "10.1055--s-2006-946703",
+  "supported": "partly",
+  "why_supported": "The fall in prolactin is clear (-19.3 v +3.1 ng/mL, p = .001) and total symptoms were alike, but the gains in side effects (p = .037) and social life come from many uncorrected tests in 50 people, and positive symptoms got slightly worse on the injection (p = .022).",
+  "validity": "usable with limits",
+  "why_validity": "Randomised with blind raters and 98% completion, but small, short and without a declared primary outcome.",
+  "funding": "mixed",
+  "q_tool": "RoB2",
+  "q_overall": "some",
+  "main_problem": "multiple outcomes"
+ },
+ {
+  "paper": "10.1097--yic.0b013e3280119ddb",
+  "supported": "no",
+  "why_supported": "PANSS fell 10 points (71.9 to 61.7) after the switch, but there was no comparison group, so the data cannot show that the change to the injection caused it.",
+  "validity": "not reliable",
+  "why_validity": "Open single-arm subgroup analysis; two thirds were switched for poor compliance, and 25% left, with last values carried forward.",
+  "funding": "maker",
+  "q_tool": "ROBINS-I",
+  "q_overall": "critical",
+  "main_problem": "no control group"
+ },
+ {
+  "paper": "10.2174--157488611794480070",
+  "supported": "yes",
+  "why_supported": "No case in about 115,000 injections (3,164 people) gives an upper limit of 0.003%, as the authors state, far below the rate of under 0.1% cited for the other injection.",
+  "validity": "reliable",
+  "why_validity": "The denominator is large and the result is zero; the narrow search rule and the makers' own review of coded reports are the only real weak points.",
+  "funding": "maker",
+  "q_tool": "ROBINS-I",
+  "q_overall": "moderate",
+  "main_problem": "harms not measured well"
+ },
+ {
+  "paper": "10.1007--s00213-006-0611-0",
+  "supported": "yes",
+  "why_supported": "The scans show 5-HT2A occupancy of 88% on risperidone against 20% on flupentixol, and no significant D1 occupancy on risperidone, as concluded.",
+  "validity": "not evidence on patients",
+  "why_validity": "Brain receptor occupancy in small groups (11 on risperidone), without clinical outcomes.",
+  "funding": "rival maker",
+  "q_tool": "none",
+  "q_overall": "",
+  "main_problem": "too small"
+ },
+ {
+  "paper": "10.3389--fpsyt.2023.1093030",
+  "supported": "no",
+  "why_supported": "The change in brain signal over 8 weeks correlated with the change in positive symptoms over the same 8 weeks (r = .53, 38 people); nothing measured beforehand was shown to predict response.",
+  "validity": "not reliable",
+  "why_validity": "Small sample, one correlation out of many brain measures, no rescans of controls and no replication.",
+  "funding": "public or charity",
+  "q_tool": "ROBINS-I",
+  "q_overall": "serious",
+  "main_problem": "other:change over the same weeks called prediction"
+ },
+ {
+  "paper": "10.4088--jcp.13m08351",
+  "supported": "yes",
+  "why_supported": "Stopping for lack of efficacy was 38% on risperidone and 15% on clozapine (p = .01), global improvement favoured clozapine, and the authors say plainly that psychotic symptoms (57% v 71%, p = .22) and stopping for any reason did not differ.",
+  "validity": "usable with limits",
+  "why_validity": "Double-blind for 29 weeks at fair doses, but only 107 people, about half of whom left, and one of the two primary outcomes was not significant.",
+  "funding": "public or charity",
+  "q_tool": "RoB2",
+  "q_overall": "high",
+  "main_problem": "other:about half dropped out"
+ },
+ {
+  "paper": "10.3389--fphar.2020.565074",
+  "supported": "partly",
+  "why_supported": "Obesity was more common than in the general child population (21.6% v 6.5%) and rose with length of treatment, but autism itself, diet and activity were not accounted for, and 134 children are too few to rule out gene effects.",
+  "validity": "usable with limits",
+  "why_validity": "Cross-sectional, compared with a published survey instead of untreated children with autism; the share overweight or obese (43%) is still informative.",
+  "funding": "public or charity",
+  "q_tool": "ROBINS-I",
+  "q_overall": "serious",
+  "main_problem": "confounding"
+ },
+ {
+  "paper": "10.1016--j.jad.2016.03.043",
+  "supported": "partly",
+  "why_supported": "Admission for any mood episode was more frequent on the older injections (adjusted hazard ratio 1.24, 1.08 to 1.44), but not for mania (1.04), and most people had stopped either injection within 90 days, so the drug is an uncertain cause.",
+  "validity": "usable with limits",
+  "why_validity": "Large national cohort with good weighting, but severity was not recorded and only 22% and 9% were still treated at 90 days.",
+  "funding": "public or charity",
+  "q_tool": "ROBINS-I",
+  "q_overall": "serious",
+  "main_problem": "confounding"
+ },
+ {
+  "paper": "10.1097--00004850-200505000-00009",
+  "supported": "yes",
+  "why_supported": "Any raised liver enzyme was found in 14.2% on risperidone and 26.9% on olanzapine (odds ratio 2.2, 1.4 to 3.6), and the authors claim only a potential difference that needs controlled study.",
+  "validity": "usable with limits",
+  "why_validity": "434 inpatients with normal values at the start and regular tests, but not randomised, unadjusted, and olanzapine patients stayed (and were tested) longer.",
+  "funding": "not stated",
+  "q_tool": "ROBINS-I",
+  "q_overall": "serious",
+  "main_problem": "confounding"
+ },
+ {
+  "paper": "10.1017--s1461145704004389",
+  "supported": "partly",
+  "why_supported": "Adjusted scores were better in Ser/Cys carriers (PANSS total 7.8% lower, p = .002), but there were only 12 carriers against 111, and in the plain comparison only negative symptoms differed.",
+  "validity": "not reliable",
+  "why_validity": "A single-gene finding in 12 carriers, with several scales tested without correction and no replication.",
+  "funding": "public or charity",
+  "q_tool": "ROBINS-I",
+  "q_overall": "serious",
+  "main_problem": "too small"
+ },
+ {
+  "paper": "10.1016--j.psychres.2012.07.005",
+  "supported": "partly",
+  "why_supported": "Olanzapine was kept longer than haloperidol and ziprasidone (40% v 86% and 80% stopped), but the claim that every newer drug reduced symptoms more than haloperidol does not match the results, where only olanzapine differed (p = .019); risperidone (64% stopped) was not clearly different from any.",
+  "validity": "usable with limits",
+  "why_validity": "Central randomisation of never-treated patients, but open, with 20 to 25 per group and an outcome decided by unblinded doctors.",
+  "funding": "mixed",
+  "q_tool": "RoB2",
+  "q_overall": "high",
+  "main_problem": "too small"
+ },
+ {
+  "paper": "10.1016--j.jpsychires.2015.07.015",
+  "supported": "partly",
+  "why_supported": "The planned main test failed (difference 3.69 PANSS points in favour of risperidone, upper limit 7.75 against a margin of 7.0); only the secondary analyses met the margin, and 'as effective' is claimed without saying so in the abstract.",
+  "validity": "usable with limits",
+  "why_validity": "Double-blind, centrally randomised, 267 people and fair doses, but uneven dropout (27% v 16%) and a conclusion built on secondary analyses.",
+  "funding": "rival maker",
+  "q_tool": "RoB2",
+  "q_overall": "high",
+  "main_problem": "primary failed"
+ },
+ {
+  "paper": "10.1186--s12967-023-04272-7",
+  "supported": "partly",
+  "why_supported": "The printed scores favour low dose plus sertraline (PANSS total 40.4 v 46.3), but the design cannot tell sertraline from the lower dose, and the numbers do not fit together (the control subscales add up to 54.5, not 46.3).",
+  "validity": "not reliable",
+  "why_validity": "Open trial with uneven dropout (6 v 26), dropout counts that disagree (6, or 9 + 3) and PANSS totals that contradict their own subscales.",
+  "funding": "public or charity",
+  "q_tool": "RoB2",
+  "q_overall": "high",
+  "main_problem": "numbers contradict"
+ }
+]

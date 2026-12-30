@@ -1,0 +1,156 @@
+[
+ {
+  "paper": "10.1192--bjp.187.3.229",
+  "supported": "yes",
+  "why_supported": "YMRS fell 23.2 v 10.8 points (difference 12.4, 95% CI 9.3 to 15.6); response 73% v 36%. 'Well tolerated' is generous: extrapyramidal disorder 35% v 6%, antiparkinson drugs 36% v 6%.",
+  "validity": "usable with limits",
+  "why_validity": "Large, calculated trial with a clear effect, but randomisation is not described, dropout was uneven (11% v 29%, LOCF) and the unusually large response in severely ill inpatients at Indian sites may not carry over.",
+  "funding": "maker",
+  "q_tool": "RoB2",
+  "q_overall": "some",
+  "main_problem": "harms played down"
+ },
+ {
+  "paper": "10.1046--j.1440-1819.2003.01083.x",
+  "supported": "partly",
+  "why_supported": "Dropouts more often had no earlier antipsychotic (58% v 41%) and had a higher final dose (4.5 v 3.7 mg), but '68% maintained for 2 years' is 143 of 210 people picked because they stopped within 6 months or stayed 2 years, out of 580 treated.",
+  "validity": "not reliable",
+  "why_validity": "Patients were selected on the outcome itself, those who stopped between 6 and 24 months are missing, and nothing was adjusted.",
+  "funding": "maker",
+  "q_tool": "ROBINS-I",
+  "q_overall": "critical",
+  "main_problem": "other:selected on the outcome, so the retention rate has a wrong denominator"
+ },
+ {
+  "paper": "10.3389--fphar.2020.00936",
+  "supported": "partly",
+  "why_supported": "Blood levels do differ by CYP2D6 type, but the Asian doses for poor (-26%) and ultrarapid (+30%) metabolisers are calculated with no such patients in the authors' own sample, where total active drug did not differ (p=0.074) and symptoms did not depend on genotype.",
+  "validity": "not reliable",
+  "why_validity": "No protocol, no assessment of study quality, single-dose and steady-state data and volunteers and patients mixed, means guessed from ranges and groups compared with a Kruskal-Wallis test on pooled values.",
+  "funding": "public or charity",
+  "q_tool": "AMSTAR2",
+  "q_overall": "critically low",
+  "main_problem": "wrong statistics"
+ },
+ {
+  "paper": "10.1038--tp.2017.143",
+  "supported": "no",
+  "why_supported": "No gene variant survived correction (the two highlighted: corrected p=0.59), the first methylation sites failed in the second cohort and are significant only when both cohorts are pooled, and the combined model classifies 59% correctly.",
+  "validity": "not reliable",
+  "why_validity": "Many tests, no independent replication, no control for confounders of methylation, and allele counts for Shanghai imply far more people than the 190 reported.",
+  "funding": "public or charity",
+  "q_tool": "ROBINS-I",
+  "q_overall": "serious",
+  "main_problem": "multiple outcomes"
+ },
+ {
+  "paper": "10.1097--jcp.0b013e3181c17df0",
+  "supported": "yes",
+  "why_supported": "In people without working CYP2D6 the total active level per dose was 80% higher with injections (1.10 v 0.61) and 32% higher with tablets (10.4 v 7.9), and the risperidone to metabolite ratio 6 and 12 times higher.",
+  "validity": "usable with limits",
+  "why_validity": "Sound assays, sampling windows and exclusions, and it fits known metabolism, but only 13 and 11 poor metabolisers from a routine monitoring database and no clinical effects measured.",
+  "funding": "not stated",
+  "q_tool": "none",
+  "q_overall": "none",
+  "main_problem": "too small"
+ },
+ {
+  "paper": "10.1007--s002130050289",
+  "supported": "partly",
+  "why_supported": "67% were at least minimally improved at endpoint, but there was no control group, ratings were open, 41% did not complete and 26% took another antipsychotic; this cannot show that the drug is 'efficacious and safe'.",
+  "validity": "not reliable",
+  "why_validity": "Uncontrolled open before-after study with large loss; it is useful only for describing dropout (11% for side effects) and reported side effects.",
+  "funding": "maker",
+  "q_tool": "ROBINS-I",
+  "q_overall": "critical",
+  "main_problem": "no control group"
+ },
+ {
+  "paper": "10.1016--j.pnpbp.2007.03.016",
+  "supported": "partly",
+  "why_supported": "With 10 people per arm, maze speed was higher on risperidone at week 8 (p about 0.04), while the card sorting test showed no effect of either drug; the wording is cautious, but a speed test may reflect less stiffness rather than better thinking.",
+  "validity": "not reliable",
+  "why_validity": "Twenty male patients, apparently only those who completed, no primary outcome, many uncorrected tests and randomisation not described.",
+  "funding": "public or charity",
+  "q_tool": "RoB2",
+  "q_overall": "high",
+  "main_problem": "too small"
+ },
+ {
+  "paper": "10.1097--00004850-200103000-00005",
+  "supported": "yes",
+  "why_supported": "The authors only conclude that randomised trials may be justified; 10 of 14 completed and all 10 improved by at least 75% on the mania scale.",
+  "validity": "not reliable",
+  "why_validity": "Fourteen openly treated patients, five also on mood stabilisers, compared with 13 controls from a study five years earlier; mania also improves by itself.",
+  "funding": "mixed",
+  "q_tool": "ROBINS-I",
+  "q_overall": "critical",
+  "main_problem": "no control group"
+ },
+ {
+  "paper": "10.1016--s0924-9338(02)00709-5",
+  "supported": "yes",
+  "why_supported": "Of 33 switched, 23 were still on risperidone at 6 months and 13 at 2 years, 19 had a harmful event, while all 33 surviving refusers were on depot; the authors say only that switching may harm.",
+  "validity": "usable with limits",
+  "why_validity": "Honest, representative audit with complete follow-up, but small, open, not randomised and compared with people who refused.",
+  "funding": "maker",
+  "q_tool": "ROBINS-I",
+  "q_overall": "serious",
+  "main_problem": "confounding"
+ },
+ {
+  "paper": "10.1056--nejmoa013171",
+  "supported": "yes",
+  "why_supported": "Irritability fell from 26.2 to 11.3 v 25.5 to 21.9 (effect size 1.2) and 69% v 12% responded, with weight gain of 2.7 v 0.8 kg reported and the short duration admitted.",
+  "validity": "reliable",
+  "why_validity": "Double-blind, publicly funded, all children analysed, very large effect that dropout (6% v 35%, mostly for lack of effect) does not explain; the randomisation method is not described here.",
+  "funding": "public or charity",
+  "q_tool": "RoB2",
+  "q_overall": "some",
+  "main_problem": "other:uneven dropout"
+ },
+ {
+  "paper": "10.1017--s1461145703003730",
+  "supported": "yes",
+  "why_supported": "4 of 10 v 0 of 6 responded (p=0.115) and Y-BOCS fell 6.1 v 1.3 points (p=0.20); the authors say it may work and that larger studies are needed.",
+  "validity": "usable with limits",
+  "why_validity": "Blinded trial, but with 16 people the result is not significant and could easily change; useful only when pooled.",
+  "funding": "mixed",
+  "q_tool": "RoB2",
+  "q_overall": "some",
+  "main_problem": "too small"
+ },
+ {
+  "paper": "10.1016--j.jsat.2015.11.009",
+  "supported": "partly",
+  "why_supported": "Better retention on risperidone is supported (no v 7 of 21 stopped for side effects; akathisia 29% v 62%), but 'both efficacious' is not: no placebo, methamphetamine stopped in hospital, and many other drugs given.",
+  "validity": "usable with limits",
+  "why_validity": "The tolerability difference is plausible, but doctors knew the treatment, 29% were lost, and the trial was stopped at 42 of 120 planned.",
+  "funding": "not stated",
+  "q_tool": "RoB2",
+  "q_overall": "high",
+  "main_problem": "too small"
+ },
+ {
+  "paper": "10.3889--oamjms.2018.153",
+  "supported": "no",
+  "why_supported": "The claim that olanzapine is better (PANSS 35.0 v 47.7) rests on impossible numbers: the general scale cannot go below 16, but its mean is printed as 14.0.",
+  "validity": "not reliable",
+  "why_validity": "Printed means are below the lowest possible score, baseline values are swapped between tables, and the trial was not blinded.",
+  "funding": "not stated",
+  "q_tool": "RoB2",
+  "q_overall": "high",
+  "main_problem": "numbers contradict"
+ },
+ {
+  "paper": "10.5539--gjhs.v7n5p359",
+  "supported": "partly",
+  "why_supported": "Total PANSS fell 32.2 v 30.2 points (p=0.04), a 2-point difference from the general scale only; positive, negative and global scores did not differ, so 'superior effectiveness' is overstated.",
+  "validity": "not reliable",
+  "why_validity": "27 of 117 randomised or enrolled patients were left out afterwards, including those who needed ECT or extra drugs, and the text contradicts itself on sex, dose and results.",
+  "funding": "not stated",
+  "q_tool": "RoB2",
+  "q_overall": "high",
+  "main_problem": "completers only"
+ }
+]

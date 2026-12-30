@@ -1,0 +1,109 @@
+177 tasks 0 missing
+means used 157 both 157 within .05 146 within .1 148 | counts used 53 both 53 within 5% 52 within 10% 52
+harm numbers 883 both 871 within 5% 822 within 20% 837
+
+## 10.1111--j.1600-0447.1992.tb01473.x#0 Claus 1992 v haloperidol [means] g 0.38/-0.13 lrr 0.34/0.34 same=True
+ 1: -14.2(18.80)21 v -5.5(26.10)21 | 7.0/21.0 v 5.0/21.0
+ 2: 76.9(20.16)21 v 74.3(20.16)21 | 7/22 v 5/22 [from SE]
+   Endpoint scores mislead: risperidone started 11 points worse (91.1 v 79.8, p=0.07). Mean change is −14.2 v −5.5, favouring risperidone, not significant; no SD of change printed (baseline SDs 18.8 and 26.1). Responders from 33% and 24% of 21 analysed, over 22 randomised. The paper counts 1 v 5 dropouts among the 42 analysed; the two excluded patients (risperidone: withdrew consent day 14; haloperidol: inefficacy, week
+
+## 10.1056--nejmoa053222#0 Honer 2006 CARE v placebo [events/means] g -0.02/-0.27 lrr -0.41/-0.41 same=True
+ 1: -12.7(14.40)32 v -13.0(14.40)33 | 6.0/34.0 v 9.0/34.0
+ 2: 89.8(15.8)32 v 84.8(20.1)33 | 6/34 v 9/34 [printed]
+   The endpoint overstates the placebo advantage: risperidone started 4.7 points worse. My p on endpoints 0.27; the printed 0.96 is for the change. Change instead: -12.7 v -13.0, SD about 14.4 in each arm (from the CI of the difference), p 0.93, which agrees. The printed difference in change is 0.1, the table means give 0.3 (rounding or model). Prefer the change when pooling. Weight is the day 63 value, not change (base
+
+## 10.1089--cap.2014.0166#0 Kowatch 2015 v placebo [events/means] g 1.89/1.89 lrr 2.50/2.63 same=True
+ 1: -18.82(6.58)18 v -4.29(9.42)7 | 14.0/18.0 v 0.0/7.0
+ 2: -18.82(6.58)18 v -4.29(9.42)7 | 16/18 v 0/7 [from SE]
+   Own Welch p from these numbers = 0.00523. Changes are printed as positive falls, adjusted for baseline; sign reversed here. Table heads them SE, the text above calls them standard deviations; SE fits the printed p. Responders are printed as percentages only: 88% of 18 = 15.8, taken as 16; 50% of 21 = 10.5, taken as 10 (the percentages fit completers exactly: 14/16 and 8/16, so the counts are uncertain). Only 7 on pla
+
+## 10.1089--cap.2023.0065#0 Dinnissen 2024 (NTR5595) v placebo [means] g 0.66/0.35 lrr nan/-1.54 same=True
+ 1: 17.25(11.50)13 v 25.38(12.20)16 | nan/nan v nan/nan
+ 2: -1.56(11.06)13 v 2.44(11.06)16 | 1/15 v 5/16 [from CI]
+   p recomputed from these numbers (unadjusted t test) = 0.341. Consistent with the printed interval. Changes are follow-up minus baseline model means, not printed; one common SD from the interval of the difference (t with 27 df assumed). Endpoint alternative: ris 17.25 (SD 12.21, n 13) v placebo 25.38 (SD 12.65, n 16), but the placebo group already started 4.1 points higher (22.94 v 18.81), so endpoint values overstate
+
+## 10.1111--j.1399-5618.2010.00850.x#0 Pavuluri 2010 v divalproex [means] g 0.83/0.43 lrr 0.54/0.51 same=True
+ 1: -20.37(12.57)32 v -9.85(12.57)33 | 25.0/32.0 v 15.0/33.0
+ 2: 10.22(10.5)32 v 15.24(12.49)33 | 25/33 v 15/33 [printed]
+   Baseline mania was significantly worse on risperidone (30.59 v 25.09), so the choice matters: endpoint p=0.085 (mine), but change -20.37 v -9.85 with F=11.38 (common change SD about 12.6 from F). 66 randomised (33 and 33), 65 analysed; paper prints response over 32 for risperidone. Counts of response worked out from the percentages; they reproduce the printed chi2.
+
+## 10.1089--cap.2006.16.575#0 Luby 2006 v placebo [means] g 0.67/-0.31 lrr nan/nan same=True
+ 1: -4.6(4.05)11 v -1.8(4.05)12 | nan/nan v nan/nan
+ 2: 33.0(4.0)11 v 31.5(5.1)12 | None/None v None/None [printed]
+   Large baseline imbalance (37.6 v 33.3, p=0.03): endpoint scores favour placebo (my p=0.44) while change favours risperidone, -4.6 v -1.8 (common change SD about 4.1, worked out from F=2.73). Change is the fairer figure to pool. 12 per arm randomised, 1 risperidone child left out for not meeting the diagnosis. The treating psychiatrist was not blinded. Main four-time-point analysis not significant.
+
+## 10.1089--cap.2008.0144#0 Haas 2009 RIS-SCH-302 v placebo [events/means] g 0.68/0.78 lrr 0.64/0.64 same=True
+ 1: -21.25(18.90)104 v -8.9(16.10)54 | 71.0/106.0 v 19.0/54.0
+ 2: -20.2(15.9)104 v -7.8(15.4)54 | 71/106 v 19/54 [from SE]
+   Arm means and SEs read from figure (Fig. 2): placebo -7.8 (SE 2.1), 1-3 mg -19.8 (2.23), 4-6 mg -20.6 (2.2); only the differences -12.0 and -12.8 are printed. The two dose arms are combined. My p per arm 0.0002 and 0.00006: fits p<0.001. The repeated-measures day 43 means are printed without SE: -10.3, -23.0, -23.7. Extrapyramidal symptoms = grouped EPS-related events; the single term "extrapyramidal disorder" is 13/
+
+## 10.1016--j.euroneuro.2004.04.004#0 Erzegovesi 2005 v placebo [events/means] g 0.27/-0.11 lrr 0.92/0.92 same=True
+ 1: 23.0(4.60)10 v 24.6(6.70)10 | 5.0/10.0 v 2.0/10.0
+ 2: 19.05(6.51)20 v 18.16(8.89)19 | 5/10 v 2/10 [printed]
+   Mean and SD are my combination of the two printed subgroups (risperidone 10+10, placebo 9+10); the SD includes the gap between subgroups. The means cover everyone but the response covers nonresponders only. Nonresponders alone: 23.0 (4.6) n 10 v 24.6 (6.7) n 10, my p=0.54, but they started add-on at 30.9 v 26.4, so the change is -7.9 v -1.8. Among responders risperidone did worse than placebo. Completers only (39); o
+
+## 10.1176--appi.ajp.159.2.255#1 Volavka 2002 v olanzapine [means] g -0.34/-0.21 lrr nan/nan same=True
+ 1: -3.1(17.20)41 v -9.1(17.80)39 | nan/nan v nan/nan
+ 2: 86.4(20.1)41 v 81.9(21.8)39 | None/None v None/None [printed]
+   Printed SDs (LOCF endpoint). No raw change SD is given. Baseline total was unequal (F=2.7, p<0.05): risperidone 89.5 (13.8), haloperidol 90.4 (11.6), olanzapine 91.0 (13.5), clozapine 97.6 (17.1), so endpoint scores are not balanced for baseline. The paper's test is a hierarchical linear model of slopes over all visits, not of these endpoint scores. 167 randomised, 10 left before any drug (arms not stated); n here = 
+
+## 10.1176--appi.ajp.159.2.255#2 Volavka 2002 v clozapine [means] g -0.19/0.25 lrr nan/nan same=True
+ 1: -3.1(17.20)41 v -6.7(20.30)40 | nan/nan v nan/nan
+ 2: 86.4(20.1)41 v 90.9(15.8)40 | None/None v None/None [printed]
+   Printed SDs (LOCF endpoint). No raw change SD is given. Baseline total was unequal (F=2.7, p<0.05): risperidone 89.5 (13.8), haloperidol 90.4 (11.6), olanzapine 91.0 (13.5), clozapine 97.6 (17.1), so endpoint scores are not balanced for baseline. The paper's test is a hierarchical linear model of slopes over all visits, not of these endpoint scores. 167 randomised, 10 left before any drug (arms not stated); n here = 
+
+HARMS
+Citrome 2012 (NCT00641745) | lurasidone | prolactin, ng/mL [9.45, 14.13, 110.0, 2.51, 13.46, 268.0] [18.62, 36.34, 176.0, 3.28, 21.95, 378.0]
+Nemeth 2017 RGH-188-005 | cariprazine | extrapyramidal symptoms [29.0, 230.0, 33.0, 230.0] [14.0, 230.0, 9.0, 230.0]
+Feng 2020 (NCT02002832) | lurasidone | extrapyramidal symptoms [88.0, 191.0, 51.0, 194.0] [73.0, 191.0, 33.0, 194.0]
+Byerly 2008 quetiapine swi | quetiapine | prolactin, ng/mL [44.8, 36.5, 20.0, 9.7, 7.2, 16.0] [44.8, 36.5, nan, 9.7, 7.2, nan]
+Potkin 2006 RIS-SCP-402 | placebo | akathisia [18.0, 153.0, 2.0, 73.0] [11.0, 153.0, 1.0, 73.0]
+Potkin 2006 RIS-SCP-402 | placebo | weight, kg [1.6, 2.3, 153.0, 0.5, 2.5, 73.0] [0.8, 1.6, 153.0, 0.3, 1.3, 73.0]
+Potkin 2006 RIS-SCP-402 | quetiapine | somnolence [6.0, 153.0, 18.0, 156.0] [4.0, 153.0, 16.0, 156.0]
+Potkin 2006 RIS-SCP-402 | quetiapine | akathisia [18.0, 153.0, 3.0, 156.0] [11.0, 153.0, 1.0, 156.0]
+RUPP Autism Network 2002 | placebo | akathisia [3.0, 49.0, 3.0, 51.0] [nan, nan, nan, nan]
+Schooler 2005 (Early Psych | haloperidol | prolactin, ng/mL [73.69, 53.18, 73.0, 48.16, 47.82, 71.0] [45.29, 38.15, 258.0, 29.32, 30.63, 249.0]
+Bartzokis 2005 | placebo | weight, kg [97.0, 19.7, 22.0, 96.6, 23.4, 25.0] [97.0, 19.7, nan, 96.6, 23.4, nan]
+Mahmoud 2007 (NCT00095134) | placebo | weight, kg [1.27, 2.36, 111.0, 0.14, 1.95, 115.0] [1.27, 2.36, nan, 0.14, 1.95, nan]
+Yen 2004, Military Kaohsiu | haloperidol | somnolence [2.0, 21.0, 1.0, 20.0] [nan, 21.0, nan, 20.0]
+Mullen 2001 QUEST | quetiapine | extrapyramidal symptoms [70.0, 171.0, 161.0, 541.0] [35.0, 171.0, 38.0, 541.0]
+Weiner 2010 NCT00056498 | placebo | left because of side effects [2.0, 33.0, 0.0, 36.0] [2.0, 33.0, 1.0, 36.0]
+Janicak 2001 RIS-USA-59 | haloperidol | extrapyramidal symptoms [3.0, 30.0, 14.0, 32.0] [12.0, 30.0, 24.0, 32.0]
+Fleischhacker 2012 NCT0021 | paliperidone palmitate | akathisia [24.0, 368.0, 24.0, 379.0] [31.0, 368.0, 18.0, 379.0]
+Fleischhacker 2012 NCT0021 | paliperidone palmitate | prolactin, ng/mL [9.1, 14.46, 219.0, 6.9, 16.73, 205.0] [14.13, 44.09, 352.0, 13.76, 33.76, 366.0]
+Di Fiorino 2014 D1443L0003 | quetiapine | raised prolactin [52.0, 103.0, 9.0, 107.0] [10.0, 103.0, 1.0, 107.0]
+Di Fiorino 2014 D1443L0003 | quetiapine | prolactin, ng/mL [46.1, 53.1, 103.0, 16.4, 18.4, 107.0] [46.1, 53.1, nan, 16.4, 18.4, nan]
+Sikich 2004 | olanzapine | akathisia [0.0, 19.0, 2.0, 16.0] [0.0, 10.0, 2.0, 14.0]
+Aman 2002 RIS-USA-93 | placebo | prolactin, ng/mL [29.0, 22.3, 34.0, 8.2, 7.6, 40.0] [27.1, 21.2, 41.0, 8.4, 6.8, 53.0]
+Hirschfeld 2004 RIS-USA-23 | placebo | akathisia [21.0, 134.0, 6.0, 125.0] [nan, 134.0, nan, 125.0]
+Hirschfeld 2004 RIS-USA-23 | placebo | prolactin, ng/mL [43.5, 23.0, 71.0, 12.5, 8.7, 76.0] [68.2, 47.0, 134.0, 13.3, 9.8, 125.0]
+Zhang 2001 Beijing Huilong | haloperidol | antiparkinson medicine used [18.0, 38.0, 22.0, 32.0] [8.0, 38.0, 22.0, 32.0]
+Pandina 2011 R092670-PSY-3 | paliperidone palmitate | prolactin, ng/mL [15.6, 63.12, 268.0, 21.8, 80.34, 245.0] [10.23, 46.45, 608.0, 14.4, 55.68, 606.0]
+Yang 2010 Korea, blonanser | blonanserin | raised prolactin [17.0, 74.0, 3.0, 61.0] [11.0, 92.0, 5.0, 93.0]
+Yang 2010 Korea, blonanser | blonanserin | weight, kg [1.83, 3.38, 91.0, 1.29, 3.48, 92.0] [1.83, 3.38, nan, 1.29, 3.48, nan]
+Yang 2010 Korea, blonanser | blonanserin | prolactin, ng/mL [75.92, 58.52, 91.0, 43.46, 59.76, 92.0] [75.92, 58.52, nan, 43.46, 59.76, nan]
+Ciudad 2006 | olanzapine | weight, kg [2.1, 6.0, 75.0, 3.8, 6.1, 86.0] [2.1, 6.0, nan, 3.8, 6.1, nan]
+Keitner 2009 | placebo | left for any reason [9.0, 64.0, 6.0, 33.0] [8.0, 62.0, 7.0, 33.0]
+Keitner 2009 | placebo | extrapyramidal symptoms [0.0, 64.0, 0.0, 33.0] [nan, nan, nan, nan]
+Ghanizadeh 2014 aripiprazo | aripiprazole | left because of no effect [1.0, 30.0, 1.0, 29.0] [1.0, 30.0, 0.0, 29.0]
+Smulevich 2005 | haloperidol | weight, kg [1.4, 4.6, 154.0, 0.8, 3.5, 144.0] [0.3, 3.7, 154.0, 0.4, 2.7, 144.0]
+Marder 1994 (US part of th | placebo | left because of no effect [40.0, 127.0, 41.0, 66.0] [11.0, 64.0, 41.0, 66.0]
+Marder 1994 (US part of th | placebo | extrapyramidal symptoms [12.0, 127.0, 7.0, 66.0] [7.0, 64.0, 7.0, 66.0]
+Marder 1994 (US part of th | haloperidol | left because of no effect [40.0, 127.0, 25.0, 66.0] [11.0, 64.0, 25.0, 66.0]
+Marder 1994 (US part of th | haloperidol | extrapyramidal symptoms [12.0, 127.0, 17.0, 66.0] [7.0, 64.0, 17.0, 66.0]
+De Deyn 1999 | haloperidol | somnolence [14.0, 115.0, 19.0, 115.0] [14.0, 115.0, 21.0, 115.0]
+Chouinard 1993 (Canadian p | placebo | left for any reason [22.0, 46.0, 16.0, 22.0] [5.0, 22.0, 16.0, 22.0]
+Chouinard 1993 (Canadian p | placebo | left because of no effect [13.0, 46.0, 10.0, 22.0] [1.0, 22.0, 10.0, 22.0]
+Chouinard 1993 (Canadian p | placebo | antiparkinson medicine used [13.0, 46.0, 6.0, 22.0] [7.0, 22.0, 6.0, 22.0]
+Chouinard 1993 (Canadian p | haloperidol | left for any reason [22.0, 46.0, 13.0, 21.0] [5.0, 22.0, 13.0, 21.0]
+Chouinard 1993 (Canadian p | haloperidol | left because of no effect [13.0, 46.0, 11.0, 21.0] [1.0, 22.0, 11.0, 21.0]
+Chouinard 1993 (Canadian p | haloperidol | antiparkinson medicine used [13.0, 46.0, 15.0, 21.0] [7.0, 22.0, 15.0, 21.0]
+Nasser 2016 RBP-7000 (NCT0 | placebo | extrapyramidal symptoms [4.0, 232.0, 1.0, 118.0] [7.0, 232.0, 1.0, 118.0]
+Nasser 2016 RBP-7000 (NCT0 | placebo | prolactin, ng/mL [26.64, 13.76, 163.0, 9.94, 8.039, 70.0] [37.21, 34.05, 206.0, 10.07, 7.99, 99.0]
+Kent 2013 | placebo | left because of side effects [1.0, 31.0, 1.0, 35.0] [1.0, 31.0, 0.0, 35.0]
+Haas 2009 RIS-SCH-302 | placebo | prolactin, ng/mL [21.7, 26.8, 67.0, -3.2, 24.8, 35.0] [32.66, 40.55, 106.0, -5.31, 24.5, 54.0]
+Abbasi 2026 Urmia (IRCT202 | placebo | serious side effect [0.0, 48.0, 0.0, 46.0] [nan, nan, nan, nan]
+DeVane 2019 BAART | aripiprazole | somnolence [2.0, 30.0, 7.0, 31.0] [2.0, 30.0, 11.0, 31.0]
+Haas 2009 (mania in youth) | placebo | prolactin, ng/mL [32.0, 22.5, 24.0, 0.6, 6.7, 26.0] [40.4, 35.95, 45.0, 1.11, 6.81, 53.0]
+Chan 2010 | olanzapine | akathisia [6.0, 29.0, 0.0, 35.0] [6.0, 35.0, 0.0, 35.0]
+Peuskens 1999 (amisulpride | amisulpride | akathisia [11.0, 113.0, 14.0, 114.0] [12.0, 112.0, 13.0, 115.0]

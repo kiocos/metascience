@@ -1,0 +1,279 @@
+[
+ {
+  "id": "10.1001--archpsyc.60.7.681#0",
+  "paper": "10.1001--archpsyc.60.7.681",
+  "trial": "Potkin 2003",
+  "comparison": "risperidone (6) v placebo",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS total down 30% or more, or CGI-I 1-2",
+  "weeks": "4",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "weight gain of 7% or more",
+   "raised prolactin",
+   "serious side effect",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1001--archpsyc.60.7.681#1",
+  "paper": "10.1001--archpsyc.60.7.681",
+  "trial": "Potkin 2003",
+  "comparison": "risperidone (6) v aripiprazole (20 and 30 combined)",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS total down 30% or more, or CGI-I 1-2",
+  "weeks": "4",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "weight gain of 7% or more",
+   "raised prolactin",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1001--jamapsychiatry.2013.1932#0",
+  "paper": "10.1001--jamapsychiatry.2013.1932",
+  "trial": "Simpson 2013 (NCT00389493)",
+  "comparison": "risperidone (1.9 mean) v placebo",
+  "outcome": "Y-BOCS total",
+  "scale_or_response": "Y-BOCS down 25% or more",
+  "weeks": "8",
+  "design": "rct add-on",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "somnolence",
+   "akathisia"
+  ]
+ },
+ {
+  "id": "10.1001--jamapsychiatry.2013.1932#1",
+  "paper": "10.1001--jamapsychiatry.2013.1932",
+  "trial": "Simpson 2013 (NCT00389493)",
+  "comparison": "risperidone (1.9 mean) v cognitive behavioural therapy (17 sessions)",
+  "outcome": "Y-BOCS total",
+  "scale_or_response": "Y-BOCS down 25% or more",
+  "weeks": "8",
+  "design": "rct add-on",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects"
+  ]
+ },
+ {
+  "id": "10.1016--j.schres.2014.05.040#0",
+  "paper": "10.1016--j.schres.2014.05.040",
+  "trial": "Li 2014",
+  "comparison": "risperidone (2-6, mean 4.1) v aripiprazole (10-30 mg/day, mean 23)",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS total improved by 30% or more",
+  "weeks": "6",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "antiparkinson medicine used",
+   "weight gain of 7% or more",
+   "raised prolactin",
+   "serious side effect",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.4088--jcp.v64n0205#0",
+  "paper": "10.4088--jcp.v64n0205",
+  "trial": "Brodaty 2003",
+  "comparison": "risperidone (0.95) v placebo",
+  "outcome": "CMAI total aggression",
+  "scale_or_response": "CGI-C much or very much improved, investigator",
+  "weeks": "12",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "antiparkinson medicine used",
+   "stroke",
+   "death",
+   "serious side effect"
+  ]
+ },
+ {
+  "id": "10.1016--j.jpsychires.2015.07.015#0",
+  "paper": "10.1016--j.jpsychires.2015.07.015",
+  "trial": "Li 2015 (NCT01516424)",
+  "comparison": "risperidone (2 to 6) v blonanserin (8 to 24 mg a day)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "extrapyramidal symptoms",
+   "weight gain of 7% or more",
+   "raised prolactin",
+   "death",
+   "serious side effect"
+  ]
+ },
+ {
+  "id": "10.1016--s0893-133x(02)00375-5#0",
+  "paper": "10.1016--s0893-133x(02)00375-5",
+  "trial": "Sechter 2002 amisulpride v risperidone",
+  "comparison": "risperidone (6.9) v amisulpride (683)",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS fall of 50% or more; all randomised as denominator, early leavers as failures",
+  "weeks": "26",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "antiparkinson medicine used",
+   "weight gain of 7% or more"
+  ]
+ },
+ {
+  "id": "10.1176--appi.ajp.2008.08050756#1",
+  "paper": "10.1176--appi.ajp.2008.08050756",
+  "trial": "Sikich 2008 TEOSS",
+  "comparison": "risperidone (0.5-6 (mean 2.8)) v olanzapine (2.5-20 (mean 11.4))",
+  "outcome": "PANSS total",
+  "scale_or_response": "primary: CGI-I 1-2 + PANSS down 20% + completed",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "antiparkinson medicine used",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1017--s1461145703003730#0",
+  "paper": "10.1017--s1461145703003730",
+  "trial": "Hollander 2003",
+  "comparison": "risperidone (2.25 mean) v placebo",
+  "outcome": "Y-BOCS total",
+  "scale_or_response": "CGI-I 1 or 2 plus Y-BOCS down 25% or more",
+  "weeks": "8",
+  "design": "rct add-on",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms"
+  ]
+ },
+ {
+  "id": "10.1002--gps.504#0",
+  "paper": "10.1002--gps.504",
+  "trial": "Chan 2001",
+  "comparison": "risperidone (0.85) v haloperidol (0.90)",
+  "outcome": "CMAI total",
+  "scale_or_response": "",
+  "weeks": "12",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "antiparkinson medicine used"
+  ]
+ },
+ {
+  "id": "10.1176--appi.ajp.162.1.130#0",
+  "paper": "10.1176--appi.ajp.162.1.130",
+  "trial": "Josiassen 2005",
+  "comparison": "risperidone (up to 6 (mean 4.4)) v placebo",
+  "outcome": "BPRS total",
+  "scale_or_response": "BPRS fall of 20%",
+  "weeks": "12",
+  "design": "rct add-on",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect"
+  ]
+ },
+ {
+  "id": "10.1093--oxfordjournals.schbul.a033413#0",
+  "paper": "10.1093--oxfordjournals.schbul.a033413",
+  "trial": "Emsley 1999 (Risperidone Working Group)",
+  "comparison": "risperidone (6.1 (2-16)) v haloperidol (5.6 (2-16))",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS total reduced by 50% or more (primary outcome)",
+  "weeks": "6",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "antiparkinson medicine used"
+  ]
+ },
+ {
+  "id": "10.1016--j.psychres.2007.02.014#0",
+  "paper": "10.1016--j.psychres.2007.02.014",
+  "trial": "Byerly 2008 quetiapine switch",
+  "comparison": "risperidone (4.1) v quetiapine (290 mg)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "6",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1176--appi.ajp.162.7.1361#0",
+  "paper": "10.1176--appi.ajp.162.7.1361",
+  "trial": "RUPP Autism Network 2005 (extension of McCracken/RUPP 2002)",
+  "comparison": "risperidone (about 2) v placebo",
+  "outcome": "relapse (25% rise ABC irritability plus CGI much worse for 2 weeks)",
+  "scale_or_response": "relapse",
+  "weeks": "8",
+  "design": "rct discontinuation",
+  "arms_note": ""
+ }
+]

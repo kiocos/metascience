@@ -1,0 +1,13 @@
+"""funding.py: core papers (full text, mainly about risperidone): ratings by who paid, and head-to-head results by whose company paid -> core.csv, funding.csv, head_to_head_funding.csv"""
+import numpy as np, pandas as pd, eff
+P = pd.read_csv(eff.H/'papers.csv', dtype=str, keep_default_na=False); P['group'] = np.where(P.about_risperidone.eq('yes') & P.source.eq('full text'), 'core', 'support'); P[['paper', 'group', 'design', 'validity', 'supported', 'q_overall', 'funding']].to_csv(eff.H/'core.csv', index=False)
+C = P[P.group.eq('core')].copy(); C['f'] = C.funding.replace({'none': 'public or none', 'public or charity': 'public or none'}); C['kind'] = np.where(C.design.str.startswith('rct'), 'trial', 'other'); o = []
+for g in ['maker', 'rival maker', 'mixed', 'public or none', 'not stated']:
+    for k in ('trial', 'other'):
+        q = C[C.f.eq(g) & C.kind.eq(k)]; o.append(dict(funder=g, kind=k, papers=len(q), **{'supported_'+s: q.supported.eq(s).sum() for s in ('yes', 'partly', 'no')}, **{v.replace(' ', '_'): q.validity.eq(v).sum() for v in ('reliable', 'usable with limits', 'not reliable')}, high_bias=q.q_overall.eq('high').sum()))
+F = pd.DataFrame(o); F['pct_not_reliable'] = (100*F.not_reliable/F.papers).round(); F['pct_fully_supported'] = (100*F.supported_yes/F.papers).round(); F.to_csv(eff.H/'funding.csv', index=False); print(F.to_string())
+E = eff.load(); m = E[E.use.eq('main') & E.design.ne('secondary report') & E.about.eq('yes') & E.comparator.ne('placebo') & ~E.verdict.eq('no usable numbers')].copy(); m['f'] = m.paper.map(P.set_index('paper').funding).replace({'none': 'public or none', 'public or charity': 'public or none'})
+m['side'] = m.verdict.map({'risperidone better': 'risperidone better', 'leans to risperidone': 'leans to risperidone', 'no clear difference': 'no clear difference', 'leans to comparator': 'leans to the other', 'comparator better': 'the other better'}); X = pd.crosstab(m.f, m.side); X.to_csv(eff.H/'head_to_head_funding.csv'); print(X.to_string())
+D = pd.read_csv(eff.H/'pool_trials.csv'); d = D[D.kind.eq('other drug') & D.status.eq('main') & D.basis.eq('means') & ~D.pool.str.contains('therapy|tablets')].copy(); d['f'] = d.funding.replace({'none': 'public or none', 'public or charity': 'public or none'})
+for f, q in d.groupby('f'): z = eff.meta(q.g, q.v); print(f'{f}: average effect against other drugs {z["est"]:.2f} ({z["lo"]:.2f} to {z["hi"]:.2f}), k={z["k"]}')
+print(C.supported.value_counts().to_dict(), C.validity.value_counts().to_dict(), len(C)); print(C.problems.str.split(r'[;|,]\s*').explode().str.strip().value_counts().head(25).to_dict())

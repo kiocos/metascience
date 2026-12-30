@@ -1,0 +1,296 @@
+[
+ {
+  "id": "10.1176--appi.ajp.159.2.255#0",
+  "paper": "10.1176--appi.ajp.159.2.255",
+  "trial": "Volavka 2002",
+  "comparison": "risperidone (4-16 (mean 11.6 at end)) v haloperidol (10-30 (mean 25.7))",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "14",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of no effect"
+  ]
+ },
+ {
+  "id": "10.1176--appi.ajp.159.2.255#1",
+  "paper": "10.1176--appi.ajp.159.2.255",
+  "trial": "Volavka 2002",
+  "comparison": "risperidone (4-16 (mean 11.6 at end)) v olanzapine (10-40 (mean 30.4))",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "14",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of no effect",
+   "antiparkinson medicine used"
+  ]
+ },
+ {
+  "id": "10.1176--appi.ajp.159.2.255#2",
+  "paper": "10.1176--appi.ajp.159.2.255",
+  "trial": "Volavka 2002",
+  "comparison": "risperidone (4-16 (mean 11.6 at end)) v clozapine (200-800 (mean 527))",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "14",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of no effect",
+   "antiparkinson medicine used"
+  ]
+ },
+ {
+  "id": "10.1016--j.schres.2007.09.011#0",
+  "paper": "10.1016--j.schres.2007.09.011",
+  "trial": "Sacchetti 2008 QUERISOLA (AstraZeneca 5077IT/SACC)",
+  "comparison": "risperidone (5.1 mean) v olanzapine (15.1 mean)",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS total down 40% or more; non-completers counted as failures",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "antiparkinson medicine used",
+   "weight gain of 7% or more"
+  ]
+ },
+ {
+  "id": "10.1016--j.schres.2007.09.011#1",
+  "paper": "10.1016--j.schres.2007.09.011",
+  "trial": "Sacchetti 2008 QUERISOLA (AstraZeneca 5077IT/SACC)",
+  "comparison": "risperidone (5.1 mean) v quetiapine (590 mean)",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS total down 40% or more; non-completers counted as failures",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "antiparkinson medicine used",
+   "weight gain of 7% or more"
+  ]
+ },
+ {
+  "id": "10.1111--j.1399-5618.2009.00750.x#0",
+  "paper": "10.1111--j.1399-5618.2009.00750.x",
+  "trial": "Haas 2009 (mania in youth)",
+  "comparison": "risperidone (0.5-2.5) v placebo",
+  "outcome": "YMRS",
+  "scale_or_response": "50% fall in YMRS",
+  "weeks": "3",
+  "design": "rct placebo",
+  "arms_note": "low-dose arm",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "weight gain of 7% or more",
+   "increased appetite",
+   "death",
+   "serious side effect",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1177--0269881108096070#0",
+  "paper": "10.1177--0269881108096070",
+  "trial": "Chan 2010",
+  "comparison": "risperidone (3.5 mean at end) v olanzapine (11.7 mean at end)",
+  "outcome": "BPRS total",
+  "scale_or_response": "",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "akathisia",
+   "antiparkinson medicine used",
+   "weight gain of 7% or more",
+   "serious side effect",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1542--peds.2003-0264-f#0",
+  "paper": "10.1542--peds.2003-0264-f",
+  "trial": "Shea 2004 RIS-CAN-23",
+  "comparison": "risperidone (1.17 mean) v placebo",
+  "outcome": "ABC irritability",
+  "scale_or_response": "50% or greater fall in at least 2 of 5 ABC subscales, none 10% worse",
+  "weeks": "8",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "antiparkinson medicine used",
+   "increased appetite",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1017--s1461145708008791#1",
+  "paper": "10.1017--s1461145708008791",
+  "trial": "Moller 2008 (German Research Network on Schizophrenia, first-episode acute study)",
+  "comparison": "risperidone (3.8 mean) v haloperidol (3.7 mean)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "antiparkinson medicine used",
+   "serious side effect"
+  ]
+ },
+ {
+  "id": "10.1192--bjp.187.3.229#0",
+  "paper": "10.1192--bjp.187.3.229",
+  "trial": "Khanna 2005",
+  "comparison": "risperidone (5.6 (1-6)) v placebo",
+  "outcome": "YMRS total",
+  "scale_or_response": "YMRS fall of 50% or more",
+  "weeks": "3",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "extrapyramidal symptoms",
+   "antiparkinson medicine used",
+   "death"
+  ]
+ },
+ {
+  "id": "10.1016--s0165-1781(99)00075-x#0",
+  "paper": "10.1016--s0165-1781(99)00075-x",
+  "trial": "Peuskens 1999 (amisulpride v risperidone)",
+  "comparison": "risperidone (8) v amisulpride (800)",
+  "outcome": "BPRS total",
+  "scale_or_response": "BPRS total reduced by 40% or more",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "antiparkinson medicine used"
+  ]
+ },
+ {
+  "id": "10.1016--j.euroneuro.2004.07.003#0",
+  "paper": "10.1016--j.euroneuro.2004.07.003",
+  "trial": "Chue 2005 (Janssen RIS-INT study, 95 sites)",
+  "comparison": "risperidone (25-75 mg LAI q2w) v oral risperidone (2-6 mg/day)",
+  "outcome": "PANSS total change",
+  "scale_or_response": "",
+  "weeks": "12",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left because of side effects",
+   "antiparkinson medicine used",
+   "death",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.3109--13651501.2011.644564#0",
+  "paper": "10.3109--13651501.2011.644564",
+  "trial": "Ouyang 2012",
+  "comparison": "risperidone (5.0) v haloperidol (8.6 mg/day)",
+  "outcome": "YMRS total",
+  "scale_or_response": "",
+  "weeks": "6",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "serious side effect"
+  ]
+ },
+ {
+  "id": "10.1097--01.jcp.0000106220.36344.04#0",
+  "paper": "10.1097--01.jcp.0000106220.36344.04",
+  "trial": "Knegtering 2004 (quetiapine v risperidone, sexual function)",
+  "comparison": "risperidone (3.2) v quetiapine (580)",
+  "outcome": "PANSS total change",
+  "scale_or_response": "",
+  "weeks": "6",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1016--j.schres.2012.07.029#0",
+  "paper": "10.1016--j.schres.2012.07.029",
+  "trial": "Meltzer 2012 (ACADIA pimavanserin, NCT00361166)",
+  "comparison": "risperidone (6) v haloperidol (2)",
+  "outcome": "PANSS total change",
+  "scale_or_response": "",
+  "weeks": "6",
+  "design": "rct add-on",
+  "arms_note": "",
+  "harm_terms": [
+   "serious side effect"
+  ]
+ },
+ {
+  "id": "10.1016--j.euroneuro.2012.03.004#0",
+  "paper": "10.1016--j.euroneuro.2012.03.004",
+  "trial": "Vieta 2012 (EudraCT 2006-001490-15)",
+  "comparison": "risperidone (25-50 mg every 2 weeks) v placebo",
+  "outcome": "recurrence of any mood episode",
+  "scale_or_response": "recurrence (bad outcome)",
+  "weeks": "78",
+  "design": "rct discontinuation",
+  "arms_note": ""
+ },
+ {
+  "id": "10.1097--yic.0b013e3283372977#0",
+  "paper": "10.1097--yic.0b013e3283372977",
+  "trial": "Canuso 2010 CR014347",
+  "comparison": "risperidone (4.3 mean) v paliperidone (6.8 mean modal)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "2",
+  "design": "rct active",
+  "arms_note": ""
+ }
+]

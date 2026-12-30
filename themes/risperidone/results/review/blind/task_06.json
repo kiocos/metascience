@@ -1,0 +1,287 @@
+[
+ {
+  "id": "10.1038--sj.npp.1300327#0",
+  "paper": "10.1038--sj.npp.1300327",
+  "trial": "Sikich 2004",
+  "comparison": "risperidone (4.0) v haloperidol (5.0 (SD 2.0))",
+  "outcome": "BPRS-C total",
+  "scale_or_response": "CGI-I 1 or 2 and at least 20% fall in BPRS-C",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "akathisia",
+   "antiparkinson medicine used",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1038--sj.npp.1300327#1",
+  "paper": "10.1038--sj.npp.1300327",
+  "trial": "Sikich 2004",
+  "comparison": "risperidone (4.0) v olanzapine (12.3 (SD 3.5))",
+  "outcome": "BPRS-C total",
+  "scale_or_response": "CGI-I 1 or 2 and at least 20% fall in BPRS-C",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "akathisia",
+   "antiparkinson medicine used",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1001--archgenpsychiatry.2011.1508#1",
+  "paper": "10.1001--archgenpsychiatry.2011.1508",
+  "trial": "Geller 2012 TEAM",
+  "comparison": "risperidone (2.57) v divalproex (level 113.6 ug/mL)",
+  "outcome": "CGI-BP-IM response",
+  "scale_or_response": "much or very much improved mania",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "somnolence",
+   "increased appetite",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1001--archgenpsychiatry.2011.1508#0",
+  "paper": "10.1001--archgenpsychiatry.2011.1508",
+  "trial": "Geller 2012 TEAM",
+  "comparison": "risperidone (2.57) v lithium (level 1.09 mEq/L)",
+  "outcome": "CGI-BP-IM response",
+  "scale_or_response": "much or very much improved mania",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "somnolence",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1176--appi.ajp.159.8.1337#0",
+  "paper": "10.1176--appi.ajp.159.8.1337",
+  "trial": "Aman 2002 RIS-USA-93",
+  "comparison": "risperidone (1.16) v placebo",
+  "outcome": "NCBRF Conduct Problem",
+  "scale_or_response": "CGI much or very much improved at end point",
+  "weeks": "6",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "antiparkinson medicine used",
+   "raised prolactin",
+   "increased appetite",
+   "serious side effect",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1176--appi.ajp.161.6.1057#0",
+  "paper": "10.1176--appi.ajp.161.6.1057",
+  "trial": "Hirschfeld 2004 RIS-USA-239",
+  "comparison": "risperidone (4.1 (1-6)) v placebo",
+  "outcome": "YMRS total",
+  "scale_or_response": "YMRS fall of 50% or more at endpoint",
+  "weeks": "3",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "akathisia",
+   "antiparkinson medicine used",
+   "death",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1016--j.biopsych.2015.08.026#0",
+  "paper": "10.1016--j.biopsych.2015.08.026",
+  "trial": "Lieberman 2016 ITI-007-005",
+  "comparison": "risperidone (4) v placebo",
+  "outcome": "PANSS total",
+  "scale_or_response": "30% or more fall in PANSS total",
+  "weeks": "4",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "akathisia",
+   "weight gain of 7% or more",
+   "serious side effect",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1097--00004583-200004000-00021#0",
+  "paper": "10.1097--00004583-200004000-00021",
+  "trial": "Findling 2000",
+  "comparison": "risperidone (0.75-1.5) v placebo",
+  "outcome": "RAAPP (aggression, 1-5)",
+  "scale_or_response": "",
+  "weeks": "10",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "antiparkinson medicine used",
+   "increased appetite",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1111--j.1399-5618.2010.00850.x#0",
+  "paper": "10.1111--j.1399-5618.2010.00850.x",
+  "trial": "Pavuluri 2010",
+  "comparison": "risperidone (0.5-2 (mean 1.44)) v divalproex (838 mg a day, level 96 micrograms/ml)",
+  "outcome": "YMRS",
+  "scale_or_response": "at least 50% fall in YMRS (LOCF)",
+  "weeks": "6",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "antiparkinson medicine used",
+   "increased appetite",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1089--cap.2006.16.575#0",
+  "paper": "10.1089--cap.2006.16.575",
+  "trial": "Luby 2006",
+  "comparison": "risperidone (1.14) v placebo",
+  "outcome": "CARS total",
+  "scale_or_response": "",
+  "weeks": "24",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left because of side effects",
+   "somnolence",
+   "increased appetite",
+   "serious side effect",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1097--00004850-200311000-00005#0",
+  "paper": "10.1097--00004850-200311000-00005",
+  "trial": "van Bruggen 2003",
+  "comparison": "risperidone (4.4) v olanzapine (15.6 mg)",
+  "outcome": "PANSS total",
+  "scale_or_response": "remission of three core positive items at closure",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "somnolence",
+   "akathisia",
+   "weight gain of 7% or more",
+   "increased appetite",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1097--00004850-200111000-00002#0",
+  "paper": "10.1097--00004850-200111000-00002",
+  "trial": "Zhang 2001 Beijing Huilongguan",
+  "comparison": "risperidone (6) v haloperidol (20)",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS fall of 20% or more, dropouts as failures",
+  "weeks": "12",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "antiparkinson medicine used"
+  ]
+ },
+ {
+  "id": "10.1016--s0033-3182(04)70170-x#0",
+  "paper": "10.1016--s0033-3182(04)70170-x",
+  "trial": "Han 2004",
+  "comparison": "risperidone (mean 1.02) v haloperidol (mean 1.71 mg)",
+  "outcome": "MDAS",
+  "scale_or_response": "MDAS under 13 within 7 days",
+  "weeks": "1",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "akathisia"
+  ]
+ },
+ {
+  "id": "10.1111--jir.12584#0",
+  "paper": "10.1111--jir.12584",
+  "trial": "Ramerman 2019 (NTR5509)",
+  "comparison": "risperidone (1.97) v placebo (taper to placebo)",
+  "outcome": "ABC irritability subscale",
+  "scale_or_response": "",
+  "weeks": "24",
+  "design": "rct discontinuation",
+  "arms_note": ""
+ },
+ {
+  "id": "10.1097--01.jcp.0000144889.51072.03#0",
+  "paper": "10.1097--01.jcp.0000144889.51072.03",
+  "trial": "Cavedini 2004",
+  "comparison": "risperidone (0.5) v placebo",
+  "outcome": "Y-BOCS total",
+  "scale_or_response": "Y-BOCS down 40%",
+  "weeks": "12",
+  "design": "rct add-on",
+  "arms_note": ""
+ },
+ {
+  "id": "10.1007--s00213-015-3959-1#0",
+  "paper": "10.1007--s00213-015-3959-1",
+  "trial": "Kumari 2015",
+  "comparison": "risperidone (4 to 8) v olanzapine (10 to 20 mg a day)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": ""
+ }
+]

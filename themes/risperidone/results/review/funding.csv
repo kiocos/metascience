@@ -1,0 +1,11 @@
+funder,kind,papers,supported_yes,supported_partly,supported_no,reliable,usable_with_limits,not_reliable,high_bias,pct_not_reliable,pct_fully_supported
+maker,trial,79,18,56,5,3,62,14,42,18.0,23.0
+maker,other,227,15,194,18,1,113,108,31,48.0,7.0
+rival maker,trial,60,18,39,3,3,46,11,44,18.0,30.0
+rival maker,other,74,7,64,3,1,51,16,23,22.0,9.0
+mixed,trial,41,5,33,3,1,26,11,21,27.0,12.0
+mixed,other,76,11,57,6,0,50,21,22,28.0,14.0
+public or none,trial,107,17,79,11,2,59,43,58,40.0,16.0
+public or none,other,415,73,283,55,0,224,175,53,42.0,18.0
+not stated,trial,33,2,23,8,1,11,21,23,64.0,6.0
+not stated,other,269,22,204,42,1,121,140,19,52.0,8.0

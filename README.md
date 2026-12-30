@@ -32,12 +32,21 @@ averages per condition and no certainty ratings, so do not compare its ratings w
 - **Website:** https://kiocos.github.io/metascience/clonazepam/
 - **Full report:** [REPORT.md](themes/clonazepam/REPORT.md). **Data and code:** [results/review](themes/clonazepam/results/review).
 
+## Finished: does risperidone work?
+
+What 1,381 papers on risperidone (Risperdal) show, with 477 more as support. The numbers behind the averages were extracted twice by the same AI
+model, and **no person has checked them**. 371 papers found were never obtained.
+
+- **Website:** https://kiocos.github.io/metascience/risperidone/
+- **Full report:** [REPORT.md](themes/risperidone/REPORT.md). Trials in detail: [EFFICACY.md](themes/risperidone/EFFICACY.md).
+  **Data and code:** [results/review](themes/risperidone/results/review).
+
 ## Website
 
 One site, one folder per medicine. Edit it in `site/`, then run `.venv/bin/python site/build.py`, which fills in the numbers from the results
 and rewrites all of `docs/`. Do not edit `docs/` by hand.
 
-- `site/prozac/`, `site/clonazepam/`: the words (`pages/`, `conditions.py`) and the numbers (`build.py`) of each medicine.
+- `site/prozac/`, `site/clonazepam/`, `site/risperidone/`: the words (`pages/`, `conditions.py`) and the numbers (`build.py`) of each medicine.
 - `site/home.html`: the front page, where people choose a medicine. `layout.html`, `common.py`, `site.css` and the scripts are shared.
 - To add a medicine: copy the folder closest to it, point its `build.py` at the new results, add it to `MEDICINES` in `site/build.py`,
   and write its card in `home.html`. The menu in the top bar and the footer pick it up.

@@ -1,0 +1,987 @@
+[
+ {
+  "id": "10.1001--archpsyc.60.7.681#0",
+  "found": "yes",
+  "outcome_used": "PANSS total, change to week 4, LOCF",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "change",
+  "mean_ris": -15.7,
+  "sd_ris": 22.5,
+  "n_ris": 95,
+  "mean_cmp": -5.0,
+  "sd_cmp": 22.5,
+  "n_cmp": 103,
+  "sd_source": "from t or p",
+  "resp_ris": 38,
+  "resp_n_ris": 99,
+  "resp_cmp": 24,
+  "resp_n_cmp": 103,
+  "resp_def": "PANSS total down 30% or more, or CGI-I 1 or 2 (LOCF); denominator randomised",
+  "harms": [
+   {
+    "term": "left for any reason",
+    "ev_ris": 37,
+    "n_ris": 99,
+    "ev_cmp": 51,
+    "n_cmp": 103
+   },
+   {
+    "term": "left because of side effects",
+    "ev_ris": 8,
+    "n_ris": 99,
+    "ev_cmp": 17,
+    "n_cmp": 103
+   },
+   {
+    "term": "left because of no effect",
+    "ev_ris": 8,
+    "n_ris": 99,
+    "ev_cmp": 17,
+    "n_cmp": 103
+   },
+   {
+    "term": "somnolence",
+    "ev_ris": 14,
+    "n_ris": 99,
+    "ev_cmp": 11,
+    "n_cmp": 103
+   },
+   {
+    "term": "extrapyramidal symptoms",
+    "ev_ris": 31,
+    "n_ris": 99,
+    "ev_cmp": 21,
+    "n_cmp": 103
+   },
+   {
+    "term": "akathisia",
+    "ev_ris": 14,
+    "n_ris": 99,
+    "ev_cmp": 9,
+    "n_cmp": 103
+   },
+   {
+    "term": "weight gain of 7% or more",
+    "ev_ris": 11,
+    "n_ris": 99,
+    "ev_cmp": 2,
+    "n_cmp": 103
+   },
+   {
+    "term": "raised prolactin",
+    "ev_ris": 82,
+    "n_ris": 91,
+    "ev_cmp": 10,
+    "n_cmp": 95
+   },
+   {
+    "term": "serious side effect",
+    "ev_ris": 0,
+    "n_ris": 99,
+    "ev_cmp": 3,
+    "n_cmp": 103
+   },
+   {
+    "term": "weight, kg",
+    "mean_ris": 1.5,
+    "sd_ris": 3.9,
+    "n_ris": 99,
+    "mean_cmp": -0.3,
+    "sd_cmp": 3.9,
+    "n_cmp": 103,
+    "kind": "change"
+   },
+   {
+    "term": "prolactin, ng/mL",
+    "mean_ris": 47.9,
+    "sd_ris": 24.8,
+    "n_ris": 91,
+    "mean_cmp": 0.1,
+    "sd_cmp": 24.6,
+    "n_cmp": 95,
+    "kind": "change"
+   }
+  ],
+  "p_printed": "PANSS total P=.001; responders P=.008",
+  "quote": "Table 3 (p685): PANSS total Placebo (n=103) -5.0; Risperidone 6 mg (n=95) -15.7, P .001; Responder rate 24 (23) v 38 (40) .008. Table 2: discontinued 51 (50) v 37 (37); adverse event 17 v 8; insufficient clinical response 17 v 8. Table 4 (p687): akathisia 9 v 14, somnolence 11 v 14. p686: EPS-related adverse events 31 (31%) v 21 (20%); weight +1.5 v -0.3 kg; 7% gain 11% v 2%; prolactin +47.9 v +0.1; above 23 ng/mL 90.5% v 10.3%.",
+  "note": "No SD or SE printed for PANSS. SD 22.5 is worked back from the rounded P=.001 (ANCOVA) with n 95 and 103, so it is approximate and an upper limit if P was below .001. Response analysed on 95 v 103; with the randomised 99 it is 38/99. Adjusted Cochran-Mantel-Haenszel P .008, plain chi-square .011. Weight gain counts come from percentages x safety n; raised prolactin counts from percentages x baseline prolactin n (91, 95), true denominators not printed. Weight and prolactin SDs read from figure (Figures 3 and 4, bars labelled SD); their n are not printed (weight: safety n; prolactin: baseline n). Serious events: the paper lists 8 in all, none for risperidone, and calls all unrelated."
+ },
+ {
+  "id": "10.1001--archpsyc.60.7.681#1",
+  "found": "yes",
+  "outcome_used": "PANSS total, change to week 4, LOCF",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "change",
+  "mean_ris": -15.7,
+  "sd_ris": 22.5,
+  "n_ris": 95,
+  "mean_cmp": -14.2,
+  "sd_cmp": 20.5,
+  "n_cmp": 194,
+  "sd_source": "from t or p",
+  "resp_ris": 38,
+  "resp_n_ris": 99,
+  "resp_cmp": 74,
+  "resp_n_cmp": 202,
+  "resp_def": "PANSS total down 30% or more, or CGI-I 1 or 2 (LOCF); denominator randomised",
+  "harms": [
+   {
+    "term": "left for any reason",
+    "ev_ris": 37,
+    "n_ris": 99,
+    "ev_cmp": 74,
+    "n_cmp": 202
+   },
+   {
+    "term": "left because of side effects",
+    "ev_ris": 8,
+    "n_ris": 99,
+    "ev_cmp": 19,
+    "n_cmp": 202
+   },
+   {
+    "term": "left because of no effect",
+    "ev_ris": 8,
+    "n_ris": 99,
+    "ev_cmp": 17,
+    "n_cmp": 202
+   },
+   {
+    "term": "somnolence",
+    "ev_ris": 14,
+    "n_ris": 99,
+    "ev_cmp": 23,
+    "n_cmp": 201
+   },
+   {
+    "term": "extrapyramidal symptoms",
+    "ev_ris": 31,
+    "n_ris": 99,
+    "ev_cmp": 63,
+    "n_cmp": 201
+   },
+   {
+    "term": "akathisia",
+    "ev_ris": 14,
+    "n_ris": 99,
+    "ev_cmp": 40,
+    "n_cmp": 201
+   },
+   {
+    "term": "weight gain of 7% or more",
+    "ev_ris": 11,
+    "n_ris": 99,
+    "ev_cmp": 22,
+    "n_cmp": 201
+   },
+   {
+    "term": "raised prolactin",
+    "ev_ris": 82,
+    "n_ris": 91,
+    "ev_cmp": 7,
+    "n_cmp": 181
+   },
+   {
+    "term": "weight, kg",
+    "mean_ris": 1.5,
+    "sd_ris": 3.9,
+    "n_ris": 99,
+    "mean_cmp": 1.0,
+    "sd_cmp": 3.85,
+    "n_cmp": 201,
+    "kind": "change"
+   },
+   {
+    "term": "prolactin, ng/mL",
+    "mean_ris": 47.9,
+    "sd_ris": 24.8,
+    "n_ris": 91,
+    "mean_cmp": -6.5,
+    "sd_cmp": 24.2,
+    "n_cmp": 181,
+    "kind": "change"
+   }
+  ],
+  "p_printed": "none for risperidone v aripiprazole",
+  "quote": "Table 3 (p685): PANSS total Aripiprazole 20 mg (n=98) -14.5, 30 mg (n=96) -13.9, Risperidone (n=95) -15.7; responders 35, 39 and 38. Table 2: discontinued 40, 34 v 37; adverse event 11, 8 v 8; insufficient response 9, 8 v 8. Table 4: akathisia 20, 20 v 14; somnolence 4, 19 v 14. p686: EPS 32, 31 v 31; weight 1.2, 0.8 v 1.5 kg; 7% gain 13%, 9% v 11%; prolactin -6.6, -6.4 v +47.9; above 23 ng/mL 4.1%, 3.3% v 90.5%.",
+  "note": "Aripiprazole 20 and 30 mg combined: n-weighted mean, SD with the between-arm part. No SD printed: worked back from each P against placebo (.001, .001, .003), so approximate. No test of risperidone against aripiprazole is reported; my p is 0.57. Response analysed on 95 v 194. Weight gain and raised prolactin counts from percentages (denominators not printed). Weight and prolactin SDs read from figure (Figures 3 and 4); n assumed as safety n and baseline prolactin n."
+ },
+ {
+  "id": "10.1001--jamapsychiatry.2013.1932#0",
+  "found": "yes",
+  "outcome_used": "Y-BOCS total at week 8, observed cases",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "endpoint",
+  "mean_ris": 22.6,
+  "sd_ris": 8.8,
+  "n_ris": 32,
+  "mean_cmp": 23.1,
+  "sd_cmp": 6.9,
+  "n_cmp": 17,
+  "sd_source": "printed",
+  "resp_ris": 9,
+  "resp_n_ris": 40,
+  "resp_cmp": 3,
+  "resp_n_cmp": 20,
+  "resp_def": "Y-BOCS down 25% or more; all randomised",
+  "harms": [
+   {
+    "term": "left for any reason",
+    "ev_ris": 8,
+    "n_ris": 40,
+    "ev_cmp": 3,
+    "n_cmp": 20
+   },
+   {
+    "term": "left because of side effects",
+    "ev_ris": 4,
+    "n_ris": 40,
+    "ev_cmp": 2,
+    "n_cmp": 20
+   },
+   {
+    "term": "somnolence",
+    "ev_ris": 7,
+    "n_ris": 34,
+    "ev_cmp": 4,
+    "n_cmp": 18
+   },
+   {
+    "term": "akathisia",
+    "ev_ris": 1,
+    "n_ris": 34,
+    "ev_cmp": 1,
+    "n_cmp": 18
+   }
+  ],
+  "p_printed": "mixed model week 8 difference -0.38 (SE 1.72), P=.83",
+  "quote": "Table 2 (p1195): Y-BOCS week 8 risperidone (n=32) 22.6 (8.8); placebo (n=17) 23.1 (6.9). Baseline 26.1 (4.3) and 25.9 (4.6). p1194: response 9 of 40 [22.5%], 3 of 20 [15%]. Table 3: somnolence 21% v 22%, Barnes at least mild 1/34 v 1/18.",
+  "note": "Means are completers only (32 of 40, 17 of 20); no change SD printed. My p from the endpoints is .84, same as the printed .83. Somnolence is \"any increase over week 0\" and counts are percentages x 34 and 18. One more risperidone patient left because of FEAR of side effects (not counted). 2 risperidone and 1 placebo patient never received treatment."
+ },
+ {
+  "id": "10.1001--jamapsychiatry.2013.1932#1",
+  "found": "yes",
+  "outcome_used": "Y-BOCS total at week 8, observed cases",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "endpoint",
+  "mean_ris": 22.6,
+  "sd_ris": 8.8,
+  "n_ris": 32,
+  "mean_cmp": 13.0,
+  "sd_cmp": 6.1,
+  "n_cmp": 37,
+  "sd_source": "printed",
+  "resp_ris": 9,
+  "resp_n_ris": 40,
+  "resp_cmp": 32,
+  "resp_n_cmp": 40,
+  "resp_def": "Y-BOCS down 25% or more; all randomised",
+  "harms": [
+   {
+    "term": "left for any reason",
+    "ev_ris": 8,
+    "n_ris": 40,
+    "ev_cmp": 3,
+    "n_cmp": 40
+   },
+   {
+    "term": "left because of side effects",
+    "ev_ris": 4,
+    "n_ris": 40,
+    "ev_cmp": 0,
+    "n_cmp": 40
+   }
+  ],
+  "p_printed": "mixed model week 8 difference 9.72 (SE 1.38) in favour of therapy, P<.001; three-group response P<.001",
+  "quote": "Table 2 (p1195): Y-BOCS week 8 risperidone (n=32) 22.6 (8.8); EX/RP (n=37) 13.0 (6.1). Baseline 26.1 (4.3) and 27.2 (3.9). p1194: response 9 of 40 [22.5%] v 32 of 40 [80%].",
+  "note": "Comparator is exposure and ritual prevention, not blind for patients. Completers only for the means. My p <.0001, agrees."
+ },
+ {
+  "id": "10.1016--j.schres.2014.05.040#0",
+  "found": "yes",
+  "outcome_used": "PANSS total, change to week 6, LOCF (FAS)",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "change",
+  "mean_ris": -30.0,
+  "sd_ris": 17.7,
+  "n_ris": 140,
+  "mean_cmp": -26.8,
+  "sd_cmp": 18.1,
+  "n_cmp": 139,
+  "sd_source": "printed",
+  "resp_ris": 107,
+  "resp_n_ris": 140,
+  "resp_cmp": 99,
+  "resp_n_cmp": 139,
+  "resp_def": "PANSS total reduced by more than 30%",
+  "harms": [
+   {
+    "term": "left for any reason",
+    "ev_ris": 17,
+    "n_ris": 140,
+    "ev_cmp": 24,
+    "n_cmp": 139
+   },
+   {
+    "term": "left because of side effects",
+    "ev_ris": 1,
+    "n_ris": 140,
+    "ev_cmp": 0,
+    "n_cmp": 139
+   },
+   {
+    "term": "left because of no effect",
+    "ev_ris": 7,
+    "n_ris": 140,
+    "ev_cmp": 10,
+    "n_cmp": 139
+   },
+   {
+    "term": "extrapyramidal symptoms",
+    "ev_ris": 34,
+    "n_ris": 140,
+    "ev_cmp": 35,
+    "n_cmp": 139
+   },
+   {
+    "term": "akathisia",
+    "ev_ris": 31,
+    "n_ris": 140,
+    "ev_cmp": 32,
+    "n_cmp": 139
+   },
+   {
+    "term": "antiparkinson medicine used",
+    "ev_ris": 70,
+    "n_ris": 140,
+    "ev_cmp": 70,
+    "n_cmp": 139
+   },
+   {
+    "term": "weight gain of 7% or more",
+    "ev_ris": 17,
+    "n_ris": 140,
+    "ev_cmp": 4,
+    "n_cmp": 139
+   },
+   {
+    "term": "raised prolactin",
+    "ev_ris": 30,
+    "n_ris": 140,
+    "ev_cmp": 5,
+    "n_cmp": 139
+   },
+   {
+    "term": "serious side effect",
+    "ev_ris": 0,
+    "n_ris": 140,
+    "ev_cmp": 0,
+    "n_cmp": 139
+   },
+   {
+    "term": "weight, kg",
+    "mean_ris": 1.6,
+    "sd_ris": 3.8,
+    "n_ris": 140,
+    "mean_cmp": 0.8,
+    "sd_cmp": 2.3,
+    "n_cmp": 139,
+    "kind": "change"
+   }
+  ],
+  "p_printed": "PANSS change p=0.1475; response p=0.323; weight p=0.0406; 7% gain p=0.0118",
+  "quote": "Table 3 (p116): PANSS total change aripiprazole -26.8 (18.1), risperidone -30.0 (17.7), p 0.1475. p115: responders 71% (n=99) and 76% (n=107). Table 2: withdrew 24 v 17; lack of efficacy 10 v 7; adverse events 0 v 1. Table 7: extrapyramidal syndrome 35 v 34, akathisia 32 v 31, hyperprolactinemia 5 v 30. p117: weight 0.8 +/- 2.3 v 1.6 +/- 3.8 kg; 7% gain 3% v 12%; anticholinergic 50% v 50%.",
+  "note": "My p .137 agrees with .1475. Weight p .034 agrees with .0406. Weight gain and anticholinergic counts are percentages x n; 17/140 v 4/139 gives p about .004 against the printed .0118, so the weight denominators were probably smaller (not printed). Raised prolactin is the reported adverse event hyperprolactinemia, not a laboratory threshold."
+ },
+ {
+  "id": "10.4088--jcp.v64n0205#0",
+  "found": "yes",
+  "outcome_used": "CMAI total aggression, least-squares mean change to endpoint (week 12 or last visit)",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "change",
+  "mean_ris": -7.5,
+  "sd_ris": 10.3,
+  "n_ris": 149,
+  "mean_cmp": -3.1,
+  "sd_cmp": 10.3,
+  "n_cmp": 152,
+  "sd_source": "from CI",
+  "resp_ris": 61,
+  "resp_n_ris": 150,
+  "resp_cmp": 28,
+  "resp_n_cmp": 153,
+  "resp_def": "CGI-C much or very much improved at endpoint, investigator",
+  "harms": [
+   {
+    "term": "left for any reason",
+    "ev_ris": 45,
+    "n_ris": 167,
+    "ev_cmp": 56,
+    "n_cmp": 170
+   },
+   {
+    "term": "left because of side effects",
+    "ev_ris": 22,
+    "n_ris": 167,
+    "ev_cmp": 14,
+    "n_cmp": 170
+   },
+   {
+    "term": "left because of no effect",
+    "ev_ris": 16,
+    "n_ris": 167,
+    "ev_cmp": 33,
+    "n_cmp": 170
+   },
+   {
+    "term": "somnolence",
+    "ev_ris": 61,
+    "n_ris": 167,
+    "ev_cmp": 43,
+    "n_cmp": 170
+   },
+   {
+    "term": "extrapyramidal symptoms",
+    "ev_ris": 39,
+    "n_ris": 167,
+    "ev_cmp": 27,
+    "n_cmp": 170
+   },
+   {
+    "term": "antiparkinson medicine used",
+    "ev_ris": 3,
+    "n_ris": 167,
+    "ev_cmp": 3,
+    "n_cmp": 170
+   },
+   {
+    "term": "stroke",
+    "ev_ris": 15,
+    "n_ris": 167,
+    "ev_cmp": 3,
+    "n_cmp": 170
+   },
+   {
+    "term": "death",
+    "ev_ris": 6,
+    "n_ris": 167,
+    "ev_cmp": 4,
+    "n_cmp": 170
+   },
+   {
+    "term": "serious side effect",
+    "ev_ris": 28,
+    "n_ris": 167,
+    "ev_cmp": 15,
+    "n_cmp": 170
+   }
+  ],
+  "p_printed": "CMAI p<.001; CGI-C overall p<.001",
+  "quote": "Table 2 (p140): total aggression placebo (N=152) -3.1, risperidone (N=149) -7.5, difference -4.4 (-6.75 to -2.07), <.001. Table 3: investigator very much/much improved 6+22 of 153 v 18+43 of 150. p138: 56 (32.9%) v 45 (26.9%) did not complete; insufficient response 19.4% v 9.6%; adverse events 8.2% v 13.2%. Table 4 (p141): somnolence 43 v 61; cerebrovascular adverse event 3 (1.8) v 15 (9.0). p141: EPS-like events 27 v 39; serious 15 v 28; died 4 v 6. p142: anti-EPS medication 3 v 3.",
+  "note": "SD from the CI of the ANCOVA difference (SE 1.19), so it is an adjusted SD, smaller than the raw one. Efficacy excludes one site (32 patients) for documentation faults; harms include it. 345 were randomised (173 v 172), 167 and 170 treated; 6 and 2 more left before the first dose. At week 12 itself the observed-case difference was p=.058. \"Stroke\" row is ANY cerebrovascular adverse event; the text says 5 risperidone patients had a stroke and 1 a TIA (serious events), and gives no stroke count for placebo. Counts of leavers by reason are percentages x n."
+ },
+ {
+  "id": "10.1016--j.jpsychires.2015.07.015#0",
+  "found": "yes",
+  "outcome_used": "PANSS total, change to end of treatment (8 weeks), ITT LOCF",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "change",
+  "mean_ris": -33.56,
+  "sd_ris": 16.89,
+  "n_ris": 133,
+  "mean_cmp": -30.59,
+  "sd_cmp": 18.53,
+  "n_cmp": 128,
+  "sd_source": "printed",
+  "resp_ris": null,
+  "resp_n_ris": null,
+  "resp_cmp": null,
+  "resp_n_cmp": null,
+  "resp_def": "not reported",
+  "harms": [
+   {
+    "term": "left for any reason",
+    "ev_ris": 22,
+    "n_ris": 136,
+    "ev_cmp": 35,
+    "n_cmp": 131
+   },
+   {
+    "term": "left because of side effects",
+    "ev_ris": 4,
+    "n_ris": 134,
+    "ev_cmp": 6,
+    "n_cmp": 130
+   },
+   {
+    "term": "left because of no effect",
+    "ev_ris": 1,
+    "n_ris": 136,
+    "ev_cmp": 6,
+    "n_cmp": 131
+   },
+   {
+    "term": "extrapyramidal symptoms",
+    "ev_ris": 44,
+    "n_ris": 134,
+    "ev_cmp": 73,
+    "n_cmp": 130
+   },
+   {
+    "term": "weight gain of 7% or more",
+    "ev_ris": 28,
+    "n_ris": 129,
+    "ev_cmp": 17,
+    "n_cmp": 123
+   },
+   {
+    "term": "raised prolactin",
+    "ev_ris": 90,
+    "n_ris": 134,
+    "ev_cmp": 68,
+    "n_cmp": 130
+   },
+   {
+    "term": "death",
+    "ev_ris": 0,
+    "n_ris": 134,
+    "ev_cmp": 0,
+    "n_cmp": 130
+   },
+   {
+    "term": "serious side effect",
+    "ev_ris": 3,
+    "n_ris": 134,
+    "ev_cmp": 1,
+    "n_cmp": 130
+   }
+  ],
+  "p_printed": "none printed for the difference; LS mean difference 3.69 (95% CI -0.36 to 7.75)",
+  "quote": "Table 2 (ms p27): ITT end minus baseline blonanserin (N=128) -30.59 (18.53), risperidone (N=133) -33.56 (16.89). p12: discontinuation 35/131 v 22/136; lack of efficacy 6 v 1. p15: 6 (4.62%) v 4 (2.99%) discontinued because of adverse events; \"Severe AEs\" 1 v 3; no deaths. p16: extrapyramidal TEAEs 56.15% v 32.84%; 7% weight gain 13.82% v 21.71%. Table 5: serum prolactin increase 68 v 90; extrapyramidal disorders 63 v 39.",
+  "note": "My p .18; the printed CI implies p about .07 because of adjustment. Paper contradicts itself on leaving for side effects: p12 says 5 risperidone v 4 blonanserin, p15 says 4 v 6 (with matching percentages, used here). Leavers: text 22 and 35 of those randomised, flow chart 21 and 33 of those treated. EPS counts are all extrapyramidal TEAEs (from percentages); the single term extrapyramidal disorder is 39 v 63. Weight gain: percentages fit only 28/129 and 17/123. \"Severe\" AEs look like serious ones. Raised prolactin is an adverse event the investigators linked to the drug."
+ },
+ {
+  "id": "10.1016--s0893-133x(02)00375-5#0",
+  "found": "yes",
+  "outcome_used": "PANSS total, change to 6 months, LOCF, \"maintenance\" population",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "change",
+  "mean_ris": -31.4,
+  "sd_ris": 21.0,
+  "n_ris": 123,
+  "mean_cmp": -32.2,
+  "sd_cmp": 23.9,
+  "n_cmp": 121,
+  "sd_source": "printed",
+  "resp_ris": 64,
+  "resp_n_ris": 158,
+  "resp_cmp": 79,
+  "resp_n_cmp": 152,
+  "resp_def": "PANSS total down 50% or more; early leavers counted as failures (all randomised)",
+  "harms": [
+   {
+    "term": "left for any reason",
+    "ev_ris": 69,
+    "n_ris": 158,
+    "ev_cmp": 54,
+    "n_cmp": 152
+   },
+   {
+    "term": "left because of side effects",
+    "ev_ris": 20,
+    "n_ris": 158,
+    "ev_cmp": 21,
+    "n_cmp": 152
+   },
+   {
+    "term": "left because of no effect",
+    "ev_ris": 18,
+    "n_ris": 158,
+    "ev_cmp": 11,
+    "n_cmp": 152
+   },
+   {
+    "term": "somnolence",
+    "ev_ris": 12,
+    "n_ris": 158,
+    "ev_cmp": 8,
+    "n_cmp": 152
+   },
+   {
+    "term": "extrapyramidal symptoms",
+    "ev_ris": 27,
+    "n_ris": 158,
+    "ev_cmp": 18,
+    "n_cmp": 152
+   },
+   {
+    "term": "antiparkinson medicine used",
+    "ev_ris": 47,
+    "n_ris": 158,
+    "ev_cmp": 36,
+    "n_cmp": 152
+   },
+   {
+    "term": "weight gain of 7% or more",
+    "ev_ris": 32,
+    "n_ris": 95,
+    "ev_cmp": 18,
+    "n_cmp": 100
+   }
+  ],
+  "p_printed": "no superiority p for PANSS; 95% CI of the difference (risperidone minus amisulpride) -6.5 to 4.9; 50% response p=.036; leaving p=.143",
+  "quote": "Table 3 (p1076): PANSS total change amisulpride (n=121) 32.2 (23.9), risperidone (n=123) 31.4 (21.0). Table 4 (p1077): 50% 79 / 65.3 v 64 / 52.0, p 0.036. Table 2: withdrawals 54 v 69; lack of efficacy 11 v 18; adverse event 21 v 20. Table 5: extrapyramidal disorder 18 v 27; somnolence 8 v 12. p1077: antiparkinsonian 36/152 v 47/158; 7% weight gain 18% (18/100) v 34% (32/95).",
+  "note": "The means leave out everyone treated under two months (310 randomised, 244 analysed), so they flatter both drugs. The paper prints improvements as positive numbers; signs turned here. Response was printed on 121 and 123 (p .036, reproduced); on all randomised it is 40.5% v 52.0%. EPS row is \"extrapyramidal disorder not otherwise specified\"; hyperkinesia is listed apart (22 risperidone v 29 amisulpride). Weight gain is observed cases only."
+ },
+ {
+  "id": "10.1176--appi.ajp.2008.08050756#1",
+  "found": "yes",
+  "outcome_used": "PANSS total, change to week 8, LOCF",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "change",
+  "mean_ris": -23.7,
+  "sd_ris": 25.5,
+  "n_ris": 41,
+  "mean_cmp": -26.6,
+  "sd_cmp": 17.8,
+  "n_cmp": 35,
+  "sd_source": "printed",
+  "resp_ris": 19,
+  "resp_n_ris": 41,
+  "resp_cmp": 12,
+  "resp_n_cmp": 35,
+  "resp_def": "completed 8 weeks, CGI-I 1 or 2 and PANSS down 20% or more",
+  "harms": [
+   {
+    "term": "left for any reason",
+    "ev_ris": 13,
+    "n_ris": 41,
+    "ev_cmp": 18,
+    "n_cmp": 35
+   },
+   {
+    "term": "left because of side effects",
+    "ev_ris": 5,
+    "n_ris": 41,
+    "ev_cmp": 6,
+    "n_cmp": 35
+   },
+   {
+    "term": "left because of no effect",
+    "ev_ris": 4,
+    "n_ris": 41,
+    "ev_cmp": 3,
+    "n_cmp": 35
+   },
+   {
+    "term": "antiparkinson medicine used",
+    "ev_ris": 14,
+    "n_ris": 41,
+    "ev_cmp": 5,
+    "n_cmp": 35
+   },
+   {
+    "term": "weight, kg",
+    "mean_ris": 3.6,
+    "sd_ris": 4.0,
+    "n_ris": 41,
+    "mean_cmp": 6.1,
+    "sd_cmp": 3.6,
+    "n_cmp": 35,
+    "kind": "change"
+   },
+   {
+    "term": "prolactin, ng/mL",
+    "mean_ris": 19.5,
+    "sd_ris": 21.5,
+    "n_ris": 41,
+    "mean_cmp": -1.5,
+    "sd_cmp": 20.2,
+    "n_cmp": 35,
+    "kind": "change"
+   }
+  ],
+  "p_printed": "PANSS and response: not significant (three groups); weight F=25.61 p<0.0001; prolactin F=13.71 p<0.0001",
+  "quote": "Table 2: PANSS total change olanzapine (N=35) -26.6 (17.8), risperidone (N=41) -23.7 (25.5), O vs R -14.5 to 8.7. Response 12 (34%) v 19 (46%). Weight 6.1 (3.6) v 3.6 (4.0). Prolactin -1.5 (20.2) v 19.5 (21.5). Figure 1 (p1424): did not complete 18 v 13; adverse effects 6 v 5; inadequate efficacy 3 v 4. Text: benztropine 14% on olanzapine, 34% on risperidone.",
+  "note": "My p .57 for PANSS, agrees with NS. SDs fit the printed one-sample t (risperidone n about 41, olanzapine about 33 for PANSS). n are those treated (one more per arm randomised, left before treatment). Olanzapine arm was stopped early for weight gain. Benztropine counts from percentages. n for prolactin not printed: the printed CIs suggest about 33 risperidone and 25 olanzapine. The PDF misprints the olanzapine PANSS CI upper limit as -0.3 (XML -20.3)."
+ },
+ {
+  "id": "10.1017--s1461145703003730#0",
+  "found": "yes",
+  "outcome_used": "Y-BOCS total, change to week 8, ITT LOCF",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "change",
+  "mean_ris": -6.1,
+  "sd_ris": 8.18,
+  "n_ris": 10,
+  "mean_cmp": -1.33,
+  "sd_cmp": 3.14,
+  "n_cmp": 6,
+  "sd_source": "printed",
+  "resp_ris": 4,
+  "resp_n_ris": 10,
+  "resp_cmp": 0,
+  "resp_n_cmp": 6,
+  "resp_def": "CGI-I 1 or 2 plus Y-BOCS total down 25% or more",
+  "harms": [
+   {
+    "term": "left for any reason",
+    "ev_ris": 1,
+    "n_ris": 10,
+    "ev_cmp": 2,
+    "n_cmp": 6
+   },
+   {
+    "term": "left because of side effects",
+    "ev_ris": 0,
+    "n_ris": 10,
+    "ev_cmp": 0,
+    "n_cmp": 6
+   },
+   {
+    "term": "left because of no effect",
+    "ev_ris": 1,
+    "n_ris": 10,
+    "ev_cmp": 2,
+    "n_cmp": 6
+   },
+   {
+    "term": "somnolence",
+    "ev_ris": 3,
+    "n_ris": 10,
+    "ev_cmp": 0,
+    "n_cmp": 6
+   },
+   {
+    "term": "extrapyramidal symptoms",
+    "ev_ris": 0,
+    "n_ris": 10,
+    "ev_cmp": 0,
+    "n_cmp": 6
+   }
+  ],
+  "p_printed": "t=1.35, d.f.=14, p=0.198; response p=0.115",
+  "quote": "Table 1 (p399): Mean Y-BOCS total reduction 6.10 (8.18) v 1.33 (3.14); endpoint 23.10 (8.33) v 28.00 (7.31). Text: 3 dropouts, 1 on risperidone and 2 on placebo, all due to unsatisfactory clinical response; sedation (n=3); \"no EPS were reported or observed\".",
+  "note": "My t 1.35, p .197, agrees. The printed response p .115 is one-sided; two-sided Fisher is .23. The placebo endpoint SD 7.31 cannot be right with baseline SD 2.80 and change SD 3.14 (largest possible 5.94); use the change scores, which reproduce the t. Placebo sedation 0 because its two side-effect cases were dry mouth and sexual dysfunction."
+ },
+ {
+  "id": "10.1002--gps.504#0",
+  "found": "yes",
+  "outcome_used": "CMAI total at week 12, completers",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "endpoint",
+  "mean_ris": 40.8,
+  "sd_ris": 16.9,
+  "n_ris": 27,
+  "mean_cmp": 36.3,
+  "sd_cmp": 10.4,
+  "n_cmp": 28,
+  "sd_source": "printed",
+  "resp_ris": null,
+  "resp_n_ris": null,
+  "resp_cmp": null,
+  "resp_n_cmp": null,
+  "resp_def": "not reported",
+  "harms": [
+   {
+    "term": "left for any reason",
+    "ev_ris": 2,
+    "n_ris": 29,
+    "ev_cmp": 1,
+    "n_cmp": 29
+   },
+   {
+    "term": "left because of side effects",
+    "ev_ris": 1,
+    "n_ris": 29,
+    "ev_cmp": 1,
+    "n_cmp": 29
+   },
+   {
+    "term": "left because of no effect",
+    "ev_ris": 1,
+    "n_ris": 29,
+    "ev_cmp": 0,
+    "n_cmp": 29
+   },
+   {
+    "term": "somnolence",
+    "ev_ris": 0,
+    "n_ris": 29,
+    "ev_cmp": 3,
+    "n_cmp": 29
+   },
+   {
+    "term": "antiparkinson medicine used",
+    "ev_ris": 0,
+    "n_ris": 29,
+    "ev_cmp": 2,
+    "n_cmp": 29
+   }
+  ],
+  "p_printed": "p=0.95 between groups (repeated measures ANOVA)",
+  "quote": "Tables 2 and 3 (p1159): CMAI total haloperidol (n=28) 46.4 +/- 10.5 to 36.3 +/- 10.4; risperidone (n=27) 48.9 +/- 14.5 to 40.8 +/- 16.9. Text: decrease of 10.0 and 8.1 (p<0.001 and p=0.002). p1161: three on haloperidol had daytime sleepiness; dropouts: haloperidol 1 for somnolence, risperidone 1 lack of efficacy, 1 fracture of neck of femur. Two on haloperidol used benzhexol.",
+  "note": "Completers only. Baselines differ by 2.5 points, so the changes (-8.1 v -10.0/10.1) are fairer than the endpoints; no change SD printed (risperidone about 12.3 from its paired p .002; haloperidol only p<.001). My p from endpoints .24, printed ANOVA p .95 tests something else. The risperidone dropout for side effects was a hip fracture the investigator put down to surroundings. Risperidone 0 for sleepiness and benzhexol because none is mentioned. Unclear whether the somnolence dropout is among the three sleepy patients."
+ },
+ {
+  "id": "10.1176--appi.ajp.162.1.130#0",
+  "found": "partly",
+  "outcome_used": "BPRS total (18 items, 1-7) at week 12",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "endpoint",
+  "mean_ris": 42.7,
+  "sd_ris": 9.2,
+  "n_ris": 20,
+  "mean_cmp": 44.7,
+  "sd_cmp": 13.3,
+  "n_cmp": 20,
+  "sd_source": "baseline SD",
+  "resp_ris": 7,
+  "resp_n_ris": 20,
+  "resp_cmp": 2,
+  "resp_n_cmp": 20,
+  "resp_def": "BPRS total down 20% or more",
+  "harms": [
+   {
+    "term": "left for any reason",
+    "ev_ris": 0,
+    "n_ris": 20,
+    "ev_cmp": 0,
+    "n_cmp": 20
+   },
+   {
+    "term": "left because of side effects",
+    "ev_ris": 0,
+    "n_ris": 20,
+    "ev_cmp": 0,
+    "n_cmp": 20
+   },
+   {
+    "term": "left because of no effect",
+    "ev_ris": 0,
+    "n_ris": 20,
+    "ev_cmp": 0,
+    "n_cmp": 20
+   }
+  ],
+  "p_printed": "group-by-time F=3.73, df 2,76, p<0.04; ANCOVA F=3.15, df 2,74, p<0.05; response p<0.01",
+  "quote": "Text p132: response seven (35%) of 20 v two (10%) of 20 (chi2=25, df=1, p<0.01). \"All patients completed 12 weeks\". Table 1: baseline BPRS 48.8 (9.2) v 47.1 (13.3). Figure 1 (p133): week 12 about 42.7 v 44.7.",
+  "note": "Week 12 means read from figure; no SD at week 12, baseline SDs put in instead. Changes: about -6.1 v -2.4 from baseline. The printed response test is wrong: 7/20 v 2/20 gives chi-square 3.58, p .058 (Fisher .13), not 25 and p<.01. With baseline SDs the endpoint difference has p .58; the trial claims come from change over time. Risperidone group had a higher clozapine dose (529 v 403 mg)."
+ },
+ {
+  "id": "10.1093--oxfordjournals.schbul.a033413#0",
+  "found": "yes",
+  "outcome_used": "PANSS total, change to endpoint (6 weeks, last observation)",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "change",
+  "mean_ris": -30.9,
+  "sd_ris": 24.7,
+  "n_ris": 98,
+  "mean_cmp": -29.3,
+  "sd_cmp": 24.7,
+  "n_cmp": 84,
+  "sd_source": "from SE",
+  "resp_ris": 62,
+  "resp_n_ris": 99,
+  "resp_cmp": 47,
+  "resp_n_cmp": 84,
+  "resp_def": "PANSS total reduced by 50% or more",
+  "harms": [
+   {
+    "term": "left for any reason",
+    "ev_ris": 20,
+    "n_ris": 99,
+    "ev_cmp": 26,
+    "n_cmp": 84
+   },
+   {
+    "term": "left because of side effects",
+    "ev_ris": 6,
+    "n_ris": 99,
+    "ev_cmp": 15,
+    "n_cmp": 84
+   },
+   {
+    "term": "antiparkinson medicine used",
+    "ev_ris": 50,
+    "n_ris": 99,
+    "ev_cmp": 63,
+    "n_cmp": 84
+   }
+  ],
+  "p_printed": "PANSS p=0.412; response p=0.19; leaving for adverse events p=0.02; antiparkinson p<0.001",
+  "quote": "Table 2 (p724): PANSS total change R (n=98) -30.9 +/- 2.5 (SEM), CI -35.8 to -26.0; H (n=84) -29.3 +/- 2.7, CI -34.7 to -23.9; p 0.412. p723: 63 v 56 percent improved; completed 79 and 58; adverse events 6 (8%) v 15 (26%); antiparkinsonian 75% v 50% (haloperidol v risperidone).",
+  "note": "SEM confirmed by the printed CIs. My p .66, printed .412 is from an ANOVA with country. Response and antiparkinson counts are percentages x n (62 also fits 98). The paper's 8% and 26% leaving for adverse events use COMPLETERS (79, 58) as denominator; on all randomised it is 6.1% v 17.9%, Fisher p .019, which matches the printed .02. Antiparkinson use by dose group (25% and 40% on risperidone, 46% and 53% on haloperidol, p727) does not add up to the overall 50% and 75%."
+ },
+ {
+  "id": "10.1016--j.psychres.2007.02.014#0",
+  "found": "yes",
+  "outcome_used": "PANSS total at week 6, adjusted for baseline",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": "endpoint",
+  "mean_ris": 72.1,
+  "sd_ris": 6.2,
+  "n_ris": 20,
+  "mean_cmp": 71.5,
+  "sd_cmp": 6.2,
+  "n_cmp": 16,
+  "sd_source": "printed",
+  "resp_ris": null,
+  "resp_n_ris": null,
+  "resp_cmp": null,
+  "resp_n_cmp": null,
+  "resp_def": "not reported",
+  "harms": [
+   {
+    "term": "prolactin, ng/mL",
+    "mean_ris": 44.8,
+    "sd_ris": 36.5,
+    "n_ris": null,
+    "mean_cmp": 9.7,
+    "sd_cmp": 7.2,
+    "n_cmp": null,
+    "kind": "endpoint"
+   }
+  ],
+  "p_printed": "PANSS p=0.78; prolactin F=13.3, df 1,29, p=0.001",
+  "quote": "p117-118 and Table 1: PANSS total week 6 risperidone M=72.1, S.D.=6.2; quetiapine M=71.5, S.D.=6.2 (baseline controlled, F=0.07, df=2,32, P=0.78). Prolactin week 6 44.8 (36.5) v 9.7 (7.2).",
+  "note": "All patients had sexual side effects on risperidone and either stayed on it or switched, so this is a switch trial with 22 v 20 randomised. The PANSS means are baseline-adjusted and the SD 6.2 is an adjusted SD, about half the baseline SD (12.2): it would double a standardised effect. Raw baselines 78.2 v 74.1. n 20 and 16 are the printed week 6 numbers for the ASEX; n for PANSS by group is not printed (df suggest 35 in all) nor for prolactin (df suggest about 31 in all). My p .77 agrees. Baseline prolactin 34.9 (28.6) v 27.1 (21.6)."
+ },
+ {
+  "id": "10.1176--appi.ajp.162.7.1361#0",
+  "found": "yes",
+  "outcome_used": "relapse within 8 weeks of the randomised discontinuation phase",
+  "same_as_task": true,
+  "better": "lower",
+  "kind": null,
+  "mean_ris": null,
+  "sd_ris": null,
+  "n_ris": null,
+  "mean_cmp": null,
+  "sd_cmp": null,
+  "n_cmp": null,
+  "sd_source": "none",
+  "resp_ris": 2,
+  "resp_n_ris": 16,
+  "resp_cmp": 10,
+  "resp_n_cmp": 16,
+  "resp_def": "RELAPSE: ABC irritability up 25% and CGI much worse or very much worse for at least 2 consecutive weeks",
+  "p_printed": "Yates's corrected chi-square 6.53, df=1, p=0.01; log rank 6.89, p=0.009",
+  "quote": "p1365: \"The relapse rate after 32 subjects completed this phase was significantly higher in the placebo-treated group (62.5%, N=10) than in the group receiving continued risperidone (12.5%, N=2)\". Figure 2: Placebo (N=16), Risperidone (N=16).",
+  "note": "Counts are relapses (fewer is better). My Yates chi-square 6.53, p .011, agrees. 38 entered the phase but only 32 are analysed: it was stopped at a planned interim look, with 4 still in it; the other 2 are not explained and the arm of all 6 is not given. Placebo was a taper over 3 weeks. Stopping early tends to enlarge the effect."
+ }
+]

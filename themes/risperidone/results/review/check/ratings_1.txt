@@ -1,0 +1,14 @@
+10.1590--s1516-44462003000400007	rct active	Relapse in patients with schizophrenia: a comparison between risperidone and haloperidol.
+10.1055--s-2006-946703	rct active	A comparative efficacy and safety study of long-acting risperidone injection and risperidone oral tablets amon
+10.1097--yic.0b013e3280119ddb	secondary report	Efficacy and safety of risperidone long-acting injectable in stable psychotic patients previously treated with
+10.2174--157488611794480070	secondary report	Are the long-acting intramuscular formulations of risperidone or paliperidone palmitate associated with post-i
+10.1007--s00213-006-0611-0	pharmacology	Occupancy of dopamine D(1), D (2) and serotonin (2A) receptors in schizophrenic patients treated with flupenti
+10.3389--fpsyt.2023.1093030	cohort	Striatum-related spontaneous coactivation patterns predict treatment response on positive symptoms of drug-nai
+10.4088--jcp.13m08351	rct active	Clozapine and risperidone in moderately refractory schizophrenia: a 6-month randomized double-blind comparison
+10.3389--fphar.2020.565074	cross-sectional	Risperidone-Induced Obesity in Children and Adolescents With Autism Spectrum Disorder: Genetic and Clinical Ri
+10.1016--j.jad.2016.03.043	cohort	Comparative effectiveness of long-acting injectable risperidone vs. long-acting injectable first-generation an
+10.1097--00004850-200505000-00009	cohort	Naturalistic observation on the hepatic enzyme changes in patients treated with either risperidone or olanzapi
+10.1017--s1461145704004389	open trial	Effects of dopamine D2 receptor Ser311Cys polymorphism and clinical factors on risperidone efficacy for positi
+10.1016--j.psychres.2012.07.005	rct active	One-year, randomized, open trial comparing olanzapine, quetiapine, risperidone and ziprasidone effectiveness i
+10.1016--j.jpsychires.2015.07.015	rct active	Comparative study of the efficacy and safety between blonanserin and risperidone for the treatment of schizoph
+10.1186--s12967-023-04272-7	rct other	Efficacy of low-dose risperidone in combination with sertraline in first-episode drug-naïve patients with schi

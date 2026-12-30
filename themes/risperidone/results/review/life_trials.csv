@@ -1,0 +1,19 @@
+rater,trial,condition,instrument,g,v,n
+patients or parents,Nasser 2016 RBP-7000 (NCT02109562),schizophrenia,EQ-5D-5L VAS,0.187,0.013,337.0
+patients or parents,RISE (Kane 2024),"schizophrenia, stopping trial",SQLS,0.386,0.008,543.0
+patients or parents,Correll 2020 PRISMA-3 (Litman 2023),schizophrenia,SWN-20,0.18,0.01,433.0
+clinicians,Correll 2020 PRISMA-3 (Litman 2023),schizophrenia,PSP,0.462,0.011,433.0
+patients or parents,Krystal 2011 VA CSP 504,PTSD,SF-36V mental component,0.032,0.015,267.0
+patients or parents,Simpson 2013 (NCT00389493),OCD,QLESQ-SF,-0.495,0.093,49.0
+patients or parents,Stone 2012 Changsha study,prodrome or high risk,"Social Adjustment Scale, self-rated",0.456,0.115,36.0
+patients or parents,Sheehan 2009,anxiety,Sheehan Disability Scale,-0.186,0.039,102.0
+patients or parents,Mahmoud 2007 (NCT00095134),depression,Q-LES-Q,0.468,0.02,202.0
+patients or parents,Deb 2020,other:aggression after brain injury,EQ-5D-5L VAS,-0.065,0.343,12.0
+patients or parents,Schneider 2006 CATIE-AD (NCT00015548),dementia,Alzheimer Disease Related Quality of Life,-0.138,0.052,80.0
+clinicians,Stone 2012 Changsha study,prodrome or high risk,Global Assessment of Functioning,-0.404,0.115,36.0
+clinicians,Smulevich 2005,mania,Global Assessment Scale,0.459,0.015,277.0
+clinicians,Haas 2009 RIS-SCH-302,"schizophrenia, youth",CGAS,0.606,0.031,151.0
+clinicians,Dion 2002,Tourette and tics,Global Assessment of Functioning,0.592,0.091,46.0
+clinicians,Hirschfeld 2004 RIS-USA-239,mania,Global Assessment Scale,0.506,0.017,245.0
+clinicians,Reyes 2006,disruptive behaviour,Children's Global Assessment Scale,0.497,0.012,335.0
+clinicians,Nagaraj 2006,autism,Children's Global Assessment Scale,0.649,0.108,39.0

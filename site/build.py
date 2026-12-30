@@ -1,10 +1,10 @@
 """Builds the website in docs/. Run: .venv/bin/python site/build.py
-One folder per medicine (prozac/, clonazepam/), each with its words in pages/*.html and conditions.py and its numbers filled in by its build.py. common.py and layout.html are shared.
+One folder per medicine (prozac/, clonazepam/, risperidone/), each with its words in pages/*.html and conditions.py and its numbers filled in by its build.py. common.py and layout.html are shared.
 To add a medicine: copy the folder that is closest, point its build.py at the new results, and add it to MEDICINES below. The menu, the front page and the footer pick it up; write its card in home.html."""
 import json, re, shutil
 from common import OUT, S, e, key, num, write
-import prozac.build, clonazepam.build
-MEDICINES = [prozac.build.SITE, clonazepam.build.SITE]
+import prozac.build, clonazepam.build, risperidone.build
+MEDICINES = [prozac.build.SITE, clonazepam.build.SITE, risperidone.build.SITE]
 
 for p in OUT.iterdir():
     if p.name != '.nojekyll': shutil.rmtree(p) if p.is_dir() else p.unlink()

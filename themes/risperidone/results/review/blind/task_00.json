@@ -1,0 +1,290 @@
+[
+ {
+  "id": "10.1176--ajp.2006.163.4.600#4",
+  "paper": "10.1176--ajp.2006.163.4.600",
+  "trial": "McEvoy 2006 CATIE phase 2E",
+  "comparison": "risperidone (mean 4.8) v olanzapine (mean 23.4 mg)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "13",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "weight gain of 7% or more",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1176--ajp.2006.163.4.600#5",
+  "paper": "10.1176--ajp.2006.163.4.600",
+  "trial": "McEvoy 2006 CATIE phase 2E",
+  "comparison": "risperidone (mean 4.8) v quetiapine (mean 643 mg)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "13",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "weight gain of 7% or more",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1176--ajp.2006.163.4.600#3",
+  "paper": "10.1176--ajp.2006.163.4.600",
+  "trial": "McEvoy 2006 CATIE phase 2E",
+  "comparison": "risperidone (mean 4.8) v clozapine (mean 332 mg)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "13",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "weight gain of 7% or more",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1097--yic.0b013e32835281ef#0",
+  "paper": "10.1097--yic.0b013e32835281ef",
+  "trial": "Citrome 2012 (NCT00641745)",
+  "comparison": "risperidone (4.3 (mean; 2-6)) v lurasidone (84.7 mg (mean; 40-120))",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "52",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "antiparkinson medicine used",
+   "weight gain of 7% or more",
+   "raised prolactin",
+   "serious side effect",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1016--s0140-6736(17)30060-0#0",
+  "paper": "10.1016--s0140-6736(17)30060-0",
+  "trial": "Nemeth 2017 RGH-188-005",
+  "comparison": "risperidone (3.8) v cariprazine (4.2 mg/d)",
+  "outcome": "PANSS negative factor score",
+  "scale_or_response": "20% or more fall in the score",
+  "weeks": "26",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "antiparkinson medicine used",
+   "death",
+   "serious side effect",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1176--appi.ajp.160.6.1125#0",
+  "paper": "10.1176--appi.ajp.160.6.1125",
+  "trial": "Kane 2003 RIS-USA-121",
+  "comparison": "risperidone (25 and 50 mg every 2 weeks) v placebo",
+  "outcome": "PANSS total",
+  "scale_or_response": "20% or more fall in PANSS total",
+  "weeks": "12",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "antiparkinson medicine used",
+   "death",
+   "serious side effect"
+  ]
+ },
+ {
+  "id": "10.1097--jcp.0000000000002152#0",
+  "paper": "10.1097--jcp.0000000000002152",
+  "trial": "Mukai 2026 MK-8189 phase 2b (NCT04624243, P008MK8189)",
+  "comparison": "risperidone (6) v placebo",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "6",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "death",
+   "serious side effect",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1111--pcn.12965#0",
+  "paper": "10.1111--pcn.12965",
+  "trial": "Feng 2020 (NCT02002832)",
+  "comparison": "risperidone (2-6) v lurasidone (40-80)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "6",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "raised prolactin",
+   "death",
+   "serious side effect"
+  ]
+ },
+ {
+  "id": "10.1097--01.wnf.0000172993.89879.0f#1",
+  "paper": "10.1097--01.wnf.0000172993.89879.0f",
+  "trial": "Conley 2005 (risperidone, quetiapine, fluphenazine)",
+  "comparison": "risperidone (4) v quetiapine (400 mg)",
+  "outcome": "BPRS total",
+  "scale_or_response": "BPRS fall of 20%",
+  "weeks": "12",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "somnolence",
+   "antiparkinson medicine used",
+   "increased appetite",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1097--00004714-200202000-00006#0",
+  "paper": "10.1097--00004714-200202000-00006",
+  "trial": "Dion 2002",
+  "comparison": "risperidone (2.5) v placebo",
+  "outcome": "TSSS Global Severity",
+  "scale_or_response": "at least 1 point better on TSSS Global Severity (primary)",
+  "weeks": "8",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "antiparkinson medicine used"
+  ]
+ },
+ {
+  "id": "10.1001--jama.2011.1080#0",
+  "paper": "10.1001--jama.2011.1080",
+  "trial": "Krystal 2011 VA CSP 504",
+  "comparison": "risperidone (2.74 mean, up to 4) v placebo",
+  "outcome": "CAPS total",
+  "scale_or_response": "remission, CAPS <20: 5% v 4%, counts not given",
+  "weeks": "24",
+  "design": "rct add-on",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "somnolence",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1002--hsr2.1531#0",
+  "paper": "10.1002--hsr2.1531",
+  "trial": "Khorshidian 2023 (IRCT20200614047761N1)",
+  "comparison": "risperidone (4) v aripiprazole (20 mg)",
+  "outcome": "Y-BOCS",
+  "scale_or_response": "",
+  "weeks": "12",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "increased appetite"
+  ]
+ },
+ {
+  "id": "10.1016--j.eurpsy.2008.10.005#0",
+  "paper": "10.1016--j.eurpsy.2008.10.005",
+  "trial": "Riedel 2009 (Amielderly Study Group)",
+  "comparison": "risperidone (1-4 (mean 1.9)) v amisulpride (100-400 (mean 198))",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS total down 20% or more",
+  "weeks": "6",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "death",
+   "serious side effect"
+  ]
+ },
+ {
+  "id": "10.1016--s0006-3223(98)00199-1#0",
+  "paper": "10.1016--s0006-3223(98)00199-1",
+  "trial": "See 1999",
+  "comparison": "risperidone (4-6) v haloperidol (15-30)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "5",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "antiparkinson medicine used"
+  ]
+ },
+ {
+  "id": "10.1038--mp.2015.158#0",
+  "paper": "10.1038--mp.2015.158",
+  "trial": "Yatham 2016 CANMAT",
+  "comparison": "risperidone (1-6, mean 2.45) v placebo",
+  "outcome": "relapse, any mood episode",
+  "scale_or_response": "relapse into any mood episode",
+  "weeks": "52",
+  "design": "rct discontinuation",
+  "arms_note": ""
+ },
+ {
+  "id": "10.1186--s12888-016-0883-9#0",
+  "paper": "10.1186--s12888-016-0883-9",
+  "trial": "Takekita 2016 (Kansai Medical University, UMIN000014470)",
+  "comparison": "risperidone (up to 50 mg every 2 weeks) v paliperidone palmitate (up to 150 mg every 4 weeks)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "24",
+  "design": "rct active",
+  "arms_note": ""
+ }
+]

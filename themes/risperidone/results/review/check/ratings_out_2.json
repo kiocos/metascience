@@ -1,0 +1,156 @@
+[
+ {
+  "paper": "10.1177--0269881119885918",
+  "supported": "yes",
+  "why_supported": "Over 4 years olanzapine gained 5.1 kg in both sexes against 1.6 kg (women) and 2.5 kg (men) on risperidone, with separate intervals in the first 6 weeks. The dose effect is clear for olanzapine and quetiapine, imprecise for risperidone (high-dose women n=316).",
+  "validity": "usable with limits",
+  "why_validity": "Very large routine-care cohort with weight before treatment as its own control, but weights were recorded irregularly, the drugs were not compared with adjustment for illness, and stopping treatment was ignored.",
+  "funding": "public or charity",
+  "q_tool": "ROBINS-I",
+  "q_overall": "serious",
+  "main_problem": "confounding"
+ },
+ {
+  "paper": "10.1002--hup.1104",
+  "supported": "partly",
+  "why_supported": "PANSS and CGI fell and weight rose 4.8 kg, but in 25 patients without a control group, of whom only 13 finished; efficacy cannot be concluded, the metabolic warning is plausible.",
+  "validity": "not reliable",
+  "why_validity": "Uncontrolled open study of 25 people with 48% dropout, so improvement cannot be separated from time, extra contact and selective loss.",
+  "funding": "maker",
+  "q_tool": "ROBINS-I",
+  "q_overall": "critical",
+  "main_problem": "before-after only"
+ },
+ {
+  "paper": "10.1089--cap.2015.0024",
+  "supported": "partly",
+  "why_supported": "Current use RR 3.91 (2.01 to 7.62) supports an association, but it rests on 12 currently exposed cases and the codes also include breast mass, atrophy and ptosis; there is no comparison with other antipsychotics.",
+  "validity": "usable with limits",
+  "why_validity": "Large matched nested case-control study in line with the known prolactin effect, but few exposed cases, a loose case definition and no adjustment for psychiatric illness or other drugs.",
+  "funding": "not stated",
+  "q_tool": "ROBINS-I",
+  "q_overall": "serious",
+  "main_problem": "confounding"
+ },
+ {
+  "paper": "10.1159--000362204",
+  "supported": "partly",
+  "why_supported": "Risperidone was better by 4.3 CMAI points at week 12 with LOCF (p=0.01), but not in observed cases (p=0.16), with multiple imputation (p=0.18) or bootstrap (p about 0.07).",
+  "validity": "usable with limits",
+  "why_validity": "Randomised with little dropout and all sensitivity analyses shown, but open to patients and caregivers, without placebo, and the difference depends on the handling of 9 dropouts.",
+  "funding": "mixed",
+  "q_tool": "RoB2",
+  "q_overall": "high",
+  "main_problem": "other:open treatment and result depends on the missing-data method"
+ },
+ {
+  "paper": "10.1097--00004850-200307000-00005",
+  "supported": "partly",
+  "why_supported": "YMRS fell 17.7 points by week 3 and 90% responded by week 12, but everybody also took mood stabilisers and there was no control group; the direction agrees with controlled trials, the size cannot be credited to risperidone.",
+  "validity": "not reliable",
+  "why_validity": "Open single-arm study with 28% dropout in an illness that remits by itself, so it cannot show efficacy; the weight gain (2.3 kg, 21% gained over 7%) is descriptive only.",
+  "funding": "maker",
+  "q_tool": "ROBINS-I",
+  "q_overall": "critical",
+  "main_problem": "no control group"
+ },
+ {
+  "paper": "10.1016--j.schres.2014.02.015",
+  "supported": "partly",
+  "why_supported": "No difference between 50 and 100 mg is well shown (PANSS difference 1.1, SE 2.0, at 24 weeks), but the claim that both doses work in resistant illness, comparably to clozapine, rests on before-after change without a control.",
+  "validity": "usable with limits",
+  "why_validity": "Registered double-blind trial with equal retention in both arms (about 71%), sound for the dose comparison, not for efficacy as there was no placebo or active comparator.",
+  "funding": "maker",
+  "q_tool": "RoB2",
+  "q_overall": "some",
+  "main_problem": "no control group"
+ },
+ {
+  "paper": "10.1016--j.jelectrocard.2017.02.012",
+  "supported": "partly",
+  "why_supported": "TpTe was longest on the combination (96 ms) and longer on risperidone (89) than on methylphenidate (83) or no drug (74), but QTc and TpTe dispersion were not highest on the combination and the link with sudden death was not tested.",
+  "validity": "not reliable",
+  "why_validity": "Cross-sectional comparison of 30 children on risperidone without baseline ECG, Bazett correction at raised heart rates, and QT called significantly higher although the mean was lower (350 v 355 ms).",
+  "funding": "none",
+  "q_tool": "ROBINS-I",
+  "q_overall": "serious",
+  "main_problem": "confounding"
+ },
+ {
+  "paper": "10.2217--pgs.15.133",
+  "supported": "partly",
+  "why_supported": "Four linked SNPs had p about 0.0004 and q=0.08, passing only a lenient threshold of 0.2; this makes SLC6A4 a candidate, not a gene shown to have an impact.",
+  "validity": "not reliable",
+  "why_validity": "Unreplicated candidate-gene study of 216 patients, no record of earlier treatment, and the main table contradicts itself (AA carriers 68.5 to 71.0 kg is about 4%, printed as 8.8%).",
+  "funding": "public or charity",
+  "q_tool": "ROBINS-I",
+  "q_overall": "serious",
+  "main_problem": "multiple outcomes"
+ },
+ {
+  "paper": "10.1016--j.eurpsy.2011.10.003",
+  "supported": "partly",
+  "why_supported": "Ziprasidone beat olanzapine on global cognition only narrowly after correction (p=0.047); risperidone did not differ from any drug on the main outcome after correction, and was better than olanzapine on attention (p=0.004).",
+  "validity": "not reliable",
+  "why_validity": "Public, randomised and rater-blind, but about half were lost before the first retest and very few were tested after 3 months, so small differences in slope could come from missing data.",
+  "funding": "public or charity",
+  "q_tool": "RoB2",
+  "q_overall": "high",
+  "main_problem": "other:very high dropout"
+ },
+ {
+  "paper": "10.1097--00004850-200311000-00005",
+  "supported": "partly",
+  "why_supported": "The PANSS change was the same (difference -0.13), but the interval of -12.9 to 12.6 leaves room for clinically important differences, so small differences are not shown.",
+  "validity": "not reliable",
+  "why_validity": "Open trial of 44 people with uneven arms (18 v 26), undescribed allocation, 11 switchers given imputed worst scores, and text and table that disagree on the negative symptoms.",
+  "funding": "mixed",
+  "q_tool": "RoB2",
+  "q_overall": "high",
+  "main_problem": "too small"
+ },
+ {
+  "paper": "10.7326--0003-4819-147-9-200711060-00003",
+  "supported": "yes",
+  "why_supported": "HRSD-17 was 2.8 points lower than with placebo at week 6 (1.4 to 4.2), with more remission (24.5% v 10.7%) and response (46.2% v 29.5%); the rates leave out dropouts, but the direction holds when everyone is counted.",
+  "validity": "usable with limits",
+  "why_validity": "Well randomised, blinded and registered trial of 274 people, but only 6 weeks, dropout 19% v 12%, rates among completers, and the paper names both week 4 and the study end as primary time point.",
+  "funding": "maker",
+  "q_tool": "RoB2",
+  "q_overall": "some",
+  "main_problem": "completers only"
+ },
+ {
+  "paper": "10.1177--08830738060210060801",
+  "supported": "partly",
+  "why_supported": "CARS improved by 20% or more in 12 of 19 on risperidone and 0 of 20 on placebo, a clear effect; the claims on social response and aggression rest on single items of a home-made parent questionnaire, and good tolerability on 19 children, three with dyskinesia.",
+  "validity": "usable with limits",
+  "why_validity": "Properly randomised, concealed and double-blind for 6 months with one child lost, but only 39 children, one centre, and a printed p-value (0.035 for 17/19 v 2/20) that does not fit the counts.",
+  "funding": "public or charity",
+  "q_tool": "RoB2",
+  "q_overall": "some",
+  "main_problem": "too small"
+ },
+ {
+  "paper": "10.1007--s00213-015-4021-z",
+  "supported": "partly",
+  "why_supported": "Risperidone was told apart from placebo (87.5% accuracy, p=0.018), but the conclusion says that it attenuated the ketamine perfusion change while the results and discussion say that it increased it.",
+  "validity": "not evidence on patients",
+  "why_validity": "Single 2 mg dose in 16 healthy men with brain perfusion as outcome; it says nothing about benefit or harm in patients.",
+  "funding": "mixed",
+  "q_tool": "RoB2",
+  "q_overall": "some",
+  "main_problem": "numbers contradict"
+ },
+ {
+  "paper": "10.1097--yic.0b013e3280803f3b",
+  "supported": "partly",
+  "why_supported": "Prolactin was above normal in all 45 men and higher in the paranoid subtype (F=24.75, p<0.0001), but the dopamine explanation was not tested and duration of treatment and drug levels were not taken into account.",
+  "validity": "usable with limits",
+  "why_validity": "The raised prolactin in all men is believable; the subtype difference comes from groups of 11 to 19 in one hospital, unadjusted and without values before treatment.",
+  "funding": "not stated",
+  "q_tool": "ROBINS-I",
+  "q_overall": "serious",
+  "main_problem": "too small"
+ }
+]

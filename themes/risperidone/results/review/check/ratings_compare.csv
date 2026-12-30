@@ -1,0 +1,43 @@
+paper,design,s1,s2,v1,v2,q1,q2,f1,f2,mp
+10.1192--bjp.187.3.229,rct placebo,yes,yes,usable with limits,usable with limits,some,some,maker,maker,harms played down
+10.1046--j.1440-1819.2003.01083.x,cohort,partly,partly,not reliable,not reliable,critical,critical,maker,maker,"other:selected on the outcome, so the retention rate has a wrong denominator"
+10.3389--fphar.2020.00936,meta-analysis,partly,partly,not reliable,not reliable,critically low,critically low,public or charity,public or charity,wrong statistics
+10.1038--tp.2017.143,cohort,partly,no,not reliable,not reliable,critical,serious,public or charity,public or charity,multiple outcomes
+10.1097--jcp.0b013e3181c17df0,pharmacology,partly,yes,usable with limits,usable with limits,,none,not stated,not stated,too small
+10.1007--s002130050289,open trial,partly,partly,usable with limits,not reliable,critical,critical,maker,maker,no control group
+10.1016--j.pnpbp.2007.03.016,rct active,partly,partly,not reliable,not reliable,high,high,public or charity,public or charity,too small
+10.1097--00004850-200103000-00005,open trial,partly,yes,not reliable,not reliable,critical,critical,mixed,mixed,no control group
+10.1016--s0924-9338(02)00709-5,open trial,partly,yes,usable with limits,usable with limits,critical,serious,maker,maker,confounding
+10.1056--nejmoa013171,rct placebo,partly,yes,reliable,reliable,some,some,public or charity,public or charity,other:uneven dropout
+10.1017--s1461145703003730,rct add-on,yes,yes,usable with limits,usable with limits,some,some,maker,mixed,too small
+10.1016--j.jsat.2015.11.009,rct active,partly,partly,not reliable,usable with limits,high,high,not stated,not stated,too small
+10.3889--oamjms.2018.153,rct active,no,no,not reliable,not reliable,high,high,not stated,not stated,numbers contradict
+10.5539--gjhs.v7n5p359,rct active,partly,partly,not reliable,not reliable,high,high,not stated,not stated,completers only
+10.1590--s1516-44462003000400007,rct active,no,no,not reliable,not reliable,high,high,maker,maker,too small
+10.1055--s-2006-946703,rct active,partly,partly,usable with limits,usable with limits,some,some,maker,mixed,multiple outcomes
+10.1097--yic.0b013e3280119ddb,secondary report,partly,no,not reliable,not reliable,critical,critical,maker,maker,no control group
+10.2174--157488611794480070,secondary report,yes,yes,usable with limits,reliable,,moderate,maker,maker,harms not measured well
+10.1007--s00213-006-0611-0,pharmacology,yes,yes,not evidence on patients,not evidence on patients,,,rival maker,rival maker,too small
+10.3389--fpsyt.2023.1093030,cohort,partly,no,not reliable,not reliable,critical,serious,public or charity,public or charity,other:change over the same weeks called prediction
+10.4088--jcp.13m08351,rct active,partly,yes,usable with limits,usable with limits,high,high,public or charity,public or charity,other:about half dropped out
+10.3389--fphar.2020.565074,cross-sectional,partly,partly,not reliable,usable with limits,critical,serious,public or charity,public or charity,confounding
+10.1016--j.jad.2016.03.043,cohort,partly,partly,usable with limits,usable with limits,moderate,serious,public or charity,public or charity,confounding
+10.1097--00004850-200505000-00009,cohort,yes,yes,usable with limits,usable with limits,serious,serious,not stated,not stated,confounding
+10.1017--s1461145704004389,open trial,partly,partly,not reliable,not reliable,critical,serious,public or charity,public or charity,too small
+10.1016--j.psychres.2012.07.005,rct active,partly,partly,usable with limits,usable with limits,high,high,mixed,mixed,too small
+10.1016--j.jpsychires.2015.07.015,rct active,partly,partly,usable with limits,usable with limits,some,high,rival maker,rival maker,primary failed
+10.1186--s12967-023-04272-7,rct other,partly,partly,not reliable,not reliable,high,high,public or charity,public or charity,numbers contradict
+10.1177--0269881119885918,cohort,yes,yes,usable with limits,usable with limits,serious,serious,public or charity,public or charity,confounding
+10.1002--hup.1104,open trial,partly,partly,not reliable,not reliable,critical,critical,maker,maker,before-after only
+10.1089--cap.2015.0024,case-control,yes,partly,usable with limits,usable with limits,serious,serious,not stated,not stated,confounding
+10.1159--000362204,secondary report,partly,partly,usable with limits,usable with limits,high,high,maker,mixed,other:open treatment and result depends on the missing-data method
+10.1097--00004850-200307000-00005,open trial,partly,partly,not reliable,not reliable,critical,critical,maker,maker,no control group
+10.1016--j.schres.2014.02.015,rct other,partly,partly,usable with limits,usable with limits,some,some,maker,maker,no control group
+10.1016--j.jelectrocard.2017.02.012,cross-sectional,partly,partly,usable with limits,not reliable,serious,serious,none,none,confounding
+10.2217--pgs.15.133,cohort,partly,partly,usable with limits,not reliable,serious,serious,public or charity,public or charity,multiple outcomes
+10.1016--j.eurpsy.2011.10.003,secondary report,partly,partly,not reliable,not reliable,high,high,public or charity,public or charity,other:very high dropout
+10.1097--00004850-200311000-00005,rct active,partly,partly,usable with limits,not reliable,some,high,mixed,mixed,too small
+10.7326--0003-4819-147-9-200711060-00003,rct add-on,partly,yes,usable with limits,usable with limits,some,some,maker,maker,completers only
+10.1177--08830738060210060801,rct placebo,partly,partly,usable with limits,usable with limits,some,some,public or charity,public or charity,too small
+10.1007--s00213-015-4021-z,rct other,partly,partly,not evidence on patients,not evidence on patients,some,some,mixed,mixed,numbers contradict
+10.1097--yic.0b013e3280803f3b,cross-sectional,partly,partly,usable with limits,usable with limits,serious,serious,not stated,not stated,too small

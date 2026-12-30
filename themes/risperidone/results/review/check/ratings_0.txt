@@ -1,0 +1,14 @@
+10.1192--bjp.187.3.229	rct placebo	Risperidone in the treatment of acute mania: double-blind, placebo-controlled study.
+10.1046--j.1440-1819.2003.01083.x	cohort	A naturalistic study of risperidone treatment in seven affiliated university hospitals in Korea.
+10.3389--fphar.2020.00936	meta-analysis	CYP2D6 Genotype-Based Dose Recommendations for Risperidone in Asian People.
+10.1038--tp.2017.143	cohort	Combined study of genetic and epigenetic biomarker risperidone treatment efficacy in Chinese Han schizophrenia
+10.1097--jcp.0b013e3181c17df0	pharmacology	Impact of CYP2D6 genotype on steady-state serum concentrations of risperidone and 9-hydroxyrisperidone in pati
+10.1007--s002130050289	open trial	A clinical evaluation of risperidone in the treatment of schizophrenia: a 10-week, open-label, multicenter tri
+10.1016--j.pnpbp.2007.03.016	rct active	Effects of antipsychotics on cognitive performance in drug-naive schizophrenic patients.
+10.1097--00004850-200103000-00005	open trial	Fixed-dosed risperidone in mania: an open experimental trial.
+10.1016--s0924-9338(02)00709-5	open trial	Risperidone in chronic schizophrenia: a detailed audit, open switch study and two-year follow-up of patients o
+10.1056--nejmoa013171	rct placebo	Risperidone in children with autism and serious behavioral problems.
+10.1017--s1461145703003730	rct add-on	Risperidone augmentation in treatment-resistant obsessive-compulsive disorder: a double-blind, placebo-control
+10.1016--j.jsat.2015.11.009	rct active	Aripiprazole and Risperidone for Treatment of Methamphetamine-Associated Psychosis in Chinese Patients.
+10.3889--oamjms.2018.153	rct active	The Comparison of Olanzapine and Risperidone Treatment in Male Schizophrenic Patients using Positive and Negat
+10.5539--gjhs.v7n5p359	rct active	Comparison of Quetiapine and Risperidone in Treatment of Acute Psychosis: A Double-Blind, Randomized-Controlle

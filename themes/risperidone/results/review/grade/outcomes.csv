@@ -1,0 +1,43 @@
+id,outcome
+A01,"Acute schizophrenia, adults: symptoms after 2 to 12 weeks"
+A02,"Schizophrenia, youth: symptoms"
+A03,"Schizophrenia: relapse, going on v placebo"
+A04,Clozapine did not work well enough: adding risperidone
+A05,"Acute mania, adults: symptoms after 3 weeks"
+A06,"Acute mania, youth: symptoms"
+A07,Bipolar disorder: relapse
+A08,Autism: irritability and behaviour
+A09,Autism: relapse after stopping
+A10,Disruptive behaviour in children: symptoms
+A11,Disruptive behaviour: relapse after stopping
+A12,Adults with intellectual disability: aggression
+A13,Dementia: agitation and psychosis
+A14,Dementia: relapse after stopping
+A15,"OCD, added to an antidepressant"
+A16,PTSD: symptoms
+A17,"Depression, added to an antidepressant"
+A18,Depression: relapse after stopping
+A19,Tourette syndrome and tics
+A20,Delirium: treatment or prevention
+A21,Risperidone v haloperidol at 12 mg or less: symptoms
+A22,Risperidone v haloperidol above 12 mg: symptoms
+A23,Risperidone v olanzapine: symptoms
+A24,Risperidone v quetiapine: symptoms
+A25,Risperidone v aripiprazole: symptoms
+A26,"Risperidone v clozapine, mostly resistant illness: symptoms"
+A27,Injection v tablets of risperidone
+B01,"Quality of life or functioning, judged by patients or parents"
+B02,Leaving treatment for any reason v placebo
+B03,Leaving because of side effects v placebo
+B04,Weight v placebo
+B05,Prolactin above normal v placebo
+B06,Sleepiness v placebo
+B07,Movement disorders v placebo
+B08,Strokes and similar events in dementia v placebo
+B09,Death in dementia v placebo
+B10,Sudden cardiac death
+B11,Birth defects after use in the first three months
+B12,"Movement disorders v haloperidol, any dose"
+B13,Weight gain of 7% or more v olanzapine
+B14,Need for antiparkinson medicine v olanzapine
+B15,Leaving treatment for any reason v olanzapine

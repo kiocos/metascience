@@ -21,16 +21,17 @@ function count(e){const n=[...e.childNodes].find(x=>x.nodeType===3&&/\d/.test(x.
 /* ---- one hundred people, some of them marked ---- */
 function hundred(host,n,label){const s=el('svg',{viewBox:'0 0 200 50',class:'hundred',role:'img','aria-label':label});for(let i=0;i<100;i++)el('circle',{cx:(i/5|0)*10+5,cy:i%5*10+5,r:3.7,...(i<n&&{class:'on'})},s);host.replaceChildren(s)}
 if($('#capAsk')){hundred($('#capAsk'),58,'58 of 100 dots marked');hundred($('#capTell'),8,'8 of 100 dots marked')}
+$$('[data-hundred]').forEach(e=>hundred(e,+e.dataset.hundred,e.dataset.hundred+' of 100 dots marked'));
 
-/* ---- conditions: numbers come from the page's own data block ---- */
+/* ---- conditions: numbers come from the page's own data block. #rows may name its drug, its groups, the end of the scale and the condition shown first; without them it is fluoxetine ---- */
 if($('#rows')){
-const G=[['Probably helps','moderate certainty'],['May help','low certainty'],['Not shown to help','low or very low certainty']];
+const own=$('#rows').dataset,DRUG=own.drug||'Fluoxetine',G=own.groups?JSON.parse(own.groups):[['Probably helps','moderate certainty'],['May help','low certainty'],['Not shown to help','low or very low certainty']];
 const C=JSON.parse($('#cdata').textContent);
-const LO=-.6,HI=1.4,X=v=>(v-LO)/(HI-LO)*100;
+const LO=-.6,HI=+(own.hi||1.4),X=v=>(v-LO)/(HI-LO)*100;
 [[0,'no gain'],[.2,'small'],[.5,'medium'],[.8,'large']].forEach(([v,t])=>{const s=h('span','',v.toFixed(1).replace('0.0','0'));s.style.left=X(v)+'%';if(!v){s.style.transform='translateX(calc(-100% + 4px))';s.style.textAlign='right'}s.prepend(document.createTextNode(t),document.createElement('br'));$('#axis').append(s)});
 const phi=x=>Math.exp(-x*x/2), cdf=z=>{const t=1/(1+.2316419*Math.abs(z)),q=.39894228*Math.exp(-z*z/2)*t*(.31938153+t*(-.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-q:q};
-const panel=$('#panel'),btns=[];let cur=5;
-/* the fluoxetine curve slides from the last condition's gain to the new one */
+const panel=$('#panel'),btns=[],first=+(own.first||5);let cur=first;
+/* the drug's curve slides from the last condition's gain to the new one */
 const curve=(()=>{const s=el('svg',{viewBox:'0 0 360 176',role:'img'});
   const x=v=>180+(v-.3)*52,y=v=>146-v*122,path=m=>{let p='';for(let i=0;i<=80;i++){const v=-3.1+i*6.8/80;p+=(i?'L':'M')+x(v).toFixed(1)+' '+y(phi(v-m)).toFixed(1)}return p};
   el('path',{d:path(0),fill:'var(--mid)','fill-opacity':.28,stroke:'var(--mid)','stroke-width':2.5},s);const f=el('path',{fill:'var(--gain)','fill-opacity':.38,stroke:'var(--gain)','stroke-width':2.5},s);
@@ -38,26 +39,26 @@ const curve=(()=>{const s=el('svg',{viewBox:'0 0 360 176',role:'img'});
   el('line',{x1:4,x2:356,y1:146,y2:146,stroke:'var(--pale-line)'},s);
   [['Feeling worse',4,'start'],['Feeling better',356,'end']].forEach(([t,a,k])=>{el('text',{x:a,y:168,'text-anchor':k,fill:'var(--ink3)','font-size':14},s).textContent=t});
   let now=0,run=0;const put=v=>{now=v;f.setAttribute('d',path(v));l.setAttribute('x1',x(v));l.setAttribute('x2',x(v))};
-  return {s,to(v){s.setAttribute('aria-label',`Two bell curves. The fluoxetine curve sits ${v.toFixed(2)} standard deviations further towards better.`);const id=++run,a=now,t0=performance.now();if(calm)return put(v);
+  return {s,to(v){s.setAttribute('aria-label',`Two bell curves. The ${DRUG.toLowerCase()} curve sits ${v.toFixed(2)} standard deviations further towards better.`);const id=++run,a=now,t0=performance.now();if(calm)return put(v);
     (function g(t){if(id!==run)return;const k=Math.min(1,Math.max(0,(t-t0)/800)),e=1-(1-k)**4;put(a+(v-a)*e);if(k<1)requestAnimationFrame(g)})(t0)}}})();
 function place(){narrow.matches?btns[cur].parentNode.append(panel):$('.cond').append(panel)}
 function show(i){cur=i;const c=C[i],n=Math.round(cdf(c[2]/Math.SQRT2)*100);
-  const k=h('div','ckey');[['base','Placebo'],['gain','Fluoxetine']].forEach(([a,t])=>{const s=h('span');s.append(h('i','sw '+a),t);k.append(s)});
-  const p=h('p','pair');p.append('Choose one person at random from each group. The person on fluoxetine does better ',h('b','',n+' in 100 such pairs'),'. A coin toss would give 50.');
+  const k=h('div','ckey');[['base','Placebo'],['gain',DRUG]].forEach(([a,t])=>{const s=h('span');s.append(h('i','sw '+a),t);k.append(s)});
+  const p=h('p','pair');p.append('Choose one person at random from each group. The person on '+DRUG.toLowerCase()+' does better ',h('b','',n+' in 100 such pairs'),'. A coin toss would give 50.');
   const few=c[8]?'*':'',f=v=>v.toFixed(2).replace('-','−');
   const go=h('p');const lk=h('a','','See every trial');lk.href='conditions/'+c[10]+'.html';go.append(lk);
   panel.replaceChildren(h('h3','',c[1]),curve.s,k,p,h('p','',c[9]),go,h('p','note',`Gain ${f(c[2])} (${f(c[3])} to ${f(c[4])})${few}. ${c[5]} trials, ${c[6]} people. Certainty: ${c[7]}. The curves are an illustration and assume bell-shaped score distributions.`));
   curve.to(c[2]);btns.forEach((b,j)=>b.setAttribute('aria-expanded',i===j));place()}
 G.forEach(([t,sub],g)=>{const box=h('div','grp g'+g),hd=h('h3');hd.append(h('i','mk'),t,h('small','',sub));const ul=h('ul');box.append(hd,ul);$('#rows').append(box);let n=0;
   C.forEach((c,i)=>{if(c[0]!==g)return;const li=h('li'),b=h('button','row');b.setAttribute('aria-controls','panel');
-    const tr=h('span','trk'),z=h('i','zero'),br=h('i','bar'),pt=h('i','pt');tr.style.cssText=`--z:${X(0)}%;--d:${n++*70}ms`;z.style.left=X(0)+'%';br.style.left=X(c[3])+'%';br.style.width=X(c[4])-X(c[3])+'%';pt.style.left=X(c[2])+'%';tr.append(z,br,pt);
+    const tr=h('span','trk'),z=h('i','zero'),br=h('i','bar'),pt=h('i','pt');tr.style.cssText=`--z:${X(0)}%;--d:${n++*70}ms`;z.style.left=X(0)+'%';br.style.left=X(c[3])+'%';br.style.width=X(Math.min(c[4],HI))-X(c[3])+'%';pt.style.left=X(c[2])+'%';tr.append(z,br,pt);if(c[4]>HI)tr.append(h('i','cutr'));
     b.append(h('span','',c[1]),tr,h('span','val',c[2].toFixed(2)+(c[8]?'*':'')));b.onclick=()=>show(i);btns[i]=b;li.append(b);ul.append(li)});play(box)});
-show(5);narrow.addEventListener('change',place);
+show(first);narrow.addEventListener('change',place);
 }
 
-/* ---- with and without the weakest trials ---- */
-if($('#tw')){[['Severe premenstrual symptoms',.88,.42,1.35,.74,-.02,1.50,''],['Obsessive-compulsive disorder',.50,.26,.73,.61,.31,.91,''],['Depression with a physical illness',.42,.21,.64,.54,.16,.91,''],['Long-lasting mild depression',.42,.06,.78,.46,.21,.70,'*'],['Bulimia',.36,.18,.55,.40,.06,.74,'*'],['Depression in adults',.24,.15,.33,.21,.14,.29,'†']].forEach(([n,a,al,ah,b,bl,bh,m],i)=>{
-  const x=v=>(v+.12)/1.7*100,li=h('li'),t=h('span','t'),z=h('i','z');z.style.left=x(0)+'%';t.append(z);
+/* ---- with and without the weakest trials. The list may bring its own rows and scale ---- */
+if($('#tw')){const own=$('#tw').dataset,lo=+(own.lo||-.12),span=+(own.span||1.7);(own.rows?JSON.parse(own.rows):[['Severe premenstrual symptoms',.88,.42,1.35,.74,-.02,1.50,''],['Obsessive-compulsive disorder',.50,.26,.73,.61,.31,.91,''],['Depression with a physical illness',.42,.21,.64,.54,.16,.91,''],['Long-lasting mild depression',.42,.06,.78,.46,.21,.70,'*'],['Bulimia',.36,.18,.55,.40,.06,.74,'*'],['Depression in adults',.24,.15,.33,.21,.14,.29,'†']]).forEach(([n,a,al,ah,b,bl,bh,m],i)=>{
+  const x=v=>(v-lo)/span*100,li=h('li'),t=h('span','t'),z=h('i','z');z.style.left=x(0)+'%';t.append(z);
   [[a,al,ah,'var(--mid)',4],[b,bl,bh,'var(--gain)',22]].forEach(([e,l,u,c,y],j)=>{const B=h('i','b'+(j?' two':'')),D=h('i','d'+(j?' two':''));
     B.style.cssText=`left:${x(l)}%;width:${x(u)-x(l)}%;top:${y+5}px;background:${c};--from:${x(al)}%;--fw:${x(ah)-x(al)}%;--ft:9px;--d:${.35+i*.12}s`;D.style.cssText=`left:${x(e)}%;top:${y}px;background:${c};--from:${x(a)}%;--ft:4px;--d:${.35+i*.12}s`;t.append(B,D)});
   const v=h('span','v');v.append(a.toFixed(2)+' → ',h('b','',b.toFixed(2)+m));li.append(h('span','',n),t,v);$('#tw').append(li)});play($('#tw'))}
@@ -65,10 +66,10 @@ if($('#tw')){[['Severe premenstrual symptoms',.88,.42,1.35,.74,-.02,1.50,''],['O
 /* ---- weeks ---- */
 if($('#wk')){[['Week 2',3],['Week 4',5],['Week 6',15]].forEach(([w,n])=>{const li=h('li'),box=h('span'),pod=h('span','pod');for(let i=0;i<n;i++){const b=h('i',i?'':'on');b.style.setProperty('--n',i);pod.append(b)}pod.setAttribute('role','img');pod.setAttribute('aria-label',`about 1 in ${n}`);box.append(pod,h('span','',` 1 in ${n}`));li.append(h('span','',w),box);$('#wk').append(li)});play($('#wk'))}
 
-/* ---- side effects ---- */
+/* ---- side effects. A list may bring its own rows: name, placebo, drug, 1 if the difference is good ---- */
 const DB={all:[['Trouble reaching orgasm*',9,29],['Any sexual problem',13,28],['Nausea',11,18],['Insomnia',10,17],['Sleepiness',7,16],['Tiredness',8,14],['Poor appetite',4,13],['Diarrhoea',9,12],['Tremor',2,10],['Anxiety',6,10],['Sweating',3,9],['Quit because of side effects',4,9]],
   home:[['Depression score falls by half',38,48,1],['Stops because it is not working',12,6,1],['Stops because of side effects',4,9],['Nausea',11,18],['Insomnia',10,18],['Sexual problems, when asked',13,28]]};
-$$('.db').forEach(host=>{DB[host.dataset.set].forEach(([n,p,f,good],i,a)=>{
+$$('.db').forEach(host=>{(host.dataset.rows?JSON.parse(host.dataset.rows):DB[host.dataset.set]).forEach(([n,p,f,good],i,a)=>{
   const x=v=>(v+3)/(host.dataset.max||36)*100,li=h('li',host.dataset.set==='all'&&i===a.length-1?'last':''),t=h('span','t'),ln=h('i','ln'),P=h('i','p'),F=h('i','f'),pl=h('span','pl',p),fl=h('span','fl',f);t.style.cssText=`--from:${x(p)}%;--d:${i*60}ms`;
   const L=Math.min(p,f),M=Math.max(p,f);ln.style.left=x(L)+'%';ln.style.width=x(M)-x(L)+'%';if(good){F.style.background='var(--gain)';ln.style.background='var(--gain)'}
   if(f<p){fl.classList.add('rev');pl.classList.add('rev');}P.style.left=x(p)+'%';F.style.left=x(f)+'%';if(f<p){pl.style.left=x(p)+'%';fl.style.right=100-x(f)+'%'}else{pl.style.right=100-x(p)+'%';fl.style.left=x(f)+'%'}

@@ -1,0 +1,1065 @@
+comparator,term,who,trials,n_ris,n_cmp,ev_ris,ev_cmp,pct_ris,pct_cmp,rr,lo,hi,i2,extra_per_100
+placebo,QT prolongation,all,2,147,154,6,3,4.082,1.948,1.827,0.289,11.558,30.836,1.612
+placebo,QT prolongation,adults,2,147,154,6,3,4.082,1.948,1.827,0.289,11.558,30.836,1.612
+placebo,aggression or behaviour problems,all,4,255,250,13,25,5.098,10.0,0.491,0.162,1.489,0.0,-5.092
+placebo,aggression or behaviour problems,adults,1,39,38,1,4,2.564,10.526,0.244,0.029,2.081,,-7.962
+placebo,aggression or behaviour problems,youth,2,49,42,3,3,6.122,7.143,0.702,0.041,12.15,48.777,-2.126
+placebo,aggression or behaviour problems,elderly,1,167,170,9,18,5.389,10.588,0.509,0.235,1.101,,-5.199
+placebo,agitation,all,14,1261,1093,146,122,11.578,11.162,0.904,0.663,1.232,12.774,-1.069
+placebo,agitation,adults,7,612,479,74,47,12.092,9.812,0.964,0.489,1.904,44.172,-0.349
+placebo,agitation,youth,5,247,206,20,17,8.097,8.252,0.92,0.353,2.396,0.0,-0.663
+placebo,agitation,elderly,2,402,408,52,58,12.935,14.216,0.906,0.627,1.31,10.494,-1.332
+placebo,akathisia,all,19,1758,1581,136,45,7.736,2.846,2.507,1.756,3.58,0.0,4.29
+placebo,akathisia,adults,15,1651,1467,126,41,7.632,2.795,2.56,1.748,3.749,0.0,4.36
+placebo,akathisia,youth,2,80,86,5,4,6.25,4.651,1.316,0.361,4.807,0.0,1.472
+placebo,antiparkinson medicine used,all,14,1582,1255,298,108,18.837,8.606,1.988,1.429,2.764,43.909,8.499
+placebo,antiparkinson medicine used,adults,12,1375,1046,292,104,21.236,9.943,2.018,1.422,2.864,50.894,10.119
+placebo,antiparkinson medicine used,youth,1,40,39,3,1,7.5,2.564,2.925,0.318,26.927,,4.936
+placebo,antiparkinson medicine used,elderly,1,167,170,3,3,1.796,1.765,1.018,0.208,4.972,,0.032
+placebo,anxiety,all,11,1029,725,107,72,10.398,9.931,1.04,0.739,1.465,11.747,0.401
+placebo,anxiety,adults,8,858,602,86,62,10.023,10.299,0.966,0.64,1.457,9.385,-0.353
+placebo,anxiety,youth,2,155,105,19,10,12.258,9.524,1.81,0.43,7.619,32.117,7.715
+placebo,any side effect,all,35,2667,2305,1942,1497,72.816,64.946,1.123,1.045,1.206,58.213,7.967
+placebo,any side effect,adults,21,1733,1394,1176,853,67.859,61.191,1.072,0.971,1.185,53.652,4.433
+placebo,any side effect,youth,10,411,382,342,249,83.212,65.183,1.259,1.128,1.406,35.175,16.899
+placebo,any side effect,elderly,3,517,522,420,392,81.238,75.096,1.065,0.978,1.16,49.06,4.876
+placebo,blood disorder,all,1,36,74,1,4,2.778,5.405,0.514,0.06,4.433,,-2.628
+placebo,blood disorder,adults,1,36,74,1,4,2.778,5.405,0.514,0.06,4.433,,-2.628
+placebo,blurred vision,all,2,39,41,3,3,7.692,7.317,1.135,0.073,17.553,55.526,0.984
+placebo,blurred vision,adults,1,23,23,1,3,4.348,13.043,0.333,0.037,2.973,,-8.696
+placebo,constipation,all,18,1653,1395,131,90,7.925,6.452,1.298,0.918,1.834,1.787,1.921
+placebo,constipation,adults,13,1350,1082,91,55,6.741,5.083,1.31,0.884,1.94,0.0,1.575
+placebo,constipation,youth,3,120,125,21,8,17.5,6.4,2.641,1.233,5.66,0.0,10.505
+placebo,constipation,elderly,1,167,170,19,26,11.377,15.294,0.744,0.428,1.292,,-3.917
+placebo,death,all,6,940,834,31,23,3.298,2.758,1.408,0.709,2.795,0.0,1.124
+placebo,death,adults,3,456,342,0,4,0.0,1.17,0.215,0.035,1.31,0.0,-0.919
+placebo,death,elderly,3,484,492,31,19,6.405,3.862,1.671,0.968,2.885,0.0,2.591
+placebo,depression,all,4,104,97,24,13,23.077,13.402,1.352,0.483,3.788,16.593,4.717
+placebo,depression,adults,2,55,55,18,11,32.727,20.0,1.992,0.46,8.622,53.652,19.84
+placebo,depression,youth,2,49,42,6,2,12.245,4.762,1.331,0.237,7.466,26.108,1.575
+placebo,diabetes or high glucose,all,2,260,263,10,9,3.846,3.422,1.149,0.488,2.706,0.0,0.51
+placebo,diabetes or high glucose,adults,1,25,25,6,4,24.0,16.0,1.5,0.481,4.677,,8.0
+placebo,diabetes or high glucose,elderly,1,235,238,4,5,1.702,2.101,0.81,0.22,2.98,,-0.399
+placebo,diarrhoea,all,7,581,692,25,62,4.303,8.96,0.485,0.253,0.93,0.0,-4.615
+placebo,diarrhoea,adults,4,292,391,6,20,2.055,5.115,0.428,0.1,1.829,0.0,-2.925
+placebo,diarrhoea,youth,2,122,131,14,20,11.475,15.267,0.754,0.402,1.416,0.0,-3.755
+placebo,diarrhoea,elderly,1,167,170,5,22,2.994,12.941,0.231,0.09,0.597,,-9.947
+placebo,dizziness,all,20,1620,1234,136,65,8.395,5.267,1.564,1.136,2.153,0.0,2.972
+placebo,dizziness,adults,15,1383,1039,99,56,7.158,5.39,1.324,0.924,1.898,0.0,1.748
+placebo,dizziness,youth,3,205,163,27,6,13.171,3.681,3.825,1.596,9.17,0.0,10.399
+placebo,dry mouth,all,13,726,566,76,32,10.468,5.654,1.708,1.094,2.666,0.0,4.001
+placebo,dry mouth,adults,11,661,499,57,24,8.623,4.81,1.471,0.877,2.467,0.0,2.265
+placebo,dry mouth,youth,1,49,51,9,5,18.367,9.804,1.873,0.675,5.198,,8.563
+placebo,dystonia,all,9,1111,976,23,9,2.07,0.922,1.72,0.434,6.82,35.74,0.664
+placebo,dystonia,adults,9,1111,976,23,9,2.07,0.922,1.72,0.434,6.82,35.74,0.664
+placebo,extrapyramidal symptoms,all,22,2162,1963,361,175,16.698,8.915,1.837,1.469,2.298,13.349,7.466
+placebo,extrapyramidal symptoms,adults,14,1348,1187,222,108,16.469,9.099,1.833,1.288,2.607,34.717,7.576
+placebo,extrapyramidal symptoms,youth,5,297,254,63,19,21.212,7.48,2.31,1.174,4.545,0.0,9.796
+placebo,extrapyramidal symptoms,elderly,3,517,522,76,48,14.7,9.195,1.568,1.121,2.193,0.0,5.224
+placebo,fall,all,2,402,408,68,76,16.915,18.627,0.911,0.681,1.218,0.0,-1.655
+placebo,fall,elderly,2,402,408,68,76,16.915,18.627,0.911,0.681,1.218,0.0,-1.655
+placebo,fatigue,all,13,885,747,123,43,13.898,5.756,2.371,1.278,4.398,45.166,7.891
+placebo,fatigue,adults,8,677,524,71,25,10.487,4.771,1.946,0.649,5.834,55.361,4.513
+placebo,fatigue,youth,4,192,205,46,17,23.958,8.293,2.795,0.997,7.837,0.0,14.885
+placebo,fever,all,5,414,361,32,21,7.729,5.817,1.285,0.605,2.729,1.01,1.655
+placebo,fever,adults,1,127,66,5,0,3.937,0.0,5.758,0.323,102.57,,0.0
+placebo,fever,youth,3,120,125,18,17,15.0,13.6,1.024,0.558,1.878,0.0,0.324
+placebo,fever,elderly,1,167,170,9,4,5.389,2.353,2.29,0.719,7.294,,3.036
+placebo,galactorrhoea,all,2,81,113,3,0,3.704,0.0,5.655,0.637,50.217,0.0,0.0
+placebo,galactorrhoea,adults,1,31,55,2,0,6.452,0.0,8.75,0.433,176.664,,0.0
+placebo,galactorrhoea,youth,1,50,58,1,0,2.0,0.0,3.471,0.145,83.344,,0.0
+placebo,headache,all,31,2363,1867,346,267,14.642,14.301,1.04,0.875,1.237,9.516,0.578
+placebo,headache,adults,19,1814,1349,246,188,13.561,13.936,0.959,0.777,1.184,7.46,-0.57
+placebo,headache,youth,11,533,500,100,76,18.762,15.2,1.247,0.912,1.705,0.0,3.759
+placebo,hypersalivation,all,11,673,526,81,28,12.036,5.323,2.864,1.476,5.555,17.862,9.921
+placebo,hypersalivation,adults,5,403,301,48,21,11.911,6.977,2.318,0.702,7.654,36.745,9.195
+placebo,hypersalivation,youth,5,259,213,30,6,11.583,2.817,4.348,1.362,13.882,0.0,9.43
+placebo,increased appetite,all,15,548,547,132,47,24.088,8.592,2.475,1.805,3.394,0.0,12.671
+placebo,increased appetite,adults,2,84,49,16,3,19.048,6.122,2.723,0.503,14.724,34.312,10.548
+placebo,increased appetite,youth,11,432,464,102,40,23.611,8.621,2.523,1.764,3.607,0.0,13.127
+placebo,indigestion,all,11,1198,960,106,63,8.848,6.562,1.435,0.933,2.205,25.89,2.852
+placebo,indigestion,adults,8,1040,782,82,53,7.885,6.777,1.206,0.73,1.993,22.151,1.397
+placebo,indigestion,youth,3,158,178,24,10,15.19,5.618,2.619,1.285,5.335,0.0,9.094
+placebo,injection site reaction,all,2,522,265,70,32,13.41,12.075,1.09,0.741,1.602,0.0,1.084
+placebo,injection site reaction,adults,2,522,265,70,32,13.41,12.075,1.09,0.741,1.602,0.0,1.084
+placebo,insomnia,all,30,2536,2100,236,217,9.306,10.333,0.852,0.694,1.046,0.316,-1.529
+placebo,insomnia,adults,21,1958,1568,185,145,9.448,9.247,0.932,0.731,1.188,9.368,-0.628
+placebo,insomnia,youth,7,327,276,37,57,11.315,20.652,0.61,0.38,0.981,0.0,-8.049
+placebo,insomnia,elderly,1,235,238,13,14,5.532,5.882,0.94,0.452,1.957,,-0.35
+placebo,left because of no effect,all,32,2935,2426,230,394,7.836,16.241,0.482,0.411,0.565,3.018,-8.415
+placebo,left because of no effect,adults,22,2139,1650,183,272,8.555,16.485,0.499,0.418,0.596,0.0,-8.257
+placebo,left because of no effect,youth,8,394,368,17,73,4.315,19.837,0.259,0.139,0.48,0.0,-14.705
+placebo,left because of no effect,elderly,2,402,408,30,49,7.463,12.01,0.637,0.361,1.124,39.743,-4.364
+placebo,left because of side effects,all,46,3474,3174,214,179,6.16,5.64,1.089,0.889,1.334,0.0,0.502
+placebo,left because of side effects,adults,33,2612,2330,148,129,5.666,5.536,1.02,0.797,1.306,0.0,0.113
+placebo,left because of side effects,youth,9,370,345,16,10,4.324,2.899,1.283,0.518,3.174,0.0,0.819
+placebo,left because of side effects,elderly,3,484,492,48,40,9.917,8.13,1.22,0.817,1.823,0.0,1.791
+placebo,left for any reason,all,60,4124,3650,1117,1148,27.085,31.452,0.823,0.742,0.914,34.546,-5.559
+placebo,left for any reason,adults,41,2926,2473,860,849,29.392,34.331,0.809,0.733,0.893,23.413,-6.556
+placebo,left for any reason,youth,14,583,553,70,123,12.007,22.242,0.568,0.415,0.776,0.0,-9.618
+placebo,left for any reason,elderly,4,599,606,186,175,31.052,28.878,1.114,0.676,1.834,61.588,3.289
+placebo,liver injury,all,1,290,147,6,1,2.069,0.68,3.041,0.37,25.029,,1.389
+placebo,liver injury,adults,1,290,147,6,1,2.069,0.68,3.041,0.37,25.029,,1.389
+placebo,low blood pressure,all,2,198,225,8,4,4.04,1.778,2.654,0.332,21.21,47.844,2.941
+placebo,low blood pressure,adults,1,31,55,3,0,9.677,0.0,12.25,0.653,229.697,,0.0
+placebo,low blood pressure,elderly,1,167,170,5,4,2.994,2.353,1.272,0.348,4.657,,0.641
+placebo,memory or concentration problems,all,4,203,188,26,17,12.808,9.043,1.25,0.029,53.46,68.528,2.26
+placebo,memory or concentration problems,adults,2,169,163,24,11,14.201,6.748,1.988,1.168,3.383,0.0,6.669
+placebo,memory or concentration problems,youth,1,18,7,0,6,0.0,85.714,0.032,0.002,0.509,,-82.938
+placebo,menstrual problems,all,2,31,35,3,0,9.677,0.0,4.219,0.497,35.823,0.0,0.0
+placebo,menstrual problems,adults,2,31,35,3,0,9.677,0.0,4.219,0.497,35.823,0.0,0.0
+placebo,nausea,all,18,1554,1329,102,71,6.564,5.342,1.246,0.819,1.893,21.458,1.312
+placebo,nausea,adults,13,1341,1154,86,61,6.413,5.286,1.223,0.741,2.017,33.729,1.177
+placebo,nausea,youth,4,197,157,15,10,7.614,6.369,1.266,0.271,5.916,3.299,1.695
+placebo,neuroleptic malignant syndrome,all,1,65,132,1,0,1.538,0.0,6.045,0.25,146.4,,0.0
+placebo,neuroleptic malignant syndrome,adults,1,65,132,1,0,1.538,0.0,6.045,0.25,146.4,,0.0
+placebo,other:AIMS score above 0,all,1,18,22,5,1,27.778,4.545,6.111,0.783,47.695,,23.232
+placebo,other:AIMS score above 0,youth,1,18,22,5,1,27.778,4.545,6.111,0.783,47.695,,23.232
+placebo,other:abdominal pain,all,3,91,90,15,4,16.484,4.444,3.173,1.156,8.713,0.0,9.659
+placebo,other:abdominal pain,adults,1,39,38,4,0,10.256,0.0,8.775,0.489,157.625,,0.0
+placebo,other:abdominal pain,youth,2,52,52,11,4,21.154,7.692,2.754,0.937,8.094,0.0,13.492
+placebo,other:abnormal gait,all,1,167,170,10,2,5.988,1.176,5.09,1.132,22.882,,4.812
+placebo,other:abnormal gait,elderly,1,167,170,10,2,5.988,1.176,5.09,1.132,22.882,,4.812
+placebo,other:apathy,all,1,40,39,5,0,12.5,0.0,10.732,0.613,187.796,,0.0
+placebo,other:apathy,youth,1,40,39,5,0,12.5,0.0,10.732,0.613,187.796,,0.0
+placebo,other:arrhythmia needing treatment,all,1,63,63,6,6,9.524,9.524,1.0,0.341,2.934,,0.0
+placebo,other:arrhythmia needing treatment,adults,1,63,63,6,6,9.524,9.524,1.0,0.341,2.934,,0.0
+placebo,other:cerebrovascular event including TIA,all,1,235,238,4,1,1.702,0.42,4.051,0.456,35.978,,1.282
+placebo,other:cerebrovascular event including TIA,elderly,1,235,238,4,1,1.702,0.42,4.051,0.456,35.978,,1.282
+placebo,other:dyskinesia,all,2,114,180,6,5,5.263,2.778,1.589,0.471,5.366,0.0,1.637
+placebo,other:dyskinesia,adults,1,65,129,0,2,0.0,1.55,0.394,0.019,8.088,,-0.94
+placebo,other:dyskinesia,youth,1,49,51,6,3,12.245,5.882,2.082,0.551,7.865,,6.363
+placebo,other:gastrointestinal symptoms,all,1,48,46,7,3,14.583,6.522,2.236,0.615,8.129,,8.062
+placebo,other:gastrointestinal symptoms,youth,1,48,46,7,3,14.583,6.522,2.236,0.615,8.129,,8.062
+placebo,other:hypertonia,all,1,23,23,4,3,17.391,13.043,1.333,0.335,5.305,,4.348
+placebo,other:hypertonia,adults,1,23,23,4,3,17.391,13.043,1.333,0.335,5.305,,4.348
+placebo,other:increased libido,all,1,23,23,4,0,17.391,0.0,9.0,0.512,158.177,,0.0
+placebo,other:increased libido,adults,1,23,23,4,0,17.391,0.0,9.0,0.512,158.177,,0.0
+placebo,other:injury,all,3,441,446,89,93,20.181,20.852,0.971,0.761,1.238,0.0,-0.611
+placebo,other:injury,adults,1,39,38,7,5,17.949,13.158,1.364,0.474,3.926,,4.791
+placebo,other:injury,elderly,2,402,408,82,88,20.398,21.569,0.952,0.742,1.223,0.0,-1.027
+placebo,other:manic reaction,all,1,52,51,0,3,0.0,5.882,0.14,0.007,2.647,,-5.058
+placebo,other:manic reaction,adults,1,52,51,0,3,0.0,5.882,0.14,0.007,2.647,,-5.058
+placebo,"other:muscle stiffness, tension or aches",all,1,54,57,4,5,7.407,8.772,0.844,0.239,2.98,,-1.365
+placebo,"other:muscle stiffness, tension or aches",adults,1,54,57,4,5,7.407,8.772,0.844,0.239,2.98,,-1.365
+placebo,other:oedema,all,1,235,238,12,11,5.106,4.622,1.105,0.497,2.454,,0.485
+placebo,other:oedema,elderly,1,235,238,12,11,5.106,4.622,1.105,0.497,2.454,,0.485
+placebo,other:peripheral oedema,all,1,137,131,4,1,2.92,0.763,3.825,0.433,33.775,,2.156
+placebo,other:peripheral oedema,adults,1,137,131,4,1,2.92,0.763,3.825,0.433,33.775,,2.156
+placebo,other:respiratory failure,all,1,63,63,2,4,3.175,6.349,0.5,0.095,2.633,,-3.175
+placebo,other:respiratory failure,adults,1,63,63,2,4,3.175,6.349,0.5,0.095,2.633,,-3.175
+placebo,other:restlessness,all,2,36,32,10,6,27.778,18.75,1.818,0.192,17.182,60.305,15.343
+placebo,other:restlessness,adults,1,20,16,6,6,30.0,37.5,0.8,0.318,2.01,,-7.5
+placebo,other:stomach discomfort,all,1,73,80,12,4,16.438,5.0,3.288,1.11,9.742,,11.438
+placebo,other:stomach discomfort,youth,1,73,80,12,4,16.438,5.0,3.288,1.11,9.742,,11.438
+placebo,other:swollen legs,all,1,167,170,13,6,7.784,3.529,2.206,0.859,5.666,,4.255
+placebo,other:swollen legs,elderly,1,167,170,13,6,7.784,3.529,2.206,0.859,5.666,,4.255
+placebo,other:urinary retention,all,1,8,8,1,0,12.5,0.0,3.0,0.14,64.265,,0.0
+placebo,other:urinary retention,adults,1,8,8,1,0,12.5,0.0,3.0,0.14,64.265,,0.0
+placebo,parkinsonism,all,6,411,307,37,13,9.002,4.235,2.104,0.579,7.651,40.282,4.675
+placebo,parkinsonism,adults,4,344,234,24,4,6.977,1.709,2.315,0.122,43.764,48.113,2.248
+placebo,parkinsonism,youth,2,67,73,13,9,19.403,12.329,1.779,0.513,6.174,37.636,9.606
+placebo,pneumonia,all,1,239,244,0,2,0.0,0.82,0.204,0.01,4.231,,-0.652
+placebo,pneumonia,adults,1,239,244,0,2,0.0,0.82,0.204,0.01,4.231,,-0.652
+placebo,"prolactin-related, any",all,2,103,115,2,2,1.942,1.739,1.19,0.178,7.958,0.0,0.33
+placebo,"prolactin-related, any",youth,2,103,115,2,2,1.942,1.739,1.19,0.178,7.958,0.0,0.33
+placebo,raised prolactin,all,6,625,569,198,18,31.68,3.163,10.388,5.825,18.523,0.0,29.697
+placebo,raised prolactin,adults,3,449,376,139,13,30.958,3.457,9.949,5.921,16.716,0.0,30.94
+placebo,raised prolactin,youth,3,176,193,59,5,33.523,2.591,11.622,5.033,26.841,0.0,27.519
+placebo,rash,all,2,63,67,5,1,7.937,1.493,3.822,0.651,22.435,0.0,4.212
+placebo,rash,youth,2,63,67,5,1,7.937,1.493,3.822,0.651,22.435,0.0,4.212
+placebo,respiratory infection,all,7,513,557,43,39,8.382,7.002,1.247,0.568,2.739,40.275,1.732
+placebo,respiratory infection,adults,2,173,205,2,5,1.156,2.439,0.675,0.049,9.218,56.054,-0.792
+placebo,respiratory infection,youth,4,173,182,28,19,16.185,10.44,1.602,0.358,7.162,52.068,6.288
+placebo,respiratory infection,elderly,1,167,170,13,15,7.784,8.824,0.882,0.433,1.797,,-1.039
+placebo,rhinitis,all,11,795,686,119,67,14.969,9.767,1.457,1.022,2.077,23.919,4.461
+placebo,rhinitis,adults,4,459,322,47,14,10.24,4.348,2.7,0.415,17.583,58.971,7.39
+placebo,rhinitis,youth,6,320,348,67,52,20.938,14.943,1.344,0.895,2.019,0.0,5.14
+placebo,serious side effect,all,18,2107,1801,140,111,6.645,6.163,1.053,0.706,1.571,28.846,0.329
+placebo,serious side effect,adults,13,1518,1246,74,59,4.875,4.735,0.968,0.537,1.746,32.366,-0.149
+placebo,serious side effect,youth,3,187,147,5,6,2.674,4.082,0.757,0.244,2.348,0.0,-0.991
+placebo,serious side effect,elderly,2,402,408,61,46,15.174,11.275,1.386,0.798,2.407,54.978,4.353
+placebo,sexual dysfunction,all,4,180,161,12,2,6.667,1.242,2.536,0.276,23.264,6.262,1.908
+placebo,sexual dysfunction,adults,3,164,143,10,2,6.098,1.399,1.82,0.288,11.513,30.073,1.147
+placebo,somnolence,all,42,3221,2722,590,244,18.317,8.964,2.226,1.827,2.712,38.268,10.99
+placebo,somnolence,adults,23,2107,1620,241,94,11.438,5.802,1.951,1.535,2.48,3.792,5.52
+placebo,somnolence,youth,12,538,518,197,70,36.617,13.514,2.823,1.683,4.732,65.223,24.629
+placebo,somnolence,elderly,3,517,522,113,59,21.857,11.303,2.231,1.208,4.117,69.448,13.909
+placebo,stroke,all,2,402,408,16,4,3.98,0.98,3.73,1.071,12.988,8.713,2.677
+placebo,stroke,elderly,2,402,408,16,4,3.98,0.98,3.73,1.071,12.988,8.713,2.677
+placebo,suicidal thoughts,all,2,340,205,5,3,1.471,1.463,1.052,0.25,4.425,0.0,0.076
+placebo,suicidal thoughts,adults,1,290,147,4,2,1.379,1.361,1.014,0.188,5.471,,0.019
+placebo,suicidal thoughts,youth,1,50,58,1,1,2.0,1.724,1.16,0.074,18.072,,0.276
+placebo,suicide attempt,all,2,187,189,2,2,1.07,1.058,1.146,0.171,7.684,0.0,0.154
+placebo,suicide attempt,adults,1,137,131,0,1,0.0,0.763,0.319,0.013,7.758,,-0.52
+placebo,suicide attempt,youth,1,50,58,2,1,4.0,1.724,2.32,0.217,24.831,,2.276
+placebo,tachycardia,all,10,921,656,59,22,6.406,3.354,1.798,0.684,4.727,49.981,2.678
+placebo,tachycardia,adults,7,726,512,43,18,5.923,3.516,1.55,0.418,5.755,54.474,1.934
+placebo,tachycardia,youth,3,195,144,16,4,8.205,2.778,2.849,0.548,14.826,49.027,5.137
+placebo,tardive dyskinesia,all,2,220,227,3,1,1.364,0.441,1.695,0.091,31.707,45.165,0.306
+placebo,tardive dyskinesia,youth,1,53,57,0,1,0.0,1.754,0.358,0.015,8.602,,-1.126
+placebo,tardive dyskinesia,elderly,1,167,170,3,0,1.796,0.0,7.125,0.371,136.892,,0.0
+placebo,tremor,all,12,1280,1099,75,29,5.859,2.639,1.98,1.063,3.688,25.036,2.587
+placebo,tremor,adults,8,918,785,43,22,4.684,2.803,1.525,0.629,3.7,31.355,1.473
+placebo,tremor,youth,3,195,144,22,4,11.282,2.778,3.298,1.084,10.034,0.0,6.385
+placebo,tremor,elderly,1,167,170,10,3,5.988,1.765,3.393,0.951,12.112,,4.223
+placebo,urinary incontinence,all,6,176,176,28,19,15.909,10.795,1.435,0.611,3.368,0.0,4.695
+placebo,urinary incontinence,adults,1,15,16,2,0,13.333,0.0,5.313,0.276,102.385,,0.0
+placebo,urinary incontinence,youth,5,161,160,26,19,16.149,11.875,1.308,0.552,3.099,0.0,3.66
+placebo,urinary infection,all,2,402,408,61,49,15.174,12.01,1.243,0.736,2.099,54.043,2.915
+placebo,urinary infection,elderly,2,402,408,61,49,15.174,12.01,1.243,0.736,2.099,54.043,2.915
+placebo,vomiting,all,16,1217,1161,108,90,8.874,7.752,1.247,0.928,1.674,0.0,1.912
+placebo,vomiting,adults,6,581,541,31,32,5.336,5.915,1.046,0.533,2.052,0.0,0.271
+placebo,vomiting,youth,9,469,450,63,45,13.433,10.0,1.399,0.92,2.126,0.0,3.99
+placebo,vomiting,elderly,1,167,170,14,13,8.383,7.647,1.096,0.531,2.261,,0.736
+placebo,weight gain,all,17,1435,1065,129,30,8.99,2.817,2.799,1.741,4.5,0.0,5.069
+placebo,weight gain,adults,12,1206,813,108,25,8.955,3.075,2.63,1.489,4.644,0.0,5.011
+placebo,weight gain,youth,5,229,252,21,5,9.17,1.984,3.706,0.951,14.439,0.0,5.369
+placebo,weight gain of 7% or more,all,8,706,641,135,40,19.122,6.24,2.343,1.574,3.489,0.0,8.382
+placebo,weight gain of 7% or more,adults,7,657,584,128,37,19.482,6.336,2.32,1.515,3.551,0.0,8.36
+placebo,weight gain of 7% or more,youth,1,49,57,7,3,14.286,5.263,2.714,0.742,9.935,,9.023
+placebo,worse psychosis or relapse,all,8,754,816,57,65,7.56,7.966,0.768,0.465,1.269,0.0,-1.849
+placebo,worse psychosis or relapse,adults,8,754,816,57,65,7.56,7.966,0.768,0.465,1.269,0.0,-1.849
+haloperidol,admission to hospital,all,2,197,201,26,39,13.198,19.403,0.721,0.368,1.416,29.492,-5.404
+haloperidol,admission to hospital,adults,2,197,201,26,39,13.198,19.403,0.721,0.368,1.416,29.492,-5.404
+haloperidol,agitation,all,5,607,456,81,74,13.344,16.228,0.771,0.518,1.148,0.0,-3.714
+haloperidol,agitation,adults,5,607,456,81,74,13.344,16.228,0.771,0.518,1.148,0.0,-3.714
+haloperidol,akathisia,all,10,706,604,121,181,17.139,29.967,0.615,0.491,0.769,0.0,-11.54
+haloperidol,akathisia,adults,9,687,589,121,179,17.613,30.39,0.618,0.492,0.778,0.0,-11.595
+haloperidol,akathisia,youth,1,19,15,0,2,0.0,13.333,0.16,0.008,3.101,,-11.2
+haloperidol,antiparkinson medicine used,all,26,1993,1566,604,707,30.306,45.147,0.658,0.578,0.75,41.425,-15.444
+haloperidol,antiparkinson medicine used,adults,24,1945,1522,594,695,30.54,45.664,0.654,0.571,0.749,45.016,-15.806
+haloperidol,antiparkinson medicine used,youth,1,19,15,10,10,52.632,66.667,0.789,0.452,1.378,,-14.035
+haloperidol,antiparkinson medicine used,elderly,1,29,29,0,2,0.0,6.897,0.2,0.01,3.993,,-5.517
+haloperidol,anxiety,all,3,272,171,35,21,12.868,12.281,0.817,0.543,1.229,0.0,-2.242
+haloperidol,anxiety,adults,3,272,171,35,21,12.868,12.281,0.817,0.543,1.229,0.0,-2.242
+haloperidol,any side effect,all,9,676,674,469,523,69.379,77.596,0.899,0.812,0.996,52.492,-7.799
+haloperidol,any side effect,adults,8,561,559,381,431,67.914,77.102,0.884,0.779,1.002,57.996,-8.958
+haloperidol,any side effect,elderly,1,115,115,88,92,76.522,80.0,0.957,0.835,1.096,,-3.478
+haloperidol,blood disorder,all,1,41,37,2,1,4.878,2.703,1.805,0.171,19.096,,2.175
+haloperidol,blood disorder,adults,1,41,37,2,1,4.878,2.703,1.805,0.171,19.096,,2.175
+haloperidol,blurred vision,all,4,527,293,69,57,13.093,19.454,0.788,0.19,3.272,64.789,-4.132
+haloperidol,blurred vision,adults,3,508,278,61,43,12.008,15.468,1.058,0.315,3.546,67.324,0.89
+haloperidol,blurred vision,youth,1,19,15,8,14,42.105,93.333,0.451,0.262,0.778,,-51.228
+haloperidol,constipation,all,10,916,563,107,62,11.681,11.012,1.04,0.739,1.463,0.0,0.435
+haloperidol,constipation,adults,7,855,504,98,53,11.462,10.516,1.041,0.701,1.547,0.0,0.435
+haloperidol,constipation,youth,2,32,30,9,7,28.125,23.333,1.173,0.5,2.754,0.0,4.039
+haloperidol,constipation,elderly,1,29,29,0,2,0.0,6.897,0.2,0.01,3.993,,-5.517
+haloperidol,death,all,1,82,81,16,9,19.512,11.111,1.756,0.824,3.743,,8.401
+haloperidol,death,elderly,1,82,81,16,9,19.512,11.111,1.756,0.824,3.743,,8.401
+haloperidol,depression,all,2,185,175,7,9,3.784,5.143,0.755,0.294,1.941,0.0,-1.258
+haloperidol,depression,adults,2,185,175,7,9,3.784,5.143,0.755,0.294,1.941,0.0,-1.258
+haloperidol,dizziness,all,8,922,568,140,90,15.184,15.845,0.873,0.653,1.166,2.612,-2.019
+haloperidol,dizziness,adults,7,903,553,133,82,14.729,14.828,0.895,0.642,1.247,11.507,-1.554
+haloperidol,dizziness,youth,1,19,15,7,8,36.842,53.333,0.691,0.325,1.47,,-16.491
+haloperidol,dry mouth,all,5,548,313,60,53,10.949,16.933,0.607,0.33,1.115,0.0,-6.658
+haloperidol,dry mouth,adults,4,529,298,54,41,10.208,13.758,0.732,0.392,1.369,0.0,-3.685
+haloperidol,dry mouth,youth,1,19,15,6,12,31.579,80.0,0.395,0.194,0.802,,-48.421
+haloperidol,dystonia,all,2,52,51,5,2,9.615,3.922,2.418,0.488,11.972,0.0,5.56
+haloperidol,dystonia,adults,2,52,51,5,2,9.615,3.922,2.418,0.488,11.972,0.0,5.56
+haloperidol,extrapyramidal symptoms,all,11,870,771,164,293,18.851,38.003,0.491,0.385,0.625,22.631,-19.354
+haloperidol,extrapyramidal symptoms,adults,10,755,656,147,268,19.47,40.854,0.471,0.361,0.614,24.694,-21.601
+haloperidol,extrapyramidal symptoms,elderly,1,115,115,17,25,14.783,21.739,0.68,0.389,1.19,,-6.957
+haloperidol,fatigue,all,5,545,317,165,116,30.275,36.593,0.812,0.621,1.061,0.0,-6.893
+haloperidol,fatigue,adults,5,545,317,165,116,30.275,36.593,0.812,0.621,1.061,0.0,-6.893
+haloperidol,fever,all,1,127,66,5,1,3.937,1.515,2.598,0.31,21.786,,2.422
+haloperidol,fever,adults,1,127,66,5,1,3.937,1.515,2.598,0.31,21.786,,2.422
+haloperidol,fracture,all,1,29,29,1,0,3.448,0.0,3.0,0.127,70.74,,0.0
+haloperidol,fracture,elderly,1,29,29,1,0,3.448,0.0,3.0,0.127,70.74,,0.0
+haloperidol,galactorrhoea,all,2,297,292,7,0,2.357,0.0,5.998,0.722,49.812,0.0,0.0
+haloperidol,galactorrhoea,adults,1,278,277,6,0,2.158,0.0,12.953,0.733,228.847,,0.0
+haloperidol,galactorrhoea,youth,1,19,15,1,0,5.263,0.0,2.4,0.105,55.031,,0.0
+haloperidol,gynaecomastia,all,3,310,307,6,2,1.935,0.651,1.776,0.415,7.612,0.0,0.506
+haloperidol,gynaecomastia,adults,1,278,277,3,0,1.079,0.0,6.975,0.362,134.411,,0.0
+haloperidol,gynaecomastia,youth,2,32,30,3,2,9.375,6.667,1.153,0.236,5.623,0.0,1.021
+haloperidol,headache,all,9,903,575,108,81,11.96,14.087,0.977,0.71,1.342,0.0,-0.33
+haloperidol,headache,adults,8,890,561,100,70,11.236,12.478,1.029,0.707,1.497,0.0,0.361
+haloperidol,headache,youth,1,13,14,8,11,61.538,78.571,0.783,0.471,1.304,,-17.033
+haloperidol,hypersalivation,all,3,60,56,11,9,18.333,16.071,1.008,0.409,2.485,0.0,0.131
+haloperidol,hypersalivation,adults,2,41,41,5,2,12.195,4.878,2.108,0.513,8.668,0.0,5.404
+haloperidol,hypersalivation,youth,1,19,15,6,7,31.579,46.667,0.677,0.288,1.591,,-15.088
+haloperidol,increased appetite,all,1,22,22,5,6,22.727,27.273,0.833,0.298,2.332,,-4.545
+haloperidol,increased appetite,adults,1,22,22,5,6,22.727,27.273,0.833,0.298,2.332,,-4.545
+haloperidol,indigestion,all,2,179,119,19,12,10.615,10.084,1.201,0.597,2.416,0.0,2.029
+haloperidol,indigestion,adults,2,179,119,19,12,10.615,10.084,1.201,0.597,2.416,0.0,2.029
+haloperidol,insomnia,all,6,989,594,175,110,17.695,18.519,0.872,0.669,1.135,0.0,-2.379
+haloperidol,insomnia,adults,6,989,594,175,110,17.695,18.519,0.872,0.669,1.135,0.0,-2.379
+haloperidol,left because of no effect,all,25,2078,1674,194,170,9.336,10.155,0.789,0.628,0.992,11.285,-2.138
+haloperidol,left because of no effect,adults,23,2030,1630,191,169,9.409,10.368,0.779,0.613,0.989,15.47,-2.295
+haloperidol,left because of no effect,youth,1,19,15,2,1,10.526,6.667,1.579,0.158,15.797,,3.86
+haloperidol,left because of no effect,elderly,1,29,29,1,0,3.448,0.0,3.0,0.127,70.74,,0.0
+haloperidol,left because of side effects,all,28,2222,1863,158,202,7.111,10.843,0.655,0.53,0.809,0.0,-3.743
+haloperidol,left because of side effects,adults,25,2092,1738,151,192,7.218,11.047,0.658,0.526,0.822,0.0,-3.779
+haloperidol,left because of side effects,youth,1,19,15,5,7,26.316,46.667,0.564,0.223,1.425,,-20.351
+haloperidol,left because of side effects,elderly,2,111,110,2,3,1.802,2.727,0.67,0.112,4.025,0.0,-0.899
+haloperidol,left for any reason,all,35,2551,2128,880,798,34.496,37.5,0.903,0.811,1.005,33.587,-3.631
+haloperidol,left for any reason,adults,30,2291,1873,785,736,34.265,39.295,0.859,0.782,0.943,17.016,-5.549
+haloperidol,left for any reason,youth,2,34,30,11,7,32.353,23.333,1.151,0.495,2.676,5.223,3.534
+haloperidol,left for any reason,elderly,3,226,225,84,55,37.168,24.444,1.511,1.143,1.998,0.0,12.502
+haloperidol,low blood pressure,all,2,58,59,3,6,5.172,10.169,0.513,0.136,1.937,0.0,-4.958
+haloperidol,low blood pressure,adults,2,58,59,3,6,5.172,10.169,0.513,0.136,1.937,0.0,-4.958
+haloperidol,memory or concentration problems,all,3,493,266,141,90,28.6,33.835,0.923,0.539,1.579,61.262,-2.607
+haloperidol,memory or concentration problems,adults,3,493,266,141,90,28.6,33.835,0.923,0.539,1.579,61.262,-2.607
+haloperidol,menstrual problems,all,4,195,114,18,18,9.231,15.789,0.856,0.305,2.402,2.059,-2.28
+haloperidol,menstrual problems,adults,3,189,107,17,14,8.995,13.084,0.97,0.501,1.88,0.0,-0.388
+haloperidol,menstrual problems,youth,1,6,7,1,4,16.667,57.143,0.292,0.044,1.952,,-40.476
+haloperidol,nausea,all,6,698,378,82,59,11.748,15.608,0.877,0.517,1.486,6.574,-1.923
+haloperidol,nausea,adults,4,650,334,71,52,10.923,15.569,0.748,0.397,1.408,10.768,-3.92
+haloperidol,nausea,youth,1,19,15,10,7,52.632,46.667,1.128,0.566,2.246,,5.965
+haloperidol,nausea,elderly,1,29,29,1,0,3.448,0.0,3.0,0.127,70.74,,0.0
+haloperidol,other:abnormal involuntary movements (AIMS above 0),all,1,137,129,12,28,8.759,21.705,0.404,0.214,0.759,,-12.946
+haloperidol,other:abnormal involuntary movements (AIMS above 0),adults,1,137,129,12,28,8.759,21.705,0.404,0.214,0.759,,-12.946
+haloperidol,other:beta blocker used for akathisia,all,1,278,277,14,29,5.036,10.469,0.481,0.26,0.89,,-5.433
+haloperidol,other:beta blocker used for akathisia,adults,1,278,277,14,29,5.036,10.469,0.481,0.26,0.89,,-5.433
+haloperidol,other:dyskinesia on rating scale,all,1,22,19,0,5,0.0,26.316,0.079,0.005,1.343,,-24.235
+haloperidol,other:dyskinesia on rating scale,adults,1,22,19,0,5,0.0,26.316,0.079,0.005,1.343,,-24.235
+haloperidol,other:ejaculatory dysfunction,all,1,296,150,25,10,8.446,6.667,1.267,0.625,2.568,,1.779
+haloperidol,other:ejaculatory dysfunction,adults,1,296,150,25,10,8.446,6.667,1.267,0.625,2.568,,1.779
+haloperidol,"other:emergent dyskinesia, any visit",all,1,278,276,23,37,8.273,13.406,0.617,0.377,1.01,,-5.132
+haloperidol,"other:emergent dyskinesia, any visit",adults,1,278,276,23,37,8.273,13.406,0.617,0.377,1.01,,-5.132
+haloperidol,other:erectile dysfunction,all,1,296,150,28,19,9.459,12.667,0.747,0.432,1.292,,-3.207
+haloperidol,other:erectile dysfunction,adults,1,296,150,28,19,9.459,12.667,0.747,0.432,1.292,,-3.207
+haloperidol,other:hyperkinesia,all,1,177,188,9,38,5.085,20.213,0.252,0.125,0.505,,-15.128
+haloperidol,other:hyperkinesia,adults,1,177,188,9,38,5.085,20.213,0.252,0.125,0.505,,-15.128
+haloperidol,other:physical restraint,all,1,14,14,4,2,28.571,14.286,2.0,0.434,9.211,,14.286
+haloperidol,other:physical restraint,adults,1,14,14,4,2,28.571,14.286,2.0,0.434,9.211,,14.286
+haloperidol,other:propranolol for akathisia,all,1,33,30,3,8,9.091,26.667,0.341,0.1,1.168,,-17.576
+haloperidol,other:propranolol for akathisia,adults,1,33,30,3,8,9.091,26.667,0.341,0.1,1.168,,-17.576
+haloperidol,parkinsonism,all,6,289,259,42,58,14.533,22.394,0.734,0.462,1.165,0.0,-5.962
+haloperidol,parkinsonism,adults,6,289,259,42,58,14.533,22.394,0.734,0.462,1.165,0.0,-5.962
+haloperidol,"prolactin-related, any",all,2,432,421,20,3,4.63,0.713,5.503,1.166,25.973,33.245,3.209
+haloperidol,"prolactin-related, any",adults,2,432,421,20,3,4.63,0.713,5.503,1.166,25.973,33.245,3.209
+haloperidol,raised prolactin,all,1,256,249,189,124,73.828,49.799,1.483,1.283,1.713,,24.029
+haloperidol,raised prolactin,adults,1,256,249,189,124,73.828,49.799,1.483,1.283,1.713,,24.029
+haloperidol,rash,all,1,19,15,3,7,15.789,46.667,0.338,0.105,1.091,,-30.877
+haloperidol,rash,youth,1,19,15,3,7,15.789,46.667,0.338,0.105,1.091,,-30.877
+haloperidol,respiratory infection,all,1,13,15,7,8,53.846,53.333,1.01,0.506,2.015,,0.513
+haloperidol,respiratory infection,youth,1,13,15,7,8,53.846,53.333,1.01,0.506,2.015,,0.513
+haloperidol,rhinitis,all,2,158,97,12,4,7.595,4.124,1.523,0.396,5.861,10.52,2.155
+haloperidol,rhinitis,adults,2,158,97,12,4,7.595,4.124,1.523,0.396,5.861,10.52,2.155
+haloperidol,seizure,all,1,29,28,0,1,0.0,3.571,0.322,0.014,7.593,,-2.421
+haloperidol,seizure,adults,1,29,28,0,1,0.0,3.571,0.322,0.014,7.593,,-2.421
+haloperidol,serious side effect,all,2,125,121,5,3,4.0,2.479,1.393,0.226,8.604,23.833,0.974
+haloperidol,serious side effect,adults,2,125,121,5,3,4.0,2.479,1.393,0.226,8.604,23.833,0.974
+haloperidol,sexual dysfunction,all,3,492,258,51,28,10.366,10.853,0.907,0.587,1.401,0.0,-1.007
+haloperidol,sexual dysfunction,adults,3,492,258,51,28,10.366,10.853,0.907,0.587,1.401,0.0,-1.007
+haloperidol,somnolence,all,16,1495,1128,304,248,20.334,21.986,0.898,0.781,1.032,0.0,-2.251
+haloperidol,somnolence,adults,13,1332,969,273,212,20.495,21.878,0.918,0.73,1.153,0.116,-1.804
+haloperidol,somnolence,youth,1,19,15,17,14,89.474,93.333,0.959,0.781,1.177,,-3.86
+haloperidol,somnolence,elderly,2,144,144,14,22,9.722,15.278,0.618,0.228,1.673,13.585,-5.841
+haloperidol,suicidal thoughts,all,1,278,277,20,26,7.194,9.386,0.766,0.438,1.34,,-2.192
+haloperidol,suicidal thoughts,adults,1,278,277,20,26,7.194,9.386,0.766,0.438,1.34,,-2.192
+haloperidol,suicide,all,1,278,277,0,3,0.0,1.083,0.142,0.007,2.743,,-0.929
+haloperidol,suicide,adults,1,278,277,0,3,0.0,1.083,0.142,0.007,2.743,,-0.929
+haloperidol,suicide attempt,all,1,457,226,2,2,0.438,0.885,0.495,0.07,3.488,,-0.447
+haloperidol,suicide attempt,adults,1,457,226,2,2,0.438,0.885,0.495,0.07,3.488,,-0.447
+haloperidol,tachycardia,all,5,733,442,85,45,11.596,10.181,0.986,0.485,2.003,0.0,-0.145
+haloperidol,tachycardia,adults,5,733,442,85,45,11.596,10.181,0.986,0.485,2.003,0.0,-0.145
+haloperidol,tardive dyskinesia,all,3,486,495,7,15,1.44,3.03,0.496,0.2,1.231,0.0,-1.528
+haloperidol,tardive dyskinesia,adults,3,486,495,7,15,1.44,3.03,0.496,0.2,1.231,0.0,-1.528
+haloperidol,tremor,all,6,436,366,38,60,8.716,16.393,0.555,0.347,0.889,0.0,-7.289
+haloperidol,tremor,adults,6,436,366,38,60,8.716,16.393,0.555,0.347,0.889,0.0,-7.289
+haloperidol,urinary incontinence,all,1,13,15,3,3,23.077,20.0,1.154,0.28,4.762,,3.077
+haloperidol,urinary incontinence,youth,1,13,15,3,3,23.077,20.0,1.154,0.28,4.762,,3.077
+haloperidol,vomiting,all,2,146,81,8,9,5.479,11.111,0.589,0.161,2.155,42.887,-4.57
+haloperidol,vomiting,adults,1,127,66,5,2,3.937,3.03,1.299,0.259,6.517,,0.907
+haloperidol,vomiting,youth,1,19,15,3,7,15.789,46.667,0.338,0.105,1.091,,-30.877
+haloperidol,weight gain,all,3,654,346,180,64,27.523,18.497,1.383,1.066,1.795,41.989,7.089
+haloperidol,weight gain,adults,3,654,346,180,64,27.523,18.497,1.383,1.066,1.795,41.989,7.089
+haloperidol,weight gain of 7% or more,all,1,35,24,25,21,71.429,87.5,0.816,0.63,1.057,,-16.071
+haloperidol,weight gain of 7% or more,adults,1,35,24,25,21,71.429,87.5,0.816,0.63,1.057,,-16.071
+olanzapine,admission to hospital,all,5,252,248,42,36,16.667,14.516,1.147,0.643,2.044,0.0,2.127
+olanzapine,admission to hospital,adults,4,211,213,38,34,18.009,15.962,1.117,0.563,2.214,0.0,1.862
+olanzapine,admission to hospital,youth,1,41,35,4,2,9.756,5.714,1.707,0.332,8.77,,4.042
+olanzapine,agitation,all,5,782,831,74,68,9.463,8.183,1.22,0.5,2.98,65.316,1.803
+olanzapine,agitation,adults,4,772,821,73,65,9.456,7.917,1.352,0.469,3.897,70.661,2.786
+olanzapine,agitation,youth,1,10,10,1,3,10.0,30.0,0.333,0.041,2.686,,-20.0
+olanzapine,akathisia,all,16,1430,1405,162,96,11.329,6.833,1.558,1.004,2.416,43.437,3.811
+olanzapine,akathisia,adults,13,1381,1362,161,89,11.658,6.535,1.723,1.124,2.642,40.775,4.725
+olanzapine,akathisia,youth,2,32,28,1,5,3.125,17.857,0.252,0.045,1.415,0.0,-13.363
+olanzapine,akathisia,elderly,1,17,15,0,2,0.0,13.333,0.178,0.009,3.433,,-10.963
+olanzapine,antiparkinson medicine used,all,21,1632,1672,603,330,36.949,19.737,2.014,1.53,2.652,63.292,20.019
+olanzapine,antiparkinson medicine used,adults,18,1559,1609,575,314,36.883,19.515,2.121,1.564,2.875,66.138,21.87
+olanzapine,antiparkinson medicine used,youth,3,73,63,28,16,38.356,25.397,1.435,0.718,2.866,34.06,11.04
+olanzapine,anxiety,all,6,830,883,89,99,10.723,11.212,0.976,0.684,1.393,0.0,-0.268
+olanzapine,anxiety,adults,6,830,883,89,99,10.723,11.212,0.976,0.684,1.393,0.0,-0.268
+olanzapine,any side effect,all,9,666,681,497,462,74.625,67.841,1.073,0.927,1.241,63.557,4.924
+olanzapine,any side effect,adults,8,625,646,462,436,73.92,67.492,1.063,0.894,1.265,66.62,4.257
+olanzapine,any side effect,youth,1,41,35,35,26,85.366,74.286,1.149,0.911,1.45,,11.08
+olanzapine,blurred vision,all,2,223,224,14,19,6.278,8.482,1.041,0.185,5.848,42.006,0.346
+olanzapine,blurred vision,adults,2,223,224,14,19,6.278,8.482,1.041,0.185,5.848,42.006,0.346
+olanzapine,constipation,all,5,302,307,40,18,13.245,5.863,2.168,0.873,5.385,24.404,6.85
+olanzapine,constipation,adults,5,302,307,40,18,13.245,5.863,2.168,0.873,5.385,24.404,6.85
+olanzapine,death,all,4,506,554,6,7,1.186,1.264,0.984,0.123,7.905,0.0,-0.02
+olanzapine,death,adults,3,474,520,5,7,1.055,1.346,0.779,0.203,2.995,3.543,-0.297
+olanzapine,death,elderly,1,32,34,1,0,3.125,0.0,3.182,0.134,75.384,,0.0
+olanzapine,depression,all,2,271,326,54,45,19.926,13.804,1.447,1.008,2.077,0.0,6.17
+olanzapine,depression,adults,2,271,326,54,45,19.926,13.804,1.447,1.008,2.077,0.0,6.17
+olanzapine,diabetes or high glucose,all,6,509,571,20,16,3.929,2.802,1.283,0.558,2.949,0.0,0.792
+olanzapine,diabetes or high glucose,adults,5,463,531,15,14,3.24,2.637,1.16,0.435,3.094,0.0,0.421
+olanzapine,diabetes or high glucose,youth,1,46,40,5,2,10.87,5.0,2.174,0.446,10.598,,5.87
+olanzapine,diarrhoea,all,1,188,179,10,2,5.319,1.117,4.761,1.058,21.429,,4.202
+olanzapine,diarrhoea,adults,1,188,179,10,2,5.319,1.117,4.761,1.058,21.429,,4.202
+olanzapine,dizziness,all,11,749,741,86,71,11.482,9.582,1.14,0.825,1.576,0.0,1.342
+olanzapine,dizziness,adults,10,733,725,79,67,10.778,9.241,1.099,0.78,1.548,0.0,0.915
+olanzapine,dry mouth,all,5,430,412,43,65,10.0,15.777,0.617,0.379,1.007,0.0,-6.037
+olanzapine,dry mouth,adults,4,411,396,37,55,9.002,13.889,0.726,0.315,1.672,11.446,-3.812
+olanzapine,dry mouth,youth,1,19,16,6,10,31.579,62.5,0.505,0.236,1.084,,-30.921
+olanzapine,extrapyramidal symptoms,all,9,1123,1155,265,152,23.598,13.16,1.924,1.138,3.252,53.067,12.158
+olanzapine,extrapyramidal symptoms,adults,8,1113,1145,261,150,23.45,13.1,1.983,1.061,3.706,58.766,12.875
+olanzapine,extrapyramidal symptoms,youth,1,10,10,4,2,40.0,20.0,2.0,0.467,8.557,,20.0
+olanzapine,fatigue,all,4,316,311,18,15,5.696,4.823,1.185,0.401,3.504,0.0,0.894
+olanzapine,fatigue,adults,4,316,311,18,15,5.696,4.823,1.185,0.401,3.504,0.0,0.894
+olanzapine,galactorrhoea,all,3,607,652,20,10,3.295,1.534,2.022,0.952,4.293,0.0,1.567
+olanzapine,galactorrhoea,adults,2,588,636,19,9,3.231,1.415,2.178,0.994,4.772,0.0,1.667
+olanzapine,galactorrhoea,youth,1,19,16,1,1,5.263,6.25,0.842,0.057,12.417,,-0.987
+olanzapine,gynaecomastia,all,3,180,179,20,12,11.111,6.704,1.55,0.768,3.127,0.0,3.686
+olanzapine,gynaecomastia,adults,2,161,163,18,10,11.18,6.135,1.93,0.665,5.606,24.099,5.707
+olanzapine,gynaecomastia,youth,1,19,16,2,2,10.526,12.5,0.842,0.133,5.322,,-1.974
+olanzapine,headache,all,9,900,946,107,85,11.889,8.985,1.302,0.92,1.842,17.37,2.713
+olanzapine,headache,adults,9,900,946,107,85,11.889,8.985,1.302,0.92,1.842,17.37,2.713
+olanzapine,high lipids,all,1,31,31,5,5,16.129,16.129,1.0,0.321,3.112,,0.0
+olanzapine,high lipids,adults,1,31,31,5,5,16.129,16.129,1.0,0.321,3.112,,0.0
+olanzapine,hypersalivation,all,6,142,134,25,8,17.606,5.97,1.904,0.772,4.694,0.0,5.397
+olanzapine,hypersalivation,adults,4,110,106,14,4,12.727,3.774,2.344,0.494,11.129,0.0,5.073
+olanzapine,hypersalivation,youth,2,32,28,11,4,34.375,14.286,2.421,0.303,19.364,54.261,20.305
+olanzapine,increased appetite,all,6,389,373,28,32,7.198,8.579,0.908,0.436,1.89,30.344,-0.792
+olanzapine,increased appetite,adults,4,363,347,21,22,5.785,6.34,0.817,0.233,2.859,35.694,-1.162
+olanzapine,increased appetite,youth,1,10,10,0,4,0.0,40.0,0.111,0.007,1.827,,-35.556
+olanzapine,indigestion,all,1,60,65,11,11,18.333,16.923,1.083,0.507,2.313,,1.41
+olanzapine,indigestion,adults,1,60,65,11,11,18.333,16.923,1.083,0.507,2.313,,1.41
+olanzapine,insomnia,all,12,1293,1339,240,155,18.561,11.576,1.576,1.273,1.95,3.032,6.663
+olanzapine,insomnia,adults,12,1293,1339,240,155,18.561,11.576,1.576,1.273,1.95,3.032,6.663
+olanzapine,left because of no effect,all,26,1385,1414,156,161,11.264,11.386,1.0,0.803,1.246,0.0,0.005
+olanzapine,left because of no effect,adults,21,1270,1307,145,152,11.417,11.63,1.0,0.795,1.257,0.0,0.001
+olanzapine,left because of no effect,youth,4,83,73,9,6,10.843,8.219,1.132,0.225,5.691,0.0,1.089
+olanzapine,left because of no effect,elderly,1,32,34,2,3,6.25,8.824,0.708,0.126,3.967,,-2.574
+olanzapine,left because of side effects,all,29,2383,2428,205,207,8.603,8.526,1.031,0.799,1.331,11.624,0.267
+olanzapine,left because of side effects,adults,24,2268,2321,191,200,8.422,8.617,1.017,0.778,1.329,11.791,0.145
+olanzapine,left because of side effects,youth,4,83,73,11,7,13.253,9.589,1.145,0.164,7.978,18.528,1.386
+olanzapine,left because of side effects,elderly,1,32,34,3,0,9.375,0.0,7.424,0.398,138.321,,0.0
+olanzapine,left for any reason,all,41,3021,3076,1223,1124,40.483,36.541,1.116,1.055,1.18,0.0,4.241
+olanzapine,left for any reason,adults,34,2840,2908,1178,1082,41.479,37.208,1.122,1.06,1.188,0.0,4.542
+olanzapine,left for any reason,youth,5,132,119,30,31,22.727,26.05,0.946,0.229,3.918,58.899,-1.394
+olanzapine,left for any reason,elderly,2,49,49,15,11,30.612,22.449,1.262,0.308,5.163,75.515,5.88
+olanzapine,liver injury,all,1,31,31,6,4,19.355,12.903,1.5,0.469,4.8,,6.452
+olanzapine,liver injury,adults,1,31,31,6,4,19.355,12.903,1.5,0.469,4.8,,6.452
+olanzapine,low blood pressure,all,3,100,98,4,8,4.0,8.163,0.48,0.148,1.553,0.0,-4.247
+olanzapine,low blood pressure,adults,3,100,98,4,8,4.0,8.163,0.48,0.148,1.553,0.0,-4.247
+olanzapine,menstrual problems,all,6,160,165,64,40,40.0,24.242,1.666,1.07,2.593,1.295,16.134
+olanzapine,menstrual problems,adults,6,160,165,64,40,40.0,24.242,1.666,1.07,2.593,1.295,16.134
+olanzapine,nausea,all,4,139,137,16,6,11.511,4.38,2.262,0.566,9.041,0.0,5.527
+olanzapine,nausea,adults,4,139,137,16,6,11.511,4.38,2.262,0.566,9.041,0.0,5.527
+olanzapine,neuroleptic malignant syndrome,all,1,50,50,1,0,2.0,0.0,3.0,0.125,71.927,,0.0
+olanzapine,neuroleptic malignant syndrome,adults,1,50,50,1,0,2.0,0.0,3.0,0.125,71.927,,0.0
+olanzapine,other:BMI above normal range,all,1,29,24,0,4,0.0,16.667,0.093,0.005,1.638,,-15.123
+olanzapine,other:BMI above normal range,adults,1,29,24,0,4,0.0,16.667,0.093,0.005,1.638,,-15.123
+olanzapine,other:ECG abnormality,all,1,31,31,2,0,6.452,0.0,5.0,0.25,100.089,,0.0
+olanzapine,other:ECG abnormality,adults,1,31,31,2,0,6.452,0.0,5.0,0.25,100.089,,0.0
+olanzapine,other:decreased libido,all,1,21,25,7,3,33.333,12.0,2.778,0.819,9.426,,21.333
+olanzapine,other:decreased libido,adults,1,21,25,7,3,33.333,12.0,2.778,0.819,9.426,,21.333
+olanzapine,other:decreased orgasm,all,1,21,25,4,0,19.048,0.0,10.636,0.605,186.863,,0.0
+olanzapine,other:decreased orgasm,adults,1,21,25,4,0,19.048,0.0,10.636,0.605,186.863,,0.0
+olanzapine,other:dyskinesia,all,1,173,167,9,1,5.202,0.599,8.688,1.113,67.828,,4.604
+olanzapine,other:dyskinesia,adults,1,173,167,9,1,5.202,0.599,8.688,1.113,67.828,,4.604
+olanzapine,other:excessive thirst,all,1,19,12,10,2,52.632,16.667,3.158,0.831,12.002,,35.965
+olanzapine,other:excessive thirst,adults,1,19,12,10,2,52.632,16.667,3.158,0.831,12.002,,35.965
+olanzapine,other:new obsessive-compulsive symptoms,all,1,38,36,8,2,21.053,5.556,3.789,0.862,16.663,,15.497
+olanzapine,other:new obsessive-compulsive symptoms,adults,1,38,36,8,2,21.053,5.556,3.789,0.862,16.663,,15.497
+olanzapine,other:physical restraint,all,1,14,15,4,3,28.571,20.0,1.429,0.386,5.283,,8.571
+olanzapine,other:physical restraint,adults,1,14,15,4,3,28.571,20.0,1.429,0.386,5.283,,8.571
+olanzapine,other:raised insulin resistance index,all,1,29,24,9,15,31.034,62.5,0.497,0.266,0.928,,-31.466
+olanzapine,other:raised insulin resistance index,adults,1,29,24,9,15,31.034,62.5,0.497,0.266,0.928,,-31.466
+olanzapine,other:reliable worsening of obsessive-compulsive symptoms,all,1,63,59,9,2,14.286,3.39,4.214,0.949,18.708,,10.896
+olanzapine,other:reliable worsening of obsessive-compulsive symptoms,adults,1,63,59,9,2,14.286,3.39,4.214,0.949,18.708,,10.896
+olanzapine,other:restlessness,all,1,16,16,4,0,25.0,0.0,9.0,0.524,154.567,,0.0
+olanzapine,other:switched to another drug,all,1,26,18,5,6,19.231,33.333,0.577,0.207,1.605,,-14.103
+olanzapine,other:switched to another drug,adults,1,26,18,5,6,19.231,33.333,0.577,0.207,1.605,,-14.103
+olanzapine,other:tension or inner unrest,all,1,25,25,6,0,24.0,0.0,13.0,0.771,219.118,,0.0
+olanzapine,other:tension or inner unrest,adults,1,25,25,6,0,24.0,0.0,13.0,0.771,219.118,,0.0
+olanzapine,parkinsonism,all,11,747,750,125,89,16.734,11.867,1.372,0.855,2.202,43.067,4.412
+olanzapine,parkinsonism,adults,9,717,723,115,81,16.039,11.203,1.459,0.79,2.694,53.732,5.14
+olanzapine,parkinsonism,youth,1,13,12,8,7,61.538,58.333,1.055,0.555,2.007,,3.205
+olanzapine,parkinsonism,elderly,1,17,15,2,1,11.765,6.667,1.765,0.177,17.564,,5.098
+olanzapine,raised prolactin,all,3,197,198,122,58,61.929,29.293,2.216,0.787,6.234,89.09,35.609
+olanzapine,raised prolactin,adults,3,197,198,122,58,61.929,29.293,2.216,0.787,6.234,89.09,35.609
+olanzapine,rash,all,2,129,133,7,2,5.426,1.504,3.092,0.754,12.676,0.0,3.146
+olanzapine,rash,adults,2,129,133,7,2,5.426,1.504,3.092,0.754,12.676,0.0,3.146
+olanzapine,rhinitis,all,5,535,596,67,52,12.523,8.725,1.974,0.595,6.547,54.153,8.495
+olanzapine,rhinitis,adults,4,519,580,62,52,11.946,8.966,1.593,0.435,5.837,52.847,5.319
+olanzapine,seizure,all,1,26,18,1,0,3.846,0.0,2.111,0.091,49.088,,0.0
+olanzapine,seizure,adults,1,26,18,1,0,3.846,0.0,2.111,0.091,49.088,,0.0
+olanzapine,serious side effect,all,8,992,1052,107,104,10.786,9.886,1.224,0.749,2.002,20.507,2.216
+olanzapine,serious side effect,adults,8,992,1052,107,104,10.786,9.886,1.224,0.749,2.002,20.507,2.216
+olanzapine,sexual dysfunction,all,13,1047,1102,156,118,14.9,10.708,1.474,0.96,2.264,40.434,5.078
+olanzapine,sexual dysfunction,adults,13,1047,1102,156,118,14.9,10.708,1.474,0.96,2.264,40.434,5.078
+olanzapine,somnolence,all,25,2056,2093,458,482,22.276,23.029,0.95,0.857,1.052,12.883,-1.161
+olanzapine,somnolence,adults,21,1994,2036,421,446,21.113,21.906,0.945,0.826,1.082,26.552,-1.197
+olanzapine,somnolence,youth,2,29,26,19,18,65.517,69.231,0.949,0.779,1.157,0.0,-3.538
+olanzapine,somnolence,elderly,1,17,15,5,5,29.412,33.333,0.882,0.316,2.464,,-3.922
+olanzapine,suicidal thoughts,all,1,188,179,2,3,1.064,1.676,0.635,0.107,3.755,,-0.612
+olanzapine,suicidal thoughts,adults,1,188,179,2,3,1.064,1.676,0.635,0.107,3.755,,-0.612
+olanzapine,suicide,all,1,247,300,0,2,0.0,0.667,0.243,0.012,5.033,,-0.505
+olanzapine,suicide,adults,1,247,300,0,2,0.0,0.667,0.243,0.012,5.033,,-0.505
+olanzapine,suicide attempt,all,4,628,687,13,17,2.07,2.475,0.819,0.2,3.349,0.0,-0.447
+olanzapine,suicide attempt,adults,4,628,687,13,17,2.07,2.475,0.819,0.2,3.349,0.0,-0.447
+olanzapine,tardive dyskinesia,all,4,362,402,9,9,2.486,2.239,0.921,0.22,3.857,0.0,-0.177
+olanzapine,tardive dyskinesia,adults,2,302,352,5,5,1.656,1.42,1.042,0.309,3.516,0.0,0.06
+olanzapine,tardive dyskinesia,youth,1,41,35,1,1,2.439,2.857,0.854,0.055,13.153,,-0.418
+olanzapine,tardive dyskinesia,elderly,1,19,15,3,3,15.789,20.0,0.789,0.185,3.366,,-4.211
+olanzapine,tremor,all,6,684,742,73,44,10.673,5.93,1.666,1.006,2.76,10.262,3.948
+olanzapine,tremor,adults,5,671,730,64,38,9.538,5.205,1.766,0.882,3.536,23.123,3.988
+olanzapine,tremor,youth,1,13,12,9,6,69.231,50.0,1.385,0.707,2.711,,19.231
+olanzapine,vomiting,all,2,93,97,12,10,12.903,10.309,1.229,0.244,6.195,72.216,2.364
+olanzapine,vomiting,adults,2,93,97,12,10,12.903,10.309,1.229,0.244,6.195,72.216,2.364
+olanzapine,weight gain,all,9,801,855,85,135,10.612,15.789,0.702,0.52,0.947,3.661,-4.709
+olanzapine,weight gain,adults,8,774,822,70,116,9.044,14.112,0.642,0.461,0.894,0.0,-5.047
+olanzapine,weight gain,elderly,1,27,33,15,19,55.556,57.576,0.965,0.617,1.508,,-2.02
+olanzapine,weight gain of 7% or more,all,19,1658,1759,321,603,19.361,34.281,0.605,0.508,0.721,39.824,-13.525
+olanzapine,weight gain of 7% or more,adults,18,1648,1749,313,597,18.993,34.134,0.583,0.494,0.689,26.694,-14.225
+olanzapine,weight gain of 7% or more,youth,1,10,10,8,6,80.0,60.0,1.333,0.737,2.414,,20.0
+olanzapine,worse psychosis or relapse,all,3,445,497,79,79,17.753,15.895,1.207,0.826,1.763,28.214,3.283
+olanzapine,worse psychosis or relapse,adults,3,445,497,79,79,17.753,15.895,1.207,0.826,1.763,28.214,3.283
+quetiapine,admission to hospital,all,2,365,364,39,59,10.685,16.209,0.7,0.409,1.196,22.365,-4.864
+quetiapine,admission to hospital,adults,2,365,364,39,59,10.685,16.209,0.7,0.409,1.196,22.365,-4.864
+quetiapine,aggression or behaviour problems,all,1,327,326,6,12,1.835,3.681,0.498,0.189,1.312,,-1.846
+quetiapine,aggression or behaviour problems,adults,1,327,326,6,12,1.835,3.681,0.498,0.189,1.312,,-1.846
+quetiapine,agitation,all,2,185,563,4,35,2.162,6.217,0.344,0.118,1.001,0.0,-4.077
+quetiapine,agitation,adults,1,175,553,3,34,1.714,6.148,0.279,0.087,0.897,,-4.434
+quetiapine,agitation,youth,1,10,10,1,1,10.0,10.0,1.0,0.072,13.868,,0.0
+quetiapine,akathisia,all,6,783,797,103,51,13.155,6.399,2.544,0.78,8.3,70.78,9.88
+quetiapine,akathisia,adults,5,772,786,98,46,12.694,5.852,3.251,0.766,13.8,75.045,13.173
+quetiapine,akathisia,youth,1,11,11,5,5,45.455,45.455,1.0,0.4,2.498,,0.0
+quetiapine,antiparkinson medicine used,all,11,796,1172,180,82,22.613,6.997,2.545,1.198,5.409,70.364,10.81
+quetiapine,antiparkinson medicine used,adults,10,785,1161,175,81,22.293,6.977,2.438,1.064,5.587,72.865,10.033
+quetiapine,antiparkinson medicine used,youth,1,11,11,5,1,45.455,9.091,5.0,0.692,36.132,,36.364
+quetiapine,anxiety,all,2,505,498,43,34,8.515,6.827,1.669,0.446,6.243,47.637,4.569
+quetiapine,anxiety,adults,2,505,498,43,34,8.515,6.827,1.669,0.446,6.243,47.637,4.569
+quetiapine,any side effect,all,11,2013,2487,1387,1767,68.902,71.049,0.984,0.927,1.045,32.357,-1.116
+quetiapine,any side effect,adults,10,1979,2449,1372,1745,69.328,71.254,0.988,0.928,1.051,34.522,-0.882
+quetiapine,any side effect,elderly,1,34,38,15,22,44.118,57.895,0.762,0.478,1.214,,-13.777
+quetiapine,blood disorder,all,1,60,60,3,3,5.0,5.0,1.0,0.21,4.758,,0.0
+quetiapine,blood disorder,adults,1,60,60,3,3,5.0,5.0,1.0,0.21,4.758,,0.0
+quetiapine,constipation,all,5,662,657,49,81,7.402,12.329,0.631,0.394,1.011,0.0,-4.544
+quetiapine,constipation,adults,4,628,619,48,79,7.643,12.763,0.633,0.363,1.103,3.6,-4.684
+quetiapine,constipation,elderly,1,34,38,1,2,2.941,5.263,0.559,0.053,5.892,,-2.322
+quetiapine,death,all,6,1677,2143,8,15,0.477,0.7,0.762,0.218,2.667,0.0,-0.166
+quetiapine,death,adults,6,1677,2143,8,15,0.477,0.7,0.762,0.218,2.667,0.0,-0.166
+quetiapine,diabetes or high glucose,all,2,237,222,11,9,4.641,4.054,1.188,0.499,2.826,0.0,0.761
+quetiapine,diabetes or high glucose,adults,2,237,222,11,9,4.641,4.054,1.188,0.499,2.826,0.0,0.761
+quetiapine,diarrhoea,all,1,34,38,5,0,14.706,0.0,12.257,0.703,213.797,,0.0
+quetiapine,diarrhoea,elderly,1,34,38,5,0,14.706,0.0,12.257,0.703,213.797,,0.0
+quetiapine,dizziness,all,8,1024,1385,60,139,5.859,10.036,0.66,0.456,0.956,0.0,-3.41
+quetiapine,dizziness,adults,8,1024,1385,60,139,5.859,10.036,0.66,0.456,0.956,0.0,-3.41
+quetiapine,dry mouth,all,3,590,956,35,117,5.932,12.238,0.543,0.371,0.793,0.0,-5.597
+quetiapine,dry mouth,adults,3,590,956,35,117,5.932,12.238,0.543,0.371,0.793,0.0,-5.597
+quetiapine,dystonia,all,1,329,337,1,2,0.304,0.593,0.512,0.047,5.621,,-0.29
+quetiapine,dystonia,adults,1,329,337,1,2,0.304,0.593,0.512,0.047,5.621,,-0.29
+quetiapine,extrapyramidal symptoms,all,9,1386,1735,300,243,21.645,14.006,2.627,1.53,4.511,67.781,22.791
+quetiapine,extrapyramidal symptoms,adults,7,1342,1687,290,242,21.61,14.345,2.467,1.328,4.583,72.872,21.043
+quetiapine,extrapyramidal symptoms,youth,1,10,10,4,1,40.0,10.0,4.0,0.537,29.806,,30.0
+quetiapine,extrapyramidal symptoms,elderly,1,34,38,6,0,17.647,0.0,14.486,0.846,247.949,,0.0
+quetiapine,fatigue,all,4,549,548,29,27,5.282,4.927,1.107,0.48,2.552,0.0,0.526
+quetiapine,fatigue,adults,2,505,498,28,24,5.545,4.819,1.14,0.671,1.937,0.0,0.674
+quetiapine,fatigue,youth,1,10,12,1,0,10.0,0.0,3.545,0.16,78.569,,0.0
+quetiapine,fatigue,elderly,1,34,38,0,3,0.0,7.895,0.159,0.009,2.975,,-6.638
+quetiapine,fracture,all,1,34,38,0,2,0.0,5.263,0.223,0.011,4.485,,-4.09
+quetiapine,fracture,elderly,1,34,38,0,2,0.0,5.263,0.223,0.011,4.485,,-4.09
+quetiapine,galactorrhoea,all,1,341,337,14,6,4.106,1.78,2.306,0.897,5.93,,2.325
+quetiapine,galactorrhoea,adults,1,341,337,14,6,4.106,1.78,2.306,0.897,5.93,,2.325
+quetiapine,gynaecomastia,all,1,133,134,13,3,9.774,2.239,4.366,1.273,14.971,,7.536
+quetiapine,gynaecomastia,adults,1,133,134,13,3,9.774,2.239,4.366,1.273,14.971,,7.536
+quetiapine,headache,all,6,1094,1471,111,124,10.146,8.43,1.208,0.838,1.74,0.912,1.751
+quetiapine,headache,adults,6,1094,1471,111,124,10.146,8.43,1.208,0.838,1.74,0.912,1.751
+quetiapine,high lipids,all,2,114,118,17,28,14.912,23.729,0.654,0.314,1.361,9.181,-8.208
+quetiapine,high lipids,adults,1,103,107,15,27,14.563,25.234,0.577,0.326,1.021,,-10.671
+quetiapine,high lipids,youth,1,11,11,2,1,18.182,9.091,2.0,0.211,18.981,,9.091
+quetiapine,hypersalivation,all,1,38,38,3,1,7.895,2.632,3.0,0.326,27.569,,5.263
+quetiapine,hypersalivation,adults,1,38,38,3,1,7.895,2.632,3.0,0.326,27.569,,5.263
+quetiapine,increased appetite,all,2,23,22,3,5,13.043,22.727,0.695,0.197,2.445,0.0,-6.939
+quetiapine,increased appetite,adults,1,13,12,3,3,23.077,25.0,0.923,0.229,3.724,,-1.923
+quetiapine,increased appetite,youth,1,10,10,0,2,0.0,20.0,0.2,0.011,3.705,,-16.0
+quetiapine,insomnia,all,11,1188,1561,160,158,13.468,10.122,1.317,0.968,1.791,7.943,3.207
+quetiapine,insomnia,adults,10,1154,1523,159,156,13.778,10.243,1.332,0.972,1.825,12.924,3.396
+quetiapine,insomnia,elderly,1,34,38,1,2,2.941,5.263,0.559,0.053,5.892,,-2.322
+quetiapine,left because of no effect,all,11,761,1144,71,92,9.33,8.042,1.005,0.637,1.586,33.227,0.04
+quetiapine,left because of no effect,adults,10,751,1134,71,90,9.454,7.937,1.033,0.649,1.644,34.406,0.258
+quetiapine,left because of no effect,youth,1,10,10,0,2,0.0,20.0,0.2,0.011,3.705,,-16.0
+quetiapine,left because of side effects,all,16,2501,2969,229,345,9.156,11.62,0.774,0.652,0.92,0.0,-2.622
+quetiapine,left because of side effects,adults,15,2467,2931,228,343,9.242,11.702,0.775,0.652,0.923,0.0,-2.628
+quetiapine,left because of side effects,elderly,1,34,38,1,2,2.941,5.263,0.559,0.053,5.892,,-2.322
+quetiapine,left for any reason,all,20,2459,2934,1205,1512,49.004,51.534,0.934,0.845,1.034,38.582,-3.376
+quetiapine,left for any reason,adults,17,2404,2875,1202,1502,50.0,52.243,0.939,0.848,1.039,40.999,-3.192
+quetiapine,left for any reason,youth,2,21,21,1,8,4.762,38.095,0.19,0.037,0.974,0.0,-30.855
+quetiapine,left for any reason,elderly,1,34,38,2,2,5.882,5.263,1.118,0.166,7.507,,0.619
+quetiapine,liver injury,all,2,71,71,11,12,15.493,16.901,0.916,0.434,1.932,0.0,-1.419
+quetiapine,liver injury,adults,1,60,60,10,11,16.667,18.333,0.909,0.418,1.979,,-1.667
+quetiapine,liver injury,youth,1,11,11,1,1,9.091,9.091,1.0,0.071,14.053,,0.0
+quetiapine,low blood pressure,all,5,192,190,13,20,6.771,10.526,0.641,0.149,2.758,40.101,-3.776
+quetiapine,low blood pressure,adults,4,181,179,9,15,4.972,8.38,0.564,0.052,6.125,53.62,-3.651
+quetiapine,low blood pressure,youth,1,11,11,4,5,36.364,45.455,0.8,0.29,2.208,,-9.091
+quetiapine,menstrual problems,all,1,34,42,16,10,47.059,23.81,1.976,1.034,3.778,,23.249
+quetiapine,menstrual problems,adults,1,34,42,16,10,47.059,23.81,1.976,1.034,3.778,,23.249
+quetiapine,metabolic syndrome,all,1,496,586,63,76,12.702,12.969,0.979,0.717,1.338,,-0.268
+quetiapine,metabolic syndrome,adults,1,496,586,63,76,12.702,12.969,0.979,0.717,1.338,,-0.268
+quetiapine,nausea,all,2,424,413,28,22,6.604,5.327,1.104,0.469,2.599,29.914,0.556
+quetiapine,nausea,adults,2,424,413,28,22,6.604,5.327,1.104,0.469,2.599,29.914,0.556
+quetiapine,neuroleptic malignant syndrome,all,1,50,45,1,0,2.0,0.0,2.706,0.113,64.792,,0.0
+quetiapine,neuroleptic malignant syndrome,adults,1,50,45,1,0,2.0,0.0,2.706,0.113,64.792,,0.0
+quetiapine,other:abnormal involuntary movements (AIMS above 2),all,1,11,11,3,1,27.273,9.091,3.0,0.366,24.578,,18.182
+quetiapine,other:abnormal involuntary movements (AIMS above 2),youth,1,11,11,3,1,27.273,9.091,3.0,0.366,24.578,,18.182
+quetiapine,other:decreased libido,all,1,24,25,9,4,37.5,16.0,2.344,0.832,6.605,,21.5
+quetiapine,other:decreased libido,adults,1,24,25,9,4,37.5,16.0,2.344,0.832,6.605,,21.5
+quetiapine,other:decreased orgasm,all,1,23,21,7,1,30.435,4.762,6.391,0.856,47.704,,25.673
+quetiapine,other:decreased orgasm,adults,1,23,21,7,1,30.435,4.762,6.391,0.856,47.704,,25.673
+quetiapine,other:new lens opacity,all,1,358,386,16,6,4.469,1.554,2.875,1.138,7.267,,2.915
+quetiapine,other:new lens opacity,adults,1,358,386,16,6,4.469,1.554,2.875,1.138,7.267,,2.915
+quetiapine,parkinsonism,all,8,987,1008,110,64,11.145,6.349,1.776,1.029,3.066,41.645,4.928
+quetiapine,parkinsonism,adults,6,942,959,99,61,10.51,6.361,1.685,0.857,3.313,48.558,4.355
+quetiapine,parkinsonism,youth,1,11,11,6,3,54.545,27.273,2.0,0.662,6.042,,27.273
+quetiapine,parkinsonism,elderly,1,34,38,5,0,14.706,0.0,12.257,0.703,213.797,,0.0
+quetiapine,"prolactin-related, any",all,1,329,337,15,5,4.559,1.484,3.073,1.13,8.359,,3.076
+quetiapine,"prolactin-related, any",adults,1,329,337,15,5,4.559,1.484,3.073,1.13,8.359,,3.076
+quetiapine,raised prolactin,all,6,560,567,189,31,33.75,5.467,5.771,3.664,9.089,0.0,26.086
+quetiapine,raised prolactin,adults,4,539,544,170,28,31.54,5.147,5.682,3.134,10.303,0.0,24.101
+quetiapine,raised prolactin,youth,2,21,23,19,3,90.476,13.043,6.568,2.278,18.935,0.0,72.628
+quetiapine,rash,all,1,60,60,1,3,1.667,5.0,0.333,0.036,3.115,,-3.333
+quetiapine,rash,adults,1,60,60,1,3,1.667,5.0,0.333,0.036,3.115,,-3.333
+quetiapine,respiratory infection,all,2,82,82,17,7,20.732,8.537,2.327,0.999,5.42,0.985,11.331
+quetiapine,respiratory infection,adults,2,82,82,17,7,20.732,8.537,2.327,0.999,5.42,0.985,11.331
+quetiapine,serious side effect,all,10,1910,2001,244,317,12.775,15.842,0.842,0.707,1.001,0.0,-2.51
+quetiapine,serious side effect,adults,9,1876,1963,243,314,12.953,15.996,0.845,0.707,1.009,0.0,-2.484
+quetiapine,serious side effect,elderly,1,34,38,1,3,2.941,7.895,0.373,0.041,3.414,,-4.954
+quetiapine,sexual dysfunction,all,5,432,417,74,61,17.13,14.628,1.222,0.695,2.151,25.874,3.255
+quetiapine,sexual dysfunction,adults,5,432,417,74,61,17.13,14.628,1.222,0.695,2.151,25.874,3.255
+quetiapine,somnolence,all,19,2122,2499,296,573,13.949,22.929,0.565,0.422,0.756,57.419,-9.984
+quetiapine,somnolence,adults,15,2057,2428,286,560,13.904,23.064,0.534,0.388,0.736,64.451,-10.739
+quetiapine,somnolence,youth,3,31,33,10,11,32.258,33.333,0.977,0.545,1.752,0.0,-0.771
+quetiapine,somnolence,elderly,1,34,38,0,2,0.0,5.263,0.223,0.011,4.485,,-4.09
+quetiapine,stroke,all,1,402,391,1,0,0.249,0.0,2.918,0.119,71.42,,0.0
+quetiapine,stroke,adults,1,402,391,1,0,0.249,0.0,2.918,0.119,71.42,,0.0
+quetiapine,suicidal thoughts,all,1,327,326,8,4,2.446,1.227,1.994,0.606,6.557,,1.219
+quetiapine,suicidal thoughts,adults,1,327,326,8,4,2.446,1.227,1.994,0.606,6.557,,1.219
+quetiapine,suicide,all,3,958,1057,3,5,0.313,0.473,0.734,0.167,3.22,0.0,-0.126
+quetiapine,suicide,adults,3,958,1057,3,5,0.313,0.473,0.734,0.167,3.22,0.0,-0.126
+quetiapine,suicide attempt,all,1,133,134,1,0,0.752,0.0,3.022,0.124,73.536,,0.0
+quetiapine,suicide attempt,adults,1,133,134,1,0,0.752,0.0,3.022,0.124,73.536,,0.0
+quetiapine,tachycardia,all,1,153,156,11,41,7.19,26.282,0.274,0.146,0.512,,-19.093
+quetiapine,tachycardia,adults,1,153,156,11,41,7.19,26.282,0.274,0.146,0.512,,-19.093
+quetiapine,tremor,all,3,804,803,41,10,5.1,1.245,4.003,2.016,7.948,0.0,3.74
+quetiapine,tremor,adults,3,804,803,41,10,5.1,1.245,4.003,2.016,7.948,0.0,3.74
+quetiapine,urinary incontinence,all,1,34,38,0,2,0.0,5.263,0.223,0.011,4.485,,-4.09
+quetiapine,urinary incontinence,elderly,1,34,38,0,2,0.0,5.263,0.223,0.011,4.485,,-4.09
+quetiapine,urinary infection,all,1,60,60,3,2,5.0,3.333,1.5,0.26,8.659,,1.667
+quetiapine,urinary infection,adults,1,60,60,3,2,5.0,3.333,1.5,0.26,8.659,,1.667
+quetiapine,weight gain,all,6,1093,1474,64,64,5.855,4.342,1.118,0.745,1.678,0.0,0.514
+quetiapine,weight gain,adults,5,1082,1463,57,56,5.268,3.828,1.236,0.735,2.079,0.0,0.903
+quetiapine,weight gain,youth,1,11,11,7,8,63.636,72.727,0.875,0.492,1.555,,-9.091
+quetiapine,weight gain of 7% or more,all,10,1042,1143,204,235,19.578,20.56,0.985,0.814,1.192,0.0,-0.307
+quetiapine,weight gain of 7% or more,adults,8,1022,1121,190,227,18.591,20.25,0.936,0.76,1.151,0.0,-1.303
+quetiapine,weight gain of 7% or more,youth,2,20,22,14,8,70.0,36.364,1.795,0.998,3.227,0.0,28.893
+quetiapine,worse psychosis or relapse,all,2,564,548,39,55,6.915,10.036,0.688,0.465,1.019,0.0,-3.129
+quetiapine,worse psychosis or relapse,adults,2,564,548,39,55,6.915,10.036,0.688,0.465,1.019,0.0,-3.129
+aripiprazole,agitation,all,3,73,74,5,14,6.849,18.919,0.385,0.161,0.923,0.0,-11.634
+aripiprazole,agitation,adults,1,21,21,4,11,19.048,52.381,0.364,0.138,0.961,,-33.333
+aripiprazole,agitation,youth,2,52,53,1,3,1.923,5.66,0.492,0.066,3.668,0.0,-2.876
+aripiprazole,akathisia,all,9,763,865,98,132,12.844,15.26,0.848,0.638,1.128,0.0,-2.313
+aripiprazole,akathisia,adults,7,711,812,96,132,13.502,16.256,0.836,0.617,1.132,0.0,-2.672
+aripiprazole,akathisia,youth,2,52,53,2,0,3.846,0.0,3.048,0.327,28.373,0.0,0.0
+aripiprazole,antiparkinson medicine used,all,6,669,674,270,281,40.359,41.691,0.973,0.755,1.254,53.092,-1.112
+aripiprazole,antiparkinson medicine used,adults,5,573,572,235,251,41.012,43.881,0.937,0.692,1.268,57.768,-2.765
+aripiprazole,anxiety,all,2,43,43,7,13,16.279,30.233,0.527,0.251,1.106,0.0,-14.31
+aripiprazole,anxiety,adults,1,21,21,6,12,28.571,57.143,0.5,0.231,1.081,,-28.571
+aripiprazole,anxiety,youth,1,22,22,1,1,4.545,4.545,1.0,0.067,15.001,,0.0
+aripiprazole,any side effect,all,5,487,481,420,387,86.242,80.457,1.037,0.964,1.115,19.131,2.943
+aripiprazole,any side effect,adults,4,457,450,397,368,86.871,81.778,1.032,0.95,1.122,20.201,2.645
+aripiprazole,any side effect,youth,1,30,31,23,19,76.667,61.29,1.251,0.888,1.762,,15.376
+aripiprazole,blood disorder,all,1,96,102,1,0,1.042,0.0,3.186,0.131,77.267,,0.0
+aripiprazole,blurred vision,all,1,29,31,3,3,10.345,9.677,1.069,0.234,4.878,,0.667
+aripiprazole,blurred vision,youth,1,29,31,3,3,10.345,9.677,1.069,0.234,4.878,,0.667
+aripiprazole,constipation,all,4,229,227,42,44,18.341,19.383,0.928,0.562,1.534,0.0,-1.391
+aripiprazole,constipation,adults,2,169,167,38,39,22.485,23.353,0.938,0.683,1.289,0.0,-1.447
+aripiprazole,constipation,youth,2,60,60,4,5,6.667,8.333,0.772,0.204,2.927,0.0,-1.9
+aripiprazole,death,all,1,179,176,1,1,0.559,0.568,0.983,0.062,15.598,,-0.01
+aripiprazole,death,adults,1,179,176,1,1,0.559,0.568,0.983,0.062,15.598,,-0.01
+aripiprazole,diabetes or high glucose,all,1,46,43,5,2,10.87,4.651,2.337,0.478,11.417,,6.218
+aripiprazole,diabetes or high glucose,youth,1,46,43,5,2,10.87,4.651,2.337,0.478,11.417,,6.218
+aripiprazole,diarrhoea,all,1,22,22,1,0,4.545,0.0,3.0,0.129,69.872,,0.0
+aripiprazole,diarrhoea,youth,1,22,22,1,0,4.545,0.0,3.0,0.129,69.872,,0.0
+aripiprazole,dizziness,all,6,319,316,48,24,15.047,7.595,2.025,1.113,3.684,0.0,7.781
+aripiprazole,dizziness,adults,3,238,234,44,20,18.487,8.547,2.196,1.356,3.554,0.0,10.22
+aripiprazole,dizziness,youth,3,81,82,4,4,4.938,4.878,0.989,0.236,4.136,0.0,-0.056
+aripiprazole,dry mouth,all,3,81,80,18,14,22.222,17.5,1.144,0.663,1.976,0.0,2.523
+aripiprazole,dry mouth,adults,2,59,58,15,12,25.424,20.69,1.116,0.606,2.054,0.902,2.396
+aripiprazole,dry mouth,youth,1,22,22,3,2,13.636,9.091,1.5,0.277,8.12,,4.545
+aripiprazole,dystonia,all,3,150,251,24,17,16.0,6.773,1.609,0.341,7.591,60.153,4.126
+aripiprazole,dystonia,adults,2,120,222,23,14,19.167,6.306,2.811,0.434,18.218,69.206,11.42
+aripiprazole,dystonia,youth,1,30,29,1,3,3.333,10.345,0.322,0.036,2.922,,-7.011
+aripiprazole,extrapyramidal symptoms,all,5,587,689,184,215,31.346,31.205,0.992,0.747,1.317,27.192,-0.259
+aripiprazole,extrapyramidal symptoms,adults,5,587,689,184,215,31.346,31.205,0.992,0.747,1.317,27.192,-0.259
+aripiprazole,fatigue,all,6,469,471,103,102,21.962,21.656,0.926,0.744,1.154,0.0,-1.593
+aripiprazole,fatigue,adults,4,410,411,98,95,23.902,23.114,0.932,0.705,1.232,1.485,-1.567
+aripiprazole,fatigue,youth,2,59,60,5,7,8.475,11.667,0.75,0.246,2.281,0.0,-2.918
+aripiprazole,galactorrhoea,all,1,57,59,3,0,5.263,0.0,7.241,0.382,137.139,,0.0
+aripiprazole,galactorrhoea,adults,1,57,59,3,0,5.263,0.0,7.241,0.382,137.139,,0.0
+aripiprazole,headache,all,1,30,31,1,1,3.333,3.226,1.033,0.068,15.781,,0.108
+aripiprazole,headache,youth,1,30,31,1,1,3.333,3.226,1.033,0.068,15.781,,0.108
+aripiprazole,hypersalivation,all,6,344,347,46,37,13.372,10.663,1.338,0.742,2.413,22.919,3.604
+aripiprazole,hypersalivation,adults,3,262,265,28,25,10.687,9.434,1.066,0.387,2.934,66.986,0.623
+aripiprazole,hypersalivation,youth,3,82,82,18,12,21.951,14.634,1.424,0.768,2.641,0.0,6.201
+aripiprazole,increased appetite,all,6,170,171,51,35,30.0,20.468,1.39,0.883,2.188,0.0,7.975
+aripiprazole,increased appetite,adults,2,59,58,17,12,28.814,20.69,1.385,0.796,2.409,0.0,7.962
+aripiprazole,increased appetite,youth,4,111,113,34,23,30.631,20.354,1.393,0.678,2.86,0.0,7.994
+aripiprazole,insomnia,all,8,489,486,91,115,18.609,23.663,0.826,0.621,1.097,0.0,-4.127
+aripiprazole,insomnia,adults,4,378,373,91,109,24.074,29.223,0.848,0.538,1.338,27.679,-4.44
+aripiprazole,insomnia,youth,4,111,113,0,6,0.0,5.31,0.267,0.022,3.292,0.0,-3.891
+aripiprazole,left because of no effect,all,7,736,845,62,115,8.424,13.609,0.6,0.418,0.86,0.0,-5.447
+aripiprazole,left because of no effect,adults,6,706,816,61,114,8.64,13.971,0.597,0.408,0.873,0.0,-5.637
+aripiprazole,left because of no effect,youth,1,30,29,1,1,3.333,3.448,0.967,0.063,14.74,,-0.115
+aripiprazole,left because of side effects,all,13,1037,1147,67,89,6.461,7.759,0.891,0.629,1.262,0.0,-0.842
+aripiprazole,left because of side effects,adults,9,926,1034,62,81,6.695,7.834,0.918,0.625,1.349,0.0,-0.639
+aripiprazole,left because of side effects,youth,4,111,113,5,8,4.505,7.08,0.638,0.108,3.78,0.0,-2.562
+aripiprazole,left for any reason,all,16,1215,1329,219,348,18.025,26.185,0.733,0.572,0.938,34.281,-7.001
+aripiprazole,left for any reason,adults,11,1055,1167,192,315,18.199,26.992,0.703,0.512,0.967,52.177,-8.009
+aripiprazole,left for any reason,youth,5,160,162,27,33,16.875,20.37,0.847,0.456,1.573,0.0,-3.116
+aripiprazole,liver injury,all,1,140,139,8,5,5.714,3.597,1.589,0.533,4.736,,2.117
+aripiprazole,liver injury,adults,1,140,139,8,5,5.714,3.597,1.589,0.533,4.736,,2.117
+aripiprazole,memory or concentration problems,all,2,241,244,5,16,2.075,6.557,0.333,0.123,0.903,0.0,-4.372
+aripiprazole,memory or concentration problems,adults,2,241,244,5,16,2.075,6.557,0.333,0.123,0.903,0.0,-4.372
+aripiprazole,menstrual problems,all,3,171,185,42,10,24.561,5.405,4.602,1.749,12.108,9.818,19.47
+aripiprazole,menstrual problems,adults,3,171,185,42,10,24.561,5.405,4.602,1.749,12.108,9.818,19.47
+aripiprazole,metabolic syndrome,all,1,96,102,1,0,1.042,0.0,3.186,0.131,77.267,,0.0
+aripiprazole,nausea,all,5,140,140,17,23,12.143,16.429,0.769,0.262,2.257,8.23,-3.796
+aripiprazole,nausea,adults,2,59,58,14,17,23.729,29.31,0.541,0.074,3.971,55.29,-13.45
+aripiprazole,nausea,youth,3,81,82,3,6,3.704,7.317,0.579,0.141,2.381,0.0,-3.083
+aripiprazole,other:akinesia,all,1,122,124,15,21,12.295,16.935,0.726,0.393,1.341,,-4.64
+aripiprazole,other:akinesia,adults,1,122,124,15,21,12.295,16.935,0.726,0.393,1.341,,-4.64
+aripiprazole,other:decreased appetite,all,1,29,28,6,17,20.69,60.714,0.341,0.157,0.738,,-40.025
+aripiprazole,other:decreased appetite,adults,1,29,28,6,17,20.69,60.714,0.341,0.157,0.738,,-40.025
+aripiprazole,other:dyskinesia,all,1,30,29,2,1,6.667,3.448,1.933,0.185,20.183,,3.218
+aripiprazole,other:dyskinesia,youth,1,30,29,2,1,6.667,3.448,1.933,0.185,20.183,,3.218
+aripiprazole,other:restlessness,all,1,29,28,20,20,68.966,71.429,0.966,0.688,1.354,,-2.463
+aripiprazole,other:restlessness,adults,1,29,28,20,20,68.966,71.429,0.966,0.688,1.354,,-2.463
+aripiprazole,parkinsonism,all,4,366,377,31,27,8.47,7.162,1.062,0.44,2.561,15.284,0.442
+aripiprazole,parkinsonism,adults,2,240,244,16,11,6.667,4.508,2.411,0.201,28.993,66.932,6.361
+aripiprazole,parkinsonism,youth,1,30,31,0,1,0.0,3.226,0.344,0.015,8.129,,-2.116
+aripiprazole,"prolactin-related, any",all,1,179,176,25,2,13.966,1.136,12.291,2.955,51.112,,12.83
+aripiprazole,"prolactin-related, any",adults,1,179,176,25,2,13.966,1.136,12.291,2.955,51.112,,12.83
+aripiprazole,raised prolactin,all,2,235,327,116,12,49.362,3.67,12.383,3.124,49.083,81.919,41.774
+aripiprazole,raised prolactin,adults,2,235,327,116,12,49.362,3.67,12.383,3.124,49.083,81.919,41.774
+aripiprazole,respiratory infection,all,1,140,139,27,12,19.286,8.633,2.234,1.18,4.229,,10.653
+aripiprazole,respiratory infection,adults,1,140,139,27,12,19.286,8.633,2.234,1.18,4.229,,10.653
+aripiprazole,seizure,all,1,30,29,1,0,3.333,0.0,2.903,0.123,68.503,,0.0
+aripiprazole,seizure,youth,1,30,29,1,0,3.333,0.0,2.903,0.123,68.503,,0.0
+aripiprazole,serious side effect,all,1,179,176,31,35,17.318,19.886,0.871,0.563,1.347,,-2.568
+aripiprazole,serious side effect,adults,1,179,176,31,35,17.318,19.886,0.871,0.563,1.347,,-2.568
+aripiprazole,sexual dysfunction,all,4,226,220,26,7,11.504,3.182,3.226,0.175,59.388,68.666,7.082
+aripiprazole,sexual dysfunction,adults,4,226,220,26,7,11.504,3.182,3.226,0.175,59.388,68.666,7.082
+aripiprazole,somnolence,all,7,451,558,77,92,17.073,16.487,1.001,0.708,1.417,0.0,0.018
+aripiprazole,somnolence,adults,3,340,445,59,67,17.353,15.056,1.089,0.791,1.499,0.0,1.339
+aripiprazole,somnolence,youth,4,111,113,18,25,16.216,22.124,0.769,0.305,1.938,1.371,-5.106
+aripiprazole,tachycardia,all,3,159,261,17,9,10.692,3.448,2.421,0.603,9.724,32.672,4.901
+aripiprazole,tachycardia,adults,1,99,201,15,7,15.152,3.483,4.351,1.833,10.325,,11.669
+aripiprazole,tachycardia,youth,2,60,60,2,2,3.333,3.333,0.934,0.142,6.148,0.0,-0.219
+aripiprazole,tardive dyskinesia,all,1,96,102,1,0,1.042,0.0,3.186,0.131,77.267,,0.0
+aripiprazole,tremor,all,5,408,402,62,68,15.196,16.915,0.852,0.558,1.3,8.153,-2.504
+aripiprazole,tremor,adults,4,378,373,60,65,15.873,17.426,0.859,0.49,1.505,29.418,-2.461
+aripiprazole,tremor,youth,1,30,29,2,3,6.667,10.345,0.644,0.116,3.581,,-3.678
+aripiprazole,urinary incontinence,all,4,111,113,10,6,9.009,5.31,1.821,0.109,30.548,42.787,4.358
+aripiprazole,urinary incontinence,youth,4,111,113,10,6,9.009,5.31,1.821,0.109,30.548,42.787,4.358
+aripiprazole,vomiting,all,2,60,60,1,2,1.667,3.333,0.623,0.079,4.904,0.0,-1.258
+aripiprazole,vomiting,youth,2,60,60,1,2,1.667,3.333,0.623,0.079,4.904,0.0,-1.258
+aripiprazole,weight gain,all,3,271,274,52,42,19.188,15.328,1.824,0.362,9.176,75.174,12.625
+aripiprazole,weight gain,adults,3,271,274,52,42,19.188,15.328,1.824,0.362,9.176,75.174,12.625
+aripiprazole,weight gain of 7% or more,all,5,442,546,106,64,23.982,11.722,1.99,1.103,3.59,39.084,11.603
+aripiprazole,weight gain of 7% or more,adults,3,390,493,77,52,19.744,10.548,1.845,0.939,3.626,61.812,8.912
+aripiprazole,weight gain of 7% or more,youth,2,52,53,29,12,55.769,22.642,2.495,1.445,4.31,0.0,33.86
+clozapine,agitation,all,1,134,136,13,8,9.701,5.882,1.649,0.706,3.85,,3.819
+clozapine,agitation,adults,1,134,136,13,8,9.701,5.882,1.649,0.706,3.85,,3.819
+clozapine,antiparkinson medicine used,all,4,108,107,32,13,29.63,12.15,2.401,0.944,6.104,0.0,17.021
+clozapine,antiparkinson medicine used,adults,4,108,107,32,13,29.63,12.15,2.401,0.944,6.104,0.0,17.021
+clozapine,anxiety,all,1,134,136,17,13,12.687,9.559,1.327,0.671,2.624,,3.128
+clozapine,anxiety,adults,1,134,136,17,13,12.687,9.559,1.327,0.671,2.624,,3.128
+clozapine,any side effect,all,2,150,185,120,144,80.0,77.838,0.954,0.703,1.296,50.903,-3.557
+clozapine,any side effect,adults,2,150,185,120,144,80.0,77.838,0.954,0.703,1.296,50.903,-3.557
+clozapine,blood disorder,all,4,189,190,17,9,8.995,4.737,1.072,0.112,10.238,47.427,0.342
+clozapine,blood disorder,adults,3,184,186,17,8,9.239,4.301,1.384,0.311,6.162,51.732,1.651
+clozapine,blood disorder,elderly,1,5,4,0,1,0.0,25.0,0.278,0.014,5.428,,-18.056
+clozapine,constipation,all,1,134,136,11,19,8.209,13.971,0.588,0.291,1.187,,-5.762
+clozapine,constipation,adults,1,134,136,11,19,8.209,13.971,0.588,0.291,1.187,,-5.762
+clozapine,death,all,1,135,138,1,1,0.741,0.725,1.022,0.065,16.178,,0.016
+clozapine,death,adults,1,135,138,1,1,0.741,0.725,1.022,0.065,16.178,,0.016
+clozapine,dizziness,all,2,177,179,12,30,6.78,16.76,0.412,0.218,0.78,0.0,-9.849
+clozapine,dizziness,adults,2,177,179,12,30,6.78,16.76,0.412,0.218,0.78,0.0,-9.849
+clozapine,extrapyramidal symptoms,all,1,134,136,38,18,28.358,13.235,2.143,1.29,3.559,,15.123
+clozapine,extrapyramidal symptoms,adults,1,134,136,38,18,28.358,13.235,2.143,1.29,3.559,,15.123
+clozapine,fatigue,all,2,177,179,18,37,10.169,20.67,0.503,0.312,0.812,0.0,-10.271
+clozapine,fatigue,adults,2,177,179,18,37,10.169,20.67,0.503,0.312,0.812,0.0,-10.271
+clozapine,fever,all,1,134,136,3,7,2.239,5.147,0.435,0.115,1.647,,-2.908
+clozapine,fever,adults,1,134,136,3,7,2.239,5.147,0.435,0.115,1.647,,-2.908
+clozapine,headache,all,1,134,136,8,13,5.97,9.559,0.625,0.268,1.458,,-3.589
+clozapine,headache,adults,1,134,136,8,13,5.97,9.559,0.625,0.268,1.458,,-3.589
+clozapine,hypersalivation,all,3,189,205,19,66,10.053,32.195,0.341,0.213,0.546,0.0,-21.228
+clozapine,hypersalivation,adults,3,189,205,19,66,10.053,32.195,0.341,0.213,0.546,0.0,-21.228
+clozapine,insomnia,all,3,193,228,27,10,13.99,4.386,3.383,1.682,6.805,0.0,10.451
+clozapine,insomnia,adults,3,193,228,27,10,13.99,4.386,3.383,1.682,6.805,0.0,10.451
+clozapine,left because of no effect,all,7,335,349,52,20,15.522,5.731,2.769,1.497,5.123,0.0,10.139
+clozapine,left because of no effect,adults,7,335,349,52,20,15.522,5.731,2.769,1.497,5.123,0.0,10.139
+clozapine,left because of side effects,all,6,245,260,18,30,7.347,11.538,0.622,0.299,1.294,0.0,-4.362
+clozapine,left because of side effects,adults,5,240,256,17,28,7.083,10.938,0.645,0.283,1.471,0.0,-3.879
+clozapine,left because of side effects,elderly,1,5,4,1,2,20.0,50.0,0.4,0.054,2.981,,-30.0
+clozapine,left for any reason,all,8,353,336,127,108,35.977,32.143,1.126,0.877,1.445,2.669,4.037
+clozapine,left for any reason,adults,8,353,336,127,108,35.977,32.143,1.126,0.877,1.445,2.669,4.037
+clozapine,low blood pressure,all,1,134,136,10,18,7.463,13.235,0.564,0.27,1.176,,-5.773
+clozapine,low blood pressure,adults,1,134,136,10,18,7.463,13.235,0.564,0.27,1.176,,-5.773
+clozapine,memory or concentration problems,all,1,43,43,9,15,20.93,34.884,0.6,0.295,1.221,,-13.953
+clozapine,memory or concentration problems,adults,1,43,43,9,15,20.93,34.884,0.6,0.295,1.221,,-13.953
+clozapine,nausea,all,2,177,179,19,30,10.734,16.76,0.644,0.377,1.1,0.0,-5.96
+clozapine,nausea,adults,2,177,179,19,30,10.734,16.76,0.644,0.377,1.1,0.0,-5.96
+clozapine,other:BMI above normal range,all,1,29,30,0,6,0.0,20.0,0.079,0.005,1.35,,-18.41
+clozapine,other:BMI above normal range,adults,1,29,30,0,6,0.0,20.0,0.079,0.005,1.35,,-18.41
+clozapine,other:raised insulin resistance index,all,1,29,30,9,21,31.034,70.0,0.443,0.246,0.801,,-38.966
+clozapine,other:raised insulin resistance index,adults,1,29,30,9,21,31.034,70.0,0.443,0.246,0.801,,-38.966
+clozapine,parkinsonism,all,2,18,45,3,3,16.667,6.667,1.635,0.341,7.827,0.0,4.23
+clozapine,parkinsonism,adults,1,13,41,0,2,0.0,4.878,0.6,0.031,11.76,,-1.951
+clozapine,parkinsonism,elderly,1,5,4,3,1,60.0,25.0,2.4,0.38,15.144,,35.0
+clozapine,seizure,all,1,134,136,3,12,2.239,8.824,0.254,0.073,0.879,,-6.585
+clozapine,seizure,adults,1,134,136,3,12,2.239,8.824,0.254,0.073,0.879,,-6.585
+clozapine,sexual dysfunction,all,2,59,92,8,18,13.559,19.565,0.97,0.429,2.192,0.0,-0.593
+clozapine,sexual dysfunction,adults,2,59,92,8,18,13.559,19.565,0.97,0.429,2.192,0.0,-0.593
+clozapine,somnolence,all,3,193,228,36,75,18.653,32.895,0.605,0.427,0.856,0.0,-12.998
+clozapine,somnolence,adults,3,193,228,36,75,18.653,32.895,0.605,0.427,0.856,0.0,-12.998
+clozapine,tachycardia,all,1,134,136,1,13,0.746,9.559,0.078,0.01,0.588,,-8.813
+clozapine,tachycardia,adults,1,134,136,1,13,0.746,9.559,0.078,0.01,0.588,,-8.813
+clozapine,urinary incontinence,all,1,5,4,1,1,20.0,25.0,0.8,0.07,9.18,,-5.0
+clozapine,urinary incontinence,elderly,1,5,4,1,1,20.0,25.0,0.8,0.07,9.18,,-5.0
+clozapine,weight gain,all,1,43,43,10,16,23.256,37.209,0.625,0.321,1.218,,-13.953
+clozapine,weight gain,adults,1,43,43,10,16,23.256,37.209,0.625,0.321,1.218,,-13.953
+clozapine,weight gain of 7% or more,all,1,11,41,2,8,18.182,19.512,0.932,0.23,3.776,,-1.33
+clozapine,weight gain of 7% or more,adults,1,11,41,2,8,18.182,19.512,0.932,0.23,3.776,,-1.33
+amisulpride,QT prolongation,all,1,13,25,1,1,7.692,4.0,1.923,0.131,28.319,,3.692
+amisulpride,QT prolongation,elderly,1,13,25,1,1,7.692,4.0,1.923,0.131,28.319,,3.692
+amisulpride,agitation,all,2,271,266,16,27,5.904,10.15,0.551,0.215,1.415,52.733,-4.555
+amisulpride,agitation,adults,2,271,266,16,27,5.904,10.15,0.551,0.215,1.415,52.733,-4.555
+amisulpride,akathisia,all,2,158,156,26,32,16.456,20.513,0.783,0.505,1.213,0.0,-4.454
+amisulpride,akathisia,adults,2,158,156,26,32,16.456,20.513,0.783,0.505,1.213,0.0,-4.454
+amisulpride,antiparkinson medicine used,all,3,316,309,95,94,30.063,30.421,0.962,0.713,1.297,38.693,-1.156
+amisulpride,antiparkinson medicine used,adults,3,316,309,95,94,30.063,30.421,0.962,0.713,1.297,38.693,-1.156
+amisulpride,anxiety,all,2,271,266,17,22,6.273,8.271,0.758,0.412,1.395,0.0,-2.002
+amisulpride,anxiety,adults,2,271,266,17,22,6.273,8.271,0.758,0.412,1.395,0.0,-2.002
+amisulpride,any side effect,all,4,329,333,236,242,71.733,72.673,0.956,0.767,1.192,26.459,-3.211
+amisulpride,any side effect,adults,3,316,308,231,232,73.101,75.325,0.955,0.83,1.099,50.962,-3.394
+amisulpride,any side effect,elderly,1,13,25,5,10,38.462,40.0,0.962,0.416,2.224,,-1.538
+amisulpride,constipation,all,2,158,156,4,10,2.532,6.41,0.42,0.069,2.569,49.973,-3.719
+amisulpride,constipation,adults,2,158,156,4,10,2.532,6.41,0.42,0.069,2.569,49.973,-3.719
+amisulpride,depression,all,1,158,152,10,3,6.329,1.974,3.207,0.9,11.429,,4.355
+amisulpride,depression,adults,1,158,152,10,3,6.329,1.974,3.207,0.9,11.429,,4.355
+amisulpride,dizziness,all,2,58,57,9,7,15.517,12.281,1.27,0.495,3.255,0.0,3.311
+amisulpride,dizziness,adults,1,45,42,7,4,15.556,9.524,1.633,0.515,5.181,,6.032
+amisulpride,dizziness,elderly,1,13,15,2,3,15.385,20.0,0.769,0.151,3.917,,-4.615
+amisulpride,dry mouth,all,1,45,42,7,3,15.556,7.143,2.178,0.602,7.876,,8.413
+amisulpride,dry mouth,adults,1,45,42,7,3,15.556,7.143,2.178,0.602,7.876,,8.413
+amisulpride,extrapyramidal symptoms,all,3,284,281,65,59,22.887,20.996,1.153,0.737,1.802,33.973,3.204
+amisulpride,extrapyramidal symptoms,adults,2,271,266,60,56,22.14,21.053,1.079,0.666,1.749,52.34,1.673
+amisulpride,extrapyramidal symptoms,elderly,1,13,15,5,3,38.462,20.0,1.923,0.566,6.537,,18.462
+amisulpride,fatigue,all,1,45,42,3,6,6.667,14.286,0.467,0.125,1.748,,-7.619
+amisulpride,fatigue,adults,1,45,42,3,6,6.667,14.286,0.467,0.125,1.748,,-7.619
+amisulpride,galactorrhoea,all,2,205,196,3,4,1.463,2.041,0.686,0.159,2.965,0.0,-0.641
+amisulpride,galactorrhoea,adults,2,205,196,3,4,1.463,2.041,0.686,0.159,2.965,0.0,-0.641
+amisulpride,headache,all,3,171,171,18,19,10.526,11.111,0.965,0.526,1.77,0.0,-0.39
+amisulpride,headache,adults,2,158,156,15,16,9.494,10.256,0.927,0.474,1.814,0.0,-0.75
+amisulpride,headache,elderly,1,13,15,3,3,23.077,20.0,1.154,0.28,4.762,,3.077
+amisulpride,hypersalivation,all,1,113,114,5,8,4.425,7.018,0.631,0.213,1.869,,-2.593
+amisulpride,hypersalivation,adults,1,113,114,5,8,4.425,7.018,0.631,0.213,1.869,,-2.593
+amisulpride,insomnia,all,3,284,291,22,28,7.746,9.622,0.806,0.473,1.373,0.0,-1.865
+amisulpride,insomnia,adults,2,271,266,22,26,8.118,9.774,0.827,0.481,1.422,0.0,-1.688
+amisulpride,insomnia,elderly,1,13,25,0,2,0.0,8.0,0.371,0.019,7.212,,-5.029
+amisulpride,left because of no effect,all,2,271,267,28,19,10.332,7.116,1.448,0.828,2.532,0.0,3.189
+amisulpride,left because of no effect,adults,2,271,267,28,19,10.332,7.116,1.448,0.828,2.532,0.0,3.189
+amisulpride,left because of side effects,all,3,284,282,37,38,13.028,13.475,0.97,0.636,1.479,0.0,-0.409
+amisulpride,left because of side effects,adults,2,271,267,34,36,12.546,13.483,0.93,0.601,1.44,0.0,-0.944
+amisulpride,left because of side effects,elderly,1,13,15,3,2,23.077,13.333,1.731,0.34,8.814,,9.744
+amisulpride,left for any reason,all,5,579,571,134,125,23.143,21.891,1.062,0.758,1.489,5.067,1.363
+amisulpride,left for any reason,adults,4,557,550,122,117,21.903,21.273,1.009,0.642,1.586,13.249,0.192
+amisulpride,left for any reason,elderly,1,22,21,12,8,54.545,38.095,1.432,0.736,2.785,,16.45
+amisulpride,low blood pressure,all,1,13,25,0,1,0.0,4.0,0.619,0.027,14.217,,-1.524
+amisulpride,low blood pressure,elderly,1,13,25,0,1,0.0,4.0,0.619,0.027,14.217,,-1.524
+amisulpride,memory or concentration problems,all,1,13,25,1,0,7.692,0.0,5.571,0.243,127.955,,0.0
+amisulpride,memory or concentration problems,elderly,1,13,25,1,0,7.692,0.0,5.571,0.243,127.955,,0.0
+amisulpride,menstrual problems,all,2,177,172,6,7,3.39,4.07,0.887,0.344,2.284,0.0,-0.461
+amisulpride,menstrual problems,adults,2,177,172,6,7,3.39,4.07,0.887,0.344,2.284,0.0,-0.461
+amisulpride,other:hyperkinesia,all,1,158,152,22,29,13.924,19.079,0.73,0.439,1.212,,-5.155
+amisulpride,other:hyperkinesia,adults,1,158,152,22,29,13.924,19.079,0.73,0.439,1.212,,-5.155
+amisulpride,parkinsonism,all,1,13,25,0,2,0.0,8.0,0.371,0.019,7.212,,-5.029
+amisulpride,parkinsonism,elderly,1,13,25,0,2,0.0,8.0,0.371,0.019,7.212,,-5.029
+amisulpride,"prolactin-related, any",all,2,271,266,16,7,5.904,2.632,2.608,0.384,17.705,65.092,4.232
+amisulpride,"prolactin-related, any",adults,2,271,266,16,7,5.904,2.632,2.608,0.384,17.705,65.092,4.232
+amisulpride,rhinitis,all,1,113,114,9,6,7.965,5.263,1.513,0.557,4.112,,2.701
+amisulpride,rhinitis,adults,1,113,114,9,6,7.965,5.263,1.513,0.557,4.112,,2.701
+amisulpride,serious side effect,all,1,13,25,1,1,7.692,4.0,1.923,0.131,28.319,,3.692
+amisulpride,serious side effect,elderly,1,13,25,1,1,7.692,4.0,1.923,0.131,28.319,,3.692
+amisulpride,sexual dysfunction,all,1,158,152,6,0,3.797,0.0,12.509,0.711,220.17,,0.0
+amisulpride,sexual dysfunction,adults,1,158,152,6,0,3.797,0.0,12.509,0.711,220.17,,0.0
+amisulpride,somnolence,all,3,216,209,20,18,9.259,8.612,1.073,0.586,1.964,0.0,0.627
+amisulpride,somnolence,adults,2,203,194,17,13,8.374,6.701,1.236,0.616,2.477,0.0,1.58
+amisulpride,somnolence,elderly,1,13,15,3,5,23.077,33.333,0.692,0.204,2.353,,-10.256
+amisulpride,tardive dyskinesia,all,1,13,25,1,0,7.692,0.0,5.571,0.243,127.955,,0.0
+amisulpride,tardive dyskinesia,elderly,1,13,25,1,0,7.692,0.0,5.571,0.243,127.955,,0.0
+amisulpride,tremor,all,2,158,156,15,12,9.494,7.692,1.191,0.497,2.855,29.2,1.469
+amisulpride,tremor,adults,2,158,156,15,12,9.494,7.692,1.191,0.497,2.855,29.2,1.469
+amisulpride,vomiting,all,1,113,114,4,6,3.54,5.263,0.673,0.195,2.32,,-1.723
+amisulpride,vomiting,adults,1,113,114,4,6,3.54,5.263,0.673,0.195,2.32,,-1.723
+amisulpride,weight gain,all,2,271,266,24,18,8.856,6.767,1.28,0.713,2.298,0.0,1.894
+amisulpride,weight gain,adults,2,271,266,24,18,8.856,6.767,1.28,0.713,2.298,0.0,1.894
+amisulpride,weight gain of 7% or more,all,2,140,142,33,22,23.571,15.493,0.868,0.121,6.219,70.694,-2.039
+amisulpride,weight gain of 7% or more,adults,2,140,142,33,22,23.571,15.493,0.868,0.121,6.219,70.694,-2.039
+amisulpride,worse psychosis or relapse,all,1,158,152,14,15,8.861,9.868,0.898,0.449,1.796,,-1.008
+amisulpride,worse psychosis or relapse,adults,1,158,152,14,15,8.861,9.868,0.898,0.449,1.796,,-1.008
+paliperidone,akathisia,all,2,248,259,46,33,18.548,12.741,1.451,0.96,2.194,0.0,5.752
+paliperidone,akathisia,adults,2,248,259,46,33,18.548,12.741,1.451,0.96,2.194,0.0,5.752
+paliperidone,antiparkinson medicine used,all,2,248,259,122,97,49.194,37.452,1.163,0.729,1.855,85.02,6.106
+paliperidone,antiparkinson medicine used,adults,2,248,259,122,97,49.194,37.452,1.163,0.729,1.855,85.02,6.106
+paliperidone,any side effect,all,1,223,229,167,168,74.888,73.362,1.021,0.915,1.138,,1.525
+paliperidone,any side effect,adults,1,223,229,167,168,74.888,73.362,1.021,0.915,1.138,,1.525
+paliperidone,death,all,1,223,229,1,0,0.448,0.0,3.08,0.126,75.22,,0.0
+paliperidone,death,adults,1,223,229,1,0,0.448,0.0,3.08,0.126,75.22,,0.0
+paliperidone,diabetes or high glucose,all,1,223,229,2,1,0.897,0.437,2.054,0.188,22.491,,0.46
+paliperidone,diabetes or high glucose,adults,1,223,229,2,1,0.897,0.437,2.054,0.188,22.491,,0.46
+paliperidone,dizziness,all,1,60,60,13,5,21.667,8.333,2.6,0.988,6.841,,13.333
+paliperidone,dizziness,adults,1,60,60,13,5,21.667,8.333,2.6,0.988,6.841,,13.333
+paliperidone,fatigue,all,1,60,60,8,4,13.333,6.667,2.0,0.636,6.289,,6.667
+paliperidone,fatigue,adults,1,60,60,8,4,13.333,6.667,2.0,0.636,6.289,,6.667
+paliperidone,hypersalivation,all,1,60,60,16,3,26.667,5.0,5.333,1.639,17.358,,21.667
+paliperidone,hypersalivation,adults,1,60,60,16,3,26.667,5.0,5.333,1.639,17.358,,21.667
+paliperidone,left because of no effect,all,2,283,289,11,23,3.887,7.958,0.601,0.166,2.172,33.698,-3.178
+paliperidone,left because of no effect,adults,2,283,289,11,23,3.887,7.958,0.601,0.166,2.172,33.698,-3.178
+paliperidone,left because of side effects,all,4,358,370,12,12,3.352,3.243,1.053,0.297,3.726,0.0,0.171
+paliperidone,left because of side effects,adults,4,358,370,12,12,3.352,3.243,1.053,0.297,3.726,0.0,0.171
+paliperidone,left for any reason,all,4,339,351,59,83,17.404,23.647,0.849,0.393,1.834,32.332,-3.562
+paliperidone,left for any reason,adults,4,339,351,59,83,17.404,23.647,0.849,0.393,1.834,32.332,-3.562
+paliperidone,menstrual problems,all,1,9,11,6,9,66.667,81.818,0.815,0.475,1.397,,-15.152
+paliperidone,menstrual problems,adults,1,9,11,6,9,66.667,81.818,0.815,0.475,1.397,,-15.152
+paliperidone,parkinsonism,all,2,81,89,54,35,66.667,39.326,1.591,1.245,2.033,0.0,23.248
+paliperidone,parkinsonism,adults,2,81,89,54,35,66.667,39.326,1.591,1.245,2.033,0.0,23.248
+paliperidone,"prolactin-related, any",all,1,223,229,20,19,8.969,8.297,1.081,0.593,1.97,,0.672
+paliperidone,"prolactin-related, any",adults,1,223,229,20,19,8.969,8.297,1.081,0.593,1.97,,0.672
+paliperidone,serious side effect,all,1,223,229,8,3,3.587,1.31,2.738,0.736,10.19,,2.277
+paliperidone,serious side effect,adults,1,223,229,8,3,3.587,1.31,2.738,0.736,10.19,,2.277
+paliperidone,somnolence,all,1,223,229,6,11,2.691,4.803,0.56,0.211,1.489,,-2.113
+paliperidone,somnolence,adults,1,223,229,6,11,2.691,4.803,0.56,0.211,1.489,,-2.113
+paliperidone,suicide,all,1,223,229,1,0,0.448,0.0,3.08,0.126,75.22,,0.0
+paliperidone,suicide,adults,1,223,229,1,0,0.448,0.0,3.08,0.126,75.22,,0.0
+paliperidone,tachycardia,all,1,223,229,4,4,1.794,1.747,1.027,0.26,4.056,,0.047
+paliperidone,tachycardia,adults,1,223,229,4,4,1.794,1.747,1.027,0.26,4.056,,0.047
+paliperidone,tremor,all,1,223,229,40,24,17.937,10.48,1.712,1.068,2.742,,7.457
+paliperidone,tremor,adults,1,223,229,40,24,17.937,10.48,1.712,1.068,2.742,,7.457
+paliperidone,weight gain of 7% or more,all,2,228,238,35,36,15.351,15.126,0.642,0.104,3.945,50.276,-5.422
+paliperidone,weight gain of 7% or more,adults,2,228,238,35,36,15.351,15.126,0.642,0.104,3.945,50.276,-5.422
+ziprasidone,akathisia,all,2,304,170,21,14,6.908,8.235,0.819,0.431,1.554,0.0,-1.491
+ziprasidone,akathisia,adults,2,304,170,21,14,6.908,8.235,0.819,0.431,1.554,0.0,-1.491
+ziprasidone,antiparkinson medicine used,all,1,25,17,14,3,56.0,17.647,3.173,1.073,9.383,,38.353
+ziprasidone,antiparkinson medicine used,adults,1,25,17,14,3,56.0,17.647,3.173,1.073,9.383,,38.353
+ziprasidone,galactorrhoea,all,1,341,185,14,6,4.106,3.243,1.266,0.495,3.239,,0.862
+ziprasidone,galactorrhoea,adults,1,341,185,14,6,4.106,3.243,1.266,0.495,3.239,,0.862
+ziprasidone,left because of no effect,all,1,25,20,6,2,24.0,10.0,2.4,0.542,10.632,,14.0
+ziprasidone,left because of no effect,adults,1,25,20,6,2,24.0,10.0,2.4,0.542,10.632,,14.0
+ziprasidone,left because of side effects,all,3,370,215,36,32,9.73,14.884,0.652,0.415,1.023,6.563,-5.18
+ziprasidone,left because of side effects,adults,3,370,215,36,32,9.73,14.884,0.652,0.415,1.023,6.563,-5.18
+ziprasidone,left for any reason,all,3,370,215,262,162,70.811,75.349,0.919,0.836,1.011,0.0,-6.071
+ziprasidone,left for any reason,adults,3,370,215,262,162,70.811,75.349,0.919,0.836,1.011,0.0,-6.071
+ziprasidone,parkinsonism,all,1,292,152,23,6,7.877,3.947,1.995,0.83,4.796,,3.929
+ziprasidone,parkinsonism,adults,1,292,152,23,6,7.877,3.947,1.995,0.83,4.796,,3.929
+ziprasidone,somnolence,all,1,341,185,96,45,28.152,24.324,1.157,0.853,1.571,,3.828
+ziprasidone,somnolence,adults,1,341,185,96,45,28.152,24.324,1.157,0.853,1.571,,3.828
+ziprasidone,weight gain of 7% or more,all,1,300,161,42,12,14.0,7.453,1.878,1.018,3.465,,6.547
+ziprasidone,weight gain of 7% or more,adults,1,300,161,42,12,14.0,7.453,1.878,1.018,3.465,,6.547
+lurasidone,akathisia,all,3,458,744,51,89,11.135,11.962,1.059,0.505,2.222,78.14,0.704
+lurasidone,akathisia,adults,3,458,744,51,89,11.135,11.962,1.059,0.505,2.222,78.14,0.704
+lurasidone,antiparkinson medicine used,all,1,202,419,30,46,14.851,10.979,1.353,0.882,2.076,,3.873
+lurasidone,antiparkinson medicine used,adults,1,202,419,30,46,14.851,10.979,1.353,0.882,2.076,,3.873
+lurasidone,anxiety,all,1,191,194,12,12,6.283,6.186,1.016,0.468,2.204,,0.097
+lurasidone,anxiety,adults,1,191,194,12,12,6.283,6.186,1.016,0.468,2.204,,0.097
+lurasidone,any side effect,all,2,393,613,331,488,84.224,79.608,1.097,0.91,1.322,87.225,7.693
+lurasidone,any side effect,adults,2,393,613,331,488,84.224,79.608,1.097,0.91,1.322,87.225,7.693
+lurasidone,constipation,all,2,393,613,42,33,10.687,5.383,1.927,0.621,5.978,81.103,4.988
+lurasidone,constipation,adults,2,393,613,42,33,10.687,5.383,1.927,0.621,5.978,81.103,4.988
+lurasidone,diabetes or high glucose,all,1,171,354,43,57,25.146,16.102,1.562,1.099,2.219,,9.045
+lurasidone,diabetes or high glucose,adults,1,171,354,43,57,25.146,16.102,1.562,1.099,2.219,,9.045
+lurasidone,dizziness,all,1,202,419,8,25,3.96,5.967,0.664,0.305,1.445,,-2.006
+lurasidone,dizziness,adults,1,202,419,8,25,3.96,5.967,0.664,0.305,1.445,,-2.006
+lurasidone,dystonia,all,1,202,419,12,13,5.941,3.103,1.915,0.89,4.121,,2.838
+lurasidone,dystonia,adults,1,202,419,12,13,5.941,3.103,1.915,0.89,4.121,,2.838
+lurasidone,extrapyramidal symptoms,all,3,458,744,140,140,30.568,18.817,1.415,1.065,1.878,39.918,7.802
+lurasidone,extrapyramidal symptoms,adults,3,458,744,140,140,30.568,18.817,1.415,1.065,1.878,39.918,7.802
+lurasidone,headache,all,1,202,419,30,42,14.851,10.024,1.482,0.957,2.295,,4.828
+lurasidone,headache,adults,1,202,419,30,42,14.851,10.024,1.482,0.957,2.295,,4.828
+lurasidone,high lipids,all,1,169,354,10,30,5.917,8.475,0.698,0.35,1.395,,-2.557
+lurasidone,high lipids,adults,1,169,354,10,30,5.917,8.475,0.698,0.35,1.395,,-2.557
+lurasidone,insomnia,all,2,393,613,46,85,11.705,13.866,0.899,0.639,1.266,0.0,-1.401
+lurasidone,insomnia,adults,2,393,613,46,85,11.705,13.866,0.899,0.639,1.266,0.0,-1.401
+lurasidone,left because of no effect,all,1,202,427,13,32,6.436,7.494,0.859,0.461,1.6,,-1.059
+lurasidone,left because of no effect,adults,1,202,427,13,32,6.436,7.494,0.859,0.461,1.6,,-1.059
+lurasidone,left because of side effects,all,3,458,744,39,100,8.515,13.441,0.882,0.352,2.211,54.968,-1.581
+lurasidone,left because of side effects,adults,3,458,744,39,100,8.515,13.441,0.882,0.352,2.211,54.968,-1.581
+lurasidone,left for any reason,all,3,461,752,153,356,33.189,47.34,0.838,0.735,0.955,2.102,-7.675
+lurasidone,left for any reason,adults,3,461,752,153,356,33.189,47.34,0.838,0.735,0.955,2.102,-7.675
+lurasidone,nausea,all,1,202,419,22,70,10.891,16.706,0.652,0.416,1.021,,-5.815
+lurasidone,nausea,adults,1,202,419,22,70,10.891,16.706,0.652,0.416,1.021,,-5.815
+lurasidone,parkinsonism,all,1,202,419,11,18,5.446,4.296,1.268,0.61,2.633,,1.15
+lurasidone,parkinsonism,adults,1,202,419,11,18,5.446,4.296,1.268,0.61,2.633,,1.15
+lurasidone,raised prolactin,all,3,431,703,118,55,27.378,7.824,5.859,1.906,18.013,68.021,38.013
+lurasidone,raised prolactin,adults,3,431,703,118,55,27.378,7.824,5.859,1.906,18.013,68.021,38.013
+lurasidone,respiratory infection,all,1,191,194,16,10,8.377,5.155,1.625,0.757,3.49,,3.222
+lurasidone,respiratory infection,adults,1,191,194,16,10,8.377,5.155,1.625,0.757,3.49,,3.222
+lurasidone,rhinitis,all,1,191,194,28,19,14.66,9.794,1.497,0.866,2.587,,4.866
+lurasidone,rhinitis,adults,1,191,194,28,19,14.66,9.794,1.497,0.866,2.587,,4.866
+lurasidone,serious side effect,all,2,393,613,20,47,5.089,7.667,0.881,0.539,1.44,0.0,-0.911
+lurasidone,serious side effect,adults,2,393,613,20,47,5.089,7.667,0.881,0.539,1.44,0.0,-0.911
+lurasidone,somnolence,all,1,202,419,36,57,17.822,13.604,1.31,0.894,1.92,,4.218
+lurasidone,somnolence,adults,1,202,419,36,57,17.822,13.604,1.31,0.894,1.92,,4.218
+lurasidone,suicidal thoughts,all,1,202,419,3,6,1.485,1.432,1.037,0.262,4.105,,0.053
+lurasidone,suicidal thoughts,adults,1,202,419,3,6,1.485,1.432,1.037,0.262,4.105,,0.053
+lurasidone,suicide attempt,all,1,202,419,1,1,0.495,0.239,2.074,0.13,32.996,,0.256
+lurasidone,suicide attempt,adults,1,202,419,1,1,0.495,0.239,2.074,0.13,32.996,,0.256
+lurasidone,tremor,all,1,202,419,6,13,2.97,3.103,0.957,0.369,2.482,,-0.132
+lurasidone,tremor,adults,1,202,419,6,13,2.97,3.103,0.957,0.369,2.482,,-0.132
+lurasidone,vomiting,all,1,202,419,7,42,3.465,10.024,0.346,0.158,0.756,,-6.559
+lurasidone,vomiting,adults,1,202,419,7,42,3.465,10.024,0.346,0.158,0.756,,-6.559
+lurasidone,weight gain,all,2,393,613,50,40,12.723,6.525,3.326,0.833,13.281,53.64,15.18
+lurasidone,weight gain,adults,2,393,613,50,40,12.723,6.525,3.326,0.833,13.281,53.64,15.18
+lurasidone,weight gain of 7% or more,all,2,262,541,31,32,11.832,5.915,1.991,1.243,3.19,0.0,5.861
+lurasidone,weight gain of 7% or more,adults,2,262,541,31,32,11.832,5.915,1.991,1.243,3.19,0.0,5.861
+oral risperidone,admission to hospital,all,2,59,61,13,21,22.034,34.426,0.588,0.224,1.544,46.716,-14.182
+oral risperidone,admission to hospital,adults,2,59,61,13,21,22.034,34.426,0.588,0.224,1.544,46.716,-14.182
+oral risperidone,antiparkinson medicine used,all,1,319,321,49,39,15.361,12.15,1.264,0.855,1.869,,3.211
+oral risperidone,antiparkinson medicine used,adults,1,319,321,49,39,15.361,12.15,1.264,0.855,1.869,,3.211
+oral risperidone,anxiety,all,1,319,321,32,23,10.031,7.165,1.4,0.838,2.338,,2.866
+oral risperidone,anxiety,adults,1,319,321,32,23,10.031,7.165,1.4,0.838,2.338,,2.866
+oral risperidone,any side effect,all,1,319,321,195,189,61.129,58.879,1.038,0.915,1.178,,2.25
+oral risperidone,any side effect,adults,1,319,321,195,189,61.129,58.879,1.038,0.915,1.178,,2.25
+oral risperidone,death,all,1,319,321,0,1,0.0,0.312,0.335,0.014,8.203,,-0.207
+oral risperidone,death,adults,1,319,321,0,1,0.0,0.312,0.335,0.014,8.203,,-0.207
+oral risperidone,extrapyramidal symptoms,all,1,19,16,3,3,15.789,18.75,0.842,0.196,3.61,,-2.961
+oral risperidone,extrapyramidal symptoms,adults,1,19,16,3,3,15.789,18.75,0.842,0.196,3.61,,-2.961
+oral risperidone,headache,all,1,319,321,26,23,8.15,7.165,1.138,0.663,1.95,,0.985
+oral risperidone,headache,adults,1,319,321,26,23,8.15,7.165,1.138,0.663,1.95,,0.985
+oral risperidone,insomnia,all,1,319,321,31,29,9.718,9.034,1.076,0.664,1.742,,0.684
+oral risperidone,insomnia,adults,1,319,321,31,29,9.718,9.034,1.076,0.664,1.742,,0.684
+oral risperidone,left because of no effect,all,1,40,42,1,7,2.5,16.667,0.15,0.019,1.165,,-14.167
+oral risperidone,left because of no effect,adults,1,40,42,1,7,2.5,16.667,0.15,0.019,1.165,,-14.167
+oral risperidone,left because of side effects,all,3,384,389,23,24,5.99,6.17,0.926,0.427,2.011,20.272,-0.455
+oral risperidone,left because of side effects,adults,3,384,389,23,24,5.99,6.17,0.926,0.427,2.011,20.272,-0.455
+oral risperidone,left for any reason,all,2,68,68,14,16,20.588,23.529,0.85,0.473,1.529,0.0,-3.527
+oral risperidone,left for any reason,adults,2,68,68,14,16,20.588,23.529,0.85,0.473,1.529,0.0,-3.527
+oral risperidone,menstrual problems,all,1,5,4,3,2,60.0,50.0,1.2,0.357,4.038,,10.0
+oral risperidone,menstrual problems,adults,1,5,4,3,2,60.0,50.0,1.2,0.357,4.038,,10.0
+oral risperidone,"prolactin-related, any",all,1,319,321,4,8,1.254,2.492,0.503,0.153,1.654,,-1.238
+oral risperidone,"prolactin-related, any",adults,1,319,321,4,8,1.254,2.492,0.503,0.153,1.654,,-1.238
+oral risperidone,sexual dysfunction,all,1,19,16,7,4,36.842,25.0,1.474,0.525,4.14,,11.842
+oral risperidone,sexual dysfunction,adults,1,19,16,7,4,36.842,25.0,1.474,0.525,4.14,,11.842
+oral risperidone,somnolence,all,1,19,16,2,4,10.526,25.0,0.421,0.088,2.007,,-14.474
+oral risperidone,somnolence,adults,1,19,16,2,4,10.526,25.0,0.421,0.088,2.007,,-14.474
+oral risperidone,weight gain,all,1,19,16,7,4,36.842,25.0,1.474,0.525,4.14,,11.842
+oral risperidone,weight gain,adults,1,19,16,7,4,36.842,25.0,1.474,0.525,4.14,,11.842
+oral risperidone,worse psychosis or relapse,all,1,319,321,17,15,5.329,4.673,1.14,0.58,2.244,,0.656
+oral risperidone,worse psychosis or relapse,adults,1,319,321,17,15,5.329,4.673,1.14,0.58,2.244,,0.656

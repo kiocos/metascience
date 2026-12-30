@@ -1,0 +1,14 @@
+10.1177--0269881119885918	cohort	Effects of long-term antipsychotics treatment on body weight: A population-based cohort study.
+10.1002--hup.1104	open trial	Safety and efficacy of long-acting injectable risperidone in patients with schizophrenia spectrum disorders: a
+10.1089--cap.2015.0024	case-control	Risperidone and Risk of Gynecomastia in Young Men.
+10.1159--000362204	secondary report	Galantamine versus risperidone for agitation in people with dementia: a randomized, twelve-week, single-center
+10.1097--00004850-200307000-00005	open trial	Risperidone in acute and continuation treatment of mania.
+10.1016--j.schres.2014.02.015	rct other	A six month randomized controlled trial of long acting injectable risperidone 50 and 100mg in treatment resist
+10.1016--j.jelectrocard.2017.02.012	cross-sectional	The effect of metilpheniydate, risperidone and combination therapy on ECG in children with attention-deficit h
+10.2217--pgs.15.133	cohort	A pharmacogenomic study revealed an association between SLC6A4 and risperidone-induced weight gain in Chinese 
+10.1016--j.eurpsy.2011.10.003	secondary report	Neurocognitive effectiveness of quetiapine, olanzapine, risperidone, and ziprasidone: a pragmatic, randomized 
+10.1097--00004850-200311000-00005	rct active	Symptom response and side-effects of olanzapine and risperidone in young adults with recent onset schizophreni
+10.7326--0003-4819-147-9-200711060-00003	rct add-on	Risperidone for treatment-refractory major depressive disorder: a randomized trial.
+10.1177--08830738060210060801	rct placebo	Risperidone in children with autism: randomized, placebo-controlled, double-blind study.
+10.1007--s00213-015-4021-z	rct other	Modulatory effects of ketamine, risperidone and lamotrigine on resting brain perfusion in healthy human subjec
+10.1097--yic.0b013e3280803f3b	cross-sectional	Prolactin serum levels in paranoid versus nonparanoid male schizophrenia patients treated with risperidone.

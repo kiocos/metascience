@@ -1,0 +1,296 @@
+[
+ {
+  "id": "10.1016--j.euroneuro.2004.06.003#0",
+  "paper": "10.1016--j.euroneuro.2004.06.003",
+  "trial": "Smulevich 2005",
+  "comparison": "risperidone (4.2 (1-6)) v placebo",
+  "outcome": "YMRS total",
+  "scale_or_response": "YMRS fall of 50% or more",
+  "weeks": "3",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1016--j.euroneuro.2004.06.003#1",
+  "paper": "10.1016--j.euroneuro.2004.06.003",
+  "trial": "Smulevich 2005",
+  "comparison": "risperidone (4.2 (1-6)) v haloperidol (8.0 (2-12))",
+  "outcome": "YMRS total",
+  "scale_or_response": "YMRS fall of 50% or more",
+  "weeks": "3",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1176--ajp.151.6.825#2",
+  "paper": "10.1176--ajp.151.6.825",
+  "trial": "Marder 1994 (US part of the North American trial, presumably RIS-USA-1; code not printed)",
+  "comparison": "risperidone (6) v placebo (placebo)",
+  "outcome": "PANSS total",
+  "scale_or_response": "20% or more fall in PANSS total (declared primary; counts from percent)",
+  "weeks": "8",
+  "design": "rct placebo",
+  "arms_note": "6 mg arm",
+  "harm_terms": [
+   "left for any reason",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "antiparkinson medicine used"
+  ]
+ },
+ {
+  "id": "10.1176--ajp.151.6.825#6",
+  "paper": "10.1176--ajp.151.6.825",
+  "trial": "Marder 1994 (US part of the North American trial, presumably RIS-USA-1; code not printed)",
+  "comparison": "risperidone (6) v haloperidol (20 mg)",
+  "outcome": "PANSS total",
+  "scale_or_response": "20% or more fall in PANSS total (declared primary; counts from percent)",
+  "weeks": "8",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "antiparkinson medicine used"
+  ]
+ },
+ {
+  "id": "10.1212--wnl.53.5.946#1",
+  "paper": "10.1212--wnl.53.5.946",
+  "trial": "De Deyn 1999",
+  "comparison": "risperidone (1.1) v haloperidol (1.2)",
+  "outcome": "BEHAVE-AD total",
+  "scale_or_response": "30% or greater fall in BEHAVE-AD total",
+  "weeks": "12",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "somnolence",
+   "extrapyramidal symptoms"
+  ]
+ },
+ {
+  "id": "10.1212--wnl.53.5.946#0",
+  "paper": "10.1212--wnl.53.5.946",
+  "trial": "De Deyn 1999",
+  "comparison": "risperidone (1.1) v placebo",
+  "outcome": "BEHAVE-AD total",
+  "scale_or_response": "30% or greater fall in BEHAVE-AD total (declared primary)",
+  "weeks": "12",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "somnolence",
+   "extrapyramidal symptoms"
+  ]
+ },
+ {
+  "id": "10.1002--npr2.12089#0",
+  "paper": "10.1002--npr2.12089",
+  "trial": "Miura 2008 (blonanserin v risperidone, Japan)",
+  "comparison": "risperidone (4.0) v blonanserin (16.3)",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS fall of 30% or more",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "raised prolactin",
+   "increased appetite",
+   "death",
+   "serious side effect"
+  ]
+ },
+ {
+  "id": "10.1016--j.pnpbp.2007.07.005#2",
+  "paper": "10.1016--j.pnpbp.2007.07.005",
+  "trial": "Kim 2007 amisulpride switch v risperidone",
+  "comparison": "risperidone (4.2) v amisulpride (458 mg)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "12",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "somnolence",
+   "akathisia",
+   "antiparkinson medicine used",
+   "weight gain of 7% or more",
+   "serious side effect",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1176--appi.ajp.158.8.1305#1",
+  "paper": "10.1176--appi.ajp.158.8.1305",
+  "trial": "Azorin 2001 clozapine v risperidone",
+  "comparison": "risperidone (6 to 9) v clozapine (600)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "12",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "death",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1089--cap.2006.16.393#0",
+  "paper": "10.1089--cap.2006.16.393",
+  "trial": "Mozes 2006",
+  "comparison": "risperidone (0.25-4.5, mean 1.62) v olanzapine (2.5-20 mg/day, mean 8.18)",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS total down 30%",
+  "weeks": "12",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "akathisia",
+   "antiparkinson medicine used",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1007--s00213-004-2093-2#0",
+  "paper": "10.1007--s00213-004-2093-2",
+  "trial": "Gagiano 2005",
+  "comparison": "risperidone (1.45 mean) v placebo",
+  "outcome": "ABC total",
+  "scale_or_response": "",
+  "weeks": "4",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms"
+  ]
+ },
+ {
+  "id": "10.1176--ajp.155.4.499#0",
+  "paper": "10.1176--ajp.155.4.499",
+  "trial": "Bondolfi 1998",
+  "comparison": "risperidone (6.4 (3-10)) v clozapine (291 (150-400))",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS total reduced by 20% or more",
+  "weeks": "8",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "antiparkinson medicine used"
+  ]
+ },
+ {
+  "id": "10.1002--gps.862#0",
+  "paper": "10.1002--gps.862",
+  "trial": "Ritchie 2003",
+  "comparison": "risperidone (1.7) v olanzapine (9.9 mg)",
+  "outcome": "BPRS",
+  "scale_or_response": "",
+  "weeks": "6",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "death"
+  ]
+ },
+ {
+  "id": "10.1016--j.psychres.2016.12.010#0",
+  "paper": "10.1016--j.psychres.2016.12.010",
+  "trial": "Jahangard 2017",
+  "comparison": "risperidone (0.6) v placebo",
+  "outcome": "Conners parent scale, oppositional problems (item mean 0-3)",
+  "scale_or_response": "",
+  "weeks": "8",
+  "design": "rct add-on",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1016--j.schres.2006.12.030#0",
+  "paper": "10.1016--j.schres.2006.12.030",
+  "trial": "Freudenreich 2007",
+  "comparison": "risperidone (4) v placebo (placebo)",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS total down 20% or more",
+  "weeks": "6",
+  "design": "rct add-on",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason"
+  ]
+ },
+ {
+  "id": "10.1111--j.1399-5618.2009.00761.x#0",
+  "paper": "10.1111--j.1399-5618.2009.00761.x",
+  "trial": "Macfadden 2009 (NCT00094926)",
+  "comparison": "risperidone (25-50 mg every 2 weeks) v placebo",
+  "outcome": "relapse to any mood episode",
+  "scale_or_response": "relapse (independent board)",
+  "weeks": "52",
+  "design": "rct discontinuation",
+  "arms_note": ""
+ },
+ {
+  "id": "10.3889--oamjms.2018.153#0",
+  "paper": "10.3889--oamjms.2018.153",
+  "trial": "Lestari 2018 olanzapine v risperidone",
+  "comparison": "risperidone (6) v olanzapine (20)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "6",
+  "design": "rct active",
+  "arms_note": ""
+ }
+]

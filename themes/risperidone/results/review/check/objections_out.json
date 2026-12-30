@@ -1,0 +1,191 @@
+[
+ {
+  "n": 1,
+  "paper": "10.1080--13651501.2022.2100264",
+  "holds": "yes",
+  "exact_numbers": "Table 3, IL-6 before to after: Kim 4.39 to 5.32, Zhang 0.3 to 0.2, Ding 14.75 to 13.94, Noto 2014 1.64 to 0.90, Song 33.98 to 37.13, Azizi 95.22 to 39.22, Noto 2019 3.08 to 1.46: 5 fall, 2 rise. In the forest plot of the Asian studies, Azizi (+1.112), Zhang (+0.221) and Ding (+0.156) are falls, and Kim (-0.153) and Song (-0.230) are rises, so a positive effect means before higher than after. Pooled 0.874 (0.132 to 1.616, 7 studies) and 0.249 (0.042 to 0.455, 4 studies).",
+  "fair_wording": "The paper reports a rise in IL-6, but its own Table 3 shows a fall in 5 of 7 studies, and its forest plot gives falls a positive sign. The pooled result therefore points to a fall, the opposite of the stated conclusion.",
+  "innocent_explanation": "A sign slip: the software was given before minus after, and the positive result was then read as an increase.",
+  "quote": "We found an increase of IL-6 levels in individuals with schizophrenia undergoing a risperidone treatment."
+ },
+ {
+  "n": 2,
+  "paper": "10.29399--npa.28712",
+  "holds": "yes",
+  "exact_numbers": "Figure 3 (p354), cure: experimental 230/585 v control 454/591, RR 0.51 (0.46 to 0.57). Figure 4, total marked improvement (defined as cure plus significant improvement): 222/589 v 388/609, RR 0.58 (0.52 to 0.65), so fewer events than cures in both arms. Sizes of the same trial differ between the figures (Duan 56/55 v 13/50). Table 1 odds ratios are also control over risperidone (weight gain: control 3.52%, risperidone 19.56%, OR 0.18).",
+  "fair_wording": "As printed, the forest plot shows fewer cures with risperidone than with control (RR 0.51), while the text says cure rates were higher. The two arms may simply be swapped in the figure, but the counts of cure and marked improvement also do not agree with each other, so the figures cannot show which way the result goes until they are corrected.",
+  "innocent_explanation": "The arms were probably swapped or labelled the wrong way round, or the events may be failures; the side-effect table also uses control over risperidone.",
+  "quote": "The meta-analysis revealed that the cure rates in the risperidone-treated groups were significantly higher compared with the drug-naive groups"
+ },
+ {
+  "n": 3,
+  "paper": "10.1016--j.pedhc.2011.02.008",
+  "holds": "yes",
+  "exact_numbers": "21 studies, 608 people on risperidone. Weighted d 1.131 in the text, 1.108 in the abstract. Open-label studies 1.135 (15), placebo-controlled 1.121 (6).",
+  "fair_wording": "The pooled effect of about 1.1 is change from baseline in the risperidone groups only; the placebo groups of the six controlled trials were left out. It therefore cannot separate the effect of the drug from time, attention and regression to the mean.",
+  "innocent_explanation": "This is stated openly in the methods and let the authors combine open-label with controlled studies. They themselves call the equal result of the two designs unusual.",
+  "quote": "Sample sizes for placebo-controlled studies represented the size of risperidone groups and excluded placebo group sample sizes."
+ },
+ {
+  "n": 4,
+  "paper": "10.1159--000540689",
+  "holds": "yes",
+  "exact_numbers": "Figure 2: De Deyn 2007 0.017 (-0.103 to 0.137), Deberdt 0.024 (-0.226 to 0.274), Mintzer 0.099 (-0.081 to 0.279); before-after or other: Duran 0.986, Cruz-Jentoft 0.538, Ellis 1.690. Pooled 0.355 (0.170 to 0.541), prediction interval -0.37 to 1.08. Table 1 lists 8 before/after studies. Some comparators are escitalopram or citalopram. SOURCE NOTE: the file read is the August 2023 Research Square preprint, not the 2025 journal version; check the numbers there before publishing.",
+  "fair_wording": "The pooled effect of 0.355 mixes before-after changes and comparisons with other drugs with placebo comparisons. Three large placebo-controlled studies in it show almost no difference (0.02, 0.02 and 0.10), and the prediction interval includes no effect.",
+  "innocent_explanation": "Few placebo-controlled trials exist; the authors name the non-randomised studies as a limitation and advise individual use.",
+  "quote": "the results may have been impacted by including non-RCTs in the analyses"
+ },
+ {
+  "n": 5,
+  "paper": "10.1186--s12887-023-04474-4",
+  "holds": "yes",
+  "exact_numbers": "Table 3: diurnal P<0.001 has footnote b, 'Repeated measures for time* psychiatric disorder'; time*group P is 0.48 (diurnal) and 0.39 (nocturnal). Diurnal episodes at 3 months, with psychiatric disorder: risperidone 1.50 (1.88) from 7.01, placebo 1.80 (1.43) from 8.24; without: risperidone 1.13 (1.78) from 5.55, placebo 2.05 (2.19) from 2.31.",
+  "fair_wording": "The P < 0.001 behind the claim is, by the table's footnote, a test of time by psychiatric disorder, not of risperidone against placebo; the group by time P values were 0.39 and 0.48. Among children with a psychiatric disorder, episodes fell by about as much on placebo (6.4) as on risperidone (5.5).",
+  "innocent_explanation": "The footnotes may be mislabelled, but the means also do not show an advantage of risperidone in children with a psychiatric disorder.",
+  "quote": "a significant effect was observed on diurnal FI after Risperidone treatment"
+ },
+ {
+  "n": 6,
+  "paper": "10.1097--chi.0b013e3180323354",
+  "holds": "yes",
+  "exact_numbers": "Parent responders (CAS-P fall of at least 30%): 12/12 v 10/13, printed chi-square 4.3. That is the likelihood-ratio value (4.30, p=.038); recomputed Pearson 3.15, p=.076; Fisher p=.22. Mean CAS-P falls 7.9 v 7.4, no group by time interaction. Teacher responders 3/11 v 7/13 (not significant). CGI-I 9/12 v 5/13, printed p=.06.",
+  "fair_wording": "The only efficacy difference below p=.05 is the parent responder count (12 of 12 v 10 of 13), and only with one form of the chi-square test; Fisher's exact test gives p=.22. Mean scores fell about equally, so 'modestly effective' in the abstract is stronger than the data, as the paper's own discussion says.",
+  "innocent_explanation": "A small pilot trial with an openly cautious discussion; the likelihood-ratio test is a legitimate option but unreliable with counts this small.",
+  "quote": "Results of this study do not provide convincing evidence that augmentation"
+ },
+ {
+  "n": 7,
+  "paper": "10.3109--13651501.2011.644564",
+  "holds": "partly",
+  "exact_numbers": "Table III (efficacy): P values are 'within-group comparison over time' only. Tables I, II and IV do compare groups. YMRS: risperidone (22) 30.00 to 13.27 (SD 8.08), haloperidol (19) 32.89 to 17.58 (SD 12.46); falls 16.7 v 15.3; recomputed week 6 p about 0.2. BPRS week 6: 8.00 (5.47) v 16.53 (12.59), recomputed p about 0.01, but baselines 19.2 v 24.1 and falls 11.2 v 7.6. YMRS week 1: 24.8 v 32.1, recomputed p about 0.03.",
+  "fair_wording": "For the main outcome (YMRS), the efficacy table tests each group only against its own baseline. Scores fell 16.7 points on risperidone and 15.3 on haloperidol, and by our estimate the week 6 scores do not differ clearly (p about 0.2). A secondary scale (BPRS) did end lower on risperidone, but that group also started lower.",
+  "innocent_explanation": "The between-group tests may have been done and simply not printed; the text does claim a significantly greater reduction.",
+  "quote": "statistically significant greater mean reduction in the primary efficacy parameters from baseline to last assessment compared with haloperidol"
+ },
+ {
+  "n": 8,
+  "paper": "10.1111--j.1440-1819.2009.01947.x",
+  "holds": "partly",
+  "exact_numbers": "66 randomised (33 and 33), 47 analysed for symptoms (23 and 24), open label, no equivalence margin. Table 2, PANSS total, perospirone v risperidone: week 8 73.1 v 62.6, P=0.030; week 12 69.2 (15.0) v 60.3 (20.0), not significant. General symptoms week 8 P=0.013. Week 12 positive 14.9 v 13.4, negative 20.0 v 16.7; positive and negative never significantly different.",
+  "fair_wording": "No significant difference among 47 analysed patients does not show that the two drugs are equally effective, and no equivalence margin was set. Total symptoms were significantly lower on risperidone at 8 weeks, which the abstract reports; the 9-point gap at 12 weeks was not statistically significant.",
+  "innocent_explanation": "The claim is limited to positive and negative symptoms, for which no significant difference was found at any visit, and 'as effective as' is a common loose wording for that.",
+  "quote": "Perospirone was as effective as risperidone against positive and negative symptoms in patients with schizophrenia."
+ },
+ {
+  "n": 9,
+  "paper": "10.1590--s1516-44462003000400007",
+  "holds": "yes",
+  "exact_numbers": "Relapsed 6/20 (30%) risperidone v 3/13 (23%) haloperidol, p=1.00. Table 2: median days to relapse 103 v 28, p=0.12. Figure: log rank 4.23, p<.04, curves end at 70% (risperidone) and 77% (haloperidol). Recomputed: all patients 0.08, p=0.78; the 9 relapsed patients only 4.23, p=0.04, the printed value.",
+  "fair_wording": "The printed log-rank result (4.23, p=0.04) does not fit all 33 patients, for whom we get p of about 0.8. We get exactly 4.23 when only the 9 people who relapsed are compared, which leaves out everyone who stayed well, so the claim of a shorter time to relapse on haloperidol is not supported.",
+  "innocent_explanation": "Patients who did not relapse were probably left out of the software's input instead of being entered as censored; an easy mistake.",
+  "quote": "time to relapse was shorter in the haloperidol-treated patients"
+ },
+ {
+  "n": 10,
+  "paper": "10.1016--j.archger.2004.04.029",
+  "holds": "yes",
+  "exact_numbers": "Global improvement 80%, 80% and 65%, printed p<0.01. 16/20 v 13/20: p=.29 (Fisher .48); both newer drugs v promazine 32/40 v 13/20: p=.21; with 25 per group on the newer drugs 20/25 v 13/20: p=.26. Side effects 20, 12, 8, 4% (risperidone) and 32, 16, 8, 4% (olanzapine) are not possible with 20 people but fit 25. The text gives olanzapine '16 patients (64 %)', which is 16 of 25, and risperidone 14 patients (70 %), which is 14 of 20. No test of side effects is printed.",
+  "fair_wording": "Improvement of 80% v 65% with about 20 people per group is far from the printed p < 0.01 (we get about 0.3). Several percentages do not fit the stated 20 per group but fit 25, and no test is shown for the claim of significantly fewer side effects.",
+  "innocent_explanation": "Group sizes may have changed (25 recruited, 20 completed) without being reported, and the p value may belong to the analysis of the mean NPI scores.",
+  "quote": "65 % of patients treated with promazine"
+ },
+ {
+  "n": 11,
+  "paper": "10.1002--14651858.cd006918.pub3",
+  "holds": "partly",
+  "exact_numbers": "Analysis 1.6, PANSS total: Durgam 2014 entered as -29.6 (1.6), n=138, v -11.8 (1.5), n=148; weight 99.7%; pooled -17.81 (-18.17 to -17.45). PANSS negative SD 0.4, weight 99.8%; CGI-S SD 0.1, weight 95.2%. 1.6 x sqrt(138)=18.8 and 1.5 x sqrt(148)=18.2, normal SDs for this scale. With these the pooled result is about -18.4 (-22.1 to -14.7), Durgam weight about 73%. The Durgam paper was not in the collection, so that these are standard errors is inferred.",
+  "fair_wording": "For the pooled PANSS and CGI scores, the standard deviations entered for Durgam 2014 (for example 1.6 points) are almost certainly standard errors. That gives one trial over 95% of the weight and makes the intervals far too narrow; corrected, the PANSS difference stays about 18 points (roughly -22 to -15), and the review's responder results are not affected.",
+  "innocent_explanation": "Trial reports often print the mean with the standard error, and the two are easily confused when copying.",
+  "quote": "need to calculate any standard deviations (SD) in this review"
+ },
+ {
+  "n": 12,
+  "paper": "10.2174--1570159x18666200529151741",
+  "holds": "partly",
+  "exact_numbers": "Figure 3, v placebo: irritability -1.195 (-1.581 to -0.810), from Arnold 2003, McCracken 2002, Pandina 2007 and Shea 2004; hyperactivity -1.033, stereotypy -0.521, withdrawal -0.540 (-0.800 to -0.279), speech -0.413 (-0.646 to -0.180), each from McCracken, Pandina and Shea. The source papers show that Arnold 2003 is the same trial as McCracken 2002, and Pandina 2007 is a subgroup of Shea 2004.",
+  "fair_wording": "The comparisons with placebo point the right way, but they rest on only two independent trials: one is entered twice for every scale, and for irritability both are. This makes the intervals too narrow. The claims about long-term benefit rest on before-after change without a control group, and quality of life, named in the conclusion, was not analysed.",
+  "innocent_explanation": "The overlapping reports have different first authors and years, so the overlap is easy to miss; the authors do call for longer trials with control groups.",
+  "quote": "This highlights the need for larger and longer trials, using a control group"
+ },
+ {
+  "n": 13,
+  "paper": "10.12809--eaap25137",
+  "holds": "yes",
+  "exact_numbers": "Figure 1a: SMD -0.60, -0.68 and -1.66 (Blader, 18 v 9 children), pooled -0.79 (-1.22 to -0.37), I2 55%; certainty 'High', inconsistency 'Not serious', although the methods call I2 above 50% moderate to high. Weight: SMD 0.22 (-0.01 to 0.46), p=0.06, with change SDs entered as 21.226/16.891, 5.275/5.217 and 12.401/9.696 kg; the text gives 2.1 (0.7) v 0.5 (0.3) kg.",
+  "fair_wording": "Three short trials point to a real reduction in aggression, but 'high' certainty is hard to justify with three trials, I2 of 55% and one trial of 27 children with a very large effect. The weight result (p = 0.06) understates the gain, because the spreads entered for weight change (5 to 21 kg) look like spreads of body weight.",
+  "innocent_explanation": "The change SDs were probably derived from the SDs of body weight with an assumed correlation. Grading certainty involves judgement, and the authors do warn about weight gain.",
+  "quote": "greater weight gain (2.1 vs 0.5 kg, SMD = 0.22, p = 0.06)"
+ },
+ {
+  "n": 14,
+  "paper": "10.3889--oamjms.2018.153",
+  "holds": "partly",
+  "exact_numbers": "Tables 3 to 5: total PANSS 94.94 to 34.97 (olanzapine), 95.26 to 47.71 (risperidone); SDs after treatment about 1 to 3. General psychopathology after olanzapine 14.00 (SD 1.39), although the paper gives that scale a range of 16 to 112. Baselines swapped between Table 2 (olanzapine positive 32.26, general 38.65, total 95.26; risperidone 32.62, 37.91, 94.94) and Tables 3 and 4. SD of the risperidone general score 1.39 in Table 4, 2.19 in Table 5. Olanzapine 20 mg is inside the range the paper cites (10 to 20 mg).",
+  "fair_wording": "The printed numbers cannot all be right: the mean general psychopathology score after olanzapine is 14.0, below the lowest possible score of 16 that the paper itself gives, and three baseline scores are swapped between the groups from one table to the next. The spreads of 1 to 3 points are also unusually small.",
+  "innocent_explanation": "Copying or labelling errors, or items scored from 0 instead of 1. The remark about a high olanzapine dose does not hold and should be dropped.",
+  "quote": "the range of the general psychopathology scale was 16 to 112"
+ },
+ {
+  "n": 15,
+  "paper": "10.1097--md.0000000000019694",
+  "holds": "partly",
+  "exact_numbers": "Text: SMD -0.506, 'confidence interval: -0.938 to 0.075, P = .021', I2 91.4%. Figures 2 and 3 print -0.51 (-0.94, -0.07); an upper limit of -0.075 gives p=.02, so only a minus sign is missing. 85.6% is the I2 of the European subgroup in Table 3, cited in the discussion as the overall value. Subgroups: Asia -0.442, p=.141; acute -0.649, p=.129; first episode -0.389, p=.199; resistant -0.366, p=.647; Europe -0.641, p=.027; short term -0.685, p=.003; long term +0.278, p=.083.",
+  "fair_wording": "The pooled fall in IL-6 (SMD -0.51) is change from baseline without any comparison group, and the studies disagree strongly (I2 91%), so it cannot show that risperidone caused the fall. In the Asian, acute, first-episode and resistant subgroups the result was not statistically significant.",
+  "innocent_explanation": "The interval that seems to cross zero is a missing minus sign; the figures and the P value agree with each other. The 85.6% is a subgroup figure quoted as the overall one. Do not present either as a conflict in the results.",
+  "quote": "95% confidence interval: -0.938 to 0.075, P = .021"
+ },
+ {
+  "n": 16,
+  "paper": "10.1186--s12888-026-08433-y",
+  "holds": "yes",
+  "exact_numbers": "Table 2, ADHD-RS-IV at week 48: 15.63 (SD 1.82), n=48, v 26.47 (SD 2.92), n=46; difference 10.84, which is 4.5 pooled SDs, while the paper prints Cohen's d 1.84. Responders (fall of at least 30%) 34/48 (70.8%) v 10/46 (21.7%). Entry needed a score of at least 28, so the 14 non-responders on risperidone must have ended above 19.6; with a mean of 15.63 that needs an SD of at least about 2.6, not 1.82.",
+  "fair_wording": "The printed numbers do not fit together. The means and SDs give a difference of about 4.5 SDs, not the printed 1.84, and an SD of 1.8 is too small for a group in which 14 of 48 children did not respond. The authors themselves call the effect unusually large and the results preliminary.",
+  "innocent_explanation": "The SDs may be standard errors or model-based values, or response may have been worked out differently (for example from other visits).",
+  "quote": "The unusually large effect sizes observed in this trial"
+ },
+ {
+  "n": 17,
+  "paper": "10.1007--s00406-006-0643-9",
+  "holds": "yes",
+  "exact_numbers": "Responders: two blinded trials 7/20 and 2/16 (together 25%); open trials 17/37 (46%); case reports 11/13 (85%); all 37/86 (43%). Placebo patients were excluded from the analysis and their response rates are not given; the text says risperidone beat placebo in only one of the two trials.",
+  "fair_wording": "The 43% response rate adds uncontrolled trials and case reports, where 85% responded, to two blinded trials that disagree (7 of 20 and 2 of 16). The response rates on placebo in those trials are not given, so the figure does not show how much risperidone adds.",
+  "innocent_explanation": "Little controlled evidence existed in 2006. The method is stated openly and the authors warn that shortcomings of the studies limit the evidence.",
+  "quote": "existing evidence encourages the use of RIS as an adjunctive agent in at least a group of CLZ-resistant schizophrenic or schizoaffective patients"
+ },
+ {
+  "n": 18,
+  "paper": "10.7759--cureus.45524",
+  "holds": "yes",
+  "exact_numbers": "Cognition: Aman 2008 (38 children with autism, 8 weeks); withdrawal studies of 24 and 14 children, cited through other papers; Farmer 2017 (165 children). Farmer 2017 was checked (10.1089/cap.2016.0040): ADHD with severe aggression, autism was an exclusion criterion, and the improvement at 3 weeks came during stimulant-only treatment, before risperidone was added. Core symptoms: the review's own text on McDougle 2005 gives no significant difference from placebo in communication and social interaction. Weight: 5.1 kg in six months.",
+  "fair_wording": "The conclusion on cognition in autism rests on one 8-week study of 38 children, two small withdrawal studies cited through other papers, and an ADHD trial that excluded children with autism, which the review does not say. The conclusion also claims better communication and social interaction, although the review itself reports no difference from placebo in the trial that measured them, and it calls weight gain mild while citing 5.1 kg in six months.",
+  "innocent_explanation": "The authors name small, short studies as a limitation; other included studies did find less social withdrawal; and one source trial called its adverse events mild.",
+  "quote": "no significant difference from placebo in communication and social interaction"
+ },
+ {
+  "n": 19,
+  "paper": "10.1016--s0920-9964(98)00105-4",
+  "holds": "yes",
+  "exact_numbers": "Figure 2: risperidone v haloperidol r=0.06 (0.02 to 0.09), n=2926. The three pooled trials had about 1797 such patients (92+21, 256+66, 1136+226). Counting the haloperidol group once per risperidone dose gives 2962, close to the printed number. With 1797 the interval would be about 0.01 to 0.11, still just above zero. Haloperidol was 20 mg in two trials and 10 mg in the largest.",
+  "fair_wording": "The advantage over haloperidol is statistically significant but very small (r = 0.06), as the authors say themselves, and haloperidol doses were high in two of the three trials. The printed number of patients suggests that haloperidol patients were counted once for each risperidone dose, which would make the interval somewhat too narrow.",
+  "innocent_explanation": "The methods openly say that effects of the dose groups were averaged; the larger n may be only a way of printing, and the result would probably stay significant.",
+  "quote": "The magnitude of the latter two effect sizes (r=0.06 and r=0.07) is, however, very modest."
+ },
+ {
+  "n": 20,
+  "paper": "10.1016--j.psychres.2018.02.012; 10.1002--hup.2662",
+  "holds": "yes",
+  "exact_numbers": "L-carnosine trial (30+30, May 2015 to Feb 2017, IRCT201504211556N75) v citicoline trial (33+33, Apr 2016 to Mar 2017, IRCT201604051556N87); both list grant 27749. Falls in PANSS, placebo arms: total week 4 0.27 (0.83) v 0.24 (0.79), week 6 0.53 (0.97) v 0.54 (0.97), week 8 0.83 (1.29) v 0.82 (1.26); negative week 8 0.50 (1.17) v 0.51 (1.15); positive week 8 0.17 (0.53) v 0.15 (0.51). Active arms: total week 2 0.23 (0.73) v 0.21 (0.70), week 4 0.60 (1.13) v 0.61 (1.11), week 8 2.97 (2.92) v 3.30 (3.11); negative week 4 0.47 (1.10) v 0.48 (1.10), week 6 1.03 (1.63) v 1.00 (1.58); positive weeks 6 and 8 0.33 (0.88) v 0.33 (0.85). Baseline ESRS 1.57 (2.79) and 1.53 (2.11) v 1.54 (2.68) and 1.48 (2.06). Recomputed: in 10 of 24 pairs of changes, mean x n and the sum of squares agree within rounding, as if 3 people with no change had been added. Different: age, dropouts, adverse events, and the active arms' later falls in total and general scores.",
+  "fair_wording": "Two trials of different add-on medicines from the same group report nearly identical changes and standard deviations for many outcomes, in both the active and the placebo arms. Neither paper mentions the other or explains this; the carnosine paper once calls its own treatment group 'citicoline'. Only the authors can say whether patients or data were shared.",
+  "innocent_explanation": "The trials overlapped in time and may have shared patients or a placebo group, or a table may have been carried from one manuscript to the other. Stable patients with very small changes also give similar numbers, and few values are exactly identical. The evidence says nothing about intent.",
+  "quote": "citicoline and placebo groups were 1.56"
+ },
+ {
+  "n": 21,
+  "paper": "10.1016--j.jaac.2011.06.009",
+  "holds": "partly",
+  "exact_numbers": "Main outcome EDI-2 Drive for Thinness: Table 1 prints baseline means per arm, risperidone 15.8 (4.6) v placebo 12.5 (7.8), p=0.11. Afterwards only model results are printed: week 7 t=3.25, effect size 0.88, p=0.002; week 11 t=1.55, effect size 0.42, p=0.13. Tables 2 and 3 give study duration and laboratory values, Figure 2 weight; none gives follow-up scores per arm. 41 randomised, 40 analysed (18 and 22). Read from the XML of the author manuscript, which has no supplement.",
+  "fair_wording": "The paper gives baseline means per arm for its main outcome but no follow-up means per arm, only test values and effect sizes from its model. The size of the difference in scale points can therefore not be read from the paper.",
+  "innocent_explanation": "Reporting model estimates is normal for a small trial with varying length of participation, and the paper's conclusion is properly negative.",
+  "quote": "but this difference was not sustained to week 11"
+ }
+]

@@ -1,0 +1,324 @@
+[
+ {
+  "where": "I found no placebo trial in schizophrenia or mania that printed usable numbers for the patients' own view.",
+  "problem": "False: our own life.csv holds three placebo-controlled trials in schizophrenia with patient-rated results, one with means, SEs and group sizes. life_pool.py picks its trials by hand and leaves them out (they are secondary reports). The GRADE rating of this outcome rests on the same mistake.",
+  "correct": "In mania I found no patients' own view against placebo. In schizophrenia three trials of long-acting injections, all paid by the makers, print one: small gains over 8 weeks (0.10 and 0.27 on a health scale, only the higher dose clear), no clear gain in a second trial, and better quality of life than after a switch to placebo in the third. They are not in the average above. (Better: add Nasser 2016 to the pool and rate the certainty again.)",
+  "source": "life.csv: 10.1016--j.schres.2016.03.020 (Nasser 2016, RBP-7000, 8 weeks): EQ-5D VAS 8.18 (SD 17.5, n 114) on 120 mg, 5.16 (18.5, n 111) on 90 mg, 3.30 (18.3, n 112) on placebo, p 0.02 and 0.38; well-being SWN-S 11.0 and 9.1 v 6.9, p 0.04 and 0.27. 10.2147--ndt.s392351: SWN-20 8.6 v 5.6, p 0.08. 10.2147--ndt.s459104 (RISE): 'SQLS least-squares mean changes (SE) improved ... q1m (-4.15 [1.03]) and q2m (-3.28 [1.06]) but worsened for placebo (1.75 [1.07]; P <0.001 for both)'",
+  "severity": "wrong"
+ },
+ {
+  "where": "The patients' own view of their lives, against placebo, in schizophrenia or mania.",
+  "problem": "Listed as not found, but three schizophrenia trials report it.",
+  "correct": "The patients' own view of their lives, against placebo, in mania, or in schizophrenia with anything but injections paid for by their maker.",
+  "source": "life.csv: 10.1016--j.schres.2016.03.020 (Nasser 2016, RBP-7000, 8 weeks): EQ-5D VAS 8.18 (SD 17.5, n 114) on 120 mg, 5.16 (18.5, n 111) on 90 mg, 3.30 (18.3, n 112) on placebo, p 0.02 and 0.38; well-being SWN-S 11.0 and 9.1 v 6.9, p 0.04 and 0.27. 10.2147--ndt.s392351: SWN-20 8.6 v 5.6, p 0.08. 10.2147--ndt.s459104 (RISE): 'SQLS least-squares mean changes (SE) improved ... q1m (-4.15 [1.03]) and q2m (-3.28 [1.06]) but worsened for placebo (1.75 [1.07]; P <0.001 for both)'",
+  "severity": "wrong"
+ },
+ {
+  "where": "**Nobody knows from the patients' side.**",
+  "problem": "Six trials are pooled just below, and three schizophrenia trials with patient ratings were overlooked. The rating is 'very low', not 'no evidence'.",
+  "correct": "**From the patients' side it is very uncertain.**",
+  "source": "life_pooled.csv; grade.csv B01; life.csv: 10.1016--j.schres.2016.03.020 (Nasser 2016, RBP-70",
+  "severity": "too strong"
+ },
+ {
+  "where": "Six unpublished trials taken from the US register are included; they give 0.48.",
+  "problem": "They are not all unpublished. Durgam 2014 (cariprazine) is a published trial that the Cochrane review criticised in this same report includes. The report itself says further down only that their papers 'were not on our list'.",
+  "correct": "Six trials whose papers were not on our list, with numbers taken from the US register, are included; they give 0.48.",
+  "source": "pools.py names 'Durgam 2014, cariprazine (NCT00694707)'; check/objections_out.json n 11 (Durgam 2014 in Cochrane analysis 1.6); REPORT section 'Registered and unpublished trials'",
+  "severity": "wrong"
+ },
+ {
+  "where": "In schizophrenia the advantage over placebo was about 9 points in the mildly ill and 24 in the most severely ill.",
+  "problem": "This is not a result for risperidone. It pools two olanzapine trials with one risperidone trial (4 to 16 mg). No link is given.",
+  "correct": "In a pooled analysis of patient records from two olanzapine trials and one risperidone trial, the advantage over placebo was about 9.5 PANSS points in the mildly ill and 24 in the severely ill ([Furukawa 2015](https://doi.org/10.1001/jamapsychiatry.2014.2127)). It was not worked out for risperidone alone.",
+  "source": "10.1001--jamapsychiatry.2014.2127: '3 RCTs comparing olanzapine and risperidone with placebo'; 'The 2 olanzapine RCTs ... The RCT comparing risperidone with placebo is its pivotal registration study'; '24.0 for severely ill patients (baseline PANSS score of 116)'",
+  "severity": "wrong"
+ },
+ {
+  "where": "In everyday use [half stop within about five months](https://doi.org/10.1016/j.schres.2005.07.038).",
+  "problem": "The linked study is a double-blind trial paid by a rival (Lilly), not everyday use. The statement itself is right, but needs another source.",
+  "correct": "In everyday use [half stop within about five months](https://doi.org/10.1177/070674370505001404).",
+  "source": "Linked paper title: 'One-year double-blind study of the neurocognitive efficacy of olanzapine, risperidone, and haloperidol'. Better source 10.1177--070674370505001404 (Quebec routine data, n 2,718 on risperidone): median 142 days, 66.1% stopped within a year",
+  "severity": "wrong"
+ },
+ {
+  "where": "the excess was smaller: 1.6 times in the first 12 weeks and 1.3 times over a year.",
+  "problem": "1.6 is only for people who had never had a stroke. For those who had, it was 1.3 in the first 12 weeks. The paper gives no single 12-week figure for everyone.",
+  "correct": "the excess was smaller: in the first 12 weeks 1.6 times in people without an earlier stroke and 1.3 times in those with one, and 1.3 times over a year for all.",
+  "source": "10.1192--bjp.2025.10419: 'no stroke history, hazard ratio: 1.61 [95% CI: 1.37, 1.9]; stroke history, hazard ratio: 1.33 [95% CI: 1.16, 1.52]'",
+  "severity": "wrong"
+ },
+ {
+  "where": "Other studies say 1.3 to 1.4 times.",
+  "problem": "Other studies in facts.csv range from no difference to about 1.8 times. 1.4 is the figure for intermediate, not slow, metabolisers in the paper just linked.",
+  "correct": "Other studies range from no difference to about 1.3 times, and one of injections found nearly 1.8 times.",
+  "source": "facts.csv: 10.2217--pgs.13.204 (321 v 291, p=0.76), 10.1007--s002130051171 (not significant), 10.2165--11531730-000000000-00000 (1.23), 10.1055--s-2007-973836 (+27%), 10.1007--s40262-015-0289-8 (+28%), 10.1080--17512433.2017.1345623 (15.4 v 8.7)",
+  "severity": "wrong"
+ },
+ {
+  "where": "and, to a similar or lesser degree, paroxetine;",
+  "problem": "Paroxetine raised the active level more, not less, at higher doses: 1.8 times at 40 mg against 1.4 for fluoxetine 20 mg. No link.",
+  "correct": "and paroxetine, more so at higher doses ([1.3 times at 10 mg, 1.6 at 20 mg, 1.8 at 40 mg](https://doi.org/10.1097/01.jcp.0000185428.02430.c7); 12 people, only the last statistically clear);",
+  "source": "10.1097--01.jcp.0000185428.02430.c7: '10 mg/d (1.3-fold, not significant) or 20 mg/d (1.6-fold, not significant), but were significantly increased by 1.8-fold (95% confidence interval, 1.4-2.7'",
+  "severity": "wrong"
+ },
+ {
+  "where": "Studies against no treatment are too few to say.",
+  "problem": "facts.csv holds at least six comparisons with no treatment. They are not too few; they disagree and are confounded.",
+  "correct": "Studies against no treatment disagree (from no difference to several times more) and cannot separate the drug from the illness.",
+  "source": "facts.csv: 10.1016--s0149-2918(03)80073-5 (OR 1.02, 0.35-3.02), 10.1080--10401230500464596 (1.22, 0.96-1.56; high dose 1.68, 1.07-2.65), 10.1136--bmj.325.7358.243 (2.2, 0.9-5.2), 10.1016--s1525-8610(04)70042-0 (3.7), 10.1097--00004850-200501000-00007 (18.7, not reliable), 10.1001--jamapediatrics.2015.0285 (any such drug v none 1.51)",
+  "severity": "wrong"
+ },
+ {
+  "where": "GRADE rates sleepiness, movement problems, weight, prolactin and stopping for side effects as high certainty. The others were not rated.",
+  "problem": "'Leaving for any reason', the last line of the table, was rated too: high.",
+  "correct": "GRADE rates sleepiness, movement problems, weight, prolactin, stopping for side effects and leaving for any reason as high certainty. The others were not rated.",
+  "source": "grade/grade.csv B02: certainty_any high (high, high)",
+  "severity": "wrong"
+ },
+ {
+  "where": "Risperidone against placebo from the start for longer than a few months.",
+  "problem": "Such trials are in papers.csv, one of them in this report's own table: ADHD 2026 lasted 48 weeks. Others ran about six months.",
+  "correct": "A reliable trial of risperidone against placebo from the start for longer than about six months. (The one 48-week trial, in ADHD, has numbers that contradict each other.)",
+  "source": "papers.csv t_weeks: 10.1186--s12888-026-08433-y 48; 10.32598--bcn.2021.3122.1 (autism, 6 months on drug, scored at 12 months); 10.1177--08830738060210060801 26; 10.1001--jama.2011.1080 24; 10.1089--cap.2006.16.575 24",
+  "severity": "wrong"
+ },
+ {
+  "where": "Side effects on sex and periods, asked of everyone in the same way.",
+  "problem": "Several papers did this, one of them linked in this report for the 16 of 34 women (a checklist at each visit). What is missing is this against placebo.",
+  "correct": "Side effects on sex and periods, asked of everyone in the same way, against placebo.",
+  "source": "10.1176--ajp.2007.164.7.1050: 'Clinicians rated the severity of 19 medication-related elicited adverse events on a checklist at each visit'; 10.1097--01.jcp.0000106220.36344.04 (asked directly, 12/24 v 4/25 on quetiapine); 10.1080--00926230600666378 (11/21 v 3/25 on olanzapine); 10.1016--j.jaac.2023.03.007 (monthly interview questionnaires)",
+  "severity": "wrong"
+ },
+ {
+  "where": "Company trials rate better mainly because they are larger.",
+  "problem": "The data do not show this. Give the publicly funded trials the same mix of sizes as the maker's, and 34% are still not reliable, against 18%. Size explains about a quarter of the gap (6 of 22 points).",
+  "correct": "Company trials rate better, and size explains only part of it: public trials of the same sizes would still be not reliable in about 34%, against 18%.",
+  "source": "papers.csv, 79 maker and 107 public or unfunded core trials in size bands up to 50, 51-100, 101-200, over 200: not reliable 50/15/0/3% v 57/33/18/25%",
+  "severity": "wrong"
+ },
+ {
+  "where": "The US register lists 607 studies with a risperidone arm;",
+  "problem": "607 is everything the register returns for the search word. The first row is a study of paliperidone alone. Only about 480 name risperidone in their arms or treatments.",
+  "correct": "A search of the US register for risperidone returns 607 studies, about 480 of which name it among their treatments;",
+  "source": "outside/ctgov.py (query.intr = risperidone); outside/ctgov.csv: 481 of 607 rows have 'risperid', 'Risperdal' or 'Consta' in arms or drugs; row 1 NCT00257023 is paliperidone",
+  "severity": "wrong"
+ },
+ {
+  "where": "the paper prints 1.84, and neither fits the number who responded.",
+  "problem": "Only the printed averages and spreads do not fit the responders. An effect of 1.84 does: it implies a spread of about 5.9 points, and so about 78% and 14% responders, near the printed 71% and 22%. The recheck did not make this claim either.",
+  "correct": "the paper prints 1.84. The printed spreads are also too small for the number who did not respond. The authors themselves call the result preliminary.",
+  "source": "check/objections_out.json n 16; Table 2: 15.63 v 26.47, start 28.85; 10.84/1.84 = 5.9. Paper: 'should therefore be considered preliminary and hypothesis-generating'",
+  "severity": "wrong"
+ },
+ {
+  "where": "Risperidone works (p < 0.001)",
+  "problem": "Unfair to the authors: they say only that it 'may be helpful', in children who also have a psychiatric disorder and together with other measures.",
+  "correct": "May help children who also have a psychiatric disorder (p < 0.001)",
+  "source": "10.1186--s12887-023-04474-4: 'Risperidone, when used along with other non-pharmacological interventions, may be helpful in treating FI in pediatric patients with psychiatric comorbidities'",
+  "severity": "wrong"
+ },
+ {
+  "where": "Their results come from other reports of the same trials.",
+  "problem": "Not for Tran 1997: it is in none of the averages against olanzapine. Its other reports were read but are not pooled.",
+  "correct": "Results of three of them come from other reports of the same trials; Tran 1997 (339 people) is missing from the averages against olanzapine.",
+  "source": "pool_trials.csv, pool Olanzapine: 22 trials, no Tran 1997; efficacy.csv has it only as secondary reports (10.1016--j.schres.2005.06.015, 10.1016--s0006-3223(99)00049-9, 10.2165--00019053-200018060-00004)",
+  "severity": "wrong"
+ },
+ {
+  "where": "102, mostly haloperidol in too high a dose.",
+  "problem": "Not most. A direction is recorded for 67 of the 102: too high 32 (29 of them haloperidol), unclear 23, too low 12. Even with the reviews and cohorts whose notes blame a high haloperidol dose it stays under half.",
+  "correct": "102, most often haloperidol in too high a dose.",
+  "source": "papers.csv: problems contains 'comparator dose unfair' x t_comparator_dose_fair, t_comparator_dose",
+  "severity": "unsupported"
+ },
+ {
+  "where": "124 randomised ones are finished. For **37 of these 124, planned for 4,408 people, I found no result**",
+  "problem": "I cannot reproduce these figures from ctgov.csv, and no script in the folder prints them. Completed randomised trials with risperidone in an arm label: 102, of which 29 (2,773 people) have no result, no linked paper and no mention in our texts. With risperidone anywhere in the treatments: 255, 75 and 6,948. The number of people is also the register's enrolment, mostly actual, not planned.",
+  "correct": "State the filter and save the script, then use its numbers, for example: 102 randomised trials with a risperidone arm are completed. For 29 of them, with 2,773 people, I found no result.",
+  "source": "outside/ctgov.csv, columns status, alloc, arms, drugs, results, result_pmid, in_texts, own_record",
+  "severity": "unsupported"
+ },
+ {
+  "where": "At least six more placebo trials are known to exist without usable numbers.",
+  "problem": "The review's own list names five.",
+  "correct": "At least five more placebo trials in acute schizophrenia are known to exist without usable numbers (Borison 1992, Potkin 1997, Potkin 2007, Geffen 2010, Downing 2014).",
+  "source": "grade/packet.md A01: 'Known without usable numbers: Borison 1992, Geffen 2010, Potkin 1997, Potkin 2007, Downing 2014'",
+  "severity": "unsupported"
+ },
+ {
+  "where": "Works in several childhood problems where little else is proven.",
+  "problem": "No file here compares what is proven for other treatments. The report itself mentions stimulants and parent training, lithium, divalproex and aripiprazole.",
+  "correct": "Helps in several childhood problems: severe irritability in autism, severe aggression, and probably mania.",
+  "source": "no source; compare pooled.csv 'Mania, youth: lithium', 'Autism: aripiprazole'",
+  "severity": "unsupported"
+ },
+ {
+  "where": "find nearly the same effect in schizophrenia.",
+  "problem": "Rivals' trials give 0.47, the maker's own 0.67: about 30% smaller.",
+  "correct": "still find a clear effect in schizophrenia (0.47, against 0.67 in the maker's own trials).",
+  "source": "pooled.csv: 'risperidone was the reference drug of a rival' 0.468 (0.341 to 0.595); 'trials by the maker of risperidone' 0.667 (0.419 to 0.915)",
+  "severity": "too strong"
+ },
+ {
+  "where": "Clozapine does more for illness that resists treatment.",
+  "problem": "Certainty is low and the interval includes no difference (-0.64 to 0.06). Both raters wrote 'probably less'.",
+  "correct": "Clozapine probably does more for illness that resists treatment, but the evidence is weak.",
+  "source": "grade.csv A26 low; pooled.csv Clozapine main -0.288 (-0.641 to 0.064)",
+  "severity": "too strong"
+ },
+ {
+  "where": "In people with dementia it roughly triples or quadruples strokes within weeks, for a small gain.",
+  "problem": "Certainty is moderate ('probably more') and the interval runs from 1.8 to 9.5 times.",
+  "correct": "In people with dementia it probably raises strokes three to four times within weeks (about 3 to 4 in 100 against 1), for a small gain at best.",
+  "source": "grade.csv B08 moderate; 10.1007--s40263-026-01282-z HR 4.11 (1.77-9.51); harms_pooled.csv stroke RR 3.73 (1.07-12.99)",
+  "severity": "too strong"
+ },
+ {
+  "where": "a rise in the hormone prolactin in almost everyone who is tested.",
+  "problem": "True at 6 mg (91%) and for the peak in young people (94%), but in first-episode patients on about 3 mg it was 74% at any time.",
+  "correct": "a rise in the hormone prolactin in most people who are tested (74 to 94 in 100).",
+  "source": "facts.csv 10.1176--appi.ajp.162.5.947: 189/256 (73.8%); 10.1001--archpsyc.60.7.681 90.5%; 10.1016--j.jaac.2023.03.007 93.5%",
+  "severity": "too strong"
+ },
+ {
+  "where": "| Moderate | For many: 47 v 22 in 100 respond | **Works.**",
+  "problem": "Moderate certainty; both raters' verdict is 'probably works'. The same rating is worded 'Probably works' for teenagers, youth mania and depression. The same applies to '**Works**, tested as an injection' (one trial at high risk of bias) and '**Works** for outbursts and aggression in the short term' (autism).",
+  "correct": "Use 'Probably works' for all three moderate rows, or state the rule for writing 'Works' at moderate certainty.",
+  "source": "grade.csv A01, A03, A08: moderate, verdict1 and verdict2 'probably works'; only A05 and A10 are high / 'works'",
+  "severity": "too strong"
+ },
+ {
+  "where": "**Does not help.** [Agar 2017]",
+  "problem": "One trial, low certainty; verdict 'probably little or no benefit'.",
+  "correct": "**Probably does not help.** [Agar 2017]",
+  "source": "grade.csv A20 low; 10.1001--jamainternmed.2016.7491 difference 0.48 (0.09 to 0.86)",
+  "severity": "too strong"
+ },
+ {
+  "where": "relapse 36 v 56 in 100, 4 trials",
+  "problem": "The pooled risk ratio is 0.67 with an interval of 0.42 to 1.08, which includes no effect, and the trials disagree (I2 70%). The row does not say so.",
+  "correct": "relapse 36 v 56 in 100, 4 trials that disagree (risk ratio 0.67, 0.42 to 1.08)",
+  "source": "pooled.csv 'Bipolar disorder, relapse' main",
+  "severity": "too strong"
+ },
+ {
+  "where": "Long-term use in bipolar disorder: it guards against mania, not depression.",
+  "problem": "Same doubt: moderate at best, low for a gain that matters.",
+  "correct": "Long-term use in bipolar disorder: it probably lowers the risk of mania, not of depression.",
+  "source": "grade.csv A07 moderate / low; pooled.csv 0.6715 (0.4192 to 1.0759)",
+  "severity": "too strong"
+ },
+ {
+  "where": "Schizophrenia or mania in teenagers: it works,",
+  "problem": "Contradicts the table above ('Probably works', moderate).",
+  "correct": "Schizophrenia or mania in teenagers: it probably works,",
+  "source": "grade.csv A02, A06 moderate, 'probably works'",
+  "severity": "too strong"
+ },
+ {
+  "where": "**To stay well, more than about 5 mg a day [adds little](https://doi.org/10.1001/jamapsychiatry.2021.2130)** and makes more people stop.",
+  "problem": "The study pools all antipsychotics converted to risperidone equivalents; it is not a study of risperidone doses. The extra stopping is for side effects and is clear only at about 15 mg.",
+  "correct": "**To stay well, more than about 5 mg a day [probably adds little](https://doi.org/10.1001/jamapsychiatry.2021.2130)**; far higher doses make more people stop for side effects. This pools many antipsychotics, converted to risperidone doses.",
+  "source": "10.1001--jamapsychiatry.2021.2130: 'after pooling all drugs using the primary scientific dose-equivalence method'; 5 mg 1.38 (0.87-2.55), 15 mg 2.68 (1.49-4.62)",
+  "severity": "too strong"
+ },
+ {
+  "where": "Not rated; probably no risk",
+  "problem": "The interval after chart review is 0.5 to 1.9, the comparison is with other newer antipsychotics and not with non-users, and the maker paid.",
+  "correct": "Not rated; no excess over similar drugs shown, but the study was small in cases (1.0, 0.5 to 1.9) and paid by the maker",
+  "source": "10.1097--jcp.0b013e318271069d: '1.0 (95% confidence interval, 0.5-1.9). ... the precision of the hazard ratio was limited by low event rates'; 'identical in the other atypical group'; papers.csv funding maker",
+  "severity": "too strong"
+ },
+ {
+  "where": "**In direct comparisons the winner tends to be the sponsor's drug.**",
+  "problem": "This holds for the maker of risperidone (12 v 1). When a rival paid it was 7 v 9, and the average gap was -0.04 (-0.12 to 0.05): no clear tendency. Most comparisons had no winner.",
+  "correct": "**Trials paid by the maker of risperidone tend to favour it; trials paid by rivals show no clear tilt.**",
+  "source": "head_to_head_funding.csv; averages by funder recomputed from pool_trials.csv",
+  "severity": "too strong"
+ },
+ {
+  "where": "| Modestly effective | Rests on 12 of 12 v 10 of 13 responders; an exact test gives p = 0.22 and the average scores fell equally. |",
+  "problem": "Unfair as it stands: the paper calls itself a pilot and says in its discussion that the results are not convincing evidence. Only the abstract is too strong.",
+  "correct": "| Modestly effective (abstract) | Rests on 12 of 12 v 10 of 13 responders; an exact test gives p = 0.22 and the average scores fell about equally. The authors say themselves that this is no convincing evidence. |",
+  "source": "10.1097--chi.0b013e3180323354: 'Results of this study do not provide convincing evidence that augmentation ...'; objections_out.json n 6",
+  "severity": "too strong"
+ },
+ {
+  "where": "The placebo results rest on two trials, entered twice. The long-term claim has no control group.",
+  "problem": "Too harsh and not exact: one trial is entered twice on every scale, both only for irritability, and the recheck says the placebo results 'point the right way'. Its main short-term message stands, so it belongs in the milder list.",
+  "correct": "Move to 'the main message can stand': the short-term result rests on two trials (one entered twice throughout, both for irritability), so its interval is too narrow. The long-term claim has no control group.",
+  "source": "objections_out.json n 12 (holds: partly); papers.csv 10.2174--1570159x18666200529151741 supported = partly",
+  "severity": "too strong"
+ },
+ {
+  "where": "[cariprazine did better](https://doi.org/10.1016/S0140-6736(17)30060-0) in one good trial (0.28 to 0.29)",
+  "problem": "The paper prints 0.31; 0.29 is our own sum.",
+  "correct": "... in one good trial (0.31 as printed, 0.29 by our sum)",
+  "source": "10.1016--s0140-6736(17)30060-0: 'effect size 0.31'; pooled.csv -0.2875",
+  "severity": "minor"
+ },
+ {
+  "where": "About one person in three with schizophrenia does not improve by even 20% in 8 weeks.",
+  "problem": "No link; it comes from one trial in recent illness (32.6%). In the short placebo trials 44% did not reach 20%.",
+  "correct": "A third to nearly half of people with schizophrenia do not improve by even 20% within weeks ([32.6% at 8 weeks](https://doi.org/10.1186/s12916-023-02968-7) in one trial, 44% in the placebo trials).",
+  "source": "facts.csv 10.1186--s12916-023-02968-7; 10.1093--schbul--sbq030: 204/467 not improved",
+  "severity": "minor"
+ },
+ {
+  "where": "[bone did not thicken as it did in those who stopped]",
+  "problem": "The paper measured bone density, not thickness.",
+  "correct": "[bone density did not rise as it did in those who stopped]",
+  "source": "10.4088--jcp.14m09195: 'failure to increase radius trabecular volumetric BMD'",
+  "severity": "minor"
+ },
+ {
+  "where": "[100 mg was no better than 50 mg](https://doi.org/10.1016/j.schres.2014.02.015), even in resistant illness.",
+  "problem": "The trial was only in resistant illness. In ordinary acute illness 75 mg was no better than 25 or 50 mg.",
+  "correct": "[100 mg was no better than 50 mg](https://doi.org/10.1016/j.schres.2014.02.015) in resistant illness, and [75 mg no better than 25 or 50 mg](https://doi.org/10.1176/appi.ajp.160.6.1125) in acute illness.",
+  "source": "facts.csv, both papers",
+  "severity": "minor"
+ },
+ {
+  "where": "cut the total level by about half.",
+  "problem": "The linked paper gives about 59%; another trial about 40% for carbamazepine.",
+  "correct": "cut the total level by about 40 to 60%.",
+  "source": "facts.csv 10.1055--s-2007-973836; 10.1192--bjp.182.2.141",
+  "severity": "minor"
+ },
+ {
+  "where": "but [no difference](https://doi.org/10.1056/NEJMoa1005987) in 369 long-ill veterans.",
+  "problem": "The outcome was admission to hospital, and the comparison was with any oral antipsychotic the doctor chose, not risperidone tablets.",
+  "correct": "but [no clear difference in hospital admissions](https://doi.org/10.1056/NEJMoa1005987) (39 v 45 in 100) against any oral antipsychotic in 369 long-ill veterans.",
+  "source": "10.1056--nejmoa1005987: '39% after 10.8 months vs. 45% after 11.3 months; hazard ratio, 0.87; 0.63 to 1.20'",
+  "severity": "minor"
+ },
+ {
+  "where": "Illness and way of life explain some of it.",
+  "problem": "The paper gives this as a possible bias, not a finding. Matched for it, the rate was still 2.5 times higher.",
+  "correct": "Illness and way of life may explain some of it; in a matched comparison it was 2.5 times.",
+  "source": "10.1056--nejmoa0806994; facts.csv IRR 2.49 (1.72-3.62)",
+  "severity": "minor"
+ },
+ {
+  "where": "the odds are 1.5 times higher (1.06 to 2.23)",
+  "problem": "An odds ratio of 1.54 means 1.5 times as high.",
+  "correct": "the odds are 1.5 times as high (1.06 to 2.23)",
+  "source": "10.1097--01.jgp.0000200589.01396.6d",
+  "severity": "minor"
+ },
+ {
+  "where": "A star means only 2 or 3 trials",
+  "problem": "The dementia row has a star and '5 trials'.",
+  "correct": "Add: 'in dementia, 5 trials entered as 3 results'.",
+  "source": "pool_trials.csv; EFFICACY.md note",
+  "severity": "minor"
+ },
+ {
+  "where": "What happens to 100 people in a trial of 2 to 12 weeks:",
+  "problem": "A few trials behind the side effect lines lasted up to 48 weeks.",
+  "correct": "What happens to 100 people in a trial, mostly of 2 to 12 weeks:",
+  "source": "harms_rows.csv x papers.csv t_weeks: 3 of 42 sleepiness trials over 12 weeks, longest 48",
+  "severity": "minor"
+ }
+]

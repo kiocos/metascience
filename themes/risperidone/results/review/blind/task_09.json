@@ -1,0 +1,289 @@
+[
+ {
+  "id": "10.1176--appi.ajp.159.7.1146#0",
+  "paper": "10.1176--appi.ajp.159.7.1146",
+  "trial": "Sachs 2002",
+  "comparison": "risperidone (3.8 (1-6)) v placebo",
+  "outcome": "YMRS total",
+  "scale_or_response": "CGI much or very much improved",
+  "weeks": "3",
+  "design": "rct add-on",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "antiparkinson medicine used",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1176--appi.ajp.159.7.1146#1",
+  "paper": "10.1176--appi.ajp.159.7.1146",
+  "trial": "Sachs 2002",
+  "comparison": "risperidone (3.8 (1-6)) v haloperidol (6.2 (2-12))",
+  "outcome": "YMRS total",
+  "scale_or_response": "CGI much or very much improved",
+  "weeks": "3",
+  "design": "rct add-on",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "antiparkinson medicine used",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1097--00004714-199302000-00004#2",
+  "paper": "10.1097--00004714-199302000-00004",
+  "trial": "Chouinard 1993 (Canadian part of the North American trial, presumably RIS-USA-1; code not printed)",
+  "comparison": "risperidone (6) v placebo (placebo)",
+  "outcome": "PANSS total",
+  "scale_or_response": "20% or more fall in PANSS total (declared primary)",
+  "weeks": "8",
+  "design": "rct placebo",
+  "arms_note": "6 mg arm",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "extrapyramidal symptoms",
+   "antiparkinson medicine used"
+  ]
+ },
+ {
+  "id": "10.1097--00004714-199302000-00004#6",
+  "paper": "10.1097--00004714-199302000-00004",
+  "trial": "Chouinard 1993 (Canadian part of the North American trial, presumably RIS-USA-1; code not printed)",
+  "comparison": "risperidone (6) v haloperidol (20 mg)",
+  "outcome": "PANSS total",
+  "scale_or_response": "20% or more fall in PANSS total (declared primary)",
+  "weeks": "8",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "extrapyramidal symptoms",
+   "antiparkinson medicine used"
+  ]
+ },
+ {
+  "id": "10.1097--jcp.0000000000000479#0",
+  "paper": "10.1097--jcp.0000000000000479",
+  "trial": "Nasser 2016 RBP-7000 (NCT02109562)",
+  "comparison": "risperidone (90 and 120 mg monthly combined) v placebo (vehicle)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "8",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "akathisia",
+   "antiparkinson medicine used",
+   "weight gain of 7% or more",
+   "death",
+   "serious side effect",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1007--s10803-012-1723-5#0",
+  "paper": "10.1007--s10803-012-1723-5",
+  "trial": "Kent 2013",
+  "comparison": "risperidone (1.25-1.75) v placebo",
+  "outcome": "ABC irritability",
+  "scale_or_response": "25% or more fall in ABC irritability",
+  "weeks": "6",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "akathisia",
+   "increased appetite",
+   "death",
+   "serious side effect",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1089--cap.2008.0144#0",
+  "paper": "10.1089--cap.2008.0144",
+  "trial": "Haas 2009 RIS-SCH-302",
+  "comparison": "risperidone (1-6) v placebo",
+  "outcome": "PANSS total",
+  "scale_or_response": "20% or more reduction in PANSS total",
+  "weeks": "6",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "death",
+   "serious side effect",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1186--s12888-026-08433-y#0",
+  "paper": "10.1186--s12888-026-08433-y",
+  "trial": "Abbasi 2026 Urmia (IRCT20241228064189N1)",
+  "comparison": "risperidone (up to 1.5) v placebo",
+  "outcome": "ADHD-RS-IV total",
+  "scale_or_response": "30% or more reduction in ADHD-RS-IV",
+  "weeks": "48",
+  "design": "rct add-on",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "increased appetite",
+   "serious side effect",
+   "weight, kg",
+   "prolactin, ng/mL"
+  ]
+ },
+ {
+  "id": "10.1002--phar.2271#0",
+  "paper": "10.1002--phar.2271",
+  "trial": "DeVane 2019 BAART",
+  "comparison": "risperidone (0.5-3) v aripiprazole (2-15)",
+  "outcome": "ABC irritability",
+  "scale_or_response": "",
+  "weeks": "10",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "somnolence",
+   "akathisia",
+   "weight gain of 7% or more",
+   "increased appetite",
+   "serious side effect"
+  ]
+ },
+ {
+  "id": "10.1001--archpsyc.57.8.794#0",
+  "paper": "10.1001--archpsyc.57.8.794",
+  "trial": "McDougle 2000",
+  "comparison": "risperidone (2.2 mean) v placebo",
+  "outcome": "Y-BOCS total",
+  "scale_or_response": "marked or partial response (2 of 3 criteria)",
+  "weeks": "6",
+  "design": "rct add-on",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "somnolence",
+   "extrapyramidal symptoms",
+   "increased appetite"
+  ]
+ },
+ {
+  "id": "10.1016--s0278-5846(00)00118-4#0",
+  "paper": "10.1016--s0278-5846(00)00118-4",
+  "trial": "Wahlbeck 2000 Helsinki pilot",
+  "comparison": "risperidone (mean 7.8) v clozapine (mean 385 mg)",
+  "outcome": "PANSS total",
+  "scale_or_response": "PANSS total down 20% or more",
+  "weeks": "10",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "antiparkinson medicine used",
+   "death"
+  ]
+ },
+ {
+  "id": "10.1016--j.jpsychires.2006.03.008#0",
+  "paper": "10.1016--j.jpsychires.2006.03.008",
+  "trial": "Wang 2006",
+  "comparison": "risperidone (5.3) v olanzapine (13.8 mg)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "22",
+  "design": "rct active",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "left because of no effect",
+   "weight, kg"
+  ]
+ },
+ {
+  "id": "10.1016--s0140-6736(08)60072-0#0",
+  "paper": "10.1016--s0140-6736(08)60072-0",
+  "trial": "Tyrer 2008 NACHBID",
+  "comparison": "risperidone (1-2, mean 1.8) v placebo",
+  "outcome": "MOAS (aggression)",
+  "scale_or_response": "much improved on CGI, 4 weeks",
+  "weeks": "4",
+  "design": "rct placebo",
+  "arms_note": "",
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects"
+  ]
+ },
+ {
+  "id": "10.1016--j.euroneuro.2004.04.004#0",
+  "paper": "10.1016--j.euroneuro.2004.04.004",
+  "trial": "Erzegovesi 2005",
+  "comparison": "risperidone (0.5) v placebo",
+  "outcome": "Y-BOCS total",
+  "scale_or_response": "Y-BOCS down 35% or more",
+  "weeks": "6",
+  "design": "rct add-on",
+  "arms_note": "",
+  "harm_terms": [
+   "left because of side effects"
+  ]
+ },
+ {
+  "id": "10.1016--j.biopsych.2010.01.015#0",
+  "paper": "10.1016--j.biopsych.2010.01.015",
+  "trial": "Quiroz 2010 (NCT00132678)",
+  "comparison": "risperidone (25 mg every 2 weeks (77%), 12.5-50) v placebo",
+  "outcome": "recurrence of any mood episode",
+  "scale_or_response": "recurrence",
+  "weeks": "104",
+  "design": "rct discontinuation",
+  "arms_note": ""
+ },
+ {
+  "id": "10.5539--gjhs.v7n5p359#0",
+  "paper": "10.5539--gjhs.v7n5p359",
+  "trial": "Moosavi 2015",
+  "comparison": "risperidone (5.6) v quetiapine (498 mg)",
+  "outcome": "PANSS total",
+  "scale_or_response": "",
+  "weeks": "4",
+  "design": "rct active",
+  "arms_note": ""
+ }
+]
