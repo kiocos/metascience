@@ -27,6 +27,24 @@ def stack(rows, cols):
         t = sum(vals); s += f'<div class="r"><span>{name}<small>{sub}</small></span><span class="bx" role="img" aria-label="{", ".join(f"{num(v)} {c[0].lower()}" for v, c in zip(vals, cols))}">' + ''.join(f'<i style="flex:{v};background:{c[1]}" title="{c[0]}: {num(v)}">{num(v) if v/t > .07 else ""}</i>' for v, c in zip(vals, cols) if v) + '</span></div>'
     return '<div class="lg top">' + ''.join(f'<span><i class="sw" style="background:{c[1]}"></i>{c[0]}</span>' for c in cols) + f'</div><div class="stk">{s}</div>'
 
+def key(n=None): return '<div class="lg">' + ''.join(f'<span><i class="sw c{j}"></i>{t}{f" {num(n[j])}" if n else ""}</span>' for j, t in enumerate(['Reliable', 'Usable, with limits', 'Not reliable', 'Not evidence on patients'])) + '</div>'
+def years(papers, small=False):
+    """Core papers by year of publication, one dot each, coloured by rating (the style sheet turns the lines into dots). `papers`: (year, rating 0-3). The small ones share one time axis and one dot size, so they can stand side by side."""
+    by = {}
+    for y, r in papers: by.setdefault(y, []).append(r)
+    a, b = (1973, 2027) if small else (min(by), max(by)); top = max(map(len, by.values())); w = 3 if small or top > 60 else 2; pitch = w + .7   # w dots side by side in each year
+    H = -(-top//w); W = (b - a + 1)*pitch - .7; paths = ['']*4
+    for y, rs in by.items():
+        rs.sort()
+        for c in range(w):   # each column of a year is one line per rating; its dashes are the dots. The small ones are too fine for dots and stay solid
+            col = rs[c::w]
+            for j in set(col): paths[j] += f'M{(y-a)*pitch + c + .5:.1f} {H - col.index(j) - (0 if small else .5):g}v-{col.count(j) - (0 if small else .99):g}'
+    svg = f'<svg viewBox="0 0 {W:.1f} {H}"{'' if small else ' class="dots"'} role="img" aria-label="{num(len(papers))} papers by year of publication, {min(by)} to {max(by)}. The most in one year is {top}.">' + ''.join(f'<path d="{p}" stroke="var(--{k})"/>' for p, k in zip(paths, ('gain', 'warn', 'harm', 'other')) if p) + '</svg>'
+    ticks = '<div class="yr" aria-hidden="true">' + ''.join(f'<span style="left:{((y-a)*pitch + w/2)/W*100:.2f}%">{y}</span>' for y in range(1980, b, 20 if small else 10)) + '</div>'
+    if small: return f'<div class="years">{svg}{ticks}</div>'
+    n = [sum(r == j for _, r in papers) for j in range(4)]
+    return f'<figure class="years">{svg}{ticks}<figcaption><p>The papers by year. Each dot is one paper, coloured by <a href="evidence.html#ratings">how far its main conclusion can be trusted</a>.</p>{key(n)}</figcaption></figure>'
+
 # ---------- the full report ----------
 MD = MarkdownIt('commonmark', {'html': False}).enable('table'); GIT = 'https://github.com/kiocos/metascience/blob/main/'
 def report(path, folders):
@@ -48,9 +66,9 @@ def report(path, folders):
 # ---------- pages ----------
 class Medicine:
     """One medicine: its folder, its pages and the words around them. `bodies` holds pages made by code: file -> (title, description, active menu entry, html)."""
-    def __init__(self, slug, name, sub, bodies, values, rows, nav, warning, about, icon='cap'):
-        self.slug, self.name, self.sub, self.values, self.rows, self.nav, self.warning, self.about, self.icon = slug, name, sub, values, rows, nav, warning, about, icon
-        self.pages = {}
+    def __init__(self, slug, name, sub, bodies, values, rows, nav, warning, about):
+        self.slug, self.name, self.sub, self.values, self.rows, self.nav, self.warning, self.about = slug, name, sub, values, rows, nav, warning, about
+        core = [(int(r[1]), r[5]) for r in rows if r[9] == 0]; values |= dict(years=years(core), years_small=years(core, small=True)); self.pages = {}
         for f in sorted((S/slug/'pages').glob('*.html')):
             t = f.read_text(); m = re.match(r'<!--\s*title: (.*?)\n\s*desc: (.*?)\s*-->\n', t, re.S); self.pages[f.name] = (m[1], m[2], f.name, t[m.end():])
         self.pages |= bodies; self.title = self.pages['index.html'][0]
@@ -59,8 +77,8 @@ LAYOUT = (S/'layout.html').read_text(); SCRIPT = {'papers.html': ('papers.js',)}
 def picker(meds, now, file, top):
     """The medicine menu. Choosing another medicine opens the same page there, or its first page if it has no such page."""
     to = lambda m: f'{top}{m.slug}/{file if file in m.pages else "index.html"}'
-    items = ''.join(f'<li><a href="{to(m)}"{" aria-current=true" if m is now else ""}><i class="{m.icon}"></i><span><b>{e(m.name)}</b>{e(m.sub)}</span></a></li>' for m in meds)
-    return f'<details class="pick"><summary aria-label="{f"Medicine: {e(now.name)}. Change" if now else "Choose a medicine"}">{e(now.name) if now else "this medicine"}</summary><ul>{items}<li><a href="{top}index.html"{"" if now else " aria-current=true"}><span>All medicines</span></a></li></ul></details>'
+    items = ''.join(f'<li><a href="{to(m)}"{" aria-current=true" if m is now else ""}><b>{e(m.name)}</b>{e(m.sub)}</a></li>' for m in meds)
+    return f'<details class="pick"><summary aria-label="{f"Medicine: {e(now.name)}. Change" if now else "Choose a medicine"}">{e(now.name) if now else "this medicine"}</summary><ul>{items}<li><a href="{top}index.html"{"" if now else " aria-current=true"}>All medicines</a></li></ul></details>'
 def fill(s, values):
     for k, v in values.items(): s = s.replace('{{' + k + '}}', v)
     return s
@@ -71,7 +89,7 @@ def write(meds, med, file, page, values):
     nav = [(up + u, n, u == active) for u, n in med.nav] if med else []; allm = [(f'{top}{m.slug}/index.html', f'{e(m.name)} ({e(m.sub)})') for m in meds]
     foot = (f'<div><b>{e(med.name)}</b><ul class="two">{li([x[:2] for x in nav])}</ul></div>' if med else '') + f'<div><b>Medicines</b><ul>{li(allm)}</ul></div>'
     s = fill(LAYOUT, dict(body=fill(body, values), title=e(title if not med or file == 'index.html' else f'{title} | {med.title}'), desc=e(desc, quote=True), url=URL + path.replace('index.html', ''),
-        about=e(med.about if med else desc, quote=True), pick=picker(meds, med, file, top), icon=med.icon if med else 'cap', foot=foot, warning=e(med.warning if med else 'Nobody should start, change or stop a medicine because of this site. Talk to the prescriber first.'),
+        about=e(med.about if med else desc, quote=True), pick=picker(meds, med, file, top), foot=foot, warning=e(med.warning if med else 'Nobody should start, change or stop a medicine because of this site. Talk to the prescriber first.'),
         menu=f'<button class="burger" aria-expanded="false" aria-controls="links">Menu</button><nav class="links" id="links" aria-label="Pages">' + ''.join(f'<a href="{u}"{" aria-current=page" if on else ""}>{n}</a>' for u, n, on in nav) + '</nav>' if med else '',
         extra=''.join(f'<script src="{top}{x}"></script>' for x in SCRIPT.get(file, ()) if med), top=top))
     assert '{{' not in s, (path, re.findall(r'\{\{.*?\}\}', s)); p = OUT/path; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(s)

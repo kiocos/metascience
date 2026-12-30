@@ -2,7 +2,7 @@
 One folder per medicine (prozac/, clonazepam/), each with its words in pages/*.html and conditions.py and its numbers filled in by its build.py. common.py and layout.html are shared.
 To add a medicine: copy the folder that is closest, point its build.py at the new results, and add it to MEDICINES below. The menu, the front page and the footer pick it up; write its card in home.html."""
 import json, re, shutil
-from common import OUT, S, e, num, write
+from common import OUT, S, e, key, num, write
 import prozac.build, clonazepam.build
 MEDICINES = [prozac.build.SITE, clonazepam.build.SITE]
 
@@ -12,7 +12,7 @@ for m in MEDICINES:
     for file, page in m.pages.items(): write(MEDICINES, m, file, page, m.values)
     (OUT/m.slug/'data').mkdir(); (OUT/m.slug/'data/papers.json').write_text('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in m.rows) + '\n]\n')
 t = (S/'home.html').read_text(); h = re.match(r'<!--\s*title: (.*?)\n\s*desc: (.*?)\s*-->\n', t, re.S)
-write(MEDICINES, None, 'index.html', (h[1], h[2], '', t[h.end():]), {f'{m.slug}_{k}': v for m in MEDICINES for k, v in m.values.items()})
+write(MEDICINES, None, 'index.html', (h[1], h[2], '', t[h.end():]), {f'{m.slug}_{k}': v for m in MEDICINES for k, v in m.values.items()} | dict(years_key=key()))
 for f in ('site.css', 'site.js', 'papers.js'): shutil.copy(S/f, OUT/f)
 
 # Until December 2026 the Prozac pages stood at the top of the site. The old addresses lead to the new ones.

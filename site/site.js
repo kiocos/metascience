@@ -5,6 +5,11 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches||!('Intersectio
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 if(!calm)document.documentElement.classList.add('mv');
 addEventListener('beforeprint',()=>{document.documentElement.classList.remove('mv');$$('details:not(.pick)').forEach(d=>d.open=true)});
+/* dark unless the reader chose light; paper is always light */
+const root=document.documentElement,paint=light=>{light?root.dataset.theme='light':delete root.dataset.theme;$('meta[name="theme-color"]').content=css('--ground');dispatchEvent(new Event('theme'))};
+let chosen=root.dataset.theme==='light';paint(chosen);
+$('.theme').onclick=()=>{chosen=!chosen;paint(chosen);try{localStorage.theme=chosen?'light':'dark'}catch(e){}};
+addEventListener('beforeprint',()=>paint(true));addEventListener('afterprint',()=>paint(chosen));
 /* run once when an element comes into view */
 const seen=(e,f,m='-12%')=>{if(calm)return f();const o=new IntersectionObserver(x=>{if(x.some(y=>y.isIntersecting||y.boundingClientRect.top<0)){o.disconnect();f()}},{rootMargin:`0px 0px ${m} 0px`});o.observe(e)};
 const play=e=>{e.classList.add('go');seen(e,()=>e.classList.add('in'),'-18%')};
@@ -13,19 +18,9 @@ function count(e){const n=[...e.childNodes].find(x=>x.nodeType===3&&/\d/.test(x.
   const put=v=>n.data=full.replace(m[0],Math.round(v).toLocaleString('en-US'));put(0);
   seen(e,()=>{const t0=performance.now(),T=1300;(function f(t){const k=Math.min(1,Math.max(0,(t-t0)/T));k<1?(put(to*(1-(1-k)**4)),requestAnimationFrame(f)):n.data=full})(t0)})}
 
-const LANES=[13,14,15,16,15,14,13],PITCH=58,LANE=57,LEN=984,WID=436,RB=28;
-/* ---- small capsules ---- */
-let uid=0;
-function capsule(host,n,label){
-  const W=LEN,H=WID,id='c'+(uid++),s=el('svg',{viewBox:`-10 -10 ${W+20} ${H+20}`,class:'capsule',role:'img','aria-label':label});host.replaceChildren(s);
-  const d=el('defs',{},s),g=el('radialGradient',{id:id+'b',cx:.34,cy:.28,r:.75},d);
-  [[0,'#fff',.55],[.45,'#fff',.05],[1,'#000',.25]].forEach(([o,c,a])=>el('stop',{offset:o,'stop-color':c,'stop-opacity':a},g));
-  el('rect',{x:-6,y:-6,width:W+12,height:H+12,rx:H/2+6,fill:'rgba(169,191,255,.07)',stroke:'rgba(205,218,255,.4)','stroke-width':4},s);
-  const p=[];LANES.forEach((m,i)=>{for(let k=0;k<m;k++)p.push([W/2+(k-(m-1)/2)*PITCH,H/2+(i-3)*LANE])});p.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
-  const beads=p.map(([x,y])=>{const c=el('circle',{cx:x,cy:y,r:26.5,class:'bead','stroke-width':3},s);c.style.fill='var(--pale)';c.style.stroke='var(--pale-line)';return c});
-  p.forEach(([x,y])=>el('circle',{cx:x,cy:y,r:26.5,fill:`url(#${id}b)`,opacity:.8},s));
-  seen(host,()=>beads.slice(0,n).forEach((c,i)=>{c.style.transitionDelay=i*18+'ms';c.style.fill=c.style.stroke='var(--harm)'}),'-20%')}
-if($('#capAsk')){capsule($('#capAsk'),58,'58 of 100 beads filled');capsule($('#capTell'),8,'8 of 100 beads filled')}
+/* ---- one hundred people, some of them marked ---- */
+function hundred(host,n,label){const s=el('svg',{viewBox:'0 0 200 50',class:'hundred',role:'img','aria-label':label});for(let i=0;i<100;i++)el('circle',{cx:(i/5|0)*10+5,cy:i%5*10+5,r:3.7,...(i<n&&{class:'on'})},s);host.replaceChildren(s)}
+if($('#capAsk')){hundred($('#capAsk'),58,'58 of 100 dots marked');hundred($('#capTell'),8,'8 of 100 dots marked')}
 
 /* ---- conditions: numbers come from the page's own data block ---- */
 if($('#rows')){
@@ -76,8 +71,8 @@ const DB={all:[['Trouble reaching orgasm*',9,29],['Any sexual problem',13,28],['
   home:[['Depression score falls by half',38,48,1],['Stops because it is not working',12,6,1],['Stops because of side effects',4,9],['Nausea',11,18],['Insomnia',10,18],['Sexual problems, when asked',13,28]]};
 $$('.db').forEach(host=>{DB[host.dataset.set].forEach(([n,p,f,good],i,a)=>{
   const x=v=>(v+3)/(host.dataset.max||36)*100,li=h('li',host.dataset.set==='all'&&i===a.length-1?'last':''),t=h('span','t'),ln=h('i','ln'),P=h('i','p'),F=h('i','f'),pl=h('span','pl',p),fl=h('span','fl',f);t.style.cssText=`--from:${x(p)}%;--d:${i*60}ms`;
-  const L=Math.min(p,f),M=Math.max(p,f);ln.style.left=x(L)+'%';ln.style.width=x(M)-x(L)+'%';if(good){F.style.background='var(--gain)';ln.style.background='linear-gradient(90deg,transparent,var(--gain))'}
-  if(f<p){fl.classList.add('rev');pl.classList.add('rev');if(good)ln.style.background='linear-gradient(270deg,transparent,var(--gain))'}P.style.left=x(p)+'%';F.style.left=x(f)+'%';if(f<p){pl.style.left=x(p)+'%';fl.style.right=100-x(f)+'%'}else{pl.style.right=100-x(p)+'%';fl.style.left=x(f)+'%'}
+  const L=Math.min(p,f),M=Math.max(p,f);ln.style.left=x(L)+'%';ln.style.width=x(M)-x(L)+'%';if(good){F.style.background='var(--gain)';ln.style.background='var(--gain)'}
+  if(f<p){fl.classList.add('rev');pl.classList.add('rev');}P.style.left=x(p)+'%';F.style.left=x(f)+'%';if(f<p){pl.style.left=x(p)+'%';fl.style.right=100-x(f)+'%'}else{pl.style.right=100-x(p)+'%';fl.style.left=x(f)+'%'}
   t.append(ln,P,F,pl,fl);li.append(h('span','',n),t);host.append(li)});play(host)});
 
 /* ---- crowds: one dot per participant, position arbitrary ---- */
@@ -85,22 +80,22 @@ function crowd(host,n,k,seed,label){const cols=39,rows=Math.ceil(1131/cols),s=el
   let a=seed;const rnd=()=>(a=(a*16807)%2147483647)/2147483647,hit=new Set();
   while(hit.size<k){const q=Math.floor(rnd()*n),qx=q%cols,qy=q/cols|0;if([...hit].every(o=>Math.hypot(o%cols-qx,(o/cols|0)-qy)>2.2))hit.add(q)}
   let off='';for(let i=0;i<n;i++)if(!hit.has(i))off+=`M${i%cols*10+5} ${(i/cols|0)*10+5}h0`;
-  el('path',{d:off,stroke:'var(--wine-dot)','stroke-width':5.6,'stroke-linecap':'round',fill:'none'},s);
+  el('path',{d:off,stroke:'var(--night-dot)','stroke-width':5.6,'stroke-linecap':'round',fill:'none'},s);
   let j=0;for(const i of hit){const c=el('circle',{cx:i%cols*10+5,cy:(i/cols|0)*10+5,r:4.4,class:'hit'},s);c.style.setProperty('--d',.3+j++*.05+'s')}play(s)}
 if($('#crowdF')){crowd('#crowdF',979,28,4711,'979 dots, 28 highlighted');crowd('#crowdP',1131,10,1987,'1,131 dots, 10 highlighted')}
 
 /* ---- every core paper: one dot each, grouped by rating ---- */
 if($('#field'))(()=>{const host=$('#field'),cv=h('canvas'),c=cv.getContext('2d'),S=$('#field').dataset.n.split(',').map(Number),K=[[S[0],'gain','reliable'],[S[1],'warn','usable with limits'],[S[2],'harm','not reliable'],[S[3],'other','not evidence on patients']],N=S.reduce((a,b)=>a+b);
   cv.setAttribute('role','img');cv.setAttribute('aria-label',`${N.toLocaleString('en-US')} dots, one per paper: ${K.map(k=>k[0].toLocaleString('en-US')+' '+k[2]).join(', ')}`);host.append(cv);
-  const col=K.map(k=>css('--'+k[1])),kind=[];K.forEach(([n],j)=>{for(let i=0;i<n;i++)kind.push(j)});
+  const kind=[];K.forEach(([n],j)=>{for(let i=0;i<n;i++)kind.push(j)});
   let W,H,g,cols,rows;const dpr=Math.min(2,devicePixelRatio||1);
   const xy=i=>cols>60?[(i/rows|0)*g+g/2,i%rows*g+g/2]:[i%cols*g+g/2,(i/cols|0)*g+g/2];
   function size(){W=host.clientWidth;cols=W>620?84:42;rows=Math.ceil(N/cols);g=W/cols;H=rows*g;cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+'px';draw()}
-  function draw(){c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);
-    K.forEach((_,j)=>{const dots=new Path2D(),r=g*(j?.36:.45);
+  function draw(){const col=K.map(k=>css('--'+k[1]));c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);
+    K.forEach((_,j)=>{const dots=new Path2D(),r=g*.37;
       for(let i=0;i<N;i++){if(kind[i]!==j)continue;const [x,y]=xy(i);dots.moveTo(x+r,y);dots.arc(x,y,r,0,7)}
-      c.fillStyle=col[j];if(!j){c.shadowColor=col[0];c.shadowBlur=14*dpr}c.fill(dots);c.shadowBlur=0})}
-  new ResizeObserver(size).observe(host);size()})();
+      c.fillStyle=col[j];c.fill(dots)})}
+  new ResizeObserver(size).observe(host);addEventListener('theme',draw);size()})();
 
 /* ---- share bars ---- */
 $$('.faults li').forEach(li=>{const n=li.querySelector('.n'),m=h('span','meter');m.style.setProperty('--p',n.textContent);m.append(h('i'));n.before(m);play(m)});
