@@ -92,6 +92,8 @@ def relapse(pool):
 DS = '<p class="note">'
 count = lambda c: sum(r[4] in {cond(k) for k in c['papers']} for r in rows)
 bodies = {}
+# a use is called a benefit only if its range excludes no benefit
+for c in C: assert c['group'] > 1 or float(main(c['pool']).lo) > 0, c['slug']
 for i, c in enumerate(C):
     g = GR.loc[c['cert']]; nm = c.get('formal', c['name']); gname = c.get('label', GROUPS[c['group']][0]); mark = f'<span class="tag"><i class="mk" style="background:var(--{COL[c["group"]]})"></i>{gname}</span>'
     b = f'<header class="ph wrap"><p class="crumb"><a href="../conditions.html">Conditions</a> / {e(c["name"])}</p><h1>{e(nm)}</h1><p class="lead">{c["lead"]}</p><p class="tagp">{mark}</p>'

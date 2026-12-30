@@ -88,6 +88,9 @@ def rtot(pool): q = counts(pool); s = lambda i: sum(x[i] for x in q); return 100
 certain = lambda c: 'Not rated' if 'cert' not in c else (GR.certainty_matters if c.get('against') else GR.certainty_any)[c['cert']].capitalize()
 count = lambda c: sum(r[4] in {cond(k) for k in c['papers']} for r in rows); trials = lambda k: f'{WORD.get(int(k), k)} trial{"s" if int(k) > 1 else ""}'
 DS = '<p class="note">'; bodies = {}
+# a use is called a benefit only if its range excludes no benefit
+for c in C:
+    if c['group'] < 2: assert (float(main(c['pool']).lo) > 0 if c.get('pool') else float(one('relapse', c['relapse']).hi) < 1), c['slug']
 for i, c in enumerate(C):
     nm = c.get('formal', c['name']); gname = GROUPS[c['group']][0]; mark = f'<span class="tag"><i class="mk" style="background:var(--{COL[c["group"]]})"></i>{gname}</span>'; assert count(c), c['slug']
     b = f'<header class="ph wrap"><p class="crumb"><a href="../conditions.html">Conditions</a> / {e(c["name"])}</p><h1>{e(nm)}</h1><p class="lead">{c["lead"]}</p><p class="tagp">{mark}</p>'

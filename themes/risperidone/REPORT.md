@@ -11,7 +11,7 @@
 
 **It eases symptoms about as much as most rival drugs.** Clozapine probably does more for illness that resists treatment, but the evidence is weak. The differences between the others are mostly in side effects.
 
-**The price is clear too:** weight gain, sleepiness, stiffness and restlessness, and a rise in the hormone prolactin in most people who are tested. In people with dementia it probably makes strokes three to four times as common within weeks (about 3 to 4 in 100 against 1) and serious heart and blood vessel events, strokes included, about twice as common, for a small gain at best.
+**The price is clear too:** weight gain, sleepiness, stiffness and restlessness, and a rise in the hormone prolactin in most people who are tested. In people with dementia it probably makes strokes three to four times as common within weeks (about 3 to 4 in 100 against 1) and serious heart and blood vessel events, strokes included, about twice as common, against an average gain that is small and could be chance.
 
 **What happens to 100 people in a trial, mostly of 2 to 12 weeks:**
 
@@ -53,13 +53,13 @@ The last five lines come from all placebo trials together, at any age and for an
 | Staying well in schizophrenia | relapse 10 v 29 in 100, 1 trial, 89 relapses | Low for risperidone alone | Yes | **May help**, tested as an injection. [Antipsychotics as a group](https://doi.org/10.1002/14651858.CD008016.pub3) clearly do: 24 v 61 in 100. |
 | Mania, adults | 0.55 (0.28 to 0.83), 6 trials | High | Yes, for many: 53 v 32 in 100 | **Helps.** The only trial not paid by the maker found little (0.14). |
 | Mania, children and teenagers | 1.28 (0.33 to 2.23)*, 2 trials, 131 people | Low | Yes: 63 v 23 in 100 | May help. One small trial inflates the size; the larger gives 0.90. |
-| Staying well in bipolar disorder | relapse 36 v 56 in 100, 4 trials that disagree (risk ratio 0.67, 0.42 to 1.08) | Moderate | Cannot tell | Probably helps against mania, not against depression. |
+| Staying well in bipolar disorder | relapse 36 v 56 in 100, 4 trials that disagree (risk ratio 0.67, 0.42 to 1.08) | Low | Cannot tell | **Not shown.** Three trials of injections found fewer new manias, not depressions; a trial of tablets found almost no difference. |
 | Autism with severe irritability | 0.96 (0.53 to 1.39), 4 trials, 271 people | Moderate | Yes: 69 v 25 in 100 | **Probably helps** for outbursts and aggression in the short term. |
 | Severe disruptive behaviour, children | 0.69 (0.42 to 0.95), 5 trials, 466 people | High | Yes: 58 v 34 in 100 | **Helps** for weeks. Whether a year of use helps is not known: [a year later](https://doi.org/10.1016/j.jaac.2016.03.014) the groups no longer differed clearly on the main scale, but by then half of the risperidone group had stopped, a third of the others had started such a medicine and a third of the children were not followed. |
 | Depression, added to an antidepressant | 0.50 (0.26 to 0.73)*, 2 trials, 313 people | Low | Cannot tell: remission 29 v 12 in 100 | May help for some weeks. The second trial does not firmly confirm the first. |
 | ... to prevent new depression | relapse 53 v 54 in 100, 1 trial, 130 relapses | Low | No | **Not shown to help.** |
 | Tourette syndrome | 0.80 (0.34 to 1.26)*, 2 trials, 80 people | Very low | Cannot tell | **Cannot say.** Both trials favour it, but 80 people are far too few. |
-| Dementia: agitation, psychosis | 0.21 (−0.02 to 0.44)*, 5 trials | Low | No: about 2.5 of 75 points. 55 v 42 in 100 respond, which could be chance (ratio 0.94 to 2.07) | May help a little, for aggression and psychosis. See strokes and deaths below. |
+| Dementia: agitation, psychosis | 0.21 (−0.02 to 0.44)*, 5 trials | Low | No: about 2.5 of 75 points. 55 v 42 in 100 respond, which could be chance (ratio 0.94 to 2.07) | **Not shown.** The average gain is small and could be chance. See strokes and deaths below. |
 | Schizophrenia, added to clozapine | 0.21 (−0.27 to 0.68), 4 trials | Low | Cannot tell | **Not shown.** The largest trial found no clear gain. |
 | OCD, added to an antidepressant | 0.43 (−0.30 to 1.15), 4 trials | Low | Cannot tell | **Not shown.** The largest trial found no clear gain. |
 | Anxiety, generalised or with bipolar disorder | 0.10 (−0.29 to 0.48)*, 3 trials | Low that any gain is too small to matter | No, on average: 40 v 40 in 100 respond | **Not shown.** Only a trial of 39 people found a gain. |
@@ -241,11 +241,10 @@ My reading of the studies, not advice on who should take it. It rests on symptom
 - Schizophrenia or mania in teenagers: it may help, but only 289 were in placebo trials, and weight gain is faster than in adults.
 - Added to an antidepressant when depression does not lift: perhaps some weeks of benefit, no protection from relapse shown.
 - Tourette syndrome.
-- Long-term use in bipolar disorder: it probably lowers the risk of mania, not of depression.
-- Severe aggression or psychosis in dementia: a small gain at best, against strokes and deaths.
 
 **No benefit shown**
-- Restlessness, wandering, poor sleep or low mood in dementia.
+- Dementia: aggression, psychosis, restlessness, wandering, poor sleep or low mood. Strokes are more common, and probably deaths.
+- Long-term use in bipolar disorder: fewer new manias in three trials of injections, but the average over all four trials could be chance.
 - PTSD; anxiety; delirium near the end of life.
 - Aggression in adults with intellectual disability.
 - Adding it to clozapine, or to an antidepressant in OCD.
@@ -341,7 +340,7 @@ Every rating with its reasons is in `results/review/papers.csv`.
 
 - **The numbers in the averages were extracted twice,** the second time blind (177 comparisons, 149 papers). Averages agreed within 0.1 standard deviations in 148 of 157 and counts closely in 52 of 53. The larger gaps came from using end scores or change scores when the groups had started at different levels.
 - **Side effects:** 837 of 871 numbers agreed within 20%, and 822 within 5%. Most of the rest were other definitions, times or dose groups.
-- **Certainty:** two raters worked separately on 43 outcomes. They gave the same rating in 37 and were one step apart in 6. Two others rated the 21 placebo results again, blind to the first round and with the fixed rule for small samples, and agreed in 20. The lowest rating of all was kept. In schizophrenia in teenagers and mania in the young, all four gave moderate, the second pair by taking one step for size instead of two because of trials without a placebo group; I did not accept that, so both are low. The rule was set after seeing the results.
+- **Certainty:** two raters worked separately on 43 outcomes. They gave the same rating in 37 and were one step apart in 6. Two others rated the 21 placebo results again, blind to the first round and with the fixed rule for small samples, and agreed in 20. The lowest rating of all was kept. In schizophrenia in teenagers and mania in the young, all four gave moderate, the second pair by taking one step for size instead of two because of trials without a placebo group; I did not accept that, so both are low. The rule was set after seeing the results. Relapse in bipolar disorder was lowered from moderate to low because its range includes no difference: nothing is called a benefit here when its range includes none.
 - **Ratings:** 42 random papers were rated again blind. Validity agreed in 35, quality in 32 and "supported" in 32. The second reader was somewhat kinder.
 - **Criticism of other papers:** a sceptical reader rechecked 20 objections. None was overturned, but 6 were too strong and were reworded, moved to the milder list or left out.
 - **This report:** a separate reader checked it against the data and the papers and found 46 points to correct, among them three trials missing from the quality of life average. All are handled in this version.

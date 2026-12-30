@@ -70,7 +70,7 @@ dict(slug='panic-disorder', name='Panic disorder', pool='Panic disorder', group=
 dict(slug='premature-ejaculation', name='Premature ejaculation', pool='Premature ejaculation, time', group=1, cert='B05', papers=['premature ejaculation'],
  lead='Fluoxetine may delay ejaculation, but the trials are tiny and one found no gain at all.',
  notice=f'We cannot tell. {D("10.3310/hta19210","One review")} puts the delay at about two minutes.',
- why='Five trials with 139 men. The range starts at no gain, none is at low risk of bias, times were often self-reported, and the effect itself can reveal who is taking the drug.', points=[]),
+ why='Five trials with 139 men. The range starts just above no gain, none is at low risk of bias, times were often self-reported, and the effect itself can reveal who is taking the drug.', points=[]),
 dict(slug='binge-eating', name='Binge eating', formal='Binge eating disorder', pool='Binge eating disorder', group=2, cert='A19', chart=True, papers=['binge eating'],
  panel='Three small trials that disagree. Talking therapy helped more in one comparison.', lead='Three small trials disagree, so we cannot say whether fluoxetine helps.',
  notice='We cannot tell. In the one trial that printed it, people had 0.3 fewer binge days a week than on placebo (0.3 more to 0.9 fewer). One day a week is one proposed bar.', why='About 65% of the weight comes from trials at high risk of bias. The only trial not at high risk leaned towards placebo.',

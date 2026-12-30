@@ -40,3 +40,7 @@ All four raters gave moderate certainty that it helps at all, with one step off 
 - Mahmoud 2007 (by the maker): the week 6 scores cover 218 of the 274 people randomised, and more were missing on risperidone (35 of 141 v 21 of 133).
 - Keitner 2009: the paper says that the effect on scores "lost significance by week 4". The 0.49 in the pool is worked out from responders on the MADRS (34 of 62 v 11 of 33, p = .049). Response on the HAM-D (p = .151) and among completers (p = .201) showed no clear difference. Remission on the MADRS, its main outcome, did favour risperidone (32 of 62 v 8 of 33, p = .011).
 So the second trial does not firmly confirm the first, although the two averages look the same.
+
+## A second result lowered by hand: relapse in bipolar disorder (A07, 2026-12-30)
+
+All four raters gave moderate certainty that it helps at all. The range of the average (risk ratio 0.42 to 1.08) includes no difference, and the owner's rule for the site is that nothing is called a benefit when its range includes none. So this rating is one step lower, low, and the site says "Not shown to help". The rating of whether the gain matters stays as the raters gave it, low. In dementia (A13) the certainty was low already, so only the label changed.
