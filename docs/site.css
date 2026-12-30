@@ -385,6 +385,9 @@ i.tab{display:block;flex:none;width:20px;height:20px;border-radius:50%;backgroun
 .meds i.cap{width:60px;height:30px}.meds i.tab{width:46px;height:46px}
 .meds h2{font-size:clamp(27px,2.5vw,34px);color:var(--ink)}.meds h2::after{content:" →";color:var(--sky)}.meds small{font-size:15px;color:var(--ink3)}
 .meds p,.meds a>span{grid-column:1/-1}.meds p{margin-top:20px;font-size:16.5px;line-height:1.55}.meds a>span{margin-top:14px;font-size:14px;color:var(--ink3)}
+/* the full report */
+.doc .pts .pts{margin-top:8px;gap:8px}.doc .pts+p,.doc .tbl+p,.doc .tbl+ul,.doc p+.tbl{margin-top:20px}.doc em{font-style:normal;color:var(--ink)}.doc code{font:inherit;font-size:.94em;color:var(--ink);overflow-wrap:anywhere}
+.doc .tbl td:first-child a{white-space:normal}.doc .tbl b,.doc strong{color:var(--ink);font-weight:600}.infobox.doc p+p{margin-top:10px}
 .dot{display:inline-flex;gap:8px;align-items:baseline}.dot i{flex:none;width:9px;height:9px;border-radius:50%}
 .fr.sl .r{grid-template-columns:minmax(0,230px) minmax(0,1fr) 128px 128px}.fr.sl .v .sw{width:8px;height:8px;border:0;margin-right:7px}
 .fr.sl .ax span:first-child{transform:none}.fr.sl .ax span:last-child{transform:translateX(-100%)}.fr.sl .ax .way{font-size:14px;font-weight:600;color:var(--ink)}

@@ -177,7 +177,8 @@ V['flaws2'] = '<ul class="pts">' + ''.join(f'<li>{ml(l[2:])}</li>' for l in md.s
 V['cover'] = stack([('Papers found', f'{num(3549 + never - 6)} in all', [full, passing, abst, off, never])], [('Core: full text, mainly about fluoxetine', 'var(--gain)'), ('Full text, fluoxetine in passing', 'var(--other)'), ('Abstract only', 'var(--warn)'), ('Another subject, or unusable file', 'var(--unknown)'), ('Never obtained, not read', 'var(--mid)')]); V['field'] = ','.join(map(str, n))
 
 # ---------- pages ----------
+bodies['report.html'] = report(ROOT/'themes/fluoxetine/REPORT.md', ['themes/fluoxetine', 'themes/fluoxetine/results/round2', 'themes/fluoxetine/results/round2/pools'])
 SITE = Medicine('prozac', 'Prozac', 'fluoxetine', bodies, V, rows,
-    nav=[('index.html', 'Overview'), ('conditions.html', 'Conditions'), ('use.html', 'Taking it'), ('compare.html', 'Compared'), ('safety.html', 'Side effects'), ('young-people.html', 'Young people'), ('evidence.html', 'Evidence'), ('papers.html', 'Papers'), ('methods.html', 'Methods')],
+    nav=[('index.html', 'Overview'), ('conditions.html', 'Conditions'), ('use.html', 'Taking it'), ('compare.html', 'Compared'), ('safety.html', 'Side effects'), ('young-people.html', 'Young people'), ('evidence.html', 'Evidence'), ('papers.html', 'Papers'), ('report.html', 'Report'), ('methods.html', 'Methods')],
     warning='Nobody should start, change or stop fluoxetine because of this site. Talk to the prescriber first.',
     about='Part of an illustrated website on fluoxetine (Prozac), drawn from 2,352 research papers. Pages cover each condition with trial-by-trial charts, dose, side effects, young people, comparisons, how reliable the studies are, a searchable list of papers, and methods. Science communication, evidence review.')

@@ -111,7 +111,8 @@ V['cover'] = stack([('Papers found', f'{num(len(CAND))} in all', [k.core, k.pass
 V['never_trials'] = num((~CAND.DOI.str.lower().isin(set(P.doi.str.lower())) & ~CAND.pmid.isin(set(P.pmid) - {''}) & CAND.type.eq('trial')).sum()); print('clonazepam papers', dict(k), 'never', never, 'of them trials', V['never_trials'])
 
 # ---------- pages ----------
+bodies['report.html'] = report(ROOT/'themes/clonazepam/REPORT.md', ['themes/clonazepam', 'themes/clonazepam/results/review'])
 SITE = Medicine('clonazepam', 'Clonazepam', 'Klonopin, Rivotril', bodies, V, rows, icon='tab',
-    nav=[('index.html', 'Overview'), ('conditions.html', 'Conditions'), ('use.html', 'Taking it'), ('compare.html', 'Compared'), ('safety.html', 'Side effects'), ('stopping.html', 'Stopping'), ('evidence.html', 'Evidence'), ('papers.html', 'Papers'), ('methods.html', 'Methods')],
+    nav=[('index.html', 'Overview'), ('conditions.html', 'Conditions'), ('use.html', 'Taking it'), ('compare.html', 'Compared'), ('safety.html', 'Side effects'), ('stopping.html', 'Stopping'), ('evidence.html', 'Evidence'), ('papers.html', 'Papers'), ('report.html', 'Report'), ('methods.html', 'Methods')],
     warning='Nobody should start, change or stop clonazepam because of this site. Stopping suddenly can cause seizures. Talk to the prescriber first.',
     about='Part of an illustrated website on clonazepam (Klonopin, Rivotril), drawn from more than 1,000 research papers. Pages cover each condition with its trials, loss of effect, side effects, stopping, comparisons, how reliable the studies are, a searchable list of papers, and methods. Science communication, evidence review.')

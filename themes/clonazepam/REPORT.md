@@ -1,6 +1,6 @@
 # Clonazepam: what 1,135 papers show, and how far to believe them
 
-> 2026-12-30. Critical reading of the 1,135 papers marked ✓ in `papers.csv` (out of 2,098 candidates listed). Read, extracted and rated by an AI model. **No person has checked the numbers against the papers yet.**
+> 2026-12-29. Critical reading of the 1,135 papers marked ✓ in `papers.csv` (out of 2,098 candidates listed). Read, extracted and rated by an AI model. **No person has checked the numbers against the papers yet.**
 > Counts of study quality use the **core papers**: full text available and clonazepam the main subject. Papers where clonazepam is only mentioned in passing serve as support; papers that were wrong files, unreadable or not about clonazepam are left out of the counts.
 > This is a reading of published evidence, not medical advice: nobody should start, change or stop clonazepam on the strength of it without talking to a doctor. A low rating is a judgement about a paper, not a claim that anyone acted wrongly.
 
@@ -17,7 +17,7 @@
 - **Burning mouth syndrome:** a few small trials of topical or sucked clonazepam point the same way, but the best-known positive trial used a standard error as if it were a standard deviation, the follow-up is short and uncontrolled, and later trials are null or unblinded. It does not justify long-term systemic use.
 - **Restless legs syndrome:** small single-night or one-month crossover studies suggest subjective relief and better sleep, while objective leg movements were unchanged in the best-recorded study; a Cochrane review found no usable randomised evidence.
 - **Depression:** adding clonazepam to fluoxetine may speed early improvement for a few weeks, but the gain disappears with tapering, and there is no good evidence for clonazepam alone.
-- **Epilepsy:** clonazepam reduces seizures short-term in selected refractory epilepsies (especially absence and myoclonic seizures), but no adequate double-blind randomised add-on trial exists, tolerance is common (median about one third in reviews), and it was inferior to clobazam in the only head-to-head trial.
+- **Epilepsy:** clonazepam reduces seizures short-term in selected refractory epilepsies (especially absence and myoclonic seizures), but no adequate double-blind randomised add-on trial exists, tolerance is common (median about one third in reviews), and it was inferior to clobazam in the only trial that compared the two.
 
 ## What the 1,135 papers are
 
@@ -25,7 +25,7 @@
 |---|---|
 | Papers listed as candidates in `papers.csv` | 2,098 |
 | Marked ✓, text extracted and read here | 1,135 |
-| Full text read | 1115 |
+| Full text read | 1,115 |
 | Abstract only | 19 |
 | Wrong file or unreadable | 1 |
 | Mainly about clonazepam (core, full text) | 680 |
@@ -59,7 +59,7 @@ Clonazepam is used for absence, myoclonic, atonic and Lennox–Gastaut-spectrum 
 - **No adequate double-blind randomised add-on trial in refractory epilepsy was found** by the Cochrane reviews (2018/2020); earlier controlled studies were mostly non-randomised, fixed-order crossovers or single-blind. The monotherapy evidence is two tiny trials of very low certainty.
 - **Short-term seizure reduction is plausible** in selected refractory patients. Early controlled observations (Bensch 1977; 14 of 20 children better on clonazepam v 4 of 20 on placebo in paired comparisons, but nearly all had side effects and the comparison was not a clean parallel trial) and open series report benefit in absence/myoclonic seizures. These are not reliable estimates of average effect.
 - **Tolerance is a central problem:** a review estimated loss of effect in 11–100% (median 33%), usually after 1–6 months; some patients lost most benefit even at higher doses. Long-term case series report that only a small minority retained benefit after years.
-- **Head-to-head:** in the only randomised comparison in this set (Yamatogi 1997, children with severe epilepsy), **clobazam was clearly better than clonazepam** (≥50% seizure reduction 21/34 v 7/32, p=0.001); clonazepam also did worse on tolerability. In adults, valproate beat clonazepam in an old trial with heavy losses (Shakir 1979).
+- **Head-to-head:** in the only randomised comparison with clobazam in this set (Yamatogi 1997, children with severe epilepsy), **clobazam was clearly better than clonazepam** (≥50% seizure reduction 21/34 v 7/32, p=0.001); clonazepam also did worse on tolerability. In adults, valproate beat clonazepam in an old trial with heavy losses (Shakir 1979).
 - **Status epilepticus:** in the prehospital SAMUKeppra trial, intravenous clonazepam 1 mg stopped convulsions in **57 of 68 (84%)** within 15 minutes; adding levetiracetam did not help (50/68, 74%, p=0.14). This was an add-on comparison with clonazepam in both arms and high risk of bias, but it supports clonazepam as an effective early option. A large observational cohort suggested higher loading doses did not improve control and tripled intubation risk; buccal clonazepam was roughly comparable to IV midazolam in a weak, non-randomised paediatric study.
 - **Harms:** drowsiness and ataxia are common, especially with rapid titration (one old study: 42% stopped for side effects with fast titration v 11% with slower titration). Children are especially prone to behavioural disinhibition, aggression and hyperactivity; infants may have excessive salivation and airway secretions. Abrupt withdrawal can provoke seizures or status epilepticus, so tapering is essential.
 
@@ -155,7 +155,7 @@ The clearest trial signal is **somnolence**: roughly 1.9 times as common on clon
 
 ### Serious and rare harms
 
-- **Falls and fractures:** signals in older psychiatric inpatients and prescribing cohorts; a fracture study in older adults could not separate clonazepam from other non-enzyme-inducing anticonvulsants (OR about 1.06). Confounding by indication and co-medication is strong.
+- **Falls and fractures:** signals in psychiatric inpatients and prescribing cohorts. In adults over 50 in Manitoba, users had slightly more non-traumatic fractures (adjusted OR 1.24, 1.05–1.47). Another study, which could not separate clonazepam from similar anticonvulsants, found no clear link with spine fractures (OR 1.06, 0.85–1.33). Confounding by indication and co-medication is strong.
 - **Respiratory depression and sleep apnoea:** clonazepam can worsen obstructive sleep apnoea, especially in susceptible people; case reports and small recordings show increased apnoea-hypopnoea indices in some patients, while small studies in selected patients without apnoea showed little change. Caution in sleep apnoea, COPD and with opioids.
 - **Paradoxical reactions:** agitation, aggression, disinhibition, mania and psychosis occur, especially in children, people with developmental or psychiatric disorders, and older people; case series and reports document severe behavioural reactions.
 - **Withdrawal and dependence:** described above; the most important and best-documented long-term harm.
@@ -220,7 +220,7 @@ Selected examples (more in `results/review/papers.csv`):
 | Zborowski 2022 (burning mouth) | Clonazepam beats tongue protector | Not truly randomised, open, no placebo |
 | Roshi 2019/2020 | Clonazepam as good as nortriptyline | Open, no placebo; resting legs symptoms improved in both, no difference; also same trial reported in multiple papers |
 | Karim 2020/2022/2023 (sedation) | Clonazepam comparable/effective | Printed means and p-values contradict each other; clonazepam arm duplicated across papers |
-| García Martínez 2024 | Topical clonazepam works | Not better than sham laser |
+| García Martínez 2024 (burning mouth) | Laser works better than clonazepam and placebo | The four groups did not differ after treatment (p=0.236) |
 | Cinar 2018 | Clonazepam effective | Open, no placebo; pregabalin at least as good; short illness duration |
 | Tubaki 2012 (GAD) | Clonazepam effective | No placebo; all arms improved; method weak |
 | Many RBD series | 80–90% response | Uncontrolled; placebo trial null; objective REM activity unchanged or worse |
@@ -261,9 +261,9 @@ The ticked set omits several key trials, so any estimate here is incomplete and 
 
 ## Files
 
-- `themes/clonazepam/results/review/PROTOCOL.md` and `READER.md`: the reading and rating rules.
+- `themes/clonazepam/results/review/PROTOCOL.md`: the reading and rating rules.
 - `themes/clonazepam/results/review/EFFICACY.md`: every extracted efficacy row with a crude effect size and its caveats.
 - `themes/clonazepam/results/review/papers.csv`: all saved paper records with ratings and reasons.
 - `themes/clonazepam/results/review/efficacy.csv`, `harms.csv`, `life.csv`, `facts.csv`: every extracted number.
-- `themes/clonazepam/results/review/data/`: the raw JSON record for each paper.
-- `themes/clonazepam/results/review/text/`: extracted text (not committed; copyright).
+- `themes/clonazepam/results/review/data/`: the raw JSON record for each paper (not published).
+- `themes/clonazepam/results/review/text/`: extracted text (not published; copyright).

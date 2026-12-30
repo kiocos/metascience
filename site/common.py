@@ -1,5 +1,6 @@
 """Shared by every medicine: number formats, small drawings and the page writer."""
-import html, json, pathlib, re, pandas as pd
+import html, json, pathlib, re, subprocess, pandas as pd
+from markdown_it import MarkdownIt
 S = pathlib.Path(__file__).resolve().parent; ROOT = S.parent; OUT = ROOT/'docs'; URL = 'https://kiocos.github.io/metascience/'
 rd = lambda f: pd.read_csv(f, dtype=str, keep_default_na=False, encoding='utf-8-sig')
 e = html.escape; f2 = lambda v: f'{float(v):.2f}'.replace('-', '−').replace('−0.00', '0.00'); num = lambda n: f'{int(round(float(n))):,}'
@@ -25,6 +26,24 @@ def stack(rows, cols):
     for name, sub, vals in rows:
         t = sum(vals); s += f'<div class="r"><span>{name}<small>{sub}</small></span><span class="bx" role="img" aria-label="{", ".join(f"{num(v)} {c[0].lower()}" for v, c in zip(vals, cols))}">' + ''.join(f'<i style="flex:{v};background:{c[1]}" title="{c[0]}: {num(v)}">{num(v) if v/t > .07 else ""}</i>' for v, c in zip(vals, cols) if v) + '</span></div>'
     return '<div class="lg top">' + ''.join(f'<span><i class="sw" style="background:{c[1]}"></i>{c[0]}</span>' for c in cols) + f'</div><div class="stk">{s}</div>'
+
+# ---------- the full report ----------
+MD = MarkdownIt('commonmark', {'html': False}).enable('table'); GIT = 'https://github.com/kiocos/metascience/blob/main/'
+def report(path, folders):
+    """REPORT.md as a page, word for word. File names in it link to GitHub if the file is published; `folders` are where to look for them."""
+    t = path.read_text(); own = str(path.relative_to(ROOT)); pub = set(subprocess.run(['git', 'ls-files'], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split('\n'))
+    def code(m):
+        hit = next((p for p in [m[1], *(f'{f}/{m[1]}' for f in folders)] if p in pub), None); return f'<a href="{GIT}{hit}"><code>{m[1]}</code></a>' if hit else m[0]
+    def tab(m):
+        cells = lambda x, k: [c.strip() for c in re.findall(rf'<{k}[^>]*>(.*?)</{k}>', x, re.S)]
+        return table(cells(m[0], 'th'), [cells(r, 'td') for r in re.findall(r'<tr>(.*?)</tr>', m[0].split('</thead>')[1], re.S)])
+    h = re.sub(r'<table>.*?</table>', tab, MD.render(t), flags=re.S); h = re.sub(r'<code>([^<]+)</code>', code, h)
+    h = h.replace('<ul>', '<ul class="pts">').replace('<h3>', '<h3 class="sub">'); top, *parts = re.split(r'<h2>(.*?)</h2>', h, flags=re.S)
+    title = re.search(r'<h1>(.*?)</h1>', top)[1]; note = re.search(r'<blockquote>(.*?)</blockquote>', top, re.S)[1]; secs = [(re.sub(r'[^a-z0-9]+', '-', html.unescape(a).lower()).strip('-'), a, b) for a, b in zip(parts[::2], parts[1::2])]
+    assert len({s for s, _, _ in secs}) == len(secs) and '<h1>' not in ''.join(parts)
+    body = f'<header class="ph wrap"><h1>{title}</h1><p class="lead">The full report behind this site, word for word. It goes into more detail than the other pages, and uses more technical terms.</p><nav class="toc" aria-label="On this page">' + ''.join(f'<a href="#{s}">{a}</a>' for s, a, _ in secs) + '</nav></header>'
+    body += f'<section class="wrap" style="padding-block:18px 0"><div class="infobox doc" style="margin-top:0">{note}</div></section>' + ''.join(f'<section class="wrap sec txt doc" id="{s}"><h2>{a}</h2>{b}</section>' for s, a, b in secs)
+    return ('Full report', html.unescape(re.sub('<[^>]+>', '', title)) + '.', 'report.html', body + f'<section class="wrap" style="padding-block:0 24px"><p class="note"><a href="{GIT}{own}">This report as a text file on GitHub</a></p></section>')
 
 # ---------- pages ----------
 class Medicine:

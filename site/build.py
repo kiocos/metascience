@@ -17,7 +17,7 @@ for f in ('site.css', 'site.js', 'papers.js'): shutil.copy(S/f, OUT/f)
 
 # Until December 2026 the Prozac pages stood at the top of the site. The old addresses lead to the new ones.
 for file in MEDICINES[0].pages:
-    if file == 'index.html': continue
+    if file in ('index.html', 'report.html'): continue   # the report page came later
     to = '../'*file.count('/') + 'prozac/' + file; p = OUT/file; p.parent.mkdir(exist_ok=True)
     p.write_text(f'<!DOCTYPE html>\n<html lang="en"><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="https://kiocos.github.io/metascience/prozac/{file}"><script>location.replace("{to}"+location.hash)</script><meta http-equiv="refresh" content="1;url={to}"><p>This page has moved: <a href="{to}">{to.lstrip("./")}</a></p></html>\n')
 print({m.slug: len(m.pages) for m in MEDICINES}, 'pages')
