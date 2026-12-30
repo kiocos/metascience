@@ -7,7 +7,7 @@ Overview: https://metascienceobservatory.org/forensic-metascience-ai-toolkit
 
 What 2,352 papers on fluoxetine show, and how far to believe them. Another 1,067 (abstract only, or fluoxetine in passing) serve as support.
 
-- **Website:** https://kiocos.github.io/metascience/prozac/. Nine main pages, a page for each of 30 conditions and uses, and a searchable list of all the papers.
+- **Website:** https://metascience.vercel.app/prozac/. Nine main pages, a page for each of 30 conditions and uses, and a searchable list of all the papers.
   See [Website](#website) (after changing ratings, first run `core.py` and `funding.py` in `results/round2`).
 - **Full report:** [REPORT.md](themes/fluoxetine/REPORT.md). Placebo trials in detail: [EFFICACY.md](themes/fluoxetine/EFFICACY.md).
 - **Data and code:** [results/round2](themes/fluoxetine/results/round2), with the reading rules in
@@ -32,7 +32,7 @@ and single-analyst GRADE certainty ratings. DeepSeek read 892 of the papers and 
 primary papers of the two largest panic trials (known through the Cochrane review and the US label) and four finished trials with no published
 results. Not all papers were read twice and the pooled averages are exploratory, so do not compare its ratings directly with Prozac's.
 
-- **Website:** https://kiocos.github.io/metascience/clonazepam/
+- **Website:** https://metascience.vercel.app/clonazepam/
 - **Full report:** [REPORT.md](themes/clonazepam/REPORT.md). **Data and code:** [results/review](themes/clonazepam/results/review).
   Pooled averages in `pooled.csv` (`pools.py`), harms in `harms_pooled.csv` (`harms_pool.py`), certainty in `grade/GRADE.md`, blind check in
   `blind/SUMMARY.md`.
@@ -42,7 +42,7 @@ results. Not all papers were read twice and the pooled averages are exploratory,
 What 1,381 papers on risperidone (Risperdal) show, with 477 more as support. The numbers behind the averages were extracted twice by the same AI
 model, and **no person has checked them**. 371 papers found were never obtained.
 
-- **Website:** https://kiocos.github.io/metascience/risperidone/
+- **Website:** https://metascience.vercel.app/risperidone/
 - **Full report:** [REPORT.md](themes/risperidone/REPORT.md). Trials in detail: [EFFICACY.md](themes/risperidone/EFFICACY.md).
   **Data and code:** [results/review](themes/risperidone/results/review).
 
@@ -60,6 +60,7 @@ and rewrites all of `docs/`. Do not edit `docs/` by hand.
 - Every link to a paper on the lists gets an “analysis” link after it, made by `linked()` in `common.py`. It opens `paper.html#<DOI>`, drawn by `paper.js` from the paper’s row in the results.
 - `report.html` of each medicine is its `REPORT.md`, word for word: edit the report, then build.
 - The old Prozac addresses at the top of the site lead to `prozac/`.
+- Vercel (project `metascience`) publishes `docs/` after every push to `main`; its settings are in `site/vercel.json`. The old GitHub Pages address, https://kiocos.github.io/metascience/, shows the same files.
 
 ## Layout
 

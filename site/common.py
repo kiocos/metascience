@@ -2,7 +2,7 @@
 import html, json, pathlib, re, subprocess, pandas as pd
 from urllib.parse import quote
 from markdown_it import MarkdownIt
-S = pathlib.Path(__file__).resolve().parent; ROOT = S.parent; OUT = ROOT/'docs'; URL = 'https://kiocos.github.io/metascience/'
+S = pathlib.Path(__file__).resolve().parent; ROOT = S.parent; OUT = ROOT/'docs'; URL = 'https://metascience.vercel.app/'
 rd = lambda f: pd.read_csv(f, dtype=str, keep_default_na=False, encoding='utf-8-sig')
 e = html.escape; f2 = lambda v: f'{float(v):.2f}'.replace('-', '−').replace('−0.00', '0.00'); num = lambda n: f'{int(round(float(n))):,}'
 COL = ['gain', 'warn', 'mid', 'unknown', 'harm']; WORD = {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten'}

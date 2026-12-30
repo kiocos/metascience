@@ -15,7 +15,7 @@ for m in MEDICINES:
     (OUT/m.slug/'data/papers.json').write_text('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in m.rows) + '\n]\n')
 t = (S/'home.html').read_text(); h = re.match(r'<!--\s*title: (.*?)\n\s*desc: (.*?)\s*-->\n', t, re.S)
 write(MEDICINES, None, 'index.html', (h[1], h[2], '', t[h.end():]), {f'{m.slug}_{k}': v for m in MEDICINES for k, v in m.values.items()} | dict(years_key=key()))
-for f in ('site.css', 'site.js', 'papers.js', 'paper.js'): shutil.copy(S/f, OUT/f)
+for f in ('site.css', 'site.js', 'papers.js', 'paper.js', 'vercel.json'): shutil.copy(S/f, OUT/f)
 # the address of each shared file changes with its content, so that a browser never shows a new page with an old chart script or style
 ver = {f: hashlib.sha1((S/f).read_bytes()).hexdigest()[:8] for f in ('site.css', 'site.js', 'papers.js', 'paper.js')}
 for p in OUT.rglob('*.html'): p.write_text(re.sub(r'((?:href|src)="(?:\.\./)*)(site\.css|site\.js|papers\.js|paper\.js)"', lambda m: f'{m[1]}{m[2]}?v={ver[m[2]]}"', p.read_text()))
@@ -24,5 +24,5 @@ for p in OUT.rglob('*.html'): p.write_text(re.sub(r'((?:href|src)="(?:\.\./)*)(s
 for file in MEDICINES[0].pages:
     if file in ('index.html', 'report.html'): continue   # the report page came later
     to = '../'*file.count('/') + 'prozac/' + file; p = OUT/file; p.parent.mkdir(exist_ok=True)
-    p.write_text(f'<!DOCTYPE html>\n<html lang="en"><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="https://kiocos.github.io/metascience/prozac/{file}"><script>location.replace("{to}"+location.hash)</script><meta http-equiv="refresh" content="1;url={to}"><p>This page has moved: <a href="{to}">{to.lstrip("./")}</a></p></html>\n')
+    p.write_text(f'<!DOCTYPE html>\n<html lang="en"><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="https://metascience.vercel.app/prozac/{file}"><script>location.replace("{to}"+location.hash)</script><meta http-equiv="refresh" content="1;url={to}"><p>This page has moved: <a href="{to}">{to.lstrip("./")}</a></p></html>\n')
 print({m.slug: len(m.pages) for m in MEDICINES}, 'pages')
