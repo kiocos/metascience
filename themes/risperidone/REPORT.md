@@ -7,7 +7,7 @@
 
 ## The answer
 
-**Risperidone probably eases the symptoms it is mainly used for, over weeks to months. Whether it makes lives better over years is not known.** The gain over placebo is medium-sized in acute schizophrenia and mania, and large in the short term for severe irritability in autism. It also helps severe aggression in children for some weeks, and probably lowers the risk of relapse in schizophrenia, judging by one trial of it and 75 of antipsychotics as a group. But half of the 89 placebo trials lasted 8 weeks or less, 5 followed people for a year or more, and none of those 5 printed how people rated their own quality of life.
+**Risperidone probably eases the symptoms it is mainly used for, over weeks to months.** The gain over placebo is medium-sized in acute schizophrenia and mania, and large in the short term for severe irritability in autism. It also helps severe aggression in children for some weeks, and probably lowers the risk of relapse in schizophrenia, judging by one trial of it and 75 of antipsychotics as a group. But half of the 89 placebo trials lasted 8 weeks or less, 5 followed people for a year or more, and none of those 5 printed how people rated their own quality of life.
 
 **It eases symptoms about as much as most rival drugs.** Clozapine probably does more for illness that resists treatment, but the evidence is weak. The differences between the others are mostly in side effects.
 

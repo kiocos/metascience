@@ -7,7 +7,7 @@
 
 ## The answer
 
-**Fluoxetine probably helps, but the average gain is small in depression and bulimia, medium in obsessive-compulsive disorder (OCD), and larger but uncertain in premenstrual dysphoria.** It probably also keeps more people well after they have improved. Most trials lasted weeks.
+**Fluoxetine probably helps, but the average gain is small in depression and bulimia, medium in obsessive-compulsive disorder (OCD), and larger but uncertain in premenstrual dysphoria.** It probably also keeps more people well after they have improved. Most trials lasted weeks: of 168 placebo trial reports with a stated length, 11 followed people for a year or more, and 3 of those printed how people rated their own quality of life.
 Adding nearly 2,800 papers, unpublished trials and a second blind reading of the numbers I extracted did not change this.
 
 **In depression the average gain is real but below what is usually called noticeable:** about 1 to 2 points on the Hamilton scale, where 3 is the usual bar. About 9 more people in 100 respond than on placebo (likely range 4 to 13). Without the trials at high risk of bias the average gain falls from 0.24 to 0.18.
@@ -120,7 +120,7 @@ Outside psychiatry: weight loss of 2 to 4 kg in the first months fades to under 
 
 - **What 0.22 means.** In [people over 60 with depression](https://doi.org/10.1017/s1041610295002407), the mental health part of a 100-point quality of life scale rose 4.7 points more than on placebo after 6 weeks (1.7 to 7.7). The part on social life showed no clear difference (1.6, −2.3 to 5.5).
 - **After a stroke, overall quality of life was the same:** [three large trials, 5,907 people](https://doi.org/10.1177/17474930241242628). One mood score was slightly better on fluoxetine.
-- **Nearly all of these trials lasted weeks or a few months.** The only long placebo trials found were in multiple sclerosis. In [the larger](https://doi.org/10.1016/S1474-4422(19)30485-5) (223 people without marked depression, 40 mg, 96 weeks, rated reliable) quality of life did not differ (−0.02, −0.06 to 0.03) and the illness did not slow; stomach or bowel complaints were 56 v 32 in 100. [The other](https://doi.org/10.1155/2013/370943) had 42 people and was too small to tell.
+- **Nearly all of these trials lasted weeks or a few months.** Over a year, mental quality of life in [ANTLER](https://doi.org/10.1056/NEJMoa2106356) (four drugs, a third of the people on fluoxetine) was lower in those who stopped at 12 weeks (41 v 46) but no longer clearly so at 52 weeks (1.6 points, −0.2 to 3.4), when 39% of them were back on an antidepressant; in [Crohn's disease](https://doi.org/10.1093/ecco-jcc/jjw165) it did not clearly differ from placebo (26 people). The only placebo trials of about two years were in multiple sclerosis. In [the larger](https://doi.org/10.1016/S1474-4422(19)30485-5) (223 people without marked depression, 40 mg, 96 weeks, rated reliable) quality of life did not differ (−0.02, −0.06 to 0.03) and the illness did not slow; stomach or bowel complaints were 56 v 32 in 100. [The other](https://doi.org/10.1155/2013/370943) had 42 people and was too small to tell.
 - **Compared with other antidepressants, no difference was shown.** Over nine months in ordinary practice, [fluoxetine, paroxetine and sertraline](https://doi.org/10.1001/jama.286.23.2947) gave the same recovery in mood, work and social life.
 - **Many trials did not measure it, or measured it and printed no result.** Results that go unprinted tend to be the disappointing ones, so the true gain may be smaller.
 

@@ -1,6 +1,6 @@
 """Words for the condition pages. Numbers in charts and tables come from the result files; numbers in these sentences are from
 REPORT.md, EFFICACY.md, grade/grade.csv and outside/mcid.md. group: 0 probably helps, 1 may help, 2 not shown to help, 3 too little evidence, 4 does not help."""
-GROUPS = [('Probably helps', 'moderate certainty'), ('May help', 'low certainty'), ('Not shown to help', 'low or very low certainty'), ('Too little evidence to say', 'very low certainty'), ('No useful benefit found', 'certainty differs, see each one')]
+GROUPS = [('Probably helps', 'for weeks to months; moderate certainty'), ('May help', 'for weeks to months; low certainty'), ('Not shown to help', 'low or very low certainty'), ('Too little evidence to say', 'very low certainty'), ('No useful benefit found', 'certainty differs, see each one')]
 D = lambda doi, t: f'<a href="https://doi.org/{doi}">{t}</a>'
 C = [
 dict(slug='premenstrual-dysphoria', name='Severe premenstrual symptoms', formal='Premenstrual dysphoria', pool='Premenstrual dysphoria', group=0, cert='A21', chart=True, papers=['premenstrual dysphoria'],
