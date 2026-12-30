@@ -1379,5 +1379,41 @@
   "verdict": "probably more",
   "plain": "Slightly more people leave treatment on risperidone than on olanzapine: about 41 in 100 against 37 in 100.",
   "doubt": "A small difference: 2 to 7 more in 100."
+ },
+ {
+  "id": "A28",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "All three trials are at high risk: the Cochrane review judged both generalised anxiety trials high for incomplete data and selective reporting, and in Sheehan 2009 50% v 37% left early. All were funded by the maker.",
+   "inconsistency": "I2 is 58%, but this comes from one trial of 39 people. The two larger trials agree on no benefit (-0.02, I2 0), and response is 40 v 40 per 100. The spread is already what widens the interval, so it is counted once, under imprecision.",
+   "indirectness": "Not taken down, but close: two trials added about 1.1 mg a day to the usual medicine for 4 to 5 weeks in generalised anxiety, and the third gave risperidone alone for 8 weeks in bipolar disorder with panic or generalised anxiety. The result holds only for these uses.",
+   "imprecision": "The claim rated is no important effect. The interval (-0.29 to 0.48 SD) includes both some worsening and a benefit just above the 0.4 SD bar, and with three trials it is too narrow. The response result (0.81 to 1.22) and the result without the smallest trial (-0.20 to 0.17) argue against taking down two levels.",
+   "publication_bias": "No sign of it in the packet: the largest trial was published with a null result. Selective reporting is counted under risk of bias.",
+   "up": "Does not apply to randomised trials."
+  },
+  "bar": "No bar is printed with the outcome, so the default was used: 0.4 SD, or 10 more people in 100 responding.",
+  "verdict": "probably little or no benefit",
+  "plain": "In three short trials, about 40 of every 100 people with anxiety improved on risperidone and about 40 of every 100 on placebo, so it may do little or nothing for anxiety, though the trials were weak and a modest benefit cannot be ruled out.",
+  "doubt": "The estimate is about nil, so 'any' was rated as the claim that there is no important effect, and 'matters' as the claim that the effect does not reach the bar. The papers of the two generalised anxiety trials were not obtained; their numbers come from the Cochrane review and abstracts, and the packet leaves their risk of bias column as not rated. The average of 0.10 SD depends on Brawman-Mintzer 2005 (39 people); without it the estimate is -0.02. No Hartung-Knapp interval is shown although there are only three trials, and it would probably be wider. The prediction interval (-4.15 to 4.35) says nothing useful with three trials. The symptom average has 510 people and the response count 559, because Pandina 2007 gives 369 and 417. Sheehan 2009 enters the symptom average as a conversion from its count of responders, not from measured symptom scores. The packet reports stopping for side effects as 10% v 5%. No placebo trial in panic disorder alone was found, so this says nothing about panic disorder by itself or about longer use."
  }
 ]

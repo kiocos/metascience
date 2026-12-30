@@ -62,11 +62,10 @@ The last five lines come from all placebo trials together, at any age and for an
 | Dementia: agitation, psychosis | 0.21 (−0.02 to 0.44)*, 5 trials | Low | No: about 2.5 of 75 points | May work a little, for aggression and psychosis. See strokes and deaths below. |
 | Schizophrenia, added to clozapine | 0.21 (−0.27 to 0.68), 4 trials | Low | Cannot tell | **Not shown.** The largest trial found nothing. |
 | OCD, added to an antidepressant | 0.43 (−0.30 to 1.15), 4 trials | Low | Cannot tell | **Not shown.** The largest trial found nothing. |
+| Anxiety, generalised or with bipolar disorder | 0.10 (−0.29 to 0.48)*, 3 trials | Low that any gain is too small to matter | No, on average: 40 v 40 in 100 respond | **Not shown.** Only a trial of 39 people found a gain. |
 | Aggression, adults with intellectual disability | 0.27 (−0.36 to 0.90)*, 2 trials | Low | Cannot tell | **Not shown.** [The publicly funded trial](https://doi.org/10.1016/S0140-6736(08)60072-0) found no gain. |
 | PTSD | 0.23 (0.01 to 0.45)*, 3 trials | Moderate that any gain is too small to matter | No: about 4 points, where 9 matter | **Little or no benefit.** |
 | Delirium in dying people | slightly worse than placebo, 1 trial | Low | No | **Probably does not help.** [Agar 2017](https://doi.org/10.1001/jamainternmed.2016.7491): distress a little worse, and survival no better. |
-| Generalised anxiety, added to the usual medicine | no clear gain, 2 trials (457 people), not obtained | Not rated | No sign of it | [Not shown.](https://doi.org/10.1002/14651858.CD008120.pub2) |
-| Anxiety with bipolar disorder | no gain, 1 trial | Not rated | No | [Not shown.](https://doi.org/10.1016/j.jad.2008.10.005) |
 
 - **How the main figure holds up.** For acute schizophrenia, trials where a rival company used risperidone as its yardstick give 0.47 (13 trials) and the maker's own give 0.67 (6 trials). The three trials without high risk of bias give 0.41. Six trials whose papers were not on our list, with numbers taken from the US register, are included; they give 0.48.
 - **A smaller estimate exists.** An [independent analysis of patient records from four of the maker's trials](https://doi.org/10.1186/s12916-021-02062-w) found 5.8 PANSS points (0.9 to 10.8), against 9.4 here. A [network of 212 trials](https://doi.org/10.1016/S0140-6736(13)60733-3) gives 0.56, in line with this review.
@@ -84,9 +83,9 @@ The last five lines come from all placebo trials together, at any age and for an
 - **Depression with psychosis:** [about half of 20 people responded](https://doi.org/10.1016/j.pnpbp.2006.01.016), with no comparison group.
 - **Suicidal thoughts:** [a pilot trial of 24 people](https://doi.org/10.4088/jcp.v69n0805), known only from its abstract, reports fewer than on placebo. It is too small to rely on.
 
-**Anxiety: not shown to help.**
+**Anxiety: not shown to help.** The average of the three trials is 0.10 (−0.29 to 0.48) in 510 people, and −0.02 (−0.20 to 0.17) without the smallest. All three were paid for by the maker. The two in generalised anxiety enter with the numbers printed in the Cochrane review, read once and not extracted a second time like the other averages.
 
-- **Generalised anxiety, still troublesome on the usual medicine.** Neither trial was obtained; the figures come from their abstracts and a [Cochrane review](https://doi.org/10.1002/14651858.CD008120.pub2). [The small one](https://doi.org/10.4088/jcp.v66n1016) (40 people) found a gain on the Hamilton anxiety scale. [The large one](https://pubmed.ncbi.nlm.nih.gov/18007568/) (417 people, by the maker) found none on its main measure, the patients' own ratings (p = .265). Together, response was no more common (odds ratio 1.19, 0.62 to 2.31), and 10% v 5% stopped for side effects. The review's text calls the average gain of 1.56 points on the Hamilton scale significant, but its range, −4.90 to 1.77, includes zero.
+- **Generalised anxiety, still troublesome on the usual medicine.** Neither trial was obtained; the figures come from their abstracts and a [Cochrane review](https://doi.org/10.1002/14651858.CD008120.pub2). [The small one](https://doi.org/10.4088/jcp.v66n1016) (40 people) found a gain on the Hamilton anxiety scale. [The large one](https://pubmed.ncbi.nlm.nih.gov/18007568/) (417 people) found none on its main measure, the patients' own ratings (p = .265). Together, response was no more common (odds ratio 1.19, 0.62 to 2.31), and 10% v 5% stopped for side effects. The review's text calls the average gain of 1.56 points on the Hamilton scale significant, but its range, −4.90 to 1.77, includes zero.
 - **Bipolar disorder with panic or generalised anxiety:** [no better than placebo](https://doi.org/10.1016/j.jad.2008.10.005) in 102 people. [Anxiety halved in 30 of 50 v 33 of 53](https://doi.org/10.1016/j.eurpsy.2011.08.001).
 - **Panic:** scores fell [about as much as on paroxetine](https://doi.org/10.1186/1471-244X-9-25) in 56 people, but nearly half left and nobody got placebo. This does not show that it works.
 - **PTSD and OCD** are in the table above.
@@ -322,7 +321,7 @@ Every rating with its reasons is in `results/review/papers.csv`.
 
 - **The numbers in the averages were extracted twice,** the second time blind (177 comparisons, 149 papers). Averages agreed within 0.1 standard deviations in 148 of 157 and counts closely in 52 of 53. The larger gaps came from using end scores or change scores when the groups had started at different levels.
 - **Side effects:** 837 of 871 numbers agreed within 20%, and 822 within 5%. Most of the rest were other definitions, times or dose groups.
-- **Certainty:** two raters worked separately on 42 outcomes. They gave the same rating in 36 and were one step apart in 6.
+- **Certainty:** two raters worked separately on 43 outcomes. They gave the same rating in 37 and were one step apart in 6.
 - **Ratings:** 42 random papers were rated again blind. Validity agreed in 35, quality in 32 and "supported" in 32. The second reader was somewhat kinder.
 - **Criticism of other papers:** a sceptical reader rechecked 20 objections. None was overturned, but 6 were too strong and were reworded, moved to the milder list or left out.
 - **This report:** a separate reader checked it against the data and the papers and found 46 points to correct, among them three trials missing from the quality of life average. All are handled in this version.
@@ -330,7 +329,7 @@ Every rating with its reasons is in `results/review/papers.csv`.
 ## Limits
 
 - **One AI model did all of this.** The second readers were the same model, so a shared misreading would not show, and their agreement flatters the result. A person should check first the table of unusable claims, then the stroke and death figures, then the pooled trials.
-- **371 of the 2,230 papers wanted were not obtained,** among them the main reports of CATIE-AD (dementia, 2006), Katz 1999 (dementia), Tran 1997 (olanzapine) and the relapse trial of the monthly injection. Results of the others come from second reports of the same trials, but Tran 1997 (339 people) is missing from the averages against olanzapine. The two trials in generalised anxiety are known only from abstracts and a review. [A later report of it](https://doi.org/10.1016/S0006-3223(99)00049-9) says 27 of 94 responders relapsed on risperidone and 13 of 105 on olanzapine.
+- **371 of the 2,230 papers wanted were not obtained,** among them the main reports of CATIE-AD (dementia, 2006), Katz 1999 (dementia), Tran 1997 (olanzapine) and the relapse trial of the monthly injection. Results of the others come from second reports of the same trials, but Tran 1997 (339 people) is missing from the averages against olanzapine. [A later report of it](https://doi.org/10.1016/S0006-3223(99)00049-9) says 27 of 94 responders relapsed on risperidone and 13 of 105 on olanzapine. The two trials in generalised anxiety are known only from abstracts and a review.
 - The relapse figure in schizophrenia rests on one trial, known here only through a second report by the maker.
 - Most trials last 3 to 12 weeks, while people take the drug for years. What is known about the long term comes mostly from studies without a fair comparison.
 - "Big enough to notice" rests on bars that are mostly convention: 15 points for one person on the PANSS, 9 on the PTSD scale, about 5 on the mania scale.

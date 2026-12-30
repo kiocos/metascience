@@ -572,6 +572,25 @@ Scale: gain in SD, positive favours risperidone
 
 Relapse: Subotnik 2015 (first episode, 83 people) 2 of 40 v 14 of 43. CSP 555 (369 people with frequent admissions, any tablets): 72 of 187 v 81 of 182 admitted, no difference. A meta-analysis: relapse ratio 0.45 (0.05 to 3.82).
 
+## A28. Anxiety: symptoms
+
+Scale: gain in SD, positive favours risperidone
+
+| Test | trials | people | estimate (95%) | I2 | prediction interval |
+|---|---|---|---|---|---|
+| main | 3 | 510 | 0.10 (-0.29 to 0.48) | 58.25 | -4.15 to 4.35 |
+| without the most favourable trial (Brawman-Mintzer 2005) | 2 | 471 | -0.02 (-0.20 to 0.17) | 0.00 |  to  |
+
+Responders, each trial by its own definition: 40 v 40 per 100, risk ratio 1.00 (0.81 to 1.22), 3 trials, 559 people.
+
+| Trial | effect | SE | people | counts | in pool? | risk of bias: overall / missing / randomisation / selection | left early: risperidone; comparison | funding | note |
+|---|---|---|---|---|---|---|---|---|---|
+| Pandina 2007 | 0.02 | 0.10 | 369 | 79/211 v 77/206 | main | not rated /  /  /  | ?; ? | maker | generalised anxiety, added to the usual medicine; paper not obtained, numbers from the Cochrane review |
+| Brawman-Mintzer 2005 | 0.68 | 0.33 | 39 | 11/20 v 7/20 | main | not rated /  /  /  | ?; ? | maker | generalised anxiety, added to the usual medicine; paper not obtained, numbers from the Cochrane review |
+| Sheehan 2009 | -0.18 | 0.22 | 102 | 21/49 v 27/53 | main | high / high / some / some | 50%; 37% | maker | bipolar disorder with panic or generalised anxiety; risperidone alone |
+
+The two trials in generalised anxiety (Pandina 2007, Brawman-Mintzer 2005) were not obtained; the numbers and what follows come from their abstracts and the Cochrane review, which judged both at high risk for incomplete data and selective reporting and unclear for randomisation and blinding. Both 4 to 5 weeks, about 1.1 mg a day added to the usual medicine. Pandina: no difference on its main outcome, the patients' own ratings (p=.265). Brawman-Mintzer: better on the HAM-A (p=.034), response not significant. Difference on the HAM-A over both: 1.56 points (-1.77 to 4.90). Stopped for side effects: 10% v 5%. The third trial (Sheehan 2009, 8 weeks) is in bipolar disorder with panic or generalised anxiety, risperidone alone, entered from its count of responders; on the HAM-A 30 of 50 v 33 of 53 responded. No trial against placebo in panic disorder alone was found.
+
 ## B01. Quality of life or functioning, judged by patients or parents
 
 Positive favours risperidone. Ten trials, 2,061 people: 0.14 SD (-0.06 to 0.34), I2 58. Three in schizophrenia, all with injections and paid by their makers: 0.19, 0.18 and 0.39 (the last a trial of stopping), together 0.26 (-0.05 to 0.57). Depression 0.47, prodrome 0.46 (36 people), PTSD 0.03, OCD -0.49, anxiety -0.19, dementia -0.14 (only the 80 people still on the drug), brain injury -0.06 (12 people); none in mania. Without the stopping trial 0.10 (-0.11 to 0.31). Per trial: life_trials.csv. Clinician ratings: 8 trials, 1,562 people, 0.48 (0.35 to 0.61), other trials for the most part.

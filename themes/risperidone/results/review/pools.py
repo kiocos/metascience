@@ -18,6 +18,7 @@ null = lambda a, b: (0., 1/a + 1/b)
 P = '10.'; J = '10.1016--j.'
 litman = smd(0.99, 23, 53, -8.78, 23, 30); reg = lambda nct, name, mr, sr, nr, mp, sp, np_, note='': x(f'{name} ({nct})', smd(mp, sp, np_, mr, sr, nr), nr+np_, '', 'numbers from ClinicalTrials.gov' + ('; ' + note if note else ''), funding='rival maker', rob='not rated', md=mp-mr, vmd=sr**2/nr+sp**2/np_, outcome='PANSS total')
 se = lambda e, n: e*np.sqrt(n)
+gad = lambda name, mr, sr, nr, mp, sp, np_, counts: x(name, smd(mp, sp, np_, mr, sr, nr), nr+np_, '10.1002--14651858.cd008120.pub2', 'generalised anxiety, added to the usual medicine; paper not obtained, numbers from the Cochrane review', funding='maker', rob='not rated', counts=counts, md=mp-mr, vmd=sr**2/nr+sp**2/np_, outcome='HAM-A change')
 PBO = {
  'Schizophrenia, acute, adults': [t('10.1176--ajp.151.6.825#2', note='6 mg arm'), t('10.1097--00004714-199302000-00004#2', note='6 mg arm'), t('10.1007--s00213-008-1207-7#0'), t('10.1038--s41537-020-00127-y#0', note='monthly injection'), t('10.1111--appy.12354#0'), t('10.1176--appi.ajp.160.6.1125#0', note='injection; the placebo group had just stopped risperidone tablets'), t('10.1016--j.biopsych.2015.08.026#0'),
      x('Litman 2016', litman, 83, J+'schres.2016.02.001', 'printed SDs too small, 23 PANSS points used instead', md=9.77, vmd=23**2*(1/53+1/30), outcome='PANSS total'), t('10.1097--jcp.0000000000002152#0'), t('10.1097--jcp.0000000000000479#0', note='monthly injection'), t('10.1001--archpsyc.60.7.681#0', note='SD derived'), t(J+'schres.2006.03.027#0', note='2 weeks, before other medicines were allowed'), t('10.1097--jcp.0000000000001128#0'),
@@ -34,6 +35,8 @@ PBO = {
  'OCD, added to an antidepressant': [t('10.1001--archpsyc.57.8.794#0'), t('10.1017--s1461145703003730#0'), t(J+'euroneuro.2004.04.004#0'), t('10.1001--jamapsychiatry.2013.1932#0'), t('10.1097--01.jcp.0000144889.51072.03#0', status='extra', note='given from the start, not after a drug had failed')],
  'PTSD': [t('10.1001--jama.2011.1080#0'), t(J+'biopsych.2004.11.039#0'), t('10.1097--00004850-200301000-00001#1', note='PTSD scale, end scores'), x('Monnelly 2003', null(7, 8), 15, '10.1097--00004714-200304000-00012', 'only medians', 'silent'), x('Padala 2006', null(11, 9), 20, '10.1097--00004850-200609000-00005', 'no means; arm sizes assumed', 'silent')],
  'Depression, added to an antidepressant': [t('10.7326--0003-4819-147-9-200711060-00003#0'), t(J+'jpsychires.2008.05.003#1', 'r')],
+ # the two trials in generalised anxiety were never obtained: numbers from analyses 7.1 and 7.4 of the Cochrane review (change on the HAM-A)
+ 'Anxiety': [gad('Pandina 2007', -9.26, 7.82, 188, -9.12, 7.8, 181, '79/211 v 77/206'), gad('Brawman-Mintzer 2005', -9.8, 5.5, 19, -6.2, 4.9, 20, '11/20 v 7/20'), t(J+'jad.2008.10.005#0', 'r', note='bipolar disorder with panic or generalised anxiety; risperidone alone')],
  'Tourette and tics': [t('10.1097--00004714-200202000-00006#0'), t('10.1212--01.wnl.0000055434.39968.67#0')]}
 REL = {
  'Schizophrenia, relapse': [x('RISE 2023 (monthly or two-monthly injection)', logrr(36, 362, 53, 181), 543, '10.2147--ndt.s534730', 'counts from a secondary report by the maker', basis='events', funding='maker', rob='high', counts='36/362 v 53/181')],
@@ -79,10 +82,12 @@ add('placebo', k, 'only trials with a paper on our list', s[s.paper.ne('')]); ad
 a = D[D.pool.str.startswith('Haloperidol')]; add('other drug', 'Haloperidol, any dose', 'main', a); h = D[D.pool.eq('Autism, irritability and behaviour') & D.outcome.str.contains('ABC irrit')]; add('placebo', 'Autism, irritability and behaviour', 'ABC irritability points', h, 'points', ('md', 'vmd'))
 h = D[D.pool.eq('Mania, adults')]; add('placebo', 'Mania, adults', 'YMRS points', h, 'points', ('md', 'vmd')); add('placebo', 'Mania, adults', 'risperidone alone', h[~h.note.str.contains('added')])
 # responders v placebo (share with the response each trial named)
-RESP = {k: [z['key'] for z in L if z['key'] and z['status'] == 'main' and pd.notna(E.loc[z['key']].resp_ris)] for k, L in PBO.items()}
+RESP = {k: [z['key'] for z in L if z['key'] and z['status'] == 'main' and pd.notna(E.loc[z['key']].resp_ris)] for k, L in PBO.items() if k != 'Anxiety'}   # anxiety: further down, two of its trials have no row in efficacy.csv
 RESP['Schizophrenia, acute, adults'] += []; RESP['Autism, irritability and behaviour'] = ['10.1056--nejmoa013171#1', '10.1542--peds.2003-0264-f#0', '10.1007--s10803-012-1723-5#0', '10.1001--archpsyc.55.7.633#1']; RESP['Dementia, agitation and psychosis'] = ['10.4088--jcp.v64n0205#0', '10.1212--wnl.53.5.946#0', '10.1097--01.jgp.0000194643.63245.8c#0']
 RESP['Disruptive behaviour, children'] += [J+'jaac.2013.09.022#1']
 for k, L in RESP.items():
     if L: q = pd.DataFrame([t(z, 'e') for z in dict.fromkeys(L)]); e = E.loc[list(dict.fromkeys(L))]; add('responders', k, 'main', q, 'RR'); rows[-1].update(pct_ris=100*e.resp_ris.sum()/e.resp_n_ris.sum(), pct_pbo=100*e.resp_cmp.sum()/e.resp_n_cmp.sum()); q.insert(0, 'pool', k); q.insert(0, 'kind', 'responders'); D = pd.concat([D, q], ignore_index=True)
+q = D[D.kind.eq('placebo') & D.pool.eq('Anxiety')].copy(); c = q.counts.str.extract(r'(\d+)/(\d+) v (\d+)/(\d+)').astype(float); lr = [logrr(*z) for z in c.values]
+q = q.assign(kind='responders', basis='events', g=[z[0] for z in lr], v=[z[1] for z in lr], n=c[1] + c[3]); add('responders', 'Anxiety', 'main', q, 'RR'); s = c.sum(); rows[-1].update(pct_ris=100*s[0]/s[1], pct_pbo=100*s[2]/s[3]); D = pd.concat([D, q], ignore_index=True)
 Z = pd.DataFrame(rows); Z.round(4).to_csv(eff.H/'pooled.csv', index=False); D.round(4).to_csv(eff.H/'pool_trials.csv', index=False)
 if __name__ == '__main__': pd.set_option('display.width', 220, 'display.max_rows', 400, 'display.max_colwidth', 60); print(Z.drop(columns=['pred_lo', 'pred_hi']).round(2).fillna('').to_string(index=False))

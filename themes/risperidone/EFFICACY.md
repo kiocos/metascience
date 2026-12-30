@@ -22,6 +22,7 @@
 | OCD, added to an antidepressant | 0.43 (−0.30 to 1.15) | 4 (118) | −0.96 to 1.82 |  | 0.45 (−0.37 to 1.28)*, 2 trials | 0.22 (−0.22 to 0.66)*, 3 trials |
 | PTSD | 0.23 (0.01 to 0.45)* | 3 (331) |  | 0.21 (−0.04 to 0.46), 1 trial |  | 0.17 (−0.07 to 0.40)*, 2 trials |
 | Depression, added to an antidepressant | 0.50 (0.26 to 0.73)* | 2 (313) |  |  | 0.49 (0.00 to 0.97), 1 trial |  |
+| Anxiety | 0.10 (−0.29 to 0.48)* | 3 (510) |  |  |  | −0.02 (−0.20 to 0.17)*, 2 trials |
 | Tourette and tics | 0.80 (0.34 to 1.26)* | 2 (80) |  | 1.06 (0.34 to 1.78), 1 trial |  |  |
 
 The dementia line has 3 rows but 5 trials: one row is the maker's own pool of three. In scale points: acute schizophrenia 9.4 on the PANSS, mania 6.2 on the YMRS, autism 8.3 on the ABC irritability scale.
@@ -45,6 +46,7 @@ The dementia line has 3 rows but 5 trials: one row is the maker's own pool of th
 | PTSD | 8.73 (1.17 to 65.00) | 1 (65) | 27 v 3 |
 | Depression, added to an antidepressant | 1.48 (1.09 to 2.00)* | 2 (369) | 41 v 27 |
 | Tourette and tics | 3.94 (0.92 to 16.84)* | 2 (82) | 60 v 17 |
+| Anxiety | 1.00 (0.81 to 1.22)* | 3 (559) | 40 v 40 |
 
 ## Staying on it against stopping: relapses
 
@@ -209,6 +211,14 @@ Below 1 favours staying on risperidone. Only people who had improved on it, or w
 |---|---|---|---|---|---|---|
 | [Mahmoud 2007 (NCT00095134)](https://doi.org/10.7326/0003-4819-147-9-200711060-00003) | 0.50 | 218 | 49/141 v 33/133 | some | maker |  |
 | [Keitner 2009](https://doi.org/10.1016/j.jpsychires.2008.05.003) | 0.49 | 95 | 34/62 v 11/33 | some | public |  |
+
+**Anxiety**
+
+| Trial | Effect | People | Responders or relapses, risperidone v other | Risk of bias | Paid by | Note |
+|---|---|---|---|---|---|---|
+| [Pandina 2007](https://doi.org/10.1002/14651858.cd008120.pub2) | 0.02 | 369 | 79/211 v 77/206 | not rated | maker | generalised anxiety, added to the usual medicine; paper not obtained, numbers from the Cochrane review |
+| [Brawman-Mintzer 2005](https://doi.org/10.1002/14651858.cd008120.pub2) | 0.68 | 39 | 11/20 v 7/20 | not rated | maker | generalised anxiety, added to the usual medicine; paper not obtained, numbers from the Cochrane review |
+| [Sheehan 2009](https://doi.org/10.1016/j.jad.2008.10.005) | −0.18 | 102 | 21/49 v 27/53 | high | maker | bipolar disorder with panic or generalised anxiety; risperidone alone |
 
 **Tourette and tics**
 
