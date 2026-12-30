@@ -1,0 +1,96 @@
+[
+ {
+  "paper": "10.1016--s1474-4422(15)00296-3",
+  "comparisons": [
+   {
+    "comparator": "levetiracetam (add-on)",
+    "outcome": "cessation of convulsions within 15 min of first injection",
+    "weeks": "acute (15 min outcome)",
+    "background": "clonazepam 1 mg IV in both arms (second 1 mg if needed at 5 min)"
+   }
+  ],
+  "harm_terms": [
+   "any side effect",
+   "serious side effect"
+  ]
+ },
+ {
+  "paper": "10.3805--jjes.15.110",
+  "comparisons": [
+   {
+    "comparator": "clobazam",
+    "outcome": "at least 50% reduction in seizure frequency at 12 weeks or at withdrawal",
+    "weeks": "12",
+    "background": "up to three other antiepileptic drugs, unchanged throughout"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "any side effect",
+   "somnolence",
+   "dizziness",
+   "ataxia or unsteadiness"
+  ]
+ },
+ {
+  "paper": "10.1097--yic.0b013e32833205a4",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "endpoint HDRS-17, patients with anxious depression (HDRS anxiety-somatisation factor 7 or more)",
+    "weeks": "3",
+    "background": "open-label fluoxetine 20 mg/day in both arms"
+   },
+   {
+    "comparator": "placebo",
+    "outcome": "endpoint HDRS-17, patients without anxious depression",
+    "weeks": "3",
+    "background": "open-label fluoxetine 20 mg/day in both arms"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1016--j.jpsychires.2004.01.004",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "Anxiety Sensitivity Index",
+    "weeks": 12,
+    "background": "paroxetine in both arms"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.17511--ijmrr.2016.i08.09",
+  "comparisons": [
+   {
+    "comparator": "midazolam",
+    "outcome": "Hamilton Anxiety Rating Scale 45 minutes after premedication",
+    "weeks": "single dose",
+    "background": "none"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1111--j.1526-4610.1979.hed1906333.x",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "headache days per 4 weeks",
+    "weeks": 4,
+    "background": "usual attack medicine allowed"
+   },
+   {
+    "comparator": "placebo",
+    "outcome": "headache days per 4 weeks",
+    "weeks": 4,
+    "background": "usual attack medicine allowed"
+   }
+  ],
+  "harm_terms": []
+ }
+]

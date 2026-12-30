@@ -1,0 +1,321 @@
+[
+  {
+    "paper": "10.1136--jmg-2024-109951",
+    "rating": {
+      "supported": "yes",
+      "why_supported": "In 15 completers, parent CGI-I improvement was 7/15 vs 2/15 on placebo (Fisher p=0.11, not printed), but 6/15 worsened on clonazepam vs 0/15 on placebo, ABC parent hyperactivity was worse (14.3 vs 7.9, p=0.05), and side effects were common (12/16 with any event); the N-of-1 follow-up confirmed only a sleep effect. The conclusion of no additional therapeutic value is borne out.",
+      "validity": "usable with limits",
+      "why_validity": "Registered double-blind placebo-controlled crossover with 1/16 withdrawn and objective PK, but tiny n=16, no primary endpoint, many outcomes and subjective parent-rated CGI-I with no p printed for it.",
+      "funding": "public or charity",
+      "design": "rct placebo",
+      "tool": {
+        "tool": "RoB2",
+        "randomisation": "some",
+        "deviations": "low",
+        "missing": "low",
+        "measurement": "low",
+        "selection": "low",
+        "overall": "some concerns"
+      },
+      "main_problem": "too small; no primary endpoint; subjective parent ratings; hyperactivity worsened",
+      "primary_result": "none named",
+      "prior_benzodiazepine": "not stated",
+      "weeks": 3.1
+    },
+    "comparisons": [
+      {
+        "comparator": "placebo",
+        "outcome_used": "CGI-I improvement (parent interview) at day 22",
+        "same_as_task": true,
+        "better": "higher",
+        "kind": "endpoint",
+        "mean_clz": null,
+        "sd_clz": null,
+        "n_clz": 15,
+        "mean_cmp": null,
+        "sd_cmp": null,
+        "n_cmp": 15,
+        "sd_source": "none",
+        "resp_clz": 7,
+        "resp_n_clz": 15,
+        "resp_cmp": 2,
+        "resp_n_cmp": 15,
+        "resp_def": "parent-rated CGI-I improvement at day 22 (vs no change or worsening); completers",
+        "p_printed": null,
+        "quote": "Out of 15 patients who received a placebo treatment, for 13 patients (87%) parents reported no change, for 2 patients (13%) parents reported improvement... Out of 15 patients who completed clonazepam treatment, 2 patients (13%) reported no change, 7 patients (47%) reported an improvement, and 6 patients (40%) reported worsening in the clonazepam treatment period compared to Day 1 pre-dose. (p10)",
+        "note": "Crossover: 16 randomised, 15 completed both periods; 1 withdrew on day 4 of clonazepam with a paradoxical reaction. Denominators here are the 15 completers; the abstract uses 16 (7 (44%) improved, 2 (13%) placebo, 7 (44%) deteriorated). No p printed for CGI-I; Fisher p from counts 7/15 vs 2/15 is 0.11. 6/15 worsened on clonazepam vs 0/15 placebo. 22-day periods."
+      },
+      {
+        "comparator": "placebo",
+        "outcome_used": "ABC hyperactivity (parent, least squares mean)",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "endpoint",
+        "mean_clz": 14.3,
+        "sd_clz": null,
+        "n_clz": 15,
+        "mean_cmp": 7.9,
+        "sd_cmp": null,
+        "n_cmp": 15,
+        "sd_source": "none",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": null,
+        "p_printed": 0.05,
+        "quote": "ABC / parents ... 4: Hyperactivity / 0,05 / 7,9 / 14,3 (Table 2, p11); 'parental ABC indicated a significant increase in hyperactivity score during the clonazepam compared to the placebo treatment period after adjusting for baseline measures' (p10)",
+        "note": "Least-squares means adjusted for baseline; no SD or SE printed; higher is worse, so clonazepam worse. p=0.05 borderline. Crossover, n=15 each (completers)."
+      }
+    ],
+    "harms": [
+      {
+        "term": "any side effect",
+        "comparator": "placebo",
+        "ev_clz": 12,
+        "n_clz": 16,
+        "ev_cmp": 7,
+        "n_cmp": 15
+      },
+      {
+        "term": "somnolence",
+        "comparator": "placebo",
+        "ev_clz": 1,
+        "n_clz": 16,
+        "ev_cmp": 0,
+        "n_cmp": 15
+      },
+      {
+        "term": "fatigue",
+        "comparator": "placebo",
+        "ev_clz": 8,
+        "n_clz": 16,
+        "ev_cmp": 2,
+        "n_cmp": 15
+      },
+      {
+        "term": "ataxia or unsteadiness",
+        "comparator": "placebo",
+        "ev_clz": 2,
+        "n_clz": 16,
+        "ev_cmp": 0,
+        "n_cmp": 15
+      }
+    ]
+  },
+  {
+    "paper": "10.1177--070674370304800604",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "Response (>=50% HARS fall at 4 weeks) was 5/10 on clonazepam vs 7/17 on placebo (Fisher p=0.71), with no efficacy comparison or p printed; the only clear drug effect was a fall in all HRV measures (all p<0.05, Table 1). The conclusion that clonazepam is effective in panic disorder is not demonstrated by this trial.",
+      "validity": "usable with limits",
+      "why_validity": "Randomised double-blind 4-week trial with 27 analysed, but small (10 clonazepam, 17 placebo), responder cutoff arbitrary, no HARS means or p printed, and analyses are subgroup/correlational.",
+      "funding": "public or charity",
+      "design": "rct placebo",
+      "tool": {
+        "tool": "RoB2",
+        "randomisation": "some",
+        "deviations": "low",
+        "missing": "low",
+        "measurement": "low",
+        "selection": "some",
+        "overall": "some concerns"
+      },
+      "main_problem": "too small; response comparison not printed; conclusion of efficacy overstates a null comparison",
+      "primary_result": "not significant",
+      "prior_benzodiazepine": "washed out",
+      "weeks": 4
+    },
+    "comparisons": [
+      {
+        "comparator": "placebo",
+        "outcome_used": "HAM-A at least 50% lower",
+        "same_as_task": true,
+        "better": "higher",
+        "kind": "endpoint",
+        "mean_clz": null,
+        "sd_clz": null,
+        "n_clz": 10,
+        "mean_cmp": null,
+        "sd_cmp": null,
+        "n_cmp": 17,
+        "sd_source": "none",
+        "resp_clz": 5,
+        "resp_n_clz": 10,
+        "resp_cmp": 7,
+        "resp_n_cmp": 17,
+        "resp_def": "at least 50% decrease in HARS (HAM-A) score from baseline (end of 1-week placebo washout) to study completion at 4 weeks",
+        "p_printed": null,
+        "quote": "There were 12 responders (7 on placebo and 5 on clonazepam) and 15 nonresponders (10 on placebo and 5 on clonazepam). (p383)",
+        "note": "28 met entry criteria; 1 lacked a HARS score, leaving 27 analysed. Arm sizes inferred from responder+nonresponder counts (10 clonazepam, 17 placebo). No p printed for response; Fisher p from counts = 0.71. Responders = 50% fall in HARS, authors call the definition arbitrary. HARS = HAM-A. No mean/SD printed for HARS."
+      }
+    ],
+    "harms": []
+  },
+  {
+    "paper": "10.1345--aph.1e043",
+    "rating": {
+      "supported": "yes",
+      "why_supported": "In 6 completers no diary measure differed significantly: intensity of difficulty falling/staying asleep 1.74 vs 2.06 (0-4), sleep quantity 5.00 vs 4.61 h, quality 5.78 vs 6.35; nightmares unchanged; only 1 patient chose to continue. The conclusion of little or no benefit is supported, with the authors acknowledging power <0.25.",
+      "validity": "usable with limits",
+      "why_validity": "Single-blind (patient-only) placebo-controlled crossover with complete sleep diaries, but only 6 male veterans and power <0.25, so imprecise and not definitive.",
+      "funding": "public or charity",
+      "design": "rct placebo",
+      "tool": {
+        "tool": "RoB2",
+        "randomisation": "some",
+        "deviations": "low",
+        "missing": "low",
+        "measurement": "low",
+        "selection": "some",
+        "overall": "some concerns"
+      },
+      "main_problem": "very small (n=6); underpowered; single-blind; no p values printed",
+      "primary_result": "not significant",
+      "prior_benzodiazepine": "excluded",
+      "weeks": 2
+    },
+    "comparisons": [
+      {
+        "comparator": "placebo",
+        "outcome_used": "intensity of difficulty falling or staying asleep, sleep diary 0-4 scale, mean per night over the two-week period (adapted from item 4 of the Clinician-Administered PTSD Scale)",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "endpoint",
+        "mean_clz": 1.74,
+        "sd_clz": 0.85,
+        "n_clz": 6,
+        "mean_cmp": 2.06,
+        "sd_cmp": 0.30,
+        "n_cmp": 6,
+        "sd_source": "printed",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": null,
+        "p_printed": null,
+        "quote": "Intensity of difficulty falling/staying asleepb (per night): Clonazepam 1.74 ± 0.85 (median 1.92); Placebo 2.06 ± 0.30 (median 2.03); 'There were no statistically significant differences between clonazepam and placebo for any measure.' (Table 1, p1397)",
+        "note": "Crossover, paired t-tests, all 6 patients in each arm; each arm 2 weeks (1 mg/night week 1, 2 mg/night week 2) with 1-week washout. SDs printed; no p printed (unpaired t from printed means/SDs p~0.40; paired test cannot be reconstructed from marginals). Lower is better (0-4 scale). Discontinuation insomnia in placebo period possible (authors note)."
+      }
+    ],
+    "harms": [
+      {
+        "term": "left for any reason",
+        "comparator": "placebo",
+        "ev_clz": 0,
+        "n_clz": 6,
+        "ev_cmp": 0,
+        "n_cmp": 6
+      },
+      {
+        "term": "somnolence",
+        "comparator": "placebo",
+        "ev_clz": 2,
+        "n_clz": 6,
+        "ev_cmp": 2,
+        "n_cmp": 6
+      },
+      {
+        "term": "dizziness",
+        "comparator": "placebo",
+        "ev_clz": 1,
+        "n_clz": 6,
+        "ev_cmp": 1,
+        "n_cmp": 6
+      }
+    ]
+  },
+  {
+    "paper": "10.3329--iahsmj.v5i2.66823",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "Arm pain on injection was 3/30 (10%) with clonazepam vs 30/30 (100%) with diazepam (p<0.001), supporting clonazepam tolerability; but the claim of comparable sedation rests on p-values that do not match the printed means and SDs (onset 1.81±0.51 vs 1.39±0.41 min, printed p=0.759, computed p~0.001; arousal 38.3±6.37 vs 45.3±5.32 min, printed p=0.652, computed p<0.0001), and the trial was open.",
+      "validity": "not reliable",
+      "why_validity": "Unblinded single-centre trial with several p-values inconsistent with the printed means/SDs, no allocation details, no placebo and subjective satisfaction ratings.",
+      "funding": "not stated",
+      "design": "rct active",
+      "tool": {
+        "tool": "RoB2",
+        "randomisation": "some",
+        "deviations": "some",
+        "missing": "low",
+        "measurement": "high",
+        "selection": "some",
+        "overall": "high"
+      },
+      "main_problem": "printed p-values contradict printed means/SDs; open unblinded; no placebo",
+      "primary_result": "not significant",
+      "prior_benzodiazepine": "not stated",
+      "weeks": 0
+    },
+    "comparisons": [],
+    "harms": []
+  },
+  {
+    "paper": "10.22037--ijcn.v3i3.1462",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "Myoclonic jerks were fully controlled in 15/15 on clonazepam and 16/16 on valproate, and 11/15 (73.4%) vs 14/16 (87.5%) were free of generalised seizures (p=0.394), so substitution is plausible; but the comparison was not randomised (15 study patients 'randomly selected', 16 other patients on valproate served as controls), 4 clonazepam failures were switched to valproate, and dose/follow-up duration are not stated.",
+      "validity": "not reliable",
+      "why_validity": "Non-randomised single-clinic comparison with unadjusted confounding, small groups, variable unspecified follow-up and treatment switching.",
+      "funding": "not stated",
+      "design": "cohort",
+      "tool": {
+        "tool": "ROBINS-I",
+        "overall": "serious"
+      },
+      "main_problem": "not randomised; tiny; confounding; duration not stated",
+      "primary_result": "not significant",
+      "prior_benzodiazepine": "not stated",
+      "weeks": "not stated"
+    },
+    "comparisons": [
+      {
+        "comparator": "valproate",
+        "outcome_used": "free of generalised seizures (no breakthrough generalised seizure)",
+        "same_as_task": true,
+        "better": "higher",
+        "kind": "endpoint",
+        "mean_clz": null,
+        "sd_clz": null,
+        "n_clz": 15,
+        "mean_cmp": null,
+        "sd_cmp": null,
+        "n_cmp": 16,
+        "sd_source": "none",
+        "resp_clz": 11,
+        "resp_n_clz": 15,
+        "resp_cmp": 14,
+        "resp_n_cmp": 16,
+        "resp_def": "no breakthrough generalised seizure during follow-up (full remission)",
+        "p_printed": 0.394,
+        "quote": "No Generalized Seizures 14 (87.5%) control vs 11 (73.4%) study group; Generalized Seizures 2 (12.5%) vs 4 (26.6%); P = 0.394 (Table 1, p15); 'Statistically, there were no significances between the two groups in control of generalized seizures (P-value = 0.394)' (p3)",
+        "note": "NOT a randomised comparison: 15 study-group patients were 'randomly selected' to clonazepam and 16 other patients already on sodium valproate served as controls; 4 clonazepam patients with breakthrough seizures were switched to valproate. Both groups advised to avoid sleep deprivation. Fisher p from counts matches printed 0.394. Duration and weeks of treatment not stated; follow-up variable (Jan 2003-Apr 2008)."
+      },
+      {
+        "comparator": "valproate",
+        "outcome_used": "myoclonic jerks fully controlled",
+        "same_as_task": true,
+        "better": "higher",
+        "kind": "endpoint",
+        "mean_clz": null,
+        "sd_clz": null,
+        "n_clz": 15,
+        "mean_cmp": null,
+        "sd_cmp": null,
+        "n_cmp": 16,
+        "sd_source": "none",
+        "resp_clz": 15,
+        "resp_n_clz": 15,
+        "resp_cmp": 16,
+        "resp_n_cmp": 16,
+        "resp_def": "myoclonic jerks fully controlled on treatment",
+        "p_printed": null,
+        "quote": "'all patients in the clonazepam group, (100 %) had full control of their myoclonic jerks' (p1); 'In both groups myoclonic jerks were fully controlled with either clonazepam or valproate.' (p2)",
+        "note": "NOT randomised (controls were separate valproate patients); no p printed for this outcome; 15/15 vs 16/16."
+      }
+    ],
+    "harms": []
+  }
+]

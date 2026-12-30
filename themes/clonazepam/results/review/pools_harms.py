@@ -1,4 +1,4 @@
-"""pools_harms.py: exploratory random-effects pooling of harms counts (placebo-controlled rows), risk ratios."""
+"""pools_harms.py (PRELIMINARY, superseded by harms_pool.py, which also excludes crossover and non-randomised rows): exploratory pooling of harms.csv."""
 import pathlib, sys, numpy as np, pandas as pd
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3]/'fluoxetine/results/efficacy'))
 from pool import meta, logrr

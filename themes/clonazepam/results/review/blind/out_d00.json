@@ -1,0 +1,412 @@
+[
+  {
+    "paper": "10.1038--s41398-026-03836-7",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "PAS fell slightly in both arms (time p<0.001) with no between-group difference (p=0.287), but no placebo, n=49, and not powered for non-inferiority; baseline PAS differed between groups.",
+      "validity": "usable with limits",
+      "why_validity": "Single-centre randomised trial with web-based concealed allocation and blinded assessors, but small, active-only, a preprint, and baseline age/PAS imbalance.",
+      "funding": "public or charity",
+      "design": "rct active",
+      "tool": "RoB2",
+      "randomisation": "low",
+      "deviations": "low",
+      "missing": "low",
+      "measurement": "low",
+      "selection": "some",
+      "overall": "some",
+      "why": {
+        "randomisation": "independent researcher generated sequence; password-protected web system assigned treatment",
+        "deviations": "patients and outcome clinicians blinded; 7-day treatment",
+        "missing": "all 49 randomised patients appear in results (26 clonazepam, 23 minocycline)",
+        "measurement": "PAS administered by trained psychiatrists blinded to allocation",
+        "selection": "no registry/protocol identified; multiple primary outcomes; preprint"
+      },
+      "main_problem": "Active-only small trial not powered for non-inferiority; PAS baseline imbalance; preprint.",
+      "primary_result": "none named",
+      "prior_benzodiazepine": "excluded",
+      "weeks": 1
+    },
+    "comparisons": [
+      {
+        "comparator": "minocycline",
+        "outcome_used": "Panic and Agoraphobia Scale severity, baseline to day 7",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "change",
+        "mean_clz": -1.3,
+        "sd_clz": null,
+        "n_clz": 26,
+        "mean_cmp": -1.7,
+        "sd_cmp": null,
+        "n_cmp": 23,
+        "sd_source": "none",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": "",
+        "p_printed": "0.287",
+        "quote": "There was no statistical difference between the groups regarding drug therapy F (1, 47= 1.159; p= 0.287) (p19); PAS (U= 112.5; p=0.000), (U= 132.0; p=0.001) (p19); Fig 9 bars (p44)",
+        "note": "Change means read from Fig 9 bar heights (after minus before; no printed means or SD); read from figure. Crossover? no, parallel active comparator. Both groups improved, but baseline and post PAS differed between groups in Fig 9; not powered for equivalence."
+      }
+    ],
+    "harms": []
+  },
+  {
+    "paper": "10.1016--j.eurpsy.2008.05.004",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "CGI-I at week 12 was 1.9 with PGT+clonazepam vs 2.5 with clonazepam alone (interaction p=0.033), but LSAS and WHOQOL showed no difference and this was a small single-blind pilot.",
+      "validity": "usable with limits",
+      "why_validity": "Single-centre pilot with blinded CGI rater and mixed-model ITT, but both arms on clonazepam, single-blind, and small.",
+      "funding": "public or charity",
+      "design": "rct add-on",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "some",
+      "missing": "some",
+      "measurement": "low",
+      "selection": "some",
+      "overall": "some",
+      "why": {
+        "randomisation": "random number list by independent statistician, stratified; concealment not described",
+        "deviations": "outcome assessor blind, but patients and therapist unblinded to PGT",
+        "missing": "completed 28/29 vs 24/28; 4 vs 1 left",
+        "measurement": "blind independent evaluator administered CGI-I",
+        "selection": "no registry or protocol dated before results"
+      },
+      "main_problem": "Small pilot; both arms on clonazepam so only tests adding PGT; CGI-I positive but self-rated LSAS null; 4 vs 1 dropouts.",
+      "primary_result": "significant against clonazepam",
+      "prior_benzodiazepine": "excluded",
+      "weeks": 12
+    },
+    "comparisons": [
+      {
+        "comparator": "clonazepam plus psychodynamic group therapy",
+        "outcome_used": "CGI-Improvement",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "endpoint",
+        "mean_clz": 2.5,
+        "sd_clz": 1.3,
+        "n_clz": 28,
+        "mean_cmp": 1.9,
+        "sd_cmp": 0.7,
+        "n_cmp": 29,
+        "sd_source": "printed",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": "",
+        "p_printed": "0.033",
+        "quote": "Week 12 ... CNZ 2.5 ± 1.3 ... CNZ + PGT 1.9 ± 0.7 ... Time / Treatment / Time × Treatment ... <0.001 / 0.389 / 0.033 (Table 2, p6); PGT plus clonazepam presented significantly greater improvement (P = 0.033) (p1)",
+        "note": "Both arms on clonazepam: this tests adding PGT, not clonazepam vs control. Table 2 values are week-12 scores, primary outcome described as mean change from baseline. ITT n=28 vs 29."
+      }
+    ],
+    "harms": [
+      {
+        "term": "left for any reason",
+        "comparator": "clonazepam plus psychodynamic group therapy",
+        "ev_clz": 4,
+        "n_clz": 28,
+        "ev_cmp": 1,
+        "n_cmp": 29
+      },
+      {
+        "term": "left because of side effects",
+        "comparator": "clonazepam plus psychodynamic group therapy",
+        "ev_clz": 3,
+        "n_clz": 28,
+        "ev_cmp": 0,
+        "n_cmp": 29
+      },
+      {
+        "term": "any side effect",
+        "comparator": "clonazepam plus psychodynamic group therapy",
+        "ev_clz": 23,
+        "n_clz": 28,
+        "ev_cmp": 28,
+        "n_cmp": 29
+      }
+    ]
+  },
+  {
+    "paper": "10.1136--jnnp-2012-302273",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "Clonazepam median matched loudness fell from 5 to 1 dB SL (p<0.001) and 73.7% improved vs 21.1% with ginkgo, but the trial was open-label, 38/65 completed, and carryover was acknowledged.",
+      "validity": "not reliable",
+      "why_validity": "Open-label crossover with 42% dropout, no placebo, acknowledged clonazepam carryover, and no between-drug p value.",
+      "funding": "public or charity",
+      "design": "rct active",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "high",
+      "missing": "high",
+      "measurement": "some",
+      "selection": "some",
+      "overall": "high",
+      "why": {
+        "randomisation": "digital random number generator; allocation concealment not described",
+        "deviations": "open-label; dose adjusted until satisfactory response; completers analysed",
+        "missing": "27/65 dropped out during or after first part; 38 analysed",
+        "measurement": "open-label subjective VAS and matching; no blinded assessor",
+        "selection": "no registry/protocol; many outcomes and sequence subgroups"
+      },
+      "main_problem": "Open-label crossover, 27/65 dropped out, no placebo, carryover, no direct between-drug test.",
+      "primary_result": "significant for clonazepam",
+      "prior_benzodiazepine": "excluded",
+      "weeks": 3
+    },
+    "comparisons": [
+      {
+        "comparator": "ginkgo biloba",
+        "outcome_used": "matched tinnitus loudness (dB sensation level)",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "endpoint",
+        "mean_clz": null,
+        "sd_clz": null,
+        "n_clz": 38,
+        "mean_cmp": null,
+        "sd_cmp": null,
+        "n_cmp": 38,
+        "sd_source": "none",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": "",
+        "p_printed": "p<0.001 for clonazepam pre-post; no between-drug p printed",
+        "quote": "the median decreased from 5 to 1 dB SL for matching of tinnitus loudness (p<0.001; figure 4A) (p3); 73.7% improvement for dB SL loudness ... 21.1% for Ginkgo biloba (Table 2, p6)",
+        "note": "Only medians/IQRs printed, no means/SD. Paired crossover: all 38 completers received both drugs (19 each sequence); do not treat arms as independent. Open-label; carryover after clonazepam."
+      }
+    ],
+    "harms": []
+  },
+  {
+    "paper": "10.1111--j.1600-0404.1984.tb07826.x",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "Double-blind crossover n=6: sleep 22.8 vs 17.5 and dysaesthesia 13.3 vs 18.0, both P<0.05; tiny, only one week, and leg jerking unchanged.",
+      "validity": "usable with limits",
+      "why_validity": "Small double-blind crossover with paired analysis, but n=6, one week, short 3-day washout and subjective diaries.",
+      "funding": "not stated",
+      "design": "rct placebo",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "low",
+      "missing": "low",
+      "measurement": "some",
+      "selection": "some",
+      "overall": "some",
+      "why": {
+        "randomisation": "randomised double-blind crossover; sequence generation and concealment not described",
+        "deviations": "double-blind; all 6 contributed paired data",
+        "missing": "all 6 patients analysed for all treatments",
+        "measurement": "subjective 4-point daily diary; sedation could reveal clonazepam",
+        "selection": "no registry or protocol; no primary outcome specified"
+      },
+      "main_problem": "Very small n=6, one week only, subjective diaries, short washout; leg jerking unchanged.",
+      "primary_result": "significant for clonazepam",
+      "prior_benzodiazepine": "not stated",
+      "weeks": 1
+    },
+    "comparisons": [
+      {
+        "comparator": "placebo",
+        "outcome_used": "self-rated leg dysaesthesia, weekly score (daily 4-point scale summed over 7 days)",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "endpoint",
+        "mean_clz": 13.33,
+        "sd_clz": 7.31,
+        "n_clz": 6,
+        "mean_cmp": 18.0,
+        "sd_cmp": 7.13,
+        "n_cmp": 6,
+        "sd_source": "printed",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": "",
+        "p_printed": "P < 0.05 (t = 2.91)",
+        "quote": "Table 1 ... Leg dysaesthesia ... PLA / CNZ ... 11/8, 8/7, 24/18, 19/10, 26/26, 20/11 ... CNZ vs PLA: t = 2.91 P < 0.05 (p2)",
+        "note": "Paired crossover: each patient received both clonazepam and placebo; arm means/SDs computed from individual weekly scores printed in Table 1; paired t of differences = 2.91, matches printed. Do not pool as independent groups."
+      },
+      {
+        "comparator": "placebo",
+        "outcome_used": "self-rated quality of sleep, weekly score",
+        "same_as_task": true,
+        "better": "higher",
+        "kind": "endpoint",
+        "mean_clz": 22.83,
+        "sd_clz": 7.17,
+        "n_clz": 6,
+        "mean_cmp": 17.5,
+        "sd_cmp": 5.68,
+        "n_cmp": 6,
+        "sd_source": "printed",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": "",
+        "p_printed": "P < 0.05 (t = 3.24)",
+        "quote": "Table 1 ... Quality of sleep ... PLA / CNZ ... 23/26, 24/28, 13/22, 20/28, 10/9, 15/24 ... CNZ vs PLA: t = 3.24 P < 0.05 (p2)",
+        "note": "Paired crossover: each patient received both; means/SDs computed from individual weekly scores printed in Table 1; paired t of differences = 3.24, matches printed. Do not pool as independent groups."
+      }
+    ],
+    "harms": []
+  },
+  {
+    "paper": "10.1002--lary.22490",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "Pain fell more over sessions with clonazepam (interaction F=3.11, p=.011), but final pain scores were identical 4.5 vs 4.5 and baseline pain was higher in the clonazepam arm.",
+      "validity": "usable with limits",
+      "why_validity": "Double-blind randomised with concealed allocation, but n=20, baseline pain imbalance and equal final pain scores.",
+      "funding": "none",
+      "design": "rct placebo",
+      "tool": "RoB2",
+      "randomisation": "low",
+      "deviations": "low",
+      "missing": "low",
+      "measurement": "some",
+      "selection": "some",
+      "overall": "some",
+      "why": {
+        "randomisation": "independent RANDLIST allocation, sealed coded bottles, enrollment numbers",
+        "deviations": "double-blind; all 10 per arm through session 5",
+        "missing": "all 10 per arm analysed at session 5",
+        "measurement": "subjective 0-10 pain rating; sedation could unblind",
+        "selection": "no registry/protocol; baseline pain imbalance; multiple outcomes"
+      },
+      "main_problem": "Small n=20; baseline pain 7.4 vs 6.0; equal endpoint 4.5; interaction only; no direct endpoint group test.",
+      "primary_result": "significant for clonazepam",
+      "prior_benzodiazepine": "not stated",
+      "weeks": 9
+    },
+    "comparisons": [
+      {
+        "comparator": "placebo",
+        "outcome_used": "0-10 burning pain",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "endpoint",
+        "mean_clz": 4.5,
+        "sd_clz": 2.4,
+        "n_clz": 10,
+        "mean_cmp": 4.5,
+        "sd_cmp": 1.8,
+        "n_cmp": 10,
+        "sd_source": "printed",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": "",
+        "p_printed": "0.011",
+        "quote": "Pain, U* ... Session 5 ... Placebo 4.5 ± 1.8 ... Clonazepam 4.5 ± 2.4 (Table II, p4); pain ratings changed significantly over sessions (F [4,72] = 16.8; P < .001); these changes were much more pronounced in patients receiving clonazepam compared to placebo (F [4,72] = 3.11; P = .011) (p3)",
+        "note": "Endpoint means equal at 4.5; p=.011 is time × group interaction, no direct endpoint between-group test. Baseline pain 7.4±2.4 vs 6.0±2.2 (p=.19), so greater change partly reflects higher baseline."
+      }
+    ],
+    "harms": []
+  },
+  {
+    "paper": "10.1001--archneur.1987.00520210023013",
+    "rating": {
+      "supported": "yes",
+      "why_supported": "In 10 patients, clonazepam did not significantly reduce resting/postural tremor clinical score (resting 1.8 vs baseline 2.3), while propranolol did (1.2); 8/10 had unacceptable drowsiness.",
+      "validity": "usable with limits",
+      "why_validity": "Small double-blind crossover, random order but allocation details not described; dose capped by sedation.",
+      "funding": "not stated",
+      "design": "rct active",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "some",
+      "missing": "low",
+      "measurement": "some",
+      "selection": "some",
+      "overall": "some",
+      "why": {
+        "randomisation": "random order and double-blind; sequence generation and concealment not described",
+        "deviations": "double-blind but sedation and dose titration may unblind",
+        "missing": "all 10 patients contributed data",
+        "measurement": "clinical score 0-3; sedation may break blinding",
+        "selection": "no registry/protocol; multiple outcomes and comparisons"
+      },
+      "main_problem": "n=10 crossover, no placebo; multiple comparisons; dose limited by sedation (mean 2.8 mg/d).",
+      "primary_result": "not significant",
+      "prior_benzodiazepine": "not stated",
+      "weeks": "about 4-8 weeks per arm"
+    },
+    "comparisons": [
+      {
+        "comparator": "propranolol",
+        "outcome_used": "resting tremor clinical score (0-3) at end of treatment",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "endpoint",
+        "mean_clz": 1.8,
+        "sd_clz": null,
+        "n_clz": 10,
+        "mean_cmp": 1.2,
+        "sd_cmp": null,
+        "n_cmp": 10,
+        "sd_source": "none",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": "",
+        "p_printed": "not stated directly; text says P < .05 for propranolol vs baseline, not clonazepam",
+        "quote": "The mean clinical score for resting and postural tremor was significantly decreased (P < .05) by long-acting propranolol, but not by primidone or clonazepam (Fig 1) (p2); Fig 1 resting bars (p2)",
+        "note": "Means read from Fig 1 bar heights; read from figure. Paired crossover, all 10 exposed to each drug; error bars undefined (SD unknown); no direct clonazepam vs propranolol p printed."
+      },
+      {
+        "comparator": "primidone",
+        "outcome_used": "resting tremor clinical score (0-3) at end of treatment",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "endpoint",
+        "mean_clz": 1.8,
+        "sd_clz": null,
+        "n_clz": 10,
+        "mean_cmp": 2.0,
+        "sd_cmp": null,
+        "n_cmp": 10,
+        "sd_source": "none",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": "",
+        "p_printed": "not stated directly; text says neither primidone nor clonazepam significantly decreased score",
+        "quote": "The mean clinical score for resting and postural tremor was significantly decreased (P < .05) by long-acting propranolol, but not by primidone or clonazepam (Fig 1) (p2); Fig 1 resting bars (p2)",
+        "note": "Means read from Fig 1 bar heights; read from figure. Paired crossover, all 10 exposed to each drug; error bars undefined (SD unknown); no direct clonazepam vs primidone p printed."
+      }
+    ],
+    "harms": [
+      {
+        "term": "somnolence",
+        "comparator": "propranolol",
+        "ev_clz": 8,
+        "n_clz": 10,
+        "ev_cmp": 0,
+        "n_cmp": 10
+      },
+      {
+        "term": "somnolence",
+        "comparator": "primidone",
+        "ev_clz": 8,
+        "n_clz": 10,
+        "ev_cmp": 0,
+        "n_cmp": 10
+      }
+    ]
+  }
+]

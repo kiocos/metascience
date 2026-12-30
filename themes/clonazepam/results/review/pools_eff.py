@@ -1,4 +1,4 @@
-"""pools_eff.py: exploratory pooled placebo-controlled efficacy rows from efficacy.csv.
+"""pools_eff.py (PRELIMINARY, superseded by pools.py): exploratory uncurated pooling from efficacy.csv. Kept only for the working history."""
 One row per trial is used for means (Hedges g, positive = clonazepam better) where means and SDs are complete;
 otherwise responder counts give a log risk ratio (negative = clonazepam better, reported as RR). Not final: manual choices needed."""
 import pathlib, sys, numpy as np, pandas as pd

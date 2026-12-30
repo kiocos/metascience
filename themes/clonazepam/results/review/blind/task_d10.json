@@ -1,0 +1,76 @@
+[
+ {
+  "paper": "10.1136--jmg-2024-109951",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "CGI-I improvement (parent interview) at day 22",
+    "weeks": "22 days",
+    "background": "none"
+   },
+   {
+    "comparator": "placebo",
+    "outcome": "ABC hyperactivity (parent, least squares mean)",
+    "weeks": "22 days",
+    "background": "none"
+   }
+  ],
+  "harm_terms": [
+   "any side effect",
+   "somnolence",
+   "fatigue",
+   "ataxia or unsteadiness"
+  ]
+ },
+ {
+  "paper": "10.1177--070674370304800604",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "HAM-A at least 50% lower",
+    "weeks": 4,
+    "background": ""
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1345--aph.1e043",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "intensity of difficulty falling or staying asleep, sleep diary 0-4 scale, mean per night over the two-week period (adapted from item 4 of the Clinician-Administered PTSD Scale)",
+    "weeks": "2",
+    "background": "none; no concomitant psychotropic drugs"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "somnolence",
+   "dizziness"
+  ]
+ },
+ {
+  "paper": "10.3329--iahsmj.v5i2.66823",
+  "comparisons": [],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.22037--ijcn.v3i3.1462",
+  "comparisons": [
+   {
+    "comparator": "valproate",
+    "outcome": "free of generalised seizures (no breakthrough generalised seizure)",
+    "weeks": "not stated",
+    "background": "none (both groups advised to avoid sleep deprivation)"
+   },
+   {
+    "comparator": "valproate",
+    "outcome": "myoclonic jerks fully controlled",
+    "weeks": "not stated",
+    "background": "none"
+   }
+  ],
+  "harm_terms": []
+ }
+]

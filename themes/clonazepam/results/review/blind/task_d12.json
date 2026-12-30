@@ -1,0 +1,91 @@
+[
+ {
+  "paper": "10.3390--biomedicines12051048",
+  "comparisons": [
+   {
+    "comparator": "sham laser",
+    "outcome": "VAS pain 0-10",
+    "weeks": 4,
+    "background": "none"
+   },
+   {
+    "comparator": "low-level laser",
+    "outcome": "VAS pain 0-10",
+    "weeks": 4,
+    "background": "none"
+   },
+   {
+    "comparator": "no added drug",
+    "outcome": "VAS pain 0-10",
+    "weeks": 4,
+    "background": "low-level laser in both arms"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.18502--ijps.v18i4.13632",
+  "comparisons": [
+   {
+    "comparator": "acupressure",
+    "outcome": "PSQI total score after two weeks",
+    "weeks": "2",
+    "background": "sleep hygiene education in both arms"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1007--s10103-016-1897-8",
+  "comparisons": [
+   {
+    "comparator": "low-level laser therapy",
+    "outcome": "oral pain VAS (0-100 mm) at 12 weeks after end of treatment (T4)",
+    "weeks": 15,
+    "background": "none"
+   }
+  ],
+  "harm_terms": [
+   "any side effect"
+  ]
+ },
+ {
+  "paper": "10.1176--ajp.138.2.189",
+  "comparisons": [
+   {
+    "comparator": "phenobarbital (active placebo)",
+    "outcome": "AIMS total score at optimal dose",
+    "weeks": "about 2 weeks at optimal dose",
+    "background": "unchanged antipsychotic and other medication"
+   },
+   {
+    "comparator": "phenobarbital (active placebo)",
+    "outcome": "50% or greater improvement on the AIMS face score",
+    "weeks": "about 2 weeks at optimal dose",
+    "background": "unchanged antipsychotic and other medication"
+   }
+  ],
+  "harm_terms": [
+   "any side effect",
+   "somnolence"
+  ]
+ },
+ {
+  "paper": "10.1007--bf01182877",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "treatment judged effective (undefined)",
+    "weeks": 3,
+    "background": ""
+   },
+   {
+    "comparator": "amitriptyline",
+    "outcome": "treatment judged effective (undefined)",
+    "weeks": 3,
+    "background": ""
+   }
+  ],
+  "harm_terms": []
+ }
+]

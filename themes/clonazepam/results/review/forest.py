@@ -14,6 +14,7 @@ E = pd.read_csv(H/'efficacy.csv', dtype=str, keep_default_na=False); K = np.sqrt
 # condition page, trial, comparator, words in the outcome, method, label on the chart, note, numbers used by the method
 D = [
 ('panic-disorder', 'Valenca 2003', 'placebo', 'free of panic', 'people', 'free of attacks after 6 weeks', ''),
+('panic-disorder', 'Beauclair 1994', 'placebo', 'Responder', 'people', 'responded after 4 weeks', ''),
 ('panic-disorder', 'Dyukova 1991', 'placebo', 'judged effective', 'people', 'judged effective after 3 weeks', 'the paper prints two different group sizes'),
 ('panic-disorder', 'Wulsin 1999', 'placebo', 'panic attack frequency', 'people', 'attacks halved after 4 weeks', ''),
 ('panic-disorder', 'Baker 2003', 'placebo', 'HAM-A', 'people', 'anxiety halved after 4 weeks', ''),
@@ -26,13 +27,15 @@ D = [
 ('epilepsy', 'Shakir 1979', 'valproate', 'minor seizures', 'people', 'minor seizures halved after 12 weeks', 'some people took both, in turn', 32),
 ('status-epilepticus', 'Kumar 2016', 'midazolam', 'cessation', 'people', 'seizure stopped within 5 minutes', 'counts are 200 seizures in 74 children, so the true range is wider', 74),
 ('burning-mouth', 'Gremeau-Richard 2004', 'placebo', 'at least 50%', 'people', 'pain halved after 2 weeks', ''),
+('burning-mouth', 'Rodríguez de Rivera-Campillo 2010', 'placebo', 'burning pain', 'score', 'pain after 1 month', ''),
 ('burning-mouth', 'Heckmann 2012', 'placebo', 'burning pain', 'score', 'pain at the end of treatment', ''),
 ('burning-mouth', 'Garcia Martinez 2024', 'sham laser', 'VAS', 'score', 'pain after 4 weeks, against a sham laser', ''),
 ('burning-mouth', 'Zborowski 2022', 'tongue protector', 'VAS', 'score', 'pain 12 weeks after treatment', ''),
 ('burning-mouth', 'Cinar 2018', 'pregabalin', 'VAS', 'score', 'pain at the end', ''),
 ('burning-mouth', 'Jurisic Kvesic 2015', 'acupuncture', 'burning', 'score', 'pain a month after treatment', ''),
-('social-anxiety', 'Pollack 2014', 'placebo', 'Liebowitz', 'people', 'free of the disorder after 12 weeks, added to sertraline', ''),
-('social-anxiety', 'Ontiveros 1994', 'placebo', 'improvement', 'people', 'clearly improved after 6 weeks', ''),
+('social-anxiety', 'Davidson 1993', 'placebo', 'response (CGI-I)', 'people', 'clearly improved after 10 weeks', ''),
+('social-anxiety', 'Pollack 2014', 'placebo', 'Liebowitz', 'change', 'anxiety score after 12 weeks, added to sertraline', '', *smd(26.5, 24.4, 63, 16.5, 23.0, 59)),
+('social-anxiety', 'Ontiveros 2008', 'placebo', 'CGI severity', 'people', 'much improved after 16 weeks', ''),
 ('social-anxiety', 'Otto 2000', 'cognitive', 'CGI', 'people', 'free of the disorder after 12 weeks', ''),
 # Papakostas 2010 (10.1097/YIC.0b013e32833205a4), same 80 people: fall in score 10.5 (SD 5.33) v 7.0 (SD 5.44); Smith 1998 prints no SDs
 ('depression', 'Smith 1998', 'placebo', 'day 21', 'given', 'depression score after 3 weeks, added to fluoxetine', 'spread of the scores taken from a second report on the same people', *smd(10.5, 5.33, 40, 7.0, 5.44, 40)),
@@ -62,14 +65,16 @@ D = [
 ('ocd', 'Hollander 2003', 'placebo', 'Yale', 'people', 'clearly improved after 10 weeks', ''),
 ('teeth-grinding', 'Sakai 2016', 'placebo', 'RMMA', 'score', 'jaw activity after one dose', BOTH, 19),
 ('facial-spasm', 'Baek 2022', 'placebo', 'CGI', 'people', 'improved after 4 weeks', ''),
+('akathisia', 'Pujalte 1994', 'placebo', 'Barnes', 'score', 'akathisia change after 2 weeks', ''),
 ('akathisia', 'Horiguchi 1992', 'antiparkinsonian', 'akathisia', 'people', 'restlessness halved within 2 weeks', ''),
+('tremor', 'Thompson 1984', 'placebo', 'Physician tremor', 'score', 'tremor after 1 week, all took both', BOTH),
 ]
 # trials that cannot be drawn, or should not be
 OUT = [('panic-disorder', 'Nardi 2000', 'It tested attacks provoked in a laboratory after one dose, not treatment'), ('burning-mouth', 'Castillo-Felipe 2022', 'Its printed numbers contradict each other'),
  ('mania', 'Edwards 1991', 'It prints only middle values. Two later reviews estimated the gain at 0.64 and 1.23, which is too far apart to draw'), ('mania', 'Chouinard 1983', 'It does not print how much the scores varied'),
  ('restless-legs', 'Saletu 2001', 'Everyone had the placebo night first, so the order could explain the result'), ('teeth-grinding', 'Saletu A 2010', 'Everyone had the placebo night first, so the order could explain the result'),
  ('tardive-dyskinesia', 'Bobruff 1981', 'It does not print how much the scores varied'), ('tremor', 'Koller 1987', 'It shows its results only as a drawing'), ('tremor', 'Loeb 1977', 'It prints only how many people did better, not by how much'),
- ('startle-disease', 'Tijssen 1997', 'It prints a percentage fall in four people, without how much they varied'), ('psychosis', 'Altamura 1987', 'It shows its scores only as a drawing'), ('chronic-pain', 'Stensrud 1979', 'It shows its averages only as a drawing')]
+ ('startle-disease', 'Tijssen 1997', 'It prints a percentage fall in four people, without how much they varied'), ('akathisia', 'Kutcher 1989', 'It does not print means or SDs'), ('psychosis', 'Altamura 1987', 'It shows its scores only as a drawing'), ('chronic-pain', 'Stensrud 1979', 'It shows its averages only as a drawing')]
 def main():
     rows = []; f = float
     for slug, trial, versus, words, how, label, note, *x in D:

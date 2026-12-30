@@ -1,18 +1,21 @@
 """Clonazepam: fills the pages of this folder from the result files. Called by ../build.py.
-Unlike Prozac there are no averages per condition: the review pooled no trials it would stand behind, so each condition page shows its trials one by one,
-in a chart (gains worked out by results/review/forest.py; run that first if a trial changes) and in a table."""
+Second round: pooled averages exist for the five conditions with comparable placebo trials (results/review/pooled.csv, pools.py) and GRADE certainty lives in
+results/review/grade/grade.csv. Every condition page still shows its trials one by one, in a chart (gains worked out by results/review/forest.py; run that first
+if a trial changes) and in a table."""
 import json, sys
 from common import *
 from clonazepam.conditions import C, GROUPS
 F = ROOT/'themes/clonazepam'; R = F/'results/review'
 sys.path.insert(0, str(ROOT/'themes/fluoxetine/results/efficacy')); from pool import meta, logrr
-P, EF, HA, HP, CAND = rd(R/'papers.csv'), rd(R/'efficacy.csv'), rd(R/'harms.csv'), rd(R/'harms_pooled_prelim.csv').set_index('term'), rd(F/'papers.csv')
+P, EF, HA, CAND = rd(R/'papers.csv'), rd(R/'efficacy.csv'), rd(R/'harms.csv'), rd(F/'papers.csv')
+HP = rd(R/'harms_pooled.csv'); HP = HP[HP.comparator.eq('placebo') & HP.who.eq('all')].copy().set_index('term').rename(columns={'trials':'k'}); HP['n'] = HP.n_clz.astype(int) + HP.n_cmp.astype(int)
+POOL, GR = rd(R/'pooled.csv'), rd(R/'grade/grade.csv').set_index('id')
 V = {}
 
 # ---------- every paper, one row ----------
 KIND = P.source.eq('full text').map({True: 'core', False: 'abstract'}).where(P.about_clonazepam.eq('yes') | P.source.ne('full text'), 'passing').where(P.about_clonazepam.ne('no'), 'dropped')
 P['kind'] = KIND; PC = P[P.kind.eq('core')]; k = P.kind.value_counts(); never = len(CAND) - len(P)
-assert (k.core, k.passing, k.abstract, k.dropped, never) == (680, 417, 19, 19, 963), k
+assert (k.core, k.passing, k.abstract, k.dropped, never) == (792, 484, 24, 25, 773), k
 COND = {'epilepsy, children': 'Epilepsy', 'epilepsy, adults': 'Epilepsy', 'epilepsy, all ages': 'Epilepsy', 'panic': 'Panic disorder', 'GAD': 'Generalised and mixed anxiety', 'anxiety, mixed or unspecified': 'Generalised and mixed anxiety', 'bipolar and mania': 'Bipolar disorder and mania',
  'several': 'Several conditions', 'hyperekplexia': 'Startle disease (hyperekplexia)', 'Tourette and tics': 'Tics and Tourette syndrome', 'burning mouth': 'Burning mouth', 'neuropathic pain': 'Other long-lasting pain', 'other pain': 'Other long-lasting pain', 'other:migraine': 'Other long-lasting pain', 'other:headache': 'Other long-lasting pain', 'jaw and muscle pain': 'Other long-lasting pain', 'chorea': 'Chorea'}
 often = P.condition.value_counts()
@@ -29,7 +32,7 @@ for r in P.itertuples():
     if r.kind == 'dropped': continue
     b = {'some': 'some concerns'}.get(r.q_overall, r.q_overall) if r.q_tool in ('RoB2', 'ROBINS-I') else ''; c = cond(r.condition)
     rows.append([text(html.unescape(re.sub(r'<[^>]+>', '', r.title))).rstrip('.'), r.year, DOI[r.paper], TYPES[r.design], c, RATE.index(r.validity) if r.validity in RATE else 4, b, text(r.bottom_line), text(r.why_validity), ['core', 'abstract', 'passing'].index(r.kind), SLUG.get(c, ''), PAY[r.funding] if r.q_tool == 'RoB2' else ''])
-core = [r for r in rows if r[9] == 0]; n = [sum(r[5] == j for r in core) for j in range(4)]; assert n == [4, 303, 339, 34], n
+core = [r for r in rows if r[9] == 0]; n = [sum(r[5] == j for r in core) for j in range(4)]; assert n == [4, 352, 394, 42], n
 V |= dict(core=num(k.core), passing=num(k.passing), abst=num(k.abstract), support=num(k.passing + k.abstract), off=num(k.dropped), never=num(never), listed=num(len(rows)), found=num(len(CAND)), read=num(len(P)), nconds=str(len(C)), n0=WORD[n[0]].capitalize(), n1=num(n[1]), n2=num(n[2]))
 V['cases'] = num(PC.design.isin(['case report', 'case series']).sum()); V['casep'] = f"{100*PC.design.isin(['case report', 'case series']).mean():.0f}"
 
@@ -86,10 +89,14 @@ for i, c in enumerate(C):
     c['n'] = count(c); gname, gsub = GROUPS[c['group']]
     b = f'<header class="ph wrap"><p class="crumb"><a href="../conditions.html">Conditions</a> / {e(c["name"])}</p><h1>{e(nm)}</h1><p class="lead">{c["lead"]}</p><p><span class="tag"><i class="mk" style="background:var(--{COL[c["group"]]})"></i>{gname}</span></p>'
     b += f'<div class="stats"><div><b>{num(c["n"])}</b><span>papers in our list, {num(len(mine))} of them mainly about clonazepam and read in full</span></div><div><b>{num(len(rnd))}</b><span>of those {num(len(mine))} report{"s" if len(rnd) == 1 else ""} on a randomised trial. {num(cs)} {"are case reports" if cs != 1 else "is a case report"}</span></div><div><b>{num(good)}</b><span>of the {num(len(mine))} {"are" if good != 1 else "is"} reliable, or usable with limits</span></div></div></header>'
+    if c.get('pool'):
+        z = POOL[POOL.kind.eq('placebo') & POOL.pool.eq(c['pool']) & POOL.test.eq('main')].iloc[0]; g = GR.loc[c['cert']]
+        b += f'<section class="wrap sec"><div class="stats"><div><b>{f2(z.est)}{"*" if int(z.k) <= 3 else ""}</b><span>average gain over placebo, in standard deviations (likely range {f2(z.lo)} to {f2(z.hi)}; {num(int(z.k))} trials, {num(int(z.n))} people)</span></div><div><b>{g.certainty_any.capitalize()}</b><span>certainty (GRADE) that it helps at all; {g.certainty_matters} that the gain is big enough to notice</span></div></div>{"<p class=note>* Two or three trials: the true range is wider than shown.</p>" if int(z.k) <= 3 else ""}</section>'
     b += f'<section class="wrap sec txt"><div class="cols"><div><h2>What is known?</h2><p>{c["known"]}</p></div><div><h2>Why be careful?</h2><p>{c["care"]}</p></div></div>' + (f'<ul class="pts">' + ''.join(f'<li>{p}</li>' for p in c['points']) + '</ul>' if c['points'] else '') + '</section>'
     if c['trials']:
         one = len({t['trial'] for t in c['trials']}) == 1
-        b += f'<section class="wrap sec"><h2>{"The trial" if one else "Trial by trial"}</h2><p>{"One trial tested" if one else "The main trials that tested"} clonazepam against something else. “Leans to” means the numbers favour one side, but chance or a flaw could explain it. We did not average trials, because they are too few and too different.</p>{chart(c["slug"])}{trials(c["trials"])}</section>'
+        avg = f' The page header gives the second-round average over comparable trials; the chart still shows each trial.' if c.get('pool') else ' We did not average trials, because they are too few and too different.'
+        b += f'<section class="wrap sec"><h2>{"The trial" if one else "Trial by trial"}</h2><p>{"One trial tested" if one else "The main trials that tested"} clonazepam against something else. “Leans to” means the numbers favour one side, but chance or a flaw could explain it.{avg}</p>{chart(c["slug"])}{trials(c["trials"])}</section>'
     p, q = C[i-1], C[(i+1) % len(C)]
     b += f'<section class="wrap sec"><div class="go2"><a href="../papers.html#{c["slug"]}"><b>The papers</b>All {num(c["n"])} papers on this condition, each with a summary.</a><a href="../stopping.html"><b>Stopping</b>Why it has to be slow, and what helps.</a></div><div class="pn"><a href="{p["slug"]}.html">← {e(p["name"])}</a><a href="{q["slug"]}.html">{e(q["name"])} →</a></div></section>'
     bodies[f'conditions/{c["slug"]}.html'] = (nm, re.sub('<[^>]+>', '', c['lead']), 'conditions.html', b)
@@ -109,16 +116,20 @@ yn = lambda a, n: [a, n - a]
 V['taper'] = stack([('Slow taper with CBT', f'<a href="{DOI["10.1176--ajp.150.10.1485"]}">First trial</a>, 17 people', yn(13, 17)), ('Slow taper alone', '16 people', yn(4, 16)), ('Slow taper with CBT', f'<a href="{DOI["10.1016--j.brat.2010.04.002"]}">Second trial</a>, 16 people', yn(10, 16)), ('Slow taper with relaxation', '16 people', yn(2, 16)), ('Slow taper alone', '15 people', yn(4, 15))], [('Stopped', 'var(--gain)'), ('Did not stop, or started again', 'var(--mid)')])
 
 # ---------- side effects ----------
-H = HA[HA.comparator.eq('placebo') & HA[['events_clz', 'n_clz', 'events_cmp', 'n_cmp']].ne('').all(axis=1)].copy(); H[['a', 'b', 'c', 'd']] = H[['events_clz', 'n_clz', 'events_cmp', 'n_cmp']].astype(float).astype(int)
-Z = H[H.term.eq('somnolence')].copy(); Z['s'] = Z.b + Z.d; Z = Z.sort_values('s', ascending=False); o = ''
+HR = rd(R/'harms_rows.csv'); H = HR[HR.comparator.eq('placebo') & HR.term.eq('somnolence')].copy()
+H['a'] = H.events_clz.astype(float); H['b'] = H.n_clz.astype(float); H['c'] = H.events_cmp.astype(float); H['d'] = H.n_cmp.astype(float)
+H[['a', 'b', 'c', 'd']] = H[['a', 'b', 'c', 'd']].astype(int)
+Z = H.copy(); Z['s'] = Z.b + Z.d; Z = Z[(Z.a + Z.c) > 0].sort_values('s', ascending=False); o = ''
 for r in Z.itertuples():
     x, y = 100*r.a/r.b, 100*r.c/r.d; lo, hi = min(x, y), max(x, y)
     o += f'<div class="r"><span><a href="{e(DOI[r.paper])}">{e(tname(r.trial))}</a><small>{e(cond(r.condition))}{", children" if r.population == "youth" else ""}</small></span><span class="t2"><i class="ln" style="left:{lo:.1f}%;width:{hi-lo:.1f}%;background:var(--harm)"></i><i class="q" style="left:{y:.1f}%;background:var(--mid)"></i><i class="q" style="left:{x:.1f}%;background:var(--harm)"></i></span><span class="v"><i class="sw harm"></i><b>{int(x+.5)}%</b> ({r.a} of {r.b})</span><span class="v"><i class="sw base"></i><b>{int(y+.5)}%</b> ({r.c} of {r.d})</span></div>'
-V['sleepm'] = WORD.get(int((Z.a*Z.d > Z.c*Z.b).sum()), str(int((Z.a*Z.d > Z.c*Z.b).sum()))); V['sleepe'] = WORD[int((Z.a*Z.d == Z.c*Z.b).sum())]; assert not (Z.a*Z.d < Z.c*Z.b).any() and 1.8 < float(HP.loc['somnolence'].rr) < 2   # the words on the page depend on these
+nm, ne = int((Z.a*Z.d > Z.c*Z.b).sum()), int((Z.a*Z.d == Z.c*Z.b).sum())
+V['sleepm'] = WORD.get(nm, str(nm)); V['sleepe'] = WORD.get(ne, str(ne)); V['sleep_equal'] = f'In the other {V["sleepe"]} there was no difference.' if ne else 'In every trial more people were sleepy on clonazepam.'
+assert not (Z.a*Z.d < Z.c*Z.b).any() and 1.7 < float(HP.loc['somnolence'].rr) < 1.9   # the words on the page depend on these
 V['sleepy'] = '<h3 class="sub">How many people got sleepy in each study</h3><div class="lg top"><span><i class="sw harm"></i>Sleepy on clonazepam</span><span><i class="sw base"></i>Sleepy on placebo (a pill without the drug)</span></div><div class="fr h2 sl"><div class="r hd"><span>Study</span><span class="ax"><span style="left:0">0%</span><span class="way" style="left:50%">More people sleepy = worse →</span><span style="left:100%">100%</span></span><span class="v">Clonazepam</span><span class="v">Placebo</span></div>' + o + '</div>'
 def rr(z): m = meta(*zip(*[logrr(r.a, r.b, r.c, r.d) for r in z.itertuples()])); return [2.718281828459045**m[x] for x in ('est', 'lo', 'hi')]
-s = HP.loc['somnolence']; assert abs(rr(Z)[0] - float(s.rr)) < .005 and len(Z) == int(s.k); par = Z[Z.population.eq('adults') & Z.trial.map(tname).isin(['Goddard 2001', 'Shin 2019', 'Gremeau-Richard 2004', 'Baek 2022', 'Smith 1998', 'Smith 2002', 'Pollack 2003', 'Pollack 2014', 'Valenca 2003'])]; assert len(par) == 9
-q = rr(par); V.update(som=f2(s.rr), somr=f'{f2(s.lo)} to {f2(s.hi)}', somk=s.k, som9=f2(q[0]), som9r=f'{f2(q[1])} to {f2(q[2])}'); print('sleepiness, all', V['som'], V['somr'], '| nine adult trials', V['som9'], V['som9r'])
+s = HP.loc['somnolence']; assert abs(rr(Z)[0] - float(s.rr)) < .01 and len(Z) == int(s.k)
+V.update(som=f2(s.rr), somr=f'{f2(s.lo)} to {f2(s.hi)}', somk=s.k); print('sleepiness, all', V['som'], V['somr'], 'trials', V['somk'])
 TERM = [('somnolence', 'Sleepiness'), ('any side effect', 'Any side effect'), ('ataxia or unsteadiness', 'Unsteadiness'), ('fatigue', 'Tiredness'), ('dizziness', 'Dizziness'), ('dry mouth', 'Dry mouth'), ('headache', 'Headache'), ('nausea', 'Nausea'), ('left because of side effects', 'Stopped because of side effects'), ('left for any reason', 'Left for any reason')]
 V['harms'] = table(['Effect', 'Risk compared with placebo', 'Trials', 'People', 'Difference'], [[t, f'{f2(r.rr)}{"*" if int(r.k) < 4 else ""} ({f2(r.lo)} to {f2(r.hi)})', r.k, r.n, 'more' if float(r.lo) > 1 else 'fewer' if float(r.hi) < 1 else 'not clear'] for x, t in TERM for r in [HP.loc[x]]], (1, 2, 3))
 
@@ -130,18 +141,18 @@ KINDS = {'Placebo trial': 'Placebo trials', 'Trial against another treatment': '
 V['by_type'] = stack([(t, f'{num(sum(x))} papers', x) for a, t in KINDS.items() for x in [[sum(r[3] == a and r[5] == j for r in core) for j in range(3)]]], RC)
 sp = PC.supported.value_counts(); V['sup'] = stack([('Conclusion supported by the paper’s own data', f'{num(len(core))} core papers', [sp.yes, sp.partly, sp.no, len(core) - sp.yes - sp.partly - sp.no])], [('Yes', 'var(--gain)'), ('Partly', 'var(--warn)'), ('No', 'var(--harm)'), ('Does not apply', 'var(--mid)')])
 q = lambda tool, order: [int((PC.q_tool.eq(tool) & PC.q_overall.isin(o)).sum()) for o in order]
-rob = q('RoB2', [['low'], ['some'], ['high']]); assert rob == [0, 34, 58], rob
+rob = q('RoB2', [['low'], ['some'], ['high']]); assert rob == [0, 44, 73], rob
 V['bias'] = stack([('Randomised trials', 'RoB 2: low, some concerns, high', rob), ('Studies without randomisation', 'ROBINS-I: moderate, serious, critical', q('ROBINS-I', [['moderate'], ['serious'], ['critical']])), ('Reviews', 'AMSTAR-2: high or moderate, low, critically low', q('AMSTAR2', [['high', 'moderate'], ['low'], ['critically low']]))], [('Best rating', 'var(--gain)'), ('Middle rating', 'var(--warn)'), ('Poor rating', 'var(--harm)')])
 T2 = PC[PC.q_tool.eq('RoB2')]; chk = T2.t_concealment.ne(''); V.update(trials=num(len(T2)), hib=num(rob[2]), some=num(rob[1]), hid=num(T2.t_concealment.eq('not described').sum()), hidn=num(chk.sum()), guess=WORD[int(T2.t_blinding_tested.eq('yes').sum())], checklist=num(T2.t_harms_method.isin(['checklist', 'both']).sum()))
 who = T2.funding.map(PAY); V['pay'] = stack([(g, f'{num(sum(x))} trial report{"s" if sum(x) > 1 else ""}', x) for g in dict.fromkeys(PAY.values()) for x in [[int((who.eq(g) & T2.validity.eq(v)).sum()) for v in RATE]]], RC + [('Not evidence on patients', 'var(--other)')]); V['nofund'] = num(who.eq('Funder not known').sum())
 prob = PC.problems.map(lambda x: {y.strip() for y in x.split(';')}); share = lambda t: f'{100*prob.map(lambda x: t in x).mean():.0f}%'
 V.update(b1=share('too small'), b2=share('no control group'), b3=share('before-after only'), b4=share('harms not measured well'), b5=share('benefit overstated'), b6=share('numbers contradict'))
 V['cover'] = stack([('Papers found', f'{num(len(CAND))} in all', [k.core, k.passing, k.abstract, k.dropped, never])], [('Core: full text, mainly about clonazepam', 'var(--gain)'), ('Full text, clonazepam in passing', 'var(--other)'), ('Abstract only', 'var(--warn)'), ('Another subject, or unusable file', 'var(--unknown)'), ('Never obtained, not read', 'var(--mid)')])
-V['never_trials'] = num((~CAND.DOI.str.lower().isin(set(P.doi.str.lower())) & ~CAND.pmid.isin(set(P.pmid) - {''}) & CAND.type.eq('trial')).sum()); print('clonazepam papers', dict(k), 'never', never, 'of them trials', V['never_trials'])
+V['never_trials'] = num(int((CAND.downloaded.eq('') & CAND.type.eq('trial')).sum())); print('clonazepam papers', dict(k), 'never', never, 'of them trials', V['never_trials'])
 
 # ---------- pages ----------
 bodies['report.html'] = report(ROOT/'themes/clonazepam/REPORT.md', ['themes/clonazepam', 'themes/clonazepam/results/review'])
-SITE = Medicine('clonazepam', 'Clonazepam', 'Klonopin, Rivotril', bodies, V, rows, icon='tab', details={link(r['doi'], r['pmid']): r for r in P.to_dict('records')},
+SITE = Medicine('clonazepam', 'Clonazepam', 'Klonopin, Rivotril', bodies, V, rows, icon='tab', reader='AI models, DeepSeek and Claude,', details={link(r['doi'], r['pmid']): r for r in P.to_dict('records')},
     nav=[('index.html', 'Overview'), ('conditions.html', 'Conditions'), ('use.html', 'Taking it'), ('compare.html', 'Compared'), ('safety.html', 'Side effects'), ('stopping.html', 'Stopping'), ('evidence.html', 'Evidence'), ('papers.html', 'Papers'), ('report.html', 'Report'), ('methods.html', 'Methods')],
     warning='Nobody should start, change or stop clonazepam because of this site. Stopping suddenly can cause seizures. Talk to the prescriber first.',
     about='Part of an illustrated website on clonazepam (Klonopin, Rivotril), drawn from more than 1,000 research papers. Pages cover each condition with its trials, loss of effect, side effects, stopping, comparisons, how reliable the studies are, a searchable list of papers, and methods. Science communication, evidence review.')

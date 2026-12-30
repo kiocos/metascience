@@ -38,6 +38,12 @@
 !/themes/clonazepam/results/review/*.py
 !/themes/clonazepam/results/review/EFFICACY.md
 !/themes/clonazepam/results/review/PROTOCOL.md
+!/themes/clonazepam/results/review/blind/
+!/themes/clonazepam/results/review/check/
+!/themes/clonazepam/results/review/grade/
+!/themes/clonazepam/results/review/outside/
+/themes/clonazepam/results/review/outside/abstracts_missing_trials.txt
+/themes/clonazepam/results/review/outside/label.txt
 /themes/clonazepam/results/review/usage.py
 
 !/themes/risperidone/

@@ -117,13 +117,13 @@ PAPER = ('Analysis of one paper', 'What one paper says, how far to trust it, its
 # ---------- pages ----------
 class Medicine:
     """One medicine: its folder, its pages and the words around them. `bodies` holds pages made by code: file -> (title, description, active menu entry, html)."""
-    def __init__(self, slug, name, sub, bodies, values, rows, nav, warning, about, details, icon='cap'):
+    def __init__(self, slug, name, sub, bodies, values, rows, nav, warning, about, details, icon='cap', reader='An AI model, Claude,'):
         # details: link of a paper -> its row in the results, as a dict
         drug = {'prozac': 'fluoxetine'}.get(slug, slug); self.rated, self.analyses = {}, [{} for _ in range(SHARDS)]
         for r in sorted(rows, key=lambda r: r[9]):
             k = akey(r[2])
             if k and k not in self.rated: self.rated[k] = r[5]; self.analyses[shard(k)][k] = dict(r=r, **analysis(details[r[2]], drug))
-        self.slug, self.name, self.sub, self.values, self.rows, self.nav, self.warning, self.about, self.icon = slug, name, sub, values, rows, nav, warning, about, icon
+        self.slug, self.name, self.sub, self.values, self.rows, self.nav, self.warning, self.about, self.icon, self.reader = slug, name, sub, values, rows, nav, warning, about, icon, reader
         core = [(int(r[1]), r[5]) for r in rows if r[9] == 0]; values |= dict(years=years(core), years_small=years(core, small=True)); self.pages = {}
         for f in sorted((S/slug/'pages').glob('*.html')):
             t = f.read_text(); m = re.match(r'<!--\s*title: (.*?)\n\s*desc: (.*?)\s*-->\n', t, re.S); self.pages[f.name] = (m[1], m[2], f.name, t[m.end():])
@@ -149,7 +149,7 @@ def write(meds, med, file, page, values):
     foot = (f'<div><b>{e(med.name)}</b><ul class="two">{li([x[:2] for x in nav])}</ul></div>' if med else '') + f'<div><b>Medicines</b><ul>{li(allm)}</ul></div>'
     body = fill(body, values); body = body if file == 'report.html' else titled(body); body = linked(body, med, up) if med else body
     s = fill(LAYOUT, dict(body=body, slug=med.slug if med else 'home-page', title=e(title if not med or file == 'index.html' else f'{title} | {med.title}'), desc=e(desc, quote=True), url=URL + path.replace('index.html', ''),
-        about=e(med.about if med else desc, quote=True), pick=picker(meds, med, file, top), icon=med.icon if med else 'cap', foot=foot, warning=e(med.warning if med else 'Nobody should start, change or stop a medicine because of this site. Talk to the prescriber first.'),
+        about=e(med.about if med else desc, quote=True), pick=picker(meds, med, file, top), icon=med.icon if med else 'cap', foot=foot, reader=e(med.reader if med else 'AI models, Claude and DeepSeek,'), warning=e(med.warning if med else 'Nobody should start, change or stop a medicine because of this site. Talk to the prescriber first.'),
         menu=f'<button class="burger" aria-expanded="false" aria-controls="links">Menu</button><nav class="links" id="links" aria-label="Pages">' + ''.join(f'<a href="{u}"{" aria-current=page" if on else ""}>{n}</a>' for u, n, on in nav) + '</nav>' if med else '',
         extra=''.join(f'<script src="{top}{x}"></script>' for x in SCRIPT.get(file, ()) if med), top=top))
     assert '{{' not in s, (path, re.findall(r'\{\{.*?\}\}', s)); p = OUT/path; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(s)

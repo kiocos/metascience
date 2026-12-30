@@ -1,0 +1,245 @@
+[
+ {
+  "paper": "10.1002--14651858.cd006830.pub3",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "It says the evidence is insufficient, which fits: one trial against clonazepam (13 v 13), pain at the end -0.11 (-0.26 to 0.04). The abstract leads with the significant change score instead.",
+   "validity": "usable with limits",
+   "why_validity": "Careful Cochrane methods, but only two tiny trials (79 people in all).",
+   "funding": "not stated",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "too small",
+   "overall": "low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1007--s00784-025-06608-7",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Three small trials of topical clonazepam (76 people) report 30-60% relief, with no gain over acupuncture and less than laser. Tables and abstract call it first-line; the conclusion says this is not established.",
+   "validity": "not reliable",
+   "why_validity": "161 papers left out for lack of full text, only studies since 2015, no registered protocol, and counts and ratings that do not agree.",
+   "funding": "not stated",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "search not systematic",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1080--17425255.2025.2548524",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "It says benefits with clozapine are poorly documented and harms uncertain, which fits case reports and a few register studies (pneumonia HR 1.27 for the class).",
+   "validity": "usable with limits",
+   "why_validity": "Mostly case reports and confounded observational data, and bias was not rated.",
+   "funding": "none",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "bias not assessed",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1212--wnl.0000000000209175",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "The abstract speaks of little to no risk for clonazepam, but the discussion says the evidence is insufficient; one study found 3.84-fold intellectual disability, two others no increase.",
+   "validity": "usable with limits",
+   "why_validity": "Registered and quality-rated, but few exposed children took clonazepam and the studies are observational.",
+   "funding": "public or charity",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "null read as no effect",
+   "overall": "low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1002--14651858.cd012253.pub2",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "It found no eligible double-blind trial of eight weeks or more and says no conclusion can be drawn.",
+   "validity": "reliable",
+   "why_validity": "Full Cochrane search and reasons for each exclusion; strict entry rules leave it empty, though it describes the trials left out.",
+   "funding": "public or charity",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "other:no eligible trials",
+   "overall": "high"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1017--neu.2020.6",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Clonazepam rests on one trial: response OR 14.5 (3.62 to 58.14), but the scale result was not significant (-23.6, -58.87 to 11.67), and the text and the ranking disagree on how well it did.",
+   "validity": "not reliable",
+   "why_validity": "Implausible venlafaxine result, a network whose consistency cannot be tested, and low to very low certainty.",
+   "funding": "not stated",
+   "design": "network meta-analysis",
+   "tool": "AMSTAR2",
+   "main_problem": "numbers contradict",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1111--bcpt.13811",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Nationwide registers show use falling from 63.5 to 36.0 daily doses per 1000 a day, and clonazepam down 33-75%.",
+   "validity": "reliable",
+   "why_validity": "Complete national sales and prescription data for trends; Swedish clonazepam data incomplete, Finland counts reimbursed drugs only.",
+   "funding": "public or charity",
+   "design": "cross-sectional",
+   "tool": "ROBINS-I",
+   "main_problem": "other:no indication or duration data",
+   "overall": "moderate"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1111--odi.12660",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Two small topical trials were positive, but the trial of swallowed clonazepam (n=20) lost significance on reanalysis, so \"convincing\" is too strong.",
+   "validity": "usable with limits",
+   "why_validity": "Small, short trials, English only, no protocol, and reporting bias in about half.",
+   "funding": "none",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "too small",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1002--14651858.cd012253.pub3",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "The update again found no eligible double-blind trial and says there is no evidence for or against.",
+   "validity": "reliable",
+   "why_validity": "Full Cochrane search with reasons for each exclusion; strict entry rules leave it empty.",
+   "funding": "not stated",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "other:no eligible trials",
+   "overall": "high"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1016--j.prdoa.2025.100318",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "27 of 57 (47%) had enough benefit from clonazepam and 37 of 57 (65%) had side effects; calling it first choice rests on uncontrolled recall.",
+   "validity": "usable with limits",
+   "why_validity": "Large series for a rare disease, but no control group and benefit judged by patients looking back.",
+   "funding": "none",
+   "design": "cohort",
+   "tool": "ROBINS-I",
+   "main_problem": "no control group",
+   "overall": "critical"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1136--gpsych-2018-000016",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Clonazepam came from four trials against haloperidol only; the effect sizes are before-after values with overlapping intervals, and it was never compared directly with ziprasidone.",
+   "validity": "not reliable",
+   "why_validity": "11 of 15 trials at high risk of bias yet certainty called medium, mixed outcome scales, and consistency not testable.",
+   "funding": "public or charity",
+   "design": "network meta-analysis",
+   "tool": "AMSTAR2",
+   "main_problem": "poor trials pooled",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1016--j.forsciint.2008.12.004",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Blood levels in drivers and in deaths overlap, and the authors say so; clonazepam was judged the main cause in 5 deaths, all with other drugs present.",
+   "validity": "usable with limits",
+   "why_validity": "Selected forensic cases, most with several drugs.",
+   "funding": "not stated",
+   "design": "cross-sectional",
+   "tool": "ROBINS-I",
+   "main_problem": "confounding",
+   "overall": "serious"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1111--j.1600-0404.1987.tb03545.x",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "57 of 93 (61%) became seizure-free, 53% of the 108 who started; without a control group the drug effect is unknown, since new epilepsy often settles.",
+   "validity": "usable with limits",
+   "why_validity": "Long follow-up (mean 32 months) of untreated patients, but open and uncontrolled.",
+   "funding": "not stated",
+   "design": "open trial",
+   "tool": "ROBINS-I",
+   "main_problem": "no control group",
+   "overall": "critical",
+   "primary_result": "none named",
+   "prior_benzodiazepine": "not stated",
+   "weeks": 139
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1111--j.1528-1157.1976.tb03410.x",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "34 of 54 (63%) kept a reduction above 50%, but that is 50% of the 68 who started; \"no tolerance\" depends on leaving 14 people out.",
+   "validity": "usable with limits",
+   "why_validity": "Useful long follow-up, but no control group and dropouts left out.",
+   "funding": "not stated",
+   "design": "cohort",
+   "tool": "ROBINS-I",
+   "main_problem": "completers only",
+   "overall": "critical"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1177--070674379103600329",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Five of six improved, but all were sedated, four became tolerant and one had a seizure after an abrupt stop; \"considerable benefit\" goes too far.",
+   "validity": "not reliable",
+   "why_validity": "Six uncontrolled inpatients without a rating scale.",
+   "funding": "not stated",
+   "design": "case series",
+   "tool": "ROBINS-I",
+   "main_problem": "no control group",
+   "overall": "critical"
+  },
+  "comparisons": [],
+  "harms": []
+ }
+]

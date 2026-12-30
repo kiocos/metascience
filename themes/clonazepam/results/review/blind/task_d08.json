@@ -1,0 +1,109 @@
+[
+ {
+  "paper": "10.1016--s0924-977x(01)00080-3",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "self-rated sleep quality (Self-Assessment of Sleep and Awakening Quality scale), periodic limb movement disorder group",
+    "weeks": "0.14",
+    "background": "none"
+   },
+   {
+    "comparator": "placebo",
+    "outcome": "self-rated sleep quality (Self-Assessment of Sleep and Awakening Quality scale), restless legs syndrome group",
+    "weeks": "0.14",
+    "background": "none"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1001--archpsyc.58.7.681",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "responders (>=50% decrease in PDSS sum score) at end of week 1",
+    "weeks": "4",
+    "background": "open-label sertraline 50-100 mg/day"
+   },
+   {
+    "comparator": "placebo",
+    "outcome": "PDSS sum score (0-28) at week 1",
+    "weeks": "4",
+    "background": "open-label sertraline 50-100 mg/day"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "somnolence",
+   "coordination problems"
+  ]
+ },
+ {
+  "paper": "10.5005--jp-journals-10067-0177",
+  "comparisons": [
+   {
+    "comparator": "propranolol 10 mg (added to clonazepam)",
+    "outcome": "HAM-A change week 0 to week 8",
+    "weeks": "8",
+    "background": "clonazepam 0.25 mg/day both arms"
+   },
+   {
+    "comparator": "propranolol 20 mg (added to clonazepam)",
+    "outcome": "HAM-A change week 0 to week 8",
+    "weeks": "8",
+    "background": "clonazepam 0.25 mg/day both arms"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1590--s1516-31802003000200009",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "free of panic attacks",
+    "weeks": 6,
+    "background": ""
+   },
+   {
+    "comparator": "placebo",
+    "outcome": "HAM-A at least 50% lower",
+    "weeks": 6,
+    "background": ""
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1016--s0254-6272(09)60025-x",
+  "comparisons": [
+   {
+    "comparator": "needle-rolling therapy (acupuncture)",
+    "outcome": "PSQI total score at 4 weeks",
+    "weeks": 4,
+    "background": "none"
+   },
+   {
+    "comparator": "needle-rolling therapy (acupuncture)",
+    "outcome": "responder rate (TCM criteria: cured or improved) at 4 weeks",
+    "weeks": 4,
+    "background": "none"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1159--000114803",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "global tremor score (sum of onset latency, continuity and amplitude; 0-9, lower better) on clonazepam versus placebo",
+    "weeks": "not stated",
+    "background": "usual antiparkinsonian drugs continued (not specified per patient)"
+   }
+  ],
+  "harm_terms": []
+ }
+]

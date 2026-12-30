@@ -1,5 +1,5 @@
-"""cz.py: helper for the readers of the clonazepam review. See PROTOCOL.md.   todo <batch> | show <folder> [part] | brief <folder> | find <folder> <regex> [before after max] | page <folder> <n> <out.png> | save <batch> <file.json> | known <regex>
-Every paper is stored as data/<folder>.json; `save` checks vocabulary, arithmetic and completeness, and computes the overall quality rating."""
+"""cz.py: helper for the readers of the clonazepam review. See PROTOCOL.md.   next <batch> | save <batch> <file.json or -> | todo <batch> | show <folder> [part] | find <folder> <regex> [before after max] | page <folder> <n> <out.png> | known <regex>
+Every paper is stored as data/<folder>.json; `save` checks vocabulary, arithmetic and completeness, computes the overall quality rating and hands out the next papers."""
 import glob, html, json, os, pathlib, re, sys
 H = pathlib.Path(__file__).resolve().parent; T = H.parents[1]; PART = 45000
 DRUG = r'clona[zs]e|rivotril|klonopin|rivatril|\bCZP\b|\bCNZ\b|\bCLZ\b|\bKLO\b|Ro ?5-4023'
@@ -120,22 +120,47 @@ def check(p, known):
     return e, w
 if __name__ == '__main__':
     cmd, *a = sys.argv[1:]
-    if cmd in ('todo', 'show', 'brief'):      # weekly usage brake, see usage.py
+    def brake():      # weekly usage brake, see usage.py
         try: import usage; u = usage.latest()
         except Exception: u = None
-        if u and u[1] >= usage.READ and u[3] > __import__('time').time(): sys.exit(f'STOP: the weekly usage limit set by the owner is reached ({u[1]:.0%}). Save the papers you have already read, read no more, and return your summary now with the true number saved.')
-    if cmd == 'todo':
-        L = [r for r in batch(a[0]) if not (H / 'data' / (key(r['folder']) + '.json')).exists()]; print(len(L), 'of', len(batch(a[0])), 'left')
-        for r in L: print(r['folder'], '|', r['job'], '|', r['year'], '|', r['type'], '|', r['chars'], 'chars |', r['title'])
-    elif cmd == 'show':
-        t = text(a[0]); k = int(a[1]) if len(a) > 1 else 1; n = max(1, -(-len(t)//PART)); print(f'--- part {k} of {n} ({len(t)} characters)'); print(t[(k-1)*PART:k*PART])
-    elif cmd == 'brief':     # beginning, every passage that names clonazepam, end
-        t = re.sub(r'[ \t]*\n[ \t]*', '\n', text(a[0])); print(f'--- brief ({len(t)} characters in all)\n[BEGINNING]\n' + t[:4500]); u = t[4500:]; spans = []
+        if u and u[1] >= usage.READ and u[3] > __import__('time').time(): sys.exit(f'STOP: the weekly usage limit set by the owner is reached ({u[1]:.0%}). Read no more papers. Save any you have already read, then return your summary with the true number saved.')
+    left = lambda b: [r for r in batch(b) if not (H / 'data' / (key(r['folder']) + '.json')).exists()]
+    def flow(t):      # fewer, longer lines: prose is joined, table cells are separated by " / "
+        out = []; cur = ''
+        for l in t.split('\n'):
+            l = re.sub(r'[ \t]+', ' ', l).strip()
+            if not l: continue
+            if l.startswith('[[p') or len(cur) > 1300:
+                if cur: out.append(cur)
+                cur = l
+            elif cur: prose = len(prev) > 28; cur = cur[:-1] + l if prose and cur.endswith('-') and l[:1].islower() else cur + (' ' if prose else ' / ') + l
+            else: cur = l
+            prev = l
+        out.append(cur); return '\n'.join(x[i:i+1800] for x in out for i in range(0, len(x), 1800))
+    def brief(d):     # beginning, every passage that names the drug, end
+        t = flow(text(d)); u = t[4500:]; spans = []
         for x in re.finditer(DRUG, u, re.I):
-            i, j = max(0, x.start() - 350), x.end() + 450
+            i, j = max(0, x.start() - 300), x.end() + 400
             if spans and i <= spans[-1][1]: spans[-1][1] = j
             else: spans.append([i, j])
-        out = '\n   ...\n'.join(u[i:j] for i, j in spans); print('[PASSAGES ON CLONAZEPAM]\n' + out[:16000] + ('\n[cut: use find]' if len(out) > 16000 else '')); print('[END]\n' + u[-1200:])
+        o = '\n   ...\n'.join(u[i:j] for i, j in spans); return f'(brief, {len(t)} characters in all)\n[BEGINNING]\n' + t[:4500] + '\n[PASSAGES ON CLONAZEPAM]\n' + o[:15000] + ('\n[cut: use find]' if len(o) > 15000 else '') + '\n[END]\n' + u[-1000:]
+    def nxt(b):
+        brake(); L = left(b); print(len(L), 'of', len(batch(b)), 'left in', b)
+        if not L: return print('Batch finished: write your final message.')
+        o = H / 'work' / f'tmp_{b}'; o.mkdir(exist_ok=True, parents=True); n = 0
+        print('Read these files next, all in ONE step, each with the Read tool:')
+        for r in L:
+            d = r['folder']; t = brief(d) if r['job'] == 'BRIEF' else flow(text(d)); full = len(t); cut = ''
+            if r['job'] == 'FULL' and full > 62000: t = t[:50000] + '\n[... middle left out: use find ...]\n' + t[-9000:]; cut = f' (long: {full} characters, first 50,000 and last 9,000 given; use find for the rest)'
+            if n and n + len(t) > 105000: break
+            f = o / (re.sub(r'[^\w.-]', '_', d)[:80] + '.txt'); f.write_text(t); n += len(t)
+            print(f"\n- file: {f}\n  paper: {d}\n  {r['job']} | {r['year']} | listed as {r['type']} | {r['title']}{cut}")
+    if cmd == 'next': nxt(a[0])
+    elif cmd == 'todo':
+        L = left(a[0]); print(len(L), 'of', len(batch(a[0])), 'left')
+        for r in L: print(r['folder'], '|', r['job'], '|', r['year'], '|', r['title'])
+    elif cmd == 'show':
+        brake(); t = flow(text(a[0])); k = int(a[1]) if len(a) > 1 else 1; Z = 28000; print(f'--- part {k} of {max(1, -(-len(t)//Z))} ({len(t)} characters)'); print(t[(k-1)*Z:k*Z])
     elif cmd == 'find':
         b, w, m = [int(x) for x in a[2:]] + [250, 300, 5][len(a) - 2:]; t = re.sub(r'\s+', ' ', re.sub(r'-\n(?=[a-z])', '', text(a[0]))); h = list(re.finditer(a[1], t, re.I)); print(len(h), 'hits')
         for x in h[:m]: print('  •', t[max(0, x.start()-b):x.end()+w], '\n')
@@ -149,10 +174,12 @@ if __name__ == '__main__':
             c = json.load(open(f)).get('core', {}); l = f"{c.get('trial_name')} | {c.get('condition')} | {c.get('population')} | n {c.get('n')} | {c.get('design')} | {json.load(open(f)).get('job')} | {pathlib.Path(f).stem}"
             if n <= 60 and re.search(a[0], l, re.I): print(l); n += 1
     elif cmd == 'save':
-        (H / 'data').mkdir(exist_ok=True); known = {r['folder']: r for r in batch(a[0])}; P = json.load(open(a[1])); P = P if isinstance(P, list) else [P]; ok = 0
+        (H / 'data').mkdir(exist_ok=True); known = {r['folder']: r for r in batch(a[0])}; P = json.load(sys.stdin if a[1] == '-' else open(a[1])); P = P if isinstance(P, list) else [P]; ok = 0
         for p in P:
             e, w = check(p, known); d = p.get('paper', '?')
             for x in w: print('  look again:', d, x)
             if e: print('NOT SAVED', d, *['\n    ' + x for x in e]); continue
             p['batch'] = a[0]; f = H / 'data' / (key(d) + '.json'); g = f.with_suffix('.tmp'); g.write_text(json.dumps(p, ensure_ascii=False, indent=1)); g.replace(f); ok += 1
-        print(ok, 'of', len(P), 'saved;', sum(not (H / 'data' / (key(r)) ).with_name(key(r) + '.json').exists() for r in known), 'left in the batch')
+        print(ok, 'of', len(P), 'saved.')
+        if ok == len(P): nxt(a[0])
+        else: print('Correct the papers above and save them again (only those).')

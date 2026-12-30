@@ -23,14 +23,19 @@ Credits: The Metascience Observatory (2026), Forensic Metascience AI Toolkit, ve
 `bin/metascience_hotfix.py`, https://github.com/The-Metascience-Observatory/forensic-metascience-ai-toolkit. Most adult
 depression trial figures come from the open data of [Cipriani et al. 2018](https://doi.org/10.17632/83rthbp8ys.2).
 
-## Finished, first pass: does clonazepam work?
+## Finished, second round: does clonazepam work?
 
-What 680 papers on clonazepam (Klonopin, Rivotril) show, with 436 more as support. Each paper was read once, by the same AI model, and
-**no person has checked the numbers**. 963 papers found were never obtained, among them the main panic and social anxiety trials. There are no
-averages per condition and no certainty ratings, so do not compare its ratings with Prozac's.
+What 792 papers on clonazepam (Klonopin, Rivotril) show, with 508 more as support (1,325 read; 25 left out). Second round completed 2026-12-30: 190 new papers read
+(including Davidson 1993 social anxiety, Beauclair 1994 panic and the 66-person burning-mouth trial), a blind second reading of 161 papers
+(76% agreement on overall risk of bias; 14 numeric clashes settled against the papers), curated pooled averages for five conditions and harms,
+and single-analyst GRADE certainty ratings. DeepSeek read 892 of the papers and Claude 433. **No person has checked the numbers.** 773 candidates found were never obtained, including the
+primary papers of the two largest panic trials (known through the Cochrane review and the US label) and four finished trials with no published
+results. Not all papers were read twice and the pooled averages are exploratory, so do not compare its ratings directly with Prozac's.
 
 - **Website:** https://kiocos.github.io/metascience/clonazepam/
 - **Full report:** [REPORT.md](themes/clonazepam/REPORT.md). **Data and code:** [results/review](themes/clonazepam/results/review).
+  Pooled averages in `pooled.csv` (`pools.py`), harms in `harms_pooled.csv` (`harms_pool.py`), certainty in `grade/GRADE.md`, blind check in
+  `blind/SUMMARY.md`.
 
 ## Finished: does risperidone work?
 

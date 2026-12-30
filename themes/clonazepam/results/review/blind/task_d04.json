@@ -1,0 +1,73 @@
+[
+ {
+  "paper": "10.1016--j.nlm.2017.03.014",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "recall of original syllable pairs on day 3 (% correct) after reminder and new information",
+    "weeks": "single dose (tested 2 h later)",
+    "background": "none"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1016--s0887-6185(00)00027-x",
+  "comparisons": [
+   {
+    "comparator": "cognitive-behavioural group therapy",
+    "outcome": "CGI severity",
+    "weeks": 12,
+    "background": "none"
+   },
+   {
+    "comparator": "cognitive-behavioural group therapy",
+    "outcome": "Social Interaction Anxiety Scale",
+    "weeks": 12,
+    "background": "none"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects"
+  ]
+ },
+ {
+  "paper": "10.1097--nmd.0b013e3181aac833",
+  "comparisons": [],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.3329--kyamcj.v13i3.63153",
+  "comparisons": [
+   {
+    "comparator": "bromazepam",
+    "outcome": "anxiety visual analogue score (0-10) just before the procedure",
+    "weeks": "single dose",
+    "background": "none"
+   }
+  ],
+  "harm_terms": [
+   "any side effect"
+  ]
+ },
+ {
+  "paper": "10.15406--jpnc.2016.05.00211",
+  "comparisons": [
+   {
+    "comparator": "midazolam",
+    "outcome": "cessation of all clinical seizure activity within 5 minutes",
+    "weeks": 0,
+    "background": "none"
+   }
+  ],
+  "harm_terms": [
+   "any side effect"
+  ]
+ },
+ {
+  "paper": "10.1016--s0165-0327(98)00122-0",
+  "comparisons": [],
+  "harm_terms": []
+ }
+]

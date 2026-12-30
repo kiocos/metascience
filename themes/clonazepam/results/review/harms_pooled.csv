@@ -1,0 +1,193 @@
+comparator,term,who,trials,n_clz,n_cmp,ev_clz,ev_cmp,pct_clz,pct_cmp,rr,lo,hi,i2,extra_per_100,trials_list
+placebo,anxiety,all,2,68,65,8,13,11.765,20.0,0.916,0.112,7.507,53.709,-1.686,Smith 2002; Smith 1998
+placebo,anxiety,adults,2,68,65,8,13,11.765,20.0,0.916,0.112,7.507,53.709,-1.686,Smith 2002; Smith 1998
+placebo,any side effect,all,6,140,128,85,49,60.714,38.281,1.412,1.066,1.868,0.0,15.755,Shin 2019 (NCT02312908); Gremeau-Richard 2004; Pollack 2003; Hollander 2003; Castillo-Felipe 2022; Ontiveros 2008
+placebo,any side effect,adults,6,140,128,85,49,60.714,38.281,1.412,1.066,1.868,0.0,15.755,Shin 2019 (NCT02312908); Gremeau-Richard 2004; Pollack 2003; Hollander 2003; Castillo-Felipe 2022; Ontiveros 2008
+placebo,ataxia or unsteadiness,all,2,47,50,23,7,48.936,14.0,3.118,1.562,6.226,0.0,29.655,Davidson 1993; Beauclair 1994
+placebo,ataxia or unsteadiness,adults,2,47,50,23,7,48.936,14.0,3.118,1.562,6.226,0.0,29.655,Davidson 1993; Beauclair 1994
+placebo,coordination problems,all,1,22,24,1,1,4.545,4.167,1.091,0.073,16.409,,0.379,Goddard 2001
+placebo,coordination problems,adults,1,22,24,1,1,4.545,4.167,1.091,0.073,16.409,,0.379,Goddard 2001
+placebo,depression,all,2,29,30,2,0,6.897,0.0,3.106,0.341,28.263,0.0,0.0,Baek 2022; Beauclair 1994
+placebo,depression,adults,2,29,30,2,0,6.897,0.0,3.106,0.341,28.263,0.0,0.0,Baek 2022; Beauclair 1994
+placebo,diarrhoea,all,3,90,89,16,10,17.778,11.236,1.343,0.634,2.845,26.876,3.858,Goddard 2001; Smith 2002; Smith 1998
+placebo,diarrhoea,adults,3,90,89,16,10,17.778,11.236,1.343,0.634,2.845,26.876,3.858,Goddard 2001; Smith 2002; Smith 1998
+placebo,dizziness,all,6,157,144,31,9,19.745,6.25,2.062,0.808,5.265,0.0,6.639,Shin 2019 (NCT02312908); Smith 2002; Davidson 1993; Beauclair 1994; Pollack 2003; Ontiveros 2008
+placebo,dizziness,adults,6,157,144,31,9,19.745,6.25,2.062,0.808,5.265,0.0,6.639,Shin 2019 (NCT02312908); Smith 2002; Davidson 1993; Beauclair 1994; Pollack 2003; Ontiveros 2008
+placebo,dry mouth,all,4,105,105,16,5,15.238,4.762,2.588,0.601,11.141,0.0,7.561,Gremeau-Richard 2004; Smith 2002; Beauclair 1994; Smith 1998
+placebo,dry mouth,adults,4,105,105,16,5,15.238,4.762,2.588,0.601,11.141,0.0,7.561,Gremeau-Richard 2004; Smith 2002; Beauclair 1994; Smith 1998
+placebo,fatigue,all,3,71,70,11,3,15.493,4.286,2.55,0.835,7.782,0.0,6.641,Rockstroh 1990; Smith 2002; Ontiveros 2008
+placebo,fatigue,adults,2,53,52,9,3,16.981,5.769,2.282,0.685,7.609,0.0,7.398,Smith 2002; Ontiveros 2008
+placebo,fatigue,healthy volunteers,1,18,18,2,0,11.111,0.0,5.0,0.257,97.37,,0.0,Rockstroh 1990
+placebo,headache,all,6,138,139,20,25,14.493,17.986,0.832,0.398,1.741,0.0,-3.015,Goddard 2001; Shin 2019 (NCT02312908); Baek 2022; Smith 2002; Beauclair 1994; Smith 1998
+placebo,headache,adults,6,138,139,20,25,14.493,17.986,0.832,0.398,1.741,0.0,-3.015,Goddard 2001; Shin 2019 (NCT02312908); Baek 2022; Smith 2002; Beauclair 1994; Smith 1998
+placebo,insomnia,all,5,129,132,21,18,16.279,13.636,1.003,0.217,4.637,48.395,0.046,Goddard 2001; Smith 2002; Beauclair 1994; Smith 1998; Ontiveros 2008
+placebo,insomnia,adults,5,129,132,21,18,16.279,13.636,1.003,0.217,4.637,48.395,0.046,Goddard 2001; Smith 2002; Beauclair 1994; Smith 1998; Ontiveros 2008
+placebo,left because of no effect,all,3,56,53,7,25,12.5,47.17,0.304,0.147,0.63,0.0,-32.831,Beauclair 1994; Hollander 2003; Ontiveros 2008
+placebo,left because of no effect,adults,3,56,53,7,25,12.5,47.17,0.304,0.147,0.63,0.0,-32.831,Beauclair 1994; Hollander 2003; Ontiveros 2008
+placebo,left because of side effects,all,9,201,198,15,9,7.463,4.545,1.39,0.505,3.831,0.0,1.774,Goddard 2001; Shin 2019 (NCT02312908); Gremeau-Richard 2004; Smith 2002; Beauclair 1994; Peled 1987; Smith 1998; Hollander 2003; Ontiveros 2008
+placebo,left because of side effects,adults,9,201,198,15,9,7.463,4.545,1.39,0.505,3.831,0.0,1.774,Goddard 2001; Shin 2019 (NCT02312908); Gremeau-Richard 2004; Smith 2002; Beauclair 1994; Peled 1987; Smith 1998; Hollander 2003; Ontiveros 2008
+placebo,left for any reason,all,11,327,303,81,87,24.771,28.713,0.831,0.586,1.178,26.918,-4.86,Goddard 2001; Rockstroh 1990; Gremeau-Richard 2004; Smith 2002; Davidson 1993; Beauclair 1994; Smith 1998; Pollack 2014; Pollack 2003; Hollander 2003; Ontiveros 2008
+placebo,left for any reason,adults,10,309,285,79,87,25.566,30.526,0.816,0.575,1.158,26.372,-5.623,Goddard 2001; Gremeau-Richard 2004; Smith 2002; Davidson 1993; Beauclair 1994; Smith 1998; Pollack 2014; Pollack 2003; Hollander 2003; Ontiveros 2008
+placebo,left for any reason,healthy volunteers,1,18,18,2,0,11.111,0.0,5.0,0.257,97.37,,0.0,Rockstroh 1990
+placebo,memory or concentration problems,all,3,73,77,28,8,38.356,10.39,3.861,1.173,12.705,26.569,29.721,Davidson 1993; Beauclair 1994; Ontiveros 2008
+placebo,memory or concentration problems,adults,3,73,77,28,8,38.356,10.39,3.861,1.173,12.705,26.569,29.721,Davidson 1993; Beauclair 1994; Ontiveros 2008
+placebo,nausea,all,3,76,80,14,15,18.421,18.75,0.98,0.47,2.041,0.0,-0.376,Goddard 2001; Beauclair 1994; Smith 1998
+placebo,nausea,adults,3,76,80,14,15,18.421,18.75,0.98,0.47,2.041,0.0,-0.376,Goddard 2001; Beauclair 1994; Smith 1998
+placebo,nervousness,all,2,64,49,13,4,20.312,8.163,2.631,0.228,30.404,64.141,13.311,Pollack 2003; Ontiveros 2008
+placebo,nervousness,adults,2,64,49,13,4,20.312,8.163,2.631,0.228,30.404,64.141,13.311,Pollack 2003; Ontiveros 2008
+placebo,other:bad taste,all,1,35,35,5,0,14.286,0.0,11.0,0.631,191.696,,0.0,Davidson 1993
+placebo,other:bad taste,adults,1,35,35,5,0,14.286,0.0,11.0,0.631,191.696,,0.0,Davidson 1993
+placebo,other:blurred vision,all,2,47,50,6,1,12.766,2.0,4.06,0.677,24.353,0.0,6.119,Davidson 1993; Beauclair 1994
+placebo,other:blurred vision,adults,2,47,50,6,1,12.766,2.0,4.06,0.677,24.353,0.0,6.119,Davidson 1993; Beauclair 1994
+placebo,other:cough,all,1,13,16,0,1,0.0,6.25,0.405,0.018,9.18,,-3.72,Beauclair 1994
+placebo,other:cough,adults,1,13,16,0,1,0.0,6.25,0.405,0.018,9.18,,-3.72,Beauclair 1994
+placebo,other:decreased appetite,all,2,68,65,13,5,19.118,7.692,2.392,0.886,6.461,0.0,10.709,Smith 2002; Smith 1998
+placebo,other:decreased appetite,adults,2,68,65,13,5,19.118,7.692,2.392,0.886,6.461,0.0,10.709,Smith 2002; Smith 1998
+placebo,other:dyspepsia,all,1,16,14,0,1,0.0,7.143,0.294,0.013,6.69,,-5.042,Baek 2022
+placebo,other:dyspepsia,adults,1,16,14,0,1,0.0,7.143,0.294,0.013,6.69,,-5.042,Baek 2022
+placebo,other:euphoric behaviour,all,1,24,24,1,0,4.167,0.0,3.0,0.128,70.169,,0.0,Gremeau-Richard 2004
+placebo,other:euphoric behaviour,adults,1,24,24,1,0,4.167,0.0,3.0,0.128,70.169,,0.0,Gremeau-Richard 2004
+placebo,other:gastrointestinal disturbance,all,1,41,40,7,8,17.073,20.0,0.854,0.342,2.134,,-2.927,Smith 1998
+placebo,other:gastrointestinal disturbance,adults,1,41,40,7,8,17.073,20.0,0.854,0.342,2.134,,-2.927,Smith 1998
+placebo,other:gastrointestinal symptoms,all,1,38,22,11,9,28.947,40.909,0.708,0.349,1.435,,-11.962,Pollack 2003
+placebo,other:gastrointestinal symptoms,adults,1,38,22,11,9,28.947,40.909,0.708,0.349,1.435,,-11.962,Pollack 2003
+placebo,other:hypotension,all,1,13,16,2,1,15.385,6.25,2.462,0.25,24.216,,9.135,Beauclair 1994
+placebo,other:hypotension,adults,1,13,16,2,1,15.385,6.25,2.462,0.25,24.216,,9.135,Beauclair 1994
+placebo,other:impaired concentration,all,1,34,34,12,5,35.294,14.706,2.4,0.948,6.075,,20.588,Davidson 1993
+placebo,other:impaired concentration,adults,1,34,34,12,5,35.294,14.706,2.4,0.948,6.075,,20.588,Davidson 1993
+placebo,other:increased appetite,all,1,22,24,2,2,9.091,8.333,1.091,0.168,7.097,,0.758,Goddard 2001
+placebo,other:increased appetite,adults,1,22,24,2,2,9.091,8.333,1.091,0.168,7.097,,0.758,Goddard 2001
+placebo,other:increased burning,all,1,24,24,2,2,8.333,8.333,1.0,0.153,6.531,,0.0,Gremeau-Richard 2004
+placebo,other:increased burning,adults,1,24,24,2,2,8.333,8.333,1.0,0.153,6.531,,0.0,Gremeau-Richard 2004
+placebo,other:indigestion,all,1,27,25,3,1,11.111,4.0,2.778,0.309,24.991,,7.111,Smith 2002
+placebo,other:indigestion,adults,1,27,25,3,1,11.111,4.0,2.778,0.309,24.991,,7.111,Smith 2002
+placebo,other:postural instability,all,1,19,20,1,0,5.263,0.0,3.15,0.136,72.889,,0.0,Shin 2019 (NCT02312908)
+placebo,other:postural instability,adults,1,19,20,1,0,5.263,0.0,3.15,0.136,72.889,,0.0,Shin 2019 (NCT02312908)
+placebo,other:restlessness,all,1,22,24,3,2,13.636,8.333,1.636,0.301,8.896,,5.303,Goddard 2001
+placebo,other:restlessness,adults,1,22,24,3,2,13.636,8.333,1.636,0.301,8.896,,5.303,Goddard 2001
+placebo,other:seeing red spots,all,1,13,16,1,0,7.692,0.0,3.643,0.161,82.623,,0.0,Beauclair 1994
+placebo,other:seeing red spots,adults,1,13,16,1,0,7.692,0.0,3.643,0.161,82.623,,0.0,Beauclair 1994
+placebo,other:sweating,all,1,41,40,4,5,9.756,12.5,0.78,0.226,2.699,,-2.744,Smith 1998
+placebo,other:sweating,adults,1,41,40,4,5,9.756,12.5,0.78,0.226,2.699,,-2.744,Smith 1998
+placebo,other:tremor,all,2,41,44,1,3,2.439,6.818,0.466,0.072,3.028,0.0,-3.641,Goddard 2001; Shin 2019 (NCT02312908)
+placebo,other:tremor,adults,2,41,44,1,3,2.439,6.818,0.466,0.072,3.028,0.0,-3.641,Goddard 2001; Shin 2019 (NCT02312908)
+placebo,other:worsening dyskinesia,all,1,19,20,1,0,5.263,0.0,3.15,0.136,72.889,,0.0,Shin 2019 (NCT02312908)
+placebo,other:worsening dyskinesia,adults,1,19,20,1,0,5.263,0.0,3.15,0.136,72.889,,0.0,Shin 2019 (NCT02312908)
+placebo,seizure,all,1,19,20,0,1,0.0,5.0,0.35,0.015,8.099,,-3.25,Shin 2019 (NCT02312908)
+placebo,seizure,adults,1,19,20,0,1,0.0,5.0,0.35,0.015,8.099,,-3.25,Shin 2019 (NCT02312908)
+placebo,serious side effect,all,1,63,59,3,0,4.762,0.0,6.562,0.346,124.413,,0.0,Pollack 2014
+placebo,serious side effect,adults,1,63,59,3,0,4.762,0.0,6.562,0.346,124.413,,0.0,Pollack 2014
+placebo,sexual dysfunction,all,7,168,164,46,23,27.381,14.024,1.645,0.763,3.549,29.841,9.05,Goddard 2001; Shin 2019 (NCT02312908); Smith 2002; Davidson 1993; Beauclair 1994; Smith 1998; Pollack 2003
+placebo,sexual dysfunction,adults,7,168,164,46,23,27.381,14.024,1.645,0.763,3.549,29.841,9.05,Goddard 2001; Shin 2019 (NCT02312908); Smith 2002; Davidson 1993; Beauclair 1994; Smith 1998; Pollack 2003
+placebo,somnolence,all,13,347,328,118,53,34.006,16.159,1.789,1.328,2.41,0.0,12.746,Goddard 2001; Manconi 2012; Shin 2019 (NCT02312908); Gremeau-Richard 2004; Baek 2022; Smith 2002; Beauclair 1994; Peled 1987; Smith 1998; Pollack 2014; Pollack 2003; Rodríguez de Rivera-Campillo 2010; Ontiveros 2008
+placebo,somnolence,adults,13,347,328,118,53,34.006,16.159,1.789,1.328,2.41,0.0,12.746,Goddard 2001; Manconi 2012; Shin 2019 (NCT02312908); Gremeau-Richard 2004; Baek 2022; Smith 2002; Beauclair 1994; Peled 1987; Smith 1998; Pollack 2014; Pollack 2003; Rodríguez de Rivera-Campillo 2010; Ontiveros 2008
+placebo,weight gain,all,1,13,16,1,0,7.692,0.0,3.643,0.161,82.623,,0.0,Beauclair 1994
+placebo,weight gain,adults,1,13,16,1,0,7.692,0.0,3.643,0.161,82.623,,0.0,Beauclair 1994
+placebo,weight loss,all,2,68,65,8,5,11.765,7.692,1.542,0.314,7.564,28.764,4.167,Smith 2002; Smith 1998
+placebo,weight loss,adults,2,68,65,8,5,11.765,7.692,1.542,0.314,7.564,28.764,4.167,Smith 2002; Smith 1998
+paroxetine,any side effect,all,1,63,57,46,54,73.016,94.737,0.771,0.655,0.906,,-21.721,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,any side effect,adults,1,63,57,46,54,73.016,94.737,0.771,0.655,0.906,,-21.721,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,dry mouth,all,1,63,57,0,27,0.0,47.368,0.016,0.001,0.264,,-46.588,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,dry mouth,adults,1,63,57,0,27,0.0,47.368,0.016,0.001,0.264,,-46.588,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,headache,all,1,63,57,0,4,0.0,7.018,0.101,0.006,1.83,,-6.311,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,headache,adults,1,63,57,0,4,0.0,7.018,0.101,0.006,1.83,,-6.311,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,left because of no effect,all,1,63,57,1,2,1.587,3.509,0.452,0.042,4.857,,-1.921,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,left because of no effect,adults,1,63,57,1,2,1.587,3.509,0.452,0.042,4.857,,-1.921,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,left for any reason,all,1,63,57,1,2,1.587,3.509,0.452,0.042,4.857,,-1.921,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,left for any reason,adults,1,63,57,1,2,1.587,3.509,0.452,0.042,4.857,,-1.921,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,memory or concentration problems,all,1,63,57,15,23,23.81,40.351,0.59,0.343,1.016,,-16.541,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,memory or concentration problems,adults,1,63,57,15,23,23.81,40.351,0.59,0.343,1.016,,-16.541,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,muscle weakness,all,1,63,57,6,7,9.524,12.281,0.776,0.277,2.172,,-2.757,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,muscle weakness,adults,1,63,57,6,7,9.524,12.281,0.776,0.277,2.172,,-2.757,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,nausea,all,1,63,57,0,35,0.0,61.404,0.013,0.001,0.203,,-60.62,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,nausea,adults,1,63,57,0,35,0.0,61.404,0.013,0.001,0.203,,-60.62,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:anxiety or irritability,all,1,63,57,0,1,0.0,1.754,0.302,0.013,7.271,,-1.224,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:anxiety or irritability,adults,1,63,57,0,1,0.0,1.754,0.302,0.013,7.271,,-1.224,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:derealization,all,1,63,57,0,2,0.0,3.509,0.181,0.009,3.698,,-2.873,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:derealization,adults,1,63,57,0,2,0.0,3.509,0.181,0.009,3.698,,-2.873,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:diarrhoea or constipation,all,1,63,57,0,15,0.0,26.316,0.029,0.002,0.478,,-25.546,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:diarrhoea or constipation,adults,1,63,57,0,15,0.0,26.316,0.029,0.002,0.478,,-25.546,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:excessive sweating,all,1,63,57,0,18,0.0,31.579,0.024,0.002,0.397,,-30.805,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:excessive sweating,adults,1,63,57,0,18,0.0,31.579,0.024,0.002,0.397,,-30.805,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:metallic taste,all,1,63,57,1,0,1.587,0.0,2.719,0.113,65.435,,0.0,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:metallic taste,adults,1,63,57,1,0,1.587,0.0,2.719,0.113,65.435,,0.0,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:paresthesia,all,1,63,57,0,1,0.0,1.754,0.302,0.013,7.271,,-1.224,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:paresthesia,adults,1,63,57,0,1,0.0,1.754,0.302,0.013,7.271,,-1.224,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:tremor,all,1,63,57,0,14,0.0,24.561,0.031,0.002,0.512,,-23.794,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,other:tremor,adults,1,63,57,0,14,0.0,24.561,0.031,0.002,0.512,,-23.794,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,sexual dysfunction,all,1,63,57,7,40,11.111,70.175,0.158,0.077,0.325,,-59.064,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,sexual dysfunction,adults,1,63,57,7,40,11.111,70.175,0.158,0.077,0.325,,-59.064,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,somnolence,all,1,63,57,36,46,57.143,80.702,0.708,0.552,0.908,,-23.559,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,somnolence,adults,1,63,57,36,46,57.143,80.702,0.708,0.552,0.908,,-23.559,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,weight gain,all,1,63,57,1,31,1.587,54.386,0.029,0.004,0.207,,-52.799,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+paroxetine,weight gain,adults,1,63,57,1,31,1.587,54.386,0.029,0.004,0.207,,-52.799,"Nardi 2012 (clonazepam v paroxetine, Rio de Janeiro)"
+lorazepam,left for any reason,all,1,11,13,1,2,9.091,15.385,0.591,0.062,5.675,,-6.294,Bradwejn 1990
+lorazepam,left for any reason,adults,1,11,13,1,2,9.091,15.385,0.591,0.062,5.675,,-6.294,Bradwejn 1990
+lorazepam,somnolence,all,1,11,13,6,2,54.545,15.385,3.545,0.888,14.154,,39.161,Bradwejn 1990
+lorazepam,somnolence,adults,1,11,13,6,2,54.545,15.385,3.545,0.888,14.154,,39.161,Bradwejn 1990
+melatonin,any side effect,all,3,64,67,6,6,9.375,8.955,1.316,0.151,11.482,51.363,2.833,Hadi 2022 (IRCT20170821035819N2); Byun 2023 (NCT03255642); Castillo-Felipe 2022
+melatonin,any side effect,adults,1,16,23,0,5,0.0,21.739,0.128,0.008,2.17,,-18.949,Castillo-Felipe 2022
+melatonin,any side effect,elderly,2,48,44,6,1,12.5,2.273,3.39,0.602,19.107,0.0,5.432,Hadi 2022 (IRCT20170821035819N2); Byun 2023 (NCT03255642)
+melatonin,dizziness,all,1,31,31,1,0,3.226,0.0,3.0,0.127,70.92,,0.0,Hadi 2022 (IRCT20170821035819N2)
+melatonin,dizziness,elderly,1,31,31,1,0,3.226,0.0,3.0,0.127,70.92,,0.0,Hadi 2022 (IRCT20170821035819N2)
+melatonin,fall,all,1,17,13,2,0,11.765,0.0,3.889,0.203,74.673,,0.0,Byun 2023 (NCT03255642)
+melatonin,fall,elderly,1,17,13,2,0,11.765,0.0,3.889,0.203,74.673,,0.0,Byun 2023 (NCT03255642)
+melatonin,left because of side effects,all,1,18,16,1,1,5.556,6.25,0.889,0.06,13.079,,-0.694,Byun 2023 (NCT03255642)
+melatonin,left because of side effects,elderly,1,18,16,1,1,5.556,6.25,0.889,0.06,13.079,,-0.694,Byun 2023 (NCT03255642)
+melatonin,left for any reason,all,2,55,53,7,9,12.727,16.981,0.797,0.313,2.027,0.0,-3.453,Hadi 2022 (IRCT20170821035819N2); Byun 2023 (NCT03255642)
+melatonin,left for any reason,elderly,2,55,53,7,9,12.727,16.981,0.797,0.313,2.027,0.0,-3.453,Hadi 2022 (IRCT20170821035819N2); Byun 2023 (NCT03255642)
+melatonin,somnolence,all,1,31,31,2,0,6.452,0.0,5.0,0.25,100.089,,0.0,Hadi 2022 (IRCT20170821035819N2)
+melatonin,somnolence,elderly,1,31,31,2,0,6.452,0.0,5.0,0.25,100.089,,0.0,Hadi 2022 (IRCT20170821035819N2)
+clobazam,aggression or behaviour problems,all,1,40,36,2,0,5.0,0.0,4.512,0.224,90.967,,0.0,Yamatogi 1997 (NH-15 phase III)
+clobazam,aggression or behaviour problems,youth,1,40,36,2,0,5.0,0.0,4.512,0.224,90.967,,0.0,Yamatogi 1997 (NH-15 phase III)
+clobazam,any side effect,all,1,40,36,23,15,57.5,41.667,1.38,0.863,2.207,,15.833,Yamatogi 1997 (NH-15 phase III)
+clobazam,any side effect,youth,1,40,36,23,15,57.5,41.667,1.38,0.863,2.207,,15.833,Yamatogi 1997 (NH-15 phase III)
+clobazam,ataxia or unsteadiness,all,1,40,36,1,0,2.5,0.0,2.707,0.114,64.432,,0.0,Yamatogi 1997 (NH-15 phase III)
+clobazam,ataxia or unsteadiness,youth,1,40,36,1,0,2.5,0.0,2.707,0.114,64.432,,0.0,Yamatogi 1997 (NH-15 phase III)
+clobazam,dizziness,all,1,40,36,1,3,2.5,8.333,0.3,0.033,2.757,,-5.833,Yamatogi 1997 (NH-15 phase III)
+clobazam,dizziness,youth,1,40,36,1,3,2.5,8.333,0.3,0.033,2.757,,-5.833,Yamatogi 1997 (NH-15 phase III)
+clobazam,hypersalivation,all,1,40,36,1,0,2.5,0.0,2.707,0.114,64.432,,0.0,Yamatogi 1997 (NH-15 phase III)
+clobazam,hypersalivation,youth,1,40,36,1,0,2.5,0.0,2.707,0.114,64.432,,0.0,Yamatogi 1997 (NH-15 phase III)
+clobazam,left because of side effects,all,1,40,36,10,2,25.0,5.556,4.5,1.056,19.182,,19.444,Yamatogi 1997 (NH-15 phase III)
+clobazam,left because of side effects,youth,1,40,36,10,2,25.0,5.556,4.5,1.056,19.182,,19.444,Yamatogi 1997 (NH-15 phase III)
+clobazam,left for any reason,all,1,40,36,14,3,35.0,8.333,4.2,1.313,13.436,,26.667,Yamatogi 1997 (NH-15 phase III)
+clobazam,left for any reason,youth,1,40,36,14,3,35.0,8.333,4.2,1.313,13.436,,26.667,Yamatogi 1997 (NH-15 phase III)
+clobazam,nervousness,all,1,40,36,4,0,10.0,0.0,8.122,0.452,145.819,,0.0,Yamatogi 1997 (NH-15 phase III)
+clobazam,nervousness,youth,1,40,36,4,0,10.0,0.0,8.122,0.452,145.819,,0.0,Yamatogi 1997 (NH-15 phase III)
+clobazam,other:laboratory abnormality,all,1,37,34,9,8,24.324,23.529,1.034,0.45,2.373,,0.795,Yamatogi 1997 (NH-15 phase III)
+clobazam,other:laboratory abnormality,youth,1,37,34,9,8,24.324,23.529,1.034,0.45,2.373,,0.795,Yamatogi 1997 (NH-15 phase III)
+clobazam,other:stridor or noisy breathing,all,1,40,36,2,0,5.0,0.0,4.512,0.224,90.967,,0.0,Yamatogi 1997 (NH-15 phase III)
+clobazam,other:stridor or noisy breathing,youth,1,40,36,2,0,5.0,0.0,4.512,0.224,90.967,,0.0,Yamatogi 1997 (NH-15 phase III)
+clobazam,seizure,all,1,32,34,9,3,28.125,8.824,3.188,0.946,10.734,,19.301,Yamatogi 1997 (NH-15 phase III)
+clobazam,seizure,youth,1,32,34,9,3,28.125,8.824,3.188,0.946,10.734,,19.301,Yamatogi 1997 (NH-15 phase III)
+clobazam,somnolence,all,1,40,36,18,12,45.0,33.333,1.35,0.76,2.4,,11.667,Yamatogi 1997 (NH-15 phase III)
+clobazam,somnolence,youth,1,40,36,18,12,45.0,33.333,1.35,0.76,2.4,,11.667,Yamatogi 1997 (NH-15 phase III)
+alprazolam,other:increased appetite,all,1,15,15,1,8,6.667,53.333,0.125,0.018,0.88,,-46.667,Moghadamnia 2019 (IRCT2016040722991N3)
+alprazolam,other:increased appetite,adults,1,15,15,1,8,6.667,53.333,0.125,0.018,0.88,,-46.667,Moghadamnia 2019 (IRCT2016040722991N3)
+cognitive-behavioural therapy,anxiety,all,1,8,8,1,2,12.5,25.0,0.5,0.056,4.474,,-12.5,Edinger 1996
+cognitive-behavioural therapy,anxiety,elderly,1,8,8,1,2,12.5,25.0,0.5,0.056,4.474,,-12.5,Edinger 1996
+cognitive-behavioural therapy,dizziness,all,1,9,10,3,0,33.333,0.0,7.7,0.451,131.37,,0.0,Simon 2009
+cognitive-behavioural therapy,dizziness,adults,1,9,10,3,0,33.333,0.0,7.7,0.451,131.37,,0.0,Simon 2009
+cognitive-behavioural therapy,headache,all,1,9,10,2,4,22.222,40.0,0.556,0.132,2.342,,-17.778,Simon 2009
+cognitive-behavioural therapy,headache,adults,1,9,10,2,4,22.222,40.0,0.556,0.132,2.342,,-17.778,Simon 2009
+cognitive-behavioural therapy,left for any reason,all,2,17,18,1,2,5.882,11.111,0.668,0.091,4.897,0.0,-3.688,Simon 2009; Edinger 1996
+cognitive-behavioural therapy,left for any reason,adults,1,9,10,1,1,11.111,10.0,1.111,0.081,15.285,,1.111,Simon 2009
+cognitive-behavioural therapy,left for any reason,elderly,1,8,8,0,1,0.0,12.5,0.333,0.016,7.141,,-8.333,Edinger 1996
+cognitive-behavioural therapy,other:gastrointestinal symptoms,all,1,9,10,4,2,44.444,20.0,2.222,0.527,9.368,,24.444,Simon 2009
+cognitive-behavioural therapy,other:gastrointestinal symptoms,adults,1,9,10,4,2,44.444,20.0,2.222,0.527,9.368,,24.444,Simon 2009
+cognitive-behavioural therapy,somnolence,all,1,9,10,3,1,33.333,10.0,3.333,0.418,26.584,,23.333,Simon 2009
+cognitive-behavioural therapy,somnolence,adults,1,9,10,3,1,33.333,10.0,3.333,0.418,26.584,,23.333,Simon 2009
+phenobarbital (active placebo),any side effect,all,1,10,11,10,7,100.0,63.636,1.571,1.005,2.456,,36.364,Bobruff 1981
+phenobarbital (active placebo),any side effect,adults,1,10,11,10,7,100.0,63.636,1.571,1.005,2.456,,36.364,Bobruff 1981
+phenobarbital (active placebo),nausea,all,1,10,11,1,0,10.0,0.0,3.273,0.148,72.237,,0.0,Bobruff 1981
+phenobarbital (active placebo),nausea,adults,1,10,11,1,0,10.0,0.0,3.273,0.148,72.237,,0.0,Bobruff 1981
+phenobarbital (active placebo),other:dizziness or ataxia,all,1,10,11,7,3,70.0,27.273,2.567,0.901,7.312,,42.727,Bobruff 1981
+phenobarbital (active placebo),other:dizziness or ataxia,adults,1,10,11,7,3,70.0,27.273,2.567,0.901,7.312,,42.727,Bobruff 1981
+phenobarbital (active placebo),other:orthostatic hypotension,all,1,10,11,0,1,0.0,9.091,0.364,0.016,8.026,,-5.785,Bobruff 1981
+phenobarbital (active placebo),other:orthostatic hypotension,adults,1,10,11,0,1,0.0,9.091,0.364,0.016,8.026,,-5.785,Bobruff 1981
+phenobarbital (active placebo),other:tinnitus,all,1,10,11,0,1,0.0,9.091,0.364,0.016,8.026,,-5.785,Bobruff 1981
+phenobarbital (active placebo),other:tinnitus,adults,1,10,11,0,1,0.0,9.091,0.364,0.016,8.026,,-5.785,Bobruff 1981
+phenobarbital (active placebo),slurred speech,all,1,10,11,1,1,10.0,9.091,1.1,0.079,15.357,,0.909,Bobruff 1981
+phenobarbital (active placebo),slurred speech,adults,1,10,11,1,1,10.0,9.091,1.1,0.079,15.357,,0.909,Bobruff 1981
+phenobarbital (active placebo),somnolence,all,1,10,11,5,5,50.0,45.455,1.1,0.449,2.695,,4.545,Bobruff 1981
+phenobarbital (active placebo),somnolence,adults,1,10,11,5,5,50.0,45.455,1.1,0.449,2.695,,4.545,Bobruff 1981

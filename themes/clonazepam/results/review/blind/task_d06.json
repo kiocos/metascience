@@ -1,0 +1,108 @@
+[
+ {
+  "paper": "10.1176--appi.ajp.2013.12101353",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "Liebowitz Social Anxiety Scale",
+    "weeks": 12,
+    "background": "sertraline (mean 180 mg/day) in both arms, after 10 weeks without enough effect"
+   },
+   {
+    "comparator": "placebo",
+    "outcome": "response on the LSAS",
+    "weeks": 12,
+    "background": "sertraline in both arms"
+   },
+   {
+    "comparator": "venlafaxine",
+    "outcome": "Liebowitz Social Anxiety Scale",
+    "weeks": 12,
+    "background": "clonazepam added to sertraline v switch from sertraline to venlafaxine"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "serious side effect",
+   "somnolence"
+  ]
+ },
+ {
+  "paper": "10.1016--j.jns.2019.04.029",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "CGI-I score for RBD symptoms at week four (1 very much improved to 7 very much worse)",
+    "weeks": "4",
+    "background": "stable anti-parkinsonian medication; hypnotics, other benzodiazepines, anticonvulsants and melatonin not allowed"
+   }
+  ],
+  "harm_terms": [
+   "left because of side effects",
+   "any side effect",
+   "serious side effect",
+   "somnolence",
+   "dizziness"
+  ]
+ },
+ {
+  "paper": "10.1016--s0165-0327(01)00352-4",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "HDRS-17 total at day 84 (end of clonazepam)",
+    "weeks": "12",
+    "background": "fluoxetine 20 mg, 40 mg from week 6 if needed"
+   },
+   {
+    "comparator": "placebo",
+    "outcome": "day 7, the time point of the power calculation",
+    "weeks": "1",
+    "background": "fluoxetine 20 mg"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "serious side effect",
+   "somnolence",
+   "fatigue",
+   "dizziness"
+  ]
+ },
+ {
+  "paper": "10.1016--s0165-0327(99)00195-0",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "HDRS core depression subscale (items 1, 2, 3, 7)",
+    "weeks": "3",
+    "background": "fluoxetine 20 mg in both arms"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1097--00004583-199403000-00011",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "Brief Psychiatric Rating Scale total at the end of the 4-week phase, adjusted for baseline by analysis of covariance",
+    "weeks": "4",
+    "background": "weekly supportive therapy from a child psychiatrist in both phases"
+   }
+  ],
+  "harm_terms": [
+   "left because of side effects",
+   "any side effect"
+  ]
+ },
+ {
+  "paper": "10.1111--j.1600-0404.1973.tb02281.x",
+  "comparisons": [],
+  "harm_terms": [
+   "left because of side effects",
+   "any side effect"
+  ]
+ }
+]

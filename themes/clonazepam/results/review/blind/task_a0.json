@@ -1,0 +1,289 @@
+[
+ {
+  "paper": "10.1176--ajp.155.10.1339",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "HDRS-17 total at day 21 (last day before the taper)",
+    "weeks": "3",
+    "background": "open-label fluoxetine 20 mg in both arms"
+   },
+   {
+    "comparator": "placebo",
+    "outcome": "response at day 56, more than 3 weeks after the end of clonazepam",
+    "weeks": "8",
+    "background": "fluoxetine 20-40 mg in both arms; clonazepam stopped by day 33"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "serious side effect",
+   "somnolence"
+  ]
+ },
+ {
+  "paper": "10.1089--acm.2010.0778",
+  "comparisons": [
+   {
+    "comparator": "manasamitra vataka (ayurvedic tablet)",
+    "outcome": "Hamilton Anxiety Rating Scale",
+    "weeks": 4.3,
+    "background": "none"
+   },
+   {
+    "comparator": "manasamitra vataka plus shirodhara (oil dripping)",
+    "outcome": "Hamilton Anxiety Rating Scale",
+    "weeks": 4.3,
+    "background": "none"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "somnolence"
+  ]
+ },
+ {
+  "paper": "10.3389--fphar.2017.00259",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "anxiety factor of the Visual Analog Mood Scale during the speech and 216 minutes after dosing (post-speech)",
+    "weeks": "single dose",
+    "background": "none; healthy volunteers under a public speaking test"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1002--ana.23565",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "visual analogue rating (0-10) of the severity of the previous night's restless legs symptoms, rated the next morning",
+    "weeks": "one night",
+    "background": "none; drug-naive patients"
+   }
+  ],
+  "harm_terms": [
+   "somnolence"
+  ]
+ },
+ {
+  "paper": "10.1097--mao.0b013e31820e737c",
+  "comparisons": [
+   {
+    "comparator": "flupentixol-melitracen (deanxit) added",
+    "outcome": "mean tinnitus annoyance, 0-100 visual analogue scale, at the end of each 3-week period",
+    "weeks": "3",
+    "background": "clonazepam 1 mg a day in both periods, in everyone"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1111--j.1528-1157.2000.tb00160.x",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "relative change in number of epileptiform discharges against the preceding baseline day",
+    "weeks": "single dose, 2-12.75 h after injection",
+    "background": "unchanged concomitant antiepileptic drugs"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1007--s10072-022-06188-4",
+  "comparisons": [
+   {
+    "comparator": "melatonin",
+    "outcome": "Change in PSQI total score from baseline (primary)",
+    "weeks": "4",
+    "background": "usual Parkinson's disease medication"
+   },
+   {
+    "comparator": "trazodone",
+    "outcome": "Change in PSQI total score from baseline (primary)",
+    "weeks": "4",
+    "background": "usual Parkinson's disease medication"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "any side effect",
+   "somnolence",
+   "dizziness"
+  ]
+ },
+ {
+  "paper": "10.1016--j.parkreldis.2022.07.025",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "CGI-I score at week 4 (1 = very much improved, 7 = very much worse)",
+    "weeks": 4,
+    "background": ""
+   }
+  ],
+  "harm_terms": [
+   "somnolence",
+   "depression"
+  ]
+ },
+ {
+  "paper": "10.1176--ajp.150.10.1485",
+  "comparisons": [],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1016--0022-510x(93)90154-q",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "peak passive restraint to passive knee movement at the highest tolerated velocity (120, 180 or 240 deg/s), percent change from before to 3 hours after injection",
+    "weeks": "single dose, 3 hours",
+    "background": "no other drugs; pharmacological treatment in the previous month excluded"
+   }
+  ],
+  "harm_terms": [
+   "somnolence"
+  ]
+ },
+ {
+  "paper": "10.5152--etd.2018.17160",
+  "comparisons": [
+   {
+    "comparator": "pregabalin",
+    "outcome": "VAS pain (1-10)",
+    "weeks": 17,
+    "background": "none"
+   },
+   {
+    "comparator": "alpha-lipoic acid",
+    "outcome": "VAS pain (1-10)",
+    "weeks": 17,
+    "background": "none"
+   }
+  ],
+  "harm_terms": [
+   "any side effect",
+   "serious side effect",
+   "dizziness"
+  ]
+ },
+ {
+  "paper": "10.3109--15622970309167908",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "change in Yale-Brown Obsessive-Compulsive Scale, baseline to last evaluation (primary outcome was CGI-I responder, given under resp_def)",
+    "weeks": "10",
+    "background": "none; monotherapy after washout"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "any side effect"
+  ]
+ },
+ {
+  "paper": "10.1001--archneur.1979.00500410079012",
+  "comparisons": [
+   {
+    "comparator": "valproate",
+    "outcome": "minor seizures, 50% or more reduction",
+    "weeks": 12,
+    "background": "usual anticonvulsants in both periods"
+   },
+   {
+    "comparator": "valproate",
+    "outcome": "all seizures, more than 50% reduction",
+    "weeks": 12,
+    "background": "usual anticonvulsants in both periods"
+   }
+  ],
+  "harm_terms": [
+   "left because of side effects",
+   "somnolence",
+   "ataxia or unsteadiness"
+  ]
+ },
+ {
+  "paper": "10.1016--s0033-3182(85)72751-x",
+  "comparisons": [
+   {
+    "comparator": "lithium",
+    "outcome": "IMPS mania total score at day 10 (end of each 10-day period)",
+    "weeks": "1.4",
+    "background": "PRN haloperidol as needed both arms"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.5152--cjms.2019.716",
+  "comparisons": [],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.3109--00048679109077740",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "manic scale (mean of 3 clinician-rated items, 0-9), change from baseline to day 5",
+    "weeks": "0.7",
+    "background": "chlorpromazine 100 mg as needed in both arms"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects"
+  ]
+ },
+ {
+  "paper": "10.3109--10401239309148974",
+  "comparisons": [
+   {
+    "comparator": "phenobarbital",
+    "outcome": "Benzodiazepine Withdrawal Scale, mean daily score in first week",
+    "weeks": 1,
+    "background": "methadone in place of earlier opioids; antidepressants allowed"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1017--s0317167100036350",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "mean daily self-rated discomfort score (0 none to 4 extreme) over the treatment period",
+    "weeks": "4",
+    "background": "none; all other CNS drugs stopped"
+   }
+  ],
+  "harm_terms": [
+   "somnolence"
+  ]
+ },
+ {
+  "paper": "10.1212--wnl.25.3.255",
+  "comparisons": [],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1016--s0165-1781(02)00222-6",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "no panic attack after breathing 35% CO2 (laboratory test)",
+    "weeks": 6,
+    "background": ""
+   }
+  ],
+  "harm_terms": []
+ }
+]

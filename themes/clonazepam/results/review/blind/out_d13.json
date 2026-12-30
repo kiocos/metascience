@@ -1,0 +1,287 @@
+[
+ {
+  "paper": "10.1016--j.brat.2010.04.002",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "CBT beat relaxation at 6 months (p=.009) and overall BZ-free status was significant at 6 months (p<.01), but the acute post-discontinuation primary outcome was not significant (p=.35) and CBT vs taper alone at 6 months was only a trend (p=.073).",
+   "validity": "usable with limits",
+   "why_validity": "Small single-centre RCT (n=47), therapists and patients unblinded to psychotherapy condition, BZ use self-reported without biological verification, but monitoring physicians blind and missing outcomes counted conservatively as failures.",
+   "funding": "not stated",
+   "design": "rct other",
+   "tool": "RoB2",
+   "randomisation": "some",
+   "deviations": "some",
+   "missing": "low",
+   "measurement": "some",
+   "selection": "some",
+   "overall": "some",
+   "primary_result": "mixed",
+   "prior_benzodiazepine": "all on one",
+   "weeks": 8,
+   "main_problem": "Small n=47; is about taper support (CBT), not a clonazepam comparison; acute primary outcome non-significant, relies on 6-month follow-up and self-reported BZ use."
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.3390--jcm11092516",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Both active drugs reduced burning VAS within group, but clonazepam vs placebo was not significant (p=0.590) and clonazepam vs melatonin was not significant (p=0.290); only melatonin beat placebo (p=0.049).",
+   "validity": "usable with limits",
+   "why_validity": "Small single-centre trial, 64 of 80 analysed, clonazepam arm unblinded (oral drops) and self-rated VAS; between-group clonazepam-placebo p=0.590.",
+   "funding": "none",
+   "design": "rct active",
+   "tool": "RoB2",
+   "randomisation": "some",
+   "deviations": "some",
+   "missing": "high",
+   "measurement": "high",
+   "selection": "some",
+   "overall": "high",
+   "primary_result": "not significant",
+   "prior_benzodiazepine": "not stated",
+   "weeks": 8,
+   "main_problem": "Open-label clonazepam arm and 20% not analysed; conclusion of efficacy vs placebo rests on within-group change while between-group p=0.590."
+  },
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome_used": "burning sensation VAS (0-10)",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 5.5,
+    "sd_clz": 3.6,
+    "n_clz": 16,
+    "mean_cmp": 7.7,
+    "sd_cmp": 1.9,
+    "n_cmp": 25,
+    "sd_source": "printed",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": 0.59,
+    "quote": "In the clonazepam group, the score decreased from 8.8 ± 1.2 to 5.5 ± 3.6 (p < 0.01), and in the placebo group, the score decreased from 8.1 ± 1.8 to 7.7 ± 1.9 ... not between clonazepam and the placebo (p = 0.590) (Results, VAS pain paragraph)",
+    "note": "Endpoint means/SDs. Printed p=0.590 is for between-group change, not endpoint; endpoint t-test from these means/SDs gives p~0.03, so note the printed p refers to the change analysis. Clonazepam arm unblinded; 64/80 analysed."
+   },
+   {
+    "comparator": "melatonin",
+    "outcome_used": "burning sensation VAS (0-10)",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 5.5,
+    "sd_clz": 3.6,
+    "n_clz": 16,
+    "mean_cmp": 5.8,
+    "sd_cmp": 2.54,
+    "n_cmp": 23,
+    "sd_source": "printed",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": 0.29,
+    "quote": "In the melatonin group, the mean (±standard deviation (SD)) score decreased from 7.8 ± 1.5 before treatment to 5.8 ± 2.54 after treatment ... clonazepam ... 8.8 ± 1.2 to 5.5 ± 3.6 ... [not] between the administration of clonazepam and melatonin (p = 0.290) (Results, VAS pain paragraph; abstract gives 7.8 ± 1.54)",
+    "note": "Endpoint means/SDs. Printed p=0.290 is for between-group change; endpoint t-test from these means/SDs gives p~0.78. Melatonin vs placebo p=0.049; clonazepam vs placebo ns."
+   }
+  ],
+  "harms": [
+   {
+    "term": "any side effect",
+    "comparator": "placebo",
+    "ev_clz": 0,
+    "n_clz": 16,
+    "ev_cmp": 3,
+    "n_cmp": 25
+   }
+  ]
+ },
+ {
+  "paper": "10.1111--j.1440-1819.1992.tb00549.x",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "7/8 analysable akathisia patients were 'effective' on clonazepam (one 'slightly effective'), but 4/6 on antiparkinsonian drug were also 'effective'; no between-group test was reported, 6/22 randomised were excluded, and the abstract counts 'slightly effective' as effective.",
+   "validity": "usable with limits",
+   "why_validity": "Tiny double-blind RCT (16 analysed of 22), no comparative statistics, 27% excluded after randomisation.",
+   "funding": "not stated",
+   "design": "rct active",
+   "tool": "RoB2",
+   "randomisation": "some",
+   "deviations": "some",
+   "missing": "high",
+   "measurement": "low",
+   "selection": "some",
+   "overall": "high",
+   "primary_result": "not reported",
+   "prior_benzodiazepine": "excluded",
+   "weeks": 6,
+   "main_problem": "22 randomised but 6 excluded before analysis; no between-group test; abstract lumps 'slightly effective' with 'effective'."
+  },
+  "comparisons": [
+   {
+    "comparator": "antiparkinsonian drug",
+    "outcome_used": "akathisia response on the Yagi scale (effective within 14 days)",
+    "same_as_task": true,
+    "better": "higher",
+    "kind": "endpoint",
+    "mean_clz": null,
+    "sd_clz": null,
+    "n_clz": 8,
+    "mean_cmp": null,
+    "sd_cmp": null,
+    "n_cmp": 6,
+    "sd_source": "none",
+    "resp_clz": 7,
+    "resp_n_clz": 8,
+    "resp_cmp": 4,
+    "resp_n_cmp": 6,
+    "resp_def": "effective on Yagi akathisia scale: post-treatment score decreased by at least half of pretreatment score within 14 days",
+    "p_printed": null,
+    "quote": "7 of the 8 patients administered clonazepam for akathisia were assessed as 'effective,' and one of them was 'slightly effective.' ... 4 of the 6 patients administered the antiparkinsonian drugs for akathisia were assessed as 'effective,' and two of them were 'slightly effective' and 'no change' ... Table 1: Effective 7 vs 4 (p. 5, Table 1 and text)",
+    "note": "Responder counts, no means/SDs. 6 of 22 randomised (4 clonazepam, 2 antiparkinsonian) were excluded before analysis; denominators are analysed akathisia patients. No between-group p reported."
+   }
+  ],
+  "harms": [
+   {
+    "term": "left for any reason",
+    "comparator": "antiparkinsonian drug",
+    "ev_clz": 4,
+    "n_clz": 12,
+    "ev_cmp": 2,
+    "n_cmp": 10
+   }
+  ]
+ },
+ {
+  "paper": "10.1111--j.1469-8749.1977.tb08369.x",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Among 20 completers, seizures were better on clonazepam than placebo in 14 vs 4 (2 unchanged; p<0.05, binomial), although side effects were common (18/20) and 4 withdrew during clonazepam.",
+   "validity": "usable with limits",
+   "why_validity": "Small double-blind crossover (20 completers of 25), 5 withdrawn for side effects (4 on clonazepam) and 3 did not complete placebo period, but comparison is significant.",
+   "funding": "maker",
+   "design": "rct placebo",
+   "tool": "RoB2",
+   "randomisation": "some",
+   "deviations": "some",
+   "missing": "high",
+   "measurement": "low",
+   "selection": "some",
+   "overall": "high",
+   "primary_result": "significant for clonazepam",
+   "prior_benzodiazepine": "excluded",
+   "weeks": 8,
+   "main_problem": "5/25 withdrew for side effects (4 on clonazepam) and 3 did not complete the placebo period; per-protocol analysis of 20 completers and high side-effect burden."
+  },
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome_used": "seizure frequency, paired comparison of clonazepam vs placebo periods (better/worse/unchanged)",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": null,
+    "sd_clz": null,
+    "n_clz": 20,
+    "mean_cmp": null,
+    "sd_cmp": null,
+    "n_cmp": 20,
+    "sd_source": "none",
+    "resp_clz": 14,
+    "resp_n_clz": 20,
+    "resp_cmp": 4,
+    "resp_n_cmp": 20,
+    "resp_def": "paired patient-level comparison of seizure frequency: clonazepam better than placebo 14, placebo better than clonazepam 4, no difference 2 (Table II; 20 completers)",
+    "p_printed": "<0.05 (binomial test)",
+    "quote": "In 14 patients clonazepam was better than placebo in reducing the number of seizures, in four patients placebo was better than clonazepam, and in the remaining two cases there was no difference ... statistically significant (Table II) (p. 4); Table II Total 14* 4 2, *p<0.05 binomial test (p. 5)",
+    "note": "Crossover paired data: 20 completers of 25; resp_clz/resp_cmp are counts of patients better on clonazepam vs better on placebo, not responder rates. Two-sided binomial p for 14 vs 4 is 0.031. 5 withdrawn for side effects excluded."
+   }
+  ],
+  "harms": [
+   {
+    "term": "left because of side effects",
+    "comparator": "placebo",
+    "ev_clz": 4,
+    "n_clz": 25,
+    "ev_cmp": 1,
+    "n_cmp": 25
+   },
+   {
+    "term": "any side effect",
+    "comparator": "placebo",
+    "ev_clz": 18,
+    "n_clz": 20,
+    "ev_cmp": 1,
+    "n_cmp": 20
+   },
+   {
+    "term": "somnolence",
+    "comparator": "placebo",
+    "ev_clz": 16,
+    "n_clz": 20,
+    "ev_cmp": 1,
+    "n_cmp": 20
+   },
+   {
+    "term": "ataxia or unsteadiness",
+    "comparator": "placebo",
+    "ev_clz": 13,
+    "n_clz": 20,
+    "ev_cmp": 0,
+    "n_cmp": 20
+   }
+  ]
+ },
+ {
+  "paper": "10.51642--ppmj.v27i4.108",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Both arms improved on HARS over 10 days and the between-group p was 0.989, but non-significance does not show equivalence and no SDs or variance are printed.",
+   "validity": "not reliable",
+   "why_validity": "Unblinded, allocation method not described, no SDs or variance, only 10 days, mixed diagnoses (GAD, MDD, OCD), dose stated as 2 and 3 mg.",
+   "funding": "not stated",
+   "design": "rct active",
+   "tool": "RoB2",
+   "randomisation": "some",
+   "deviations": "some",
+   "missing": "some",
+   "measurement": "high",
+   "selection": "some",
+   "overall": "high",
+   "primary_result": "not significant",
+   "prior_benzodiazepine": "not stated",
+   "weeks": 1.4,
+   "main_problem": "No SDs, unblinded 10-day trial, dose 2 vs 3 mg inconsistent, p=0.989 read as equivalence."
+  },
+  "comparisons": [
+   {
+    "comparator": "risperidone",
+    "outcome_used": "Hamilton Anxiety Rating Scale",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 12.36,
+    "sd_clz": null,
+    "n_clz": 30,
+    "mean_cmp": 9.6,
+    "sd_cmp": null,
+    "n_cmp": 30,
+    "sd_source": "none",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": 0.989,
+    "quote": "The first group receiving sertraline and risperidone showed ... mean score of 29.16 on day 0 to a mean score of 9.60 on day 10 ... second group receiving sertraline and clonazepam also showed ... 31.12 on day 0 to 12.36 on day 10 ... One way anova showed that there was no significant difference between the two groups (p=0.989) (abstract p. 1; Results p. 3)",
+    "note": "No SD/SE printed; n=30 per arm assumed from 60 randomised half each. p=0.989 is one-way ANOVA between groups (unclear whether post scores or change). Dose is 2 mg clonazepam in abstract but 3 mg/day in Methods. Only 10 days."
+   }
+  ],
+  "harms": []
+ }
+]

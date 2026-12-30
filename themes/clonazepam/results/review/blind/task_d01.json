@@ -1,0 +1,110 @@
+[
+ {
+  "paper": "10.1371--journal.pone.0043896",
+  "comparisons": [
+   {
+    "comparator": "tolterodine (active placebo)",
+    "outcome": "area of static hyperalgesia (cm2) 120 minutes after dosing",
+    "weeks": "single dose",
+    "background": "intradermal capsaicin"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1111--jsr.12442",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "RMMA index ratio (drug night relative to the untreated baseline night)",
+    "weeks": "0.14",
+    "background": "none; drug-free subjects"
+   },
+   {
+    "comparator": "clonidine",
+    "outcome": "RMMA index ratio (drug night relative to the untreated baseline night)",
+    "weeks": "0.14",
+    "background": "none; drug-free subjects"
+   }
+  ],
+  "harm_terms": [
+   "somnolence",
+   "dizziness"
+  ]
+ },
+ {
+  "paper": "10.1016--j.pain.2003.12.002",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "0-10 pain intensity (mean over the 14 days)",
+    "weeks": "2",
+    "background": "about a third in each arm took a sleeping pill, mostly a benzodiazepine"
+   },
+   {
+    "comparator": "placebo",
+    "outcome": "at least 50% less pain",
+    "weeks": "2",
+    "background": ""
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "any side effect",
+   "somnolence"
+  ]
+ },
+ {
+  "paper": "10.1186--s12887-020-02441-x",
+  "comparisons": [
+   {
+    "comparator": "lorazepam",
+    "outcome": "duration of symptoms (hours), median (IQR)",
+    "weeks": "single dose; hospital observation",
+    "background": "IV diazepam 0.2 mg/kg in both arms"
+   }
+  ],
+  "harm_terms": [
+   "any side effect"
+  ]
+ },
+ {
+  "paper": "10.1590--s0004-282x2000000600008",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "CGI severity",
+    "weeks": 6,
+    "background": ""
+   },
+   {
+    "comparator": "placebo",
+    "outcome": "free of panic attacks",
+    "weeks": 6,
+    "background": ""
+   }
+  ],
+  "harm_terms": [
+   "any side effect",
+   "somnolence",
+   "dizziness",
+   "ataxia or unsteadiness",
+   "memory or concentration problems",
+   "depression",
+   "irritability"
+  ]
+ },
+ {
+  "paper": "10.21089--njhs.32.0051",
+  "comparisons": [
+   {
+    "comparator": "risperidone",
+    "outcome": "HARS change day 0 to 10",
+    "weeks": "1.4",
+    "background": "sertraline 50 mg/day both arms"
+   }
+  ],
+  "harm_terms": []
+ }
+]

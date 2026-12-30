@@ -1,0 +1,77 @@
+[
+ {
+  "paper": "10.4088--jcp.08m04485blu",
+  "comparisons": [
+   {
+    "comparator": "cognitive-behavioural therapy",
+    "outcome": "Panic Disorder Severity Scale (0-28)",
+    "weeks": 12,
+    "background": "SSRI (mostly sertraline) in both; dose raised to 200 mg in the clonazepam group"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "somnolence",
+   "dizziness"
+  ]
+ },
+ {
+  "paper": "10.1097--jcp.0b013e31823fe4bd",
+  "comparisons": [
+   {
+    "comparator": "paroxetine",
+    "outcome": "CGI severity, mean change from baseline over months 2 to 36",
+    "weeks": 156,
+    "background": ""
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "any side effect",
+   "somnolence",
+   "memory or concentration problems"
+  ]
+ },
+ {
+  "paper": "10.1093--sleep--9.3.385",
+  "comparisons": [
+   {
+    "comparator": "temazepam",
+    "outcome": "sleep efficiency (%) on polysomnography",
+    "weeks": "7 days (recordings on nights 6 and 7)",
+    "background": "none; single bedtime dose"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1111--j.1600-0447.1996.tb09812.x",
+  "comparisons": [
+   {
+    "comparator": "zuclopenthixol (both arms on clonazepam)",
+    "outcome": "Bech-Rafaelsen Mania Scale, response",
+    "weeks": "4",
+    "background": "clonazepam 3 mg a day in both arms; 'clz' arm = lithium + clonazepam"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.70945--ibmcj.v015i01.05",
+  "comparisons": [],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1111--j.1600-0447.1987.tb02942.x",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "total BPRS score at 4 weeks",
+    "weeks": "4",
+    "background": "haloperidol 3 to 19 mg a day (mean 8.2 mg)"
+   }
+  ],
+  "harm_terms": []
+ }
+]

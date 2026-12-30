@@ -1,0 +1,89 @@
+[
+ {
+  "paper": "10.1007--s00406-009-0034-0",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "sleep bruxism index (bruxism episodes per hour of sleep) on polysomnography",
+    "weeks": "one night",
+    "background": "none (drug-free patients)"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1007--s11325-022-02572-8",
+  "comparisons": [
+   {
+    "comparator": "melatonin",
+    "outcome": "Any muscle activity during REM sleep (%), week 4 (primary REM-sleep-without-atonia measure)",
+    "weeks": "4",
+    "background": "none"
+   },
+   {
+    "comparator": "melatonin",
+    "outcome": "'Much' or 'very much' improvement on the Clinical Global Impression-Improvement scale at 4 weeks",
+    "weeks": "4",
+    "background": "none"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "any side effect"
+  ]
+ },
+ {
+  "paper": "10.1002--hup.470020405",
+  "comparisons": [],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.4103--jmh.jmh_26_18",
+  "comparisons": [
+   {
+    "comparator": "nortriptyline",
+    "outcome": "IRLSS (International Restless Legs Syndrome Study Group rating scale) score",
+    "weeks": 8,
+    "background": ""
+   }
+  ],
+  "harm_terms": [
+   "somnolence",
+   "dizziness"
+  ]
+ },
+ {
+  "paper": "10.2190--x6n2-8hyg-7llj-x6u2",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "panic attack frequency, responders",
+    "weeks": 4,
+    "background": "supportive visits"
+   },
+   {
+    "comparator": "placebo",
+    "outcome": "HAM-A total, responders",
+    "weeks": 4,
+    "background": "supportive visits"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1136--jnnp.50.12.1679",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "movement index (leg movements per hour of sleep) at the end of treatment",
+    "weeks": "4",
+    "background": "none"
+   }
+  ],
+  "harm_terms": [
+   "left because of side effects",
+   "somnolence"
+  ]
+ }
+]

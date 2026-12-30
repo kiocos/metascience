@@ -1,0 +1,86 @@
+[
+ {
+  "paper": "10.1007--s00213-020-05617-6",
+  "comparisons": [
+   {
+    "comparator": "etifoxine 150 mg/day",
+    "outcome": "HAM-A at 12 weeks (estimated means, ANCOVA with multiple imputation)",
+    "weeks": "12",
+    "background": "none"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1177--02698811030173009",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "Panic Disorder Severity Scale (mean item score)",
+    "weeks": 12,
+    "background": "paroxetine, target 40 mg, in both arms"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "any side effect",
+   "somnolence",
+   "dizziness"
+  ]
+ },
+ {
+  "paper": "10.1111--add.70189",
+  "comparisons": [],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1016--s0022-510x(97)05378-1",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "startle reflex summed EMG area, short interval (10 s) series, log-transformed, average of 2 post-dose measurements",
+    "weeks": 0.2,
+    "background": "none (one patient continued phenobarbital)"
+   },
+   {
+    "comparator": "vigabatrin",
+    "outcome": "startle reflex summed EMG area, short interval (10 s) series, log-transformed",
+    "weeks": 0.7,
+    "background": "none (one patient continued phenobarbital)"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1007--s40261-015-0304-8",
+  "comparisons": [
+   {
+    "comparator": "gabapentin",
+    "outcome": "Pittsburgh Sleep Quality Index at 4 weeks",
+    "weeks": "4",
+    "background": "continuing SSRI (sertraline, fluoxetine or citalopram) in both arms"
+   },
+   {
+    "comparator": "gabapentin",
+    "outcome": "Insomnia Severity Index at 4 weeks",
+    "weeks": "4",
+    "background": "continuing SSRI in both arms"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason"
+  ]
+ },
+ {
+  "paper": "10.4103--jmh.jmh_25_18",
+  "comparisons": [
+   {
+    "comparator": "nortriptyline",
+    "outcome": "RLSQoL (Restless Legs Quality of Life) score",
+    "weeks": 8,
+    "background": ""
+   }
+  ],
+  "harm_terms": []
+ }
+]

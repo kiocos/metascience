@@ -26,8 +26,21 @@ placebo = q[q.comparator.eq('placebo')].sort_values(['condition','year' if 'year
 other = q[~q.comparator.eq('placebo')].sort_values(['condition','comparator','trial'])
 out = ['# Clonazepam: extracted efficacy results by trial', '',
 '> Companion to `REPORT.md`. Generated from `results/review/efficacy.csv`. Extraction and ratings by an AI model; **no person has checked the numbers against the papers**.',
-'', 'Effect sizes here are **crude descriptive calculations**: Hedges g for rows with means and SDs (positive = clonazepam better, after flipping signs so higher is always better), or a risk ratio for responder counts. Crossover studies are treated as if the groups were independent, so their intervals are only indicative. Rows are not pooled here because comparators, doses, outcomes and designs differ, and several rows are repeated reports of the same patients. See `REPORT.md` and the notes in each row.', '',
-'## Placebo-controlled or placebo-augmentation rows', '',
+'', 'Effect sizes below are **crude descriptive calculations**: Hedges g for rows with means and SDs (positive = clonazepam better, after flipping signs so higher is always better), or a risk ratio for responder counts. Crossover studies are treated as if the groups were independent, so their intervals are only indicative. The pooled averages (second round) are in the first section; the rows are not pooled indiscriminately because comparators, doses, outcomes and designs differ, and several rows are repeated reports of the same patients. See `REPORT.md` and the notes in each row.', '']
+try:
+    Z = pd.read_csv(H/'pooled.csv'); G = pd.read_csv(H/'grade/grade.csv').set_index('id')
+    out += ['## Pooled averages (second round)', '', 'From `pools.py` (random effects, REML; plain 95% interval for 2 or 3 trials). Positive g = clonazepam better; risk ratios above 1 favour clonazepam. Certainty is in `grade/GRADE.md`.', '', '| Outcome | Test | k | People | Estimate (95% CI) | I2 | Certainty (any / matters) | Verdict |', '|---|---|---|---|---|---|---|---|']
+    G2 = G.set_index('pool'); MAP = {'Social anxiety, response': 'Social anxiety', 'Burning mouth, response': 'Burning mouth'}
+    def gr(pool): return G2.loc[MAP[pool]] if pool in MAP else (G2.loc[pool] if pool in G2.index else None)
+    for r in Z[Z.test.eq('main')].itertuples():
+        g = gr(r.pool)
+        cert = f'{g.certainty_any} / {g.certainty_matters}' if g is not None else 'not rated'
+        est = f'g {r.est:.2f} ({r.lo:.2f} to {r.hi:.2f})' if r.scale == 'g' else f'RR {r.est:.2f} ({r.lo:.2f} to {r.hi:.2f})'
+        out.append(f'| {r.pool} | {r.kind} | {r.k} | {r.n} | {est} | {r.i2:.0f} | {cert} | {"" if g is None else g.verdict} |')
+    out += ['']
+except Exception as e:
+    out += [f'(pooled table not available: {e})', '']
+out += ['## Placebo-controlled or placebo-augmentation rows', '',
 '| Condition | Trial | Design | Comparator | Outcome | Crude effect (95% CI) | Verdict | Note |', '|---|---|---|---|---|---|---|---|']
 out += [row(r) for r in placebo.itertuples()]
 out += ['', '## Rows with another comparator (active drug, therapy or no added drug)', '',

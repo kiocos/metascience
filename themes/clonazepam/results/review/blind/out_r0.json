@@ -1,0 +1,263 @@
+[
+ {
+  "paper": "10.1002--14651858.cd000205.pub3",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Concludes the evidence is inconclusive: 4 trials, 75 people, all very low certainty. Clonazepam v phenobarbital, no important improvement RR 0.44 (0.20-0.96), n=21; v placebo MD -3.22 (-4.63 to -1.81), n=24.",
+   "validity": "reliable",
+   "why_validity": "Sound methods, and the cautious conclusion would not change on repeating.",
+   "funding": "public or charity",
+   "design": "meta-analysis",
+   "tool": "AMSTAR2",
+   "main_problem": "Only four tiny, poorly reported trials exist, so it cannot say whether the drug works.",
+   "overall": "high"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1002--14651858.cd013028.pub2",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Concludes evidence is insufficient: 2 trials, 115 people. Seizure-free at 1 month v carbamazepine RR 1.97 (0.99-3.94), n=30; dropouts v ethosuximide RR 3.63 (1.12-11.74).",
+   "validity": "reliable",
+   "why_validity": "Reliable for \"insufficient evidence\"; the single estimates are fragile.",
+   "funding": "public or charity",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "Denominators are people still in treatment, not everyone randomised, and the text (8/17 v 7/11) and analysis (8/11 clonazepam v 7/19) disagree on the arms.",
+   "overall": "moderate"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1007--s11920-016-0668-3",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "The clonazepam claim rests on one open 34-month extension (n=105) without placebo, in which weaker responders moved to combined treatment.",
+   "validity": "not reliable",
+   "why_validity": "One database, no bias assessment, and the clonazepam evidence is uncontrolled.",
+   "funding": "not stated",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "Long-term benefit is inferred from an open extension of people who had already responded.",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1159--000547926",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Social anxiety rests on one three-arm trial (n=181); in panic (n=19) clonazepam did not differ from CBT.",
+   "validity": "usable with limits",
+   "why_validity": "Registered and openly reported, but one small trial per condition and no formal risk-of-bias rating found.",
+   "funding": "public or charity",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "One trial per condition, with no formal bias rating or list of excluded studies.",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1111--joor.13102",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Clonazepam is called most effective because its 3 small placebo trials (24/24, 33/33, 10/10) were positive; treatments were not compared or pooled.",
+   "validity": "usable with limits",
+   "why_validity": "Placebo trials only, so the direction is credible, but the ranking is not tested.",
+   "funding": "not stated",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "Counts positive trials instead of comparing sizes of effect; no published protocol, English only.",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1186--s12884-025-08574-0",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Clonazepam OR for miscarriage 1.82 (1.54-2.16), 3 studies, 468 exposed, I2 0%; one study shows a dose trend. It claims an association, which this shows.",
+   "validity": "usable with limits",
+   "why_validity": "Consistent across analyses, but observational, with 5 of 10 studies at critical risk of confounding.",
+   "funding": "public or charity",
+   "design": "meta-analysis",
+   "tool": "AMSTAR2",
+   "main_problem": "Confounding by the illness treated cannot be separated from the drug.",
+   "overall": "low",
+   "funding_note": "Only sign of funding in our text: the French medicines agency named at the end of the keyword line; no funding section seen."
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1002--14651858.cd006939.pub2",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "No study could be included, and it says only that evidence is lacking; two small crossover trials (1984, 1986) await classification.",
+   "validity": "reliable",
+   "why_validity": "Sound search and a conclusion that claims no more than the empty result allows.",
+   "funding": "public or charity",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "An empty review says nothing about whether the drug works in restless legs.",
+   "overall": "high"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1590--s0102-311x2011000600019",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Of 1,866 prescriptions 40.2% were clonazepam; long use was more common with diazepam, PR 1.41 (1.29-1.54).",
+   "validity": "usable with limits",
+   "why_validity": "Complete local records, but one town and no diagnoses.",
+   "funding": "not stated",
+   "design": "cross-sectional",
+   "tool": "ROBINS-I",
+   "main_problem": "Dispensed prescriptions without diagnoses do not show use or whether it was appropriate.",
+   "overall": "serious"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1016--j.heliyon.2022.e11425",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Stage 2 sleep rose 4.00 points (0.90-7.10), from two uncontrolled before-after series (n=52); no RBD symptom outcome was pooled.",
+   "validity": "not reliable",
+   "why_validity": "Uncontrolled before-after data, treated as if the two measurements were independent.",
+   "funding": "public or charity",
+   "design": "meta-analysis",
+   "tool": "AMSTAR2",
+   "main_problem": "Before-after change in sleep stages is presented as a drug effect; unregistered, with mislabelled table entries.",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1017--s0022215115000808",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "All 3 clonazepam trials were positive, but blinding was inadequate, treatment short, and some results are before-after change; lower abuse risk was not tested.",
+   "validity": "usable with limits",
+   "why_validity": "Registered review with bias rated, resting on weak trials.",
+   "funding": "not stated",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "Weak, short, poorly blinded trials support a clinical recommendation.",
+   "overall": "low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1016--s0165-0327(02)00317-8",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Pools change within arms (clonazepam 1.21, lithium 1.11, haloperidol 2.23); only one placebo trial (n=40, 5 days). Significance is lost in 2 of 3 models without one trial.",
+   "validity": "not reliable",
+   "why_validity": "Pooling change within arms discards randomisation, and the result depends on one trial.",
+   "funding": "not stated",
+   "design": "meta-analysis",
+   "tool": "AMSTAR2",
+   "main_problem": "Improvement over time inside each arm is read as drug effect, with no bias assessment.",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1111--j.1528-1157.1995.tb01616.x",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "In 19 patients seizures fell on clonazepam, but they also fall on their own after puberty; seizures after missed doses in the two youngest support an effect.",
+   "validity": "usable with limits",
+   "why_validity": "Rare disease with long records, but no control and a changing natural course.",
+   "funding": "public or charity",
+   "design": "case series",
+   "tool": "ROBINS-I",
+   "main_problem": "No control group in a disease whose seizures decline with age.",
+   "overall": "critical"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1001--archneur.1977.00500130034007",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Many improved, but 26 of 60 stopped and 19 were drowsy; of 32 given both drugs, 11 did better on clonazepam and 10 on valproate.",
+   "validity": "usable with limits",
+   "why_validity": "Large change in severe myoclonus is plausible, but open, unrandomised and with other drugs changed.",
+   "funding": "mixed",
+   "design": "open trial",
+   "tool": "ROBINS-I",
+   "main_problem": "No randomisation or blinding, other drugs changed, and results are mainly in figures.",
+   "overall": "critical",
+   "primary_result": "none named",
+   "prior_benzodiazepine": "allowed",
+   "weeks": "open, up to 3 years; no randomised treatment"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.3109--15563657709046280",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Plasma level 69 ng/ml confirmed the overdose; seven cycles of coma and agitation in 24 hours, then full recovery.",
+   "validity": "usable with limits",
+   "why_validity": "Well documented and confirmed by blood level, but a single child.",
+   "funding": "maker",
+   "design": "case report",
+   "tool": "case",
+   "main_problem": "One case with an unknown amount swallowed."
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1155--crps--9100558",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "One panic attack an hour after clonazepam, before its peak (1-4 h); no blood level and no planned rechallenge.",
+   "validity": "not reliable",
+   "why_validity": "An interaction cannot be told from an ordinary panic attack.",
+   "funding": "none",
+   "design": "case report",
+   "tool": "case",
+   "main_problem": "One event in a person with panic disorder; delayed absorption was never measured."
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1111--j.1600-0447.1989.tb01308.x",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "21 of 21 improved (17 completely), but without a scale, control or blinding.",
+   "validity": "not reliable",
+   "why_validity": "Unblinded global judgement of add-on treatment with no comparison.",
+   "funding": "not stated",
+   "design": "open trial",
+   "tool": "ROBINS-I",
+   "main_problem": "No control group and no rating scale.",
+   "overall": "critical",
+   "primary_result": "none named",
+   "prior_benzodiazepine": "not stated",
+   "weeks": "2-44 (mean 25), open; no randomised treatment"
+  },
+  "comparisons": [],
+  "harms": []
+ }
+]

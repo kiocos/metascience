@@ -1,0 +1,455 @@
+[
+ {
+  "paper": "10.1371--journal.pone.0043896",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Primary endpoint drug-by-time interaction p=0.016: hyperalgesia area rose under tolterodine (p<0.001) but not clonazepam. However the 120-min pairwise comparison was not printed/significant, peak-value analysis was null, most secondary tests were null, and authors call findings suggestive and not conclusive.",
+   "validity": "not evidence on patients",
+   "why_validity": "16 healthy male volunteers, single-dose experimental capsaicin pain; not clinical patients or repeated clinical treatment.",
+   "funding": "public or charity",
+   "design": "pharmacology",
+   "tool": "none",
+   "main_problem": "Small single-dose experimental study in healthy volunteers; many secondary outcomes; clinical relevance unclear.",
+   "primary_result": "significant for clonazepam",
+   "prior_benzodiazepine": "excluded",
+   "weeks": "single dose"
+  },
+  "comparisons": [
+   {
+    "comparator": "tolterodine (active placebo)",
+    "outcome_used": "area of static hyperalgesia (cm2) 120 minutes after dosing",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 41.9,
+    "sd_clz": 11.6,
+    "n_clz": 16,
+    "mean_cmp": 44.7,
+    "sd_cmp": 10.9,
+    "n_cmp": 16,
+    "sd_source": "printed",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": "drug x time interaction p=0.016 (Table 3); 120-min pairwise p not printed",
+    "quote": "Table 2: Area of static hyperalgesia (cm2) at 120 min: Tolterodine 44.7 (10.9); Clonazepam 41.9 (11.6); Clobazam 43.6 (16.5), n=16. Table 3: Area of static hyperalgesia, main analysis, Time x Drug 0.016*.",
+    "note": "Crossover, same 16 healthy male volunteers in all sessions, paired data; SDs are between-subject; unpaired t-test by me p=0.49, but printed analysis was repeated-measures ANOVA interaction p=0.016; 120-min pairwise not printed; active placebo tolterodine; intradermal capsaicin; healthy volunteers, not patients."
+   }
+  ],
+  "harms": []
+ },
+ {
+  "paper": "10.1111--jsr.12442",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Clonidine lowered RMMA index ratio (0.44 vs 0.80 clonazepam and 0.72 placebo, P<0.001), but raw RMMA index (p=0.10) and RMMA episode count (p=0.06) were not significant; small 19-subject single-night crossover.",
+   "validity": "usable with limits",
+   "why_validity": "Small (n=19) single-night-per-drug crossover with objective PSG, but only the baseline-normalised ratio was significant and the sample-size target measure (RMMA index) was not.",
+   "funding": "public or charity",
+   "design": "rct active",
+   "tool": "RoB2",
+   "main_problem": "Small (n=19) single-night crossover; raw RMMA index not significant (p=0.10); only normalised ratio significant.",
+   "randomisation": "low",
+   "deviations": "low",
+   "missing": "low",
+   "measurement": "low",
+   "selection": "some",
+   "overall": "some",
+   "primary_result": "significant against clonazepam",
+   "prior_benzodiazepine": "excluded",
+   "weeks": 0.14
+  },
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome_used": "RMMA index ratio (drug night relative to the untreated baseline night)",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 0.80,
+    "sd_clz": 0.3,
+    "n_clz": 19,
+    "mean_cmp": 0.72,
+    "sd_cmp": 0.3,
+    "n_cmp": 19,
+    "sd_source": "printed",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": "not significant for clonazepam vs placebo; overall P<0.001 with P<0.05 contrasts 1 vs 3 and 2 vs 3 (clonidine)",
+    "quote": "Table 1 p3: RMMA index ratio: 1 (baseline) | 0.72 ± 0.3 (placebo) | 0.80 ± 0.3 (clonazepam) | 0.44 ± 0.2 (clonidine) | P <0.001* | contrasts 1 versus 3, 2 versus 3.",
+    "note": "Crossover, same 19 subjects on each night, paired data; ratio relative to untreated baseline night. Table footnote says mean ± SE, but values behave like SD: using 0.3 as SE gives t about 1.0 for clonidine contrast vs printed P<0.001; using 0.3 as SD gives t about 4.4. Clonazepam 0.80 vs placebo 0.72 not significant; placebo itself 28% below baseline (p<0.001 vs baseline)."
+   },
+   {
+    "comparator": "clonidine",
+    "outcome_used": "RMMA index ratio (drug night relative to the untreated baseline night)",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 0.80,
+    "sd_clz": 0.3,
+    "n_clz": 19,
+    "mean_cmp": 0.44,
+    "sd_cmp": 0.2,
+    "n_cmp": 19,
+    "sd_source": "printed",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": "<0.001 (contrast 2 versus 3; overall P<0.001)",
+    "quote": "Table 1 p3: RMMA index ratio: 1 | 0.72 ± 0.3 | 0.80 ± 0.3 | 0.44 ± 0.2 | P <0.001* | contrasts 1 versus 3, 2 versus 3.",
+    "note": "Crossover paired data (same 19 subjects); clonidine lower than clonazepam. Ratio relative to baseline; table says mean ± SE but p implies values are SD (see placebo row)."
+   }
+  ],
+  "harms": [
+   {
+    "term": "somnolence",
+    "comparator": "placebo",
+    "ev_clz": 0,
+    "n_clz": 19,
+    "ev_cmp": 0,
+    "n_cmp": 19
+   },
+   {
+    "term": "dizziness",
+    "comparator": "placebo",
+    "ev_clz": 2,
+    "n_clz": 19,
+    "ev_cmp": null,
+    "n_cmp": 19
+   }
+  ]
+ },
+ {
+  "paper": "10.1016--j.pain.2003.12.002",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Mean decrease in 0-10 pain score at 14 days was 2.4 vs 0.6 with placebo (P=0.014; ITT 2.2 vs 0.6, P=0.027), and 11/24 vs 3/24 had at least 50% relief (NNT 3.0).",
+   "validity": "usable with limits",
+   "why_validity": "Randomised double-blind multicentre trial with significant per-protocol and ITT results, but small, short (2 weeks), only one self-reported pain outcome recalled over 14 days, and topical dosing not systemic.",
+   "funding": "mixed",
+   "design": "rct placebo",
+   "tool": "RoB2",
+   "main_problem": "Small single-outcome trial; 14-day retrospective pain recall; short duration; topical formulation.",
+   "randomisation": "low",
+   "deviations": "low",
+   "missing": "low",
+   "measurement": "some",
+   "selection": "some",
+   "overall": "some",
+   "primary_result": "significant for clonazepam",
+   "prior_benzodiazepine": "allowed",
+   "weeks": 2
+  },
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome_used": "0-10 pain intensity (mean over the 14 days)",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 3.5,
+    "sd_clz": 3.283,
+    "n_clz": 22,
+    "mean_cmp": 5.5,
+    "sd_cmp": 1.918,
+    "n_cmp": 23,
+    "sd_source": "from SE",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": "between-group change p=0.014 (per protocol), p=0.027 (ITT); endpoint p not printed",
+    "quote": "p3-4: 'the mean decrease in pain intensity score (NS 0–NS 2) after 14 days of treatment was 2.4 ± 0.6 (n = 22) in the clonazepam group and 0.6 ± 0.4 (n = 23) in the placebo group ... P = 0.014'; 'In the clonazepam group, the mean scores were 6.0 ± 0.3 and 3.5 ± 0.7 (n = 22) for NS 0 and NS 2 ... placebo ... 6.2 ± 0.4 and 5.5 ± 0.4 (n = 23)' (mean ± SEM).",
+    "note": "Named outcome is NS2 (mean pain over 14 days) endpoint: 3.5 vs 5.5. Primary analysis was change NS0-N2: 2.4 vs 0.6, P=0.014 (ITT 2.2 vs 0.6, P=0.027). Printed ± are SEM; SD = SEM x sqrt(n). Unpaired t on endpoint gives p=0.018. Topical 1 mg sucked and spat three times daily; about one third used a sleeping pill, mostly benzodiazepine, in both arms (9 vs 6, p NS). Per-protocol n=22/23; ITT n=24/24."
+   },
+   {
+    "comparator": "placebo",
+    "outcome_used": "at least 50% less pain",
+    "same_as_task": true,
+    "better": "higher",
+    "kind": "endpoint",
+    "mean_clz": null,
+    "sd_clz": null,
+    "n_clz": null,
+    "mean_cmp": null,
+    "sd_cmp": null,
+    "n_cmp": null,
+    "sd_source": "none",
+    "resp_clz": 11,
+    "resp_n_clz": 24,
+    "resp_cmp": 3,
+    "resp_n_cmp": 24,
+    "resp_def": "at least 50% improvement in pain intensity (NS 0-NS 2)",
+    "p_printed": "not printed (Fisher exact by me p=0.024)",
+    "quote": "p4: 'Eleven subjects in the clonazepam group and three subjects in the control group showed at least 50% improvement. The number needed to treat to obtain at least 50% relief of pain in one patient is 3.0 (1.7 to 10.6) in intention to treat (Wald method).'",
+    "note": "Counts are printed without denominators; 24 randomised per arm and NNT stated in intention to treat, so 11/24 vs 3/24 (Fisher p=0.024 by me). Completers n=22/23."
+   }
+  ],
+  "harms": [
+   {
+    "term": "left for any reason",
+    "comparator": "placebo",
+    "ev_clz": 2,
+    "n_clz": 24,
+    "ev_cmp": 1,
+    "n_cmp": 24
+   },
+   {
+    "term": "left because of side effects",
+    "comparator": "placebo",
+    "ev_clz": 2,
+    "n_clz": 24,
+    "ev_cmp": 1,
+    "n_cmp": 24
+   },
+   {
+    "term": "any side effect",
+    "comparator": "placebo",
+    "ev_clz": 9,
+    "n_clz": 24,
+    "ev_cmp": 6,
+    "n_cmp": 24
+   },
+   {
+    "term": "somnolence",
+    "comparator": "placebo",
+    "ev_clz": 4,
+    "n_clz": 24,
+    "ev_cmp": 3,
+    "n_cmp": 24
+   }
+  ]
+ },
+ {
+  "paper": "10.1186--s12887-020-02441-x",
+  "rating": {
+   "supported": "no",
+   "why_supported": "Duration of symptoms median 5 [3,7] h with clonazepam vs 3 [2,4] h with lorazepam, p=0.166; no agitation score; patients were assigned by week, not randomised; the claim of equal efficacy and of lorazepam safety rests on a null result and no events.",
+   "validity": "not reliable",
+   "why_validity": "Allocation by calendar week (authors state not randomly assigned), unblinded, small n=30, no agitation scale, so drug cannot be separated from time period or assessor bias.",
+   "funding": "not stated",
+   "design": "cohort",
+   "tool": "ROBINS-I",
+   "overall": "serious",
+   "main_problem": "Not randomised (weekly allocation), unblinded, no agitation score, small; null result read as equal efficacy.",
+   "primary_result": "none named",
+   "prior_benzodiazepine": "not stated",
+   "weeks": "single dose"
+  },
+  "comparisons": [
+   {
+    "comparator": "lorazepam",
+    "outcome_used": "duration of symptoms (hours), median (IQR)",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": null,
+    "sd_clz": null,
+    "n_clz": 15,
+    "mean_cmp": null,
+    "sd_cmp": null,
+    "n_cmp": 15,
+    "sd_source": "none",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": "0.166 (Mann-Whitney U)",
+    "quote": "Table 1: 'Duration of symptoms (h) | 4 [3,5] (2, 20) | 3 [2,4] (2, 13) | 5 [3,7] (2, 20) | 0.166' — Total | Lorazepam | Clonazepam | P.",
+    "note": "Not a randomised test: assigned consecutively on a weekly basis and authors state patients were not randomly assigned; unblinded. Median (IQR) only, no means/SD printed; clonazepam 5 [3,7] vs lorazepam 3 [2,4], p=0.166. All received IV diazepam 0.2 mg/kg before one oral dose of clonazepam or lorazepam 0.05 mg/kg; n=15 each; no agitation score."
+   }
+  ],
+  "harms": [
+   {
+    "term": "any side effect",
+    "comparator": "lorazepam",
+    "ev_clz": 0,
+    "n_clz": 15,
+    "ev_cmp": 0,
+    "n_cmp": 15
+   }
+  ]
+ },
+ {
+  "paper": "10.1590--s0004-282x2000000600008",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "At 6 weeks 8/13 clonazepam vs 1/9 placebo were free of panic attacks (Fisher p=0.031), CGI fell to 1.5 vs 3.5 (p<0.05), and anticipatory anxiety and phobias improved more with clonazepam.",
+   "validity": "usable with limits",
+   "why_validity": "Randomised double-blind 6-week trial, but very small (13 vs 9 analysed), randomisation/blinding poorly described, allocation 14 vs 10, multiple outcomes and one exclusion/dropout excluded from analysis.",
+   "funding": "public or charity",
+   "design": "rct placebo",
+   "tool": "RoB2",
+   "main_problem": "Very small (13 vs 9 analysed), randomisation/blinding poorly described, multiple outcomes, no ITT.",
+   "randomisation": "some",
+   "deviations": "some",
+   "missing": "low",
+   "measurement": "some",
+   "selection": "some",
+   "overall": "some",
+   "primary_result": "significant for clonazepam",
+   "prior_benzodiazepine": "washed out",
+   "weeks": 6
+  },
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome_used": "CGI severity",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 1.5,
+    "sd_clz": 0.8,
+    "n_clz": 13,
+    "mean_cmp": 3.5,
+    "sd_cmp": 1.2,
+    "n_cmp": 9,
+    "sd_source": "printed",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": "p<0.05 (two-way ANOVA with Tukey test, F=13.885, df=1)",
+    "quote": "p3: 'After 6 weeks of treatment with placebo and clonazepam, this scores were 3.5±1.2 and 1.5±0.8 (two-way ANOVA with Tukey test, F=13,885, df=1, p<0,05)'. Table 1 p3: CGI baseline placebo 4.7 ± 0.8, clonazepam 4.4 ± 0.7.",
+    "note": "Endpoint CGI severity, n=9 placebo and n=13 clonazepam analysed (Table 1). Unpaired t on printed endpoint gives p<0.001, consistent with printed p<0.05. Randomised 14 clonazepam and 10 placebo; one clonazepam excluded for major depression, one placebo dropped out because worse. Fixed dose 2 mg/day."
+   },
+   {
+    "comparator": "placebo",
+    "outcome_used": "free of panic attacks",
+    "same_as_task": true,
+    "better": "higher",
+    "kind": "endpoint",
+    "mean_clz": null,
+    "sd_clz": null,
+    "n_clz": null,
+    "mean_cmp": null,
+    "sd_cmp": null,
+    "n_cmp": null,
+    "sd_source": "none",
+    "resp_clz": 8,
+    "resp_n_clz": 14,
+    "resp_cmp": 1,
+    "resp_n_cmp": 10,
+    "resp_def": "free of panic attacks at week 6; excluded/dropout counted as non-responders",
+    "p_printed": "0.031 (Fisher exact, printed for 8/13 vs 1/9)",
+    "quote": "p1 and p3: 'only one of 9 placebo patients (11.1%) were free of panic attacks, compared with 8 of 13 (61.5%) clonazepam patients (Fisher exact test, p=0,031)'; randomised group sizes 'clonazepam group were 9 women and 5 men ... placebo group were 5 women and 5 men'.",
+    "note": "Printed denominators are 13 and 9 (analysed). Randomised group sizes were 14 clonazepam and 10 placebo; one clonazepam woman excluded for major depression, one placebo woman dropped out because worse. Using everyone randomised as denominator: 8/14 vs 1/10, Fisher p=0.033 by me; printed p=0.031 for 8/13 vs 1/9."
+   }
+  ],
+  "harms": [
+   {
+    "term": "any side effect",
+    "comparator": "placebo",
+    "ev_clz": 11,
+    "n_clz": 13,
+    "ev_cmp": 3,
+    "n_cmp": 9
+   },
+   {
+    "term": "somnolence",
+    "comparator": "placebo",
+    "ev_clz": 7,
+    "n_clz": 13,
+    "ev_cmp": 0,
+    "n_cmp": 9
+   },
+   {
+    "term": "dizziness",
+    "comparator": "placebo",
+    "ev_clz": 3,
+    "n_clz": 13,
+    "ev_cmp": 2,
+    "n_cmp": 9
+   },
+   {
+    "term": "ataxia or unsteadiness",
+    "comparator": "placebo",
+    "ev_clz": 4,
+    "n_clz": 13,
+    "ev_cmp": 0,
+    "n_cmp": 9
+   },
+   {
+    "term": "memory or concentration problems",
+    "comparator": "placebo",
+    "ev_clz": 2,
+    "n_clz": 13,
+    "ev_cmp": 1,
+    "n_cmp": 9
+   },
+   {
+    "term": "depression",
+    "comparator": "placebo",
+    "ev_clz": 1,
+    "n_clz": 13,
+    "ev_cmp": 0,
+    "n_cmp": 9
+   },
+   {
+    "term": "irritability",
+    "comparator": "placebo",
+    "ev_clz": 1,
+    "n_clz": 13,
+    "ev_cmp": 0,
+    "n_cmp": 9
+   }
+  ]
+ },
+ {
+  "paper": "10.21089--njhs.32.0051",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "HARS fell by 18.76 points with clonazepam and 19.56 with risperidone over 10 days, both on sertraline, so the observed decreases are comparable; but no SD or p is printed, follow-up is 10 days, and equivalence is not established.",
+   "validity": "not reliable",
+   "why_validity": "Single-centre 60 patients, 10-day follow-up, only two means without SD or p, allocation/blinding not described, no primary outcome or side-effect comparison.",
+   "funding": "not stated",
+   "design": "rct active",
+   "tool": "RoB2",
+   "main_problem": "No SD or p values, 10-day follow-up, randomisation/blinding not described, both arms on SSRI.",
+   "randomisation": "some",
+   "deviations": "some",
+   "missing": "low",
+   "measurement": "some",
+   "selection": "some",
+   "overall": "some",
+   "primary_result": "not reported",
+   "prior_benzodiazepine": "not stated",
+   "weeks": 1.4
+  },
+  "comparisons": [
+   {
+    "comparator": "risperidone",
+    "outcome_used": "HARS change day 0 to 10",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "change",
+    "mean_clz": -18.76,
+    "sd_clz": null,
+    "n_clz": 30,
+    "mean_cmp": -19.56,
+    "sd_cmp": null,
+    "n_cmp": 30,
+    "sd_source": "none",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": "not printed",
+    "quote": "p2: 'The first group receiving sertraline and risperidone showed a significant decrease ... mean score of 29.16 on day 0 to a mean score of 9.60 on day 10. The second group receiving sertraline and clonazepam ... mean HARS score of 31.12 on day 0 to 12.36 on day 10.'",
+    "note": "Changes after minus before: risperidone 9.60-29.16=-19.56; clonazepam 12.36-31.12=-18.76 (abstract states 19.56 decrease for risperidone). No SD, SEM, p or CI printed; n=30 each; 10 days; both arms sertraline 50 mg/day; risperidone 1 mg/day vs clonazepam 3 mg/day. Allocation and blinding not described."
+   }
+  ],
+  "harms": []
+ }
+]

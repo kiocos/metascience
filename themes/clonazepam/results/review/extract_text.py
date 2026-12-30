@@ -6,10 +6,16 @@ T = pathlib.Path(__file__).resolve().parents[2]; H = T / 'results/review'
 def words(s):
     s = unicodedata.normalize('NFKD', html.unescape(s or '')).lower(); s = ''.join(c for c in s if not unicodedata.combining(c))
     return [w for w in re.findall(r'[a-z0-9]{4,}', s) if w not in {'with', 'from', 'that', 'this', 'were', 'have', 'been', 'than', 'they', 'their', 'using', 'after'}]
-def folder(r): return r['DOI'].lower().replace('/', '--').replace(':', '~')
+def folder(r):
+    n = re.sub(r'[^a-z0-9]', '', html.unescape(r['title']).lower())
+    i = r['DOI'] or ('pmid-' + str(int(float(r['pmid']))) if r['pmid'].strip() else 'title-' + n[:50])
+    return i.lower().replace('/', '--').replace(':', '~')
 def xml(f):
-    s = f.read_text(errors='ignore'); s = re.sub(r'(?s)<(ref-list|back)\b.*?</\1>', ' ', s); s = re.sub(r'</(td|th)>', ' | ', s); s = re.sub(r'</(p|tr|title|sec|caption|abstract)>', '\n', s)
-    return re.sub(r'[ \t]+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s)))
+    raw = f.read_text(errors='ignore'); strip = lambda s: re.sub(r'[ \t]+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'</(p|tr|title|sec|caption|abstract)>', '\n', re.sub(r'</(td|th)>', ' | ', s)))))
+    body = re.sub(r'(?s)<(ref-list|back)\b.*?</\1>', ' ', raw); t = strip(body); more = []
+    for w in re.findall(r'(?s)<table-wrap\b.*?</table-wrap>', raw):      # tables kept outside the body (author manuscripts, Cochrane)
+        if w not in body: more.append(strip(w) if re.search(r'<td\b', w) else strip(w) + '\n[this table is only an image in the XML: use page if there is a PDF]')
+    return t + ('\nAppendix: tables stored apart from the text\n' + '\n'.join(more) if more else '')
 def one(r):
     import pymupdf; pymupdf.TOOLS.mupdf_display_errors(False)
     d = r['folder']; out = H / 'text' / (d[:180] + '.txt'); how = pages = ''
@@ -39,8 +45,8 @@ def one(r):
 if __name__ == '__main__':
     R = [r for r in csv.DictReader(open(T / 'papers.csv', encoding='utf-8-sig')) if r['downloaded'] == '✓']; out = []
     for r in R: r['folder'] = folder(r)
-    print(len(R), 'ticked; no folder:', [r['DOI'] or r['title'] for r in R if not r['DOI'] or not (T / 'papers' / r['folder']).is_dir()], '; repeated:', len(R) - len({r['folder'] for r in R}), flush=True)
-    R = [r for r in R if r['DOI'] and (T / 'papers' / r['folder']).is_dir()]
+    print(len(R), 'ticked; no folder:', [r['DOI'] or r['title'] for r in R if not (T / 'papers' / r['folder']).is_dir()], '; repeated:', len(R) - len({r['folder'] for r in R}), flush=True)
+    R = [r for r in R if (T / 'papers' / r['folder']).is_dir()]
     with ProcessPoolExecutor(6) as ex:
         for i, x in enumerate(ex.map(one, R, chunksize=4), 1):
             out.append(x)

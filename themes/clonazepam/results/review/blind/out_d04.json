@@ -1,0 +1,290 @@
+[
+ {
+  "paper": "10.1016--j.nlm.2017.03.014",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "In Exp 2 the reminder+new-information group given clonazepam 0.25 mg 2 h before testing recalled 79.4% versus 90.7% with placebo (omnibus F2,46=3.96, p=0.026; LSD p=0.018), as the authors claim; n=18 vs 16, single dose, healthy volunteers.",
+   "validity": "usable with limits",
+   "why_validity": "Randomised, placebo-controlled with an objective recall test, but small (n=18 vs 16 in Exp 2), single-dose in healthy volunteers, and randomisation and blinding are not described.",
+   "funding": "public or charity",
+   "design": "pharmacology",
+   "tool": "RoB2",
+   "main_problem": "Small single-dose volunteer study; randomisation and blinding not described; pairwise LSD tests; only 49 in Exp 2.",
+   "randomisation": "some",
+   "deviations": "low",
+   "missing": "low",
+   "measurement": "low",
+   "selection": "some",
+   "overall": "some",
+   "primary_result": "significant against clonazepam",
+   "prior_benzodiazepine": "not stated",
+   "weeks": "single dose (tested 2 h later)"
+  },
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome_used": "recall of original syllable pairs on day 3 (% correct) after reminder and new information",
+    "same_as_task": true,
+    "better": "higher",
+    "kind": "endpoint",
+    "mean_clz": 79.4,
+    "sd_clz": 19.52,
+    "n_clz": 18,
+    "mean_cmp": 90.7,
+    "sd_cmp": 13.6,
+    "n_cmp": 16,
+    "sd_source": "from SE",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": 0.018,
+    "quote": "there were striking differences at testing between groups (79.4 ± 4.6; 90.9 ± 1.8; 90.7 ± 3.4, respectively; F2,46=3.957, p=0.026, Figure 3). Specifically, the RCLZ_old group showed a lower total number of correct responses than the NRCLZ_old (p=0.023) and the RPLC_old groups (p=0.018) (p18); Figure 2 legend: 'Number of correct responses ± SEM on day 3' (p31).",
+    "note": "Exp 2 groups: RCLZ_old n=18, NRCLZ_old n=15, RPLC_old n=16. Text values are mean ± SEM (figure legend says SEM), so SD = SE × √n: 4.6×√18=19.52, 3.4×√16=13.6. p=0.018 is Fisher LSD post hoc, not adjusted; omnibus p=0.026. My one-way ANOVA from the printed SEMs gives F≈3.4 (p≈0.04) and LSD t≈2.2 (p≈0.03), consistent with the printed values within rounding. Healthy volunteers, single 0.25 mg dose 2 h before test; impairment seen only in the reminder+new-information comparison."
+   }
+  ],
+  "harms": []
+ },
+ {
+  "paper": "10.1016--s0887-6185(00)00027-x",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Endpoint (LOCF) ANCOVAs showed no significant difference on the primary outcomes (CGI 3.5 vs 3.6; SIAS 30.9 vs 35.4), consistent with 'equal efficacy', but the sample is small, 40% of the clonazepam arm dropped out, and the significant SIAS/FNE/RAS advantages were completers-only and possibly due to attrition.",
+   "validity": "usable with limits",
+   "why_validity": "Randomised with blind clinician-rated primary outcomes, but small, 40% clonazepam attrition, and endpoint and completer analyses disagree.",
+   "funding": "maker",
+   "design": "rct active",
+   "tool": "RoB2",
+   "main_problem": "Small sample and 40% clonazepam attrition; no endpoint difference; completer-only patient-rated advantage; attrition numbers inconsistent (5+6≠10).",
+   "randomisation": "some",
+   "deviations": "some",
+   "missing": "high",
+   "measurement": "low",
+   "selection": "some",
+   "overall": "high",
+   "primary_result": "not significant",
+   "prior_benzodiazepine": "excluded",
+   "weeks": 12
+  },
+  "comparisons": [
+   {
+    "comparator": "cognitive-behavioural group therapy",
+    "outcome_used": "CGI severity at week 12 (endpoint/LOCF, all randomised)",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 3.5,
+    "sd_clz": 1.3,
+    "n_clz": 25,
+    "mean_cmp": 3.6,
+    "sd_cmp": 1.3,
+    "n_cmp": 20,
+    "sd_source": "printed",
+    "resp_clz": 5,
+    "resp_n_clz": 25,
+    "resp_cmp": 5,
+    "resp_n_cmp": 20,
+    "resp_def": "remission, CGI severity score 1 or 2 (text also writes '<2')",
+    "p_printed": "not significant (p not printed)",
+    "quote": "Endpoint ANCOVAs, carrying forward the last observation for each outcome variable, revealed no significant differences between treatment groups for any clinician- or patient-rated variable (p351); Table 1 Endpoint CGI–severity: 3.5 (1.3) / 3.6 (1.3) (p352); 'Twenty percent (5 of 25) ... and 25% (5 of 20) ... met criterion for remission at endpoint' (p351).",
+    "note": "Table 1 values are completers except the Endpoint column, which is LOCF for all randomised (n=25/20); week-12 completers CGI 2.7 (1.1) vs 3.4 (1.0), also n.s. ANCOVA adjusted for baseline. 10/25 clonazepam (40%) vs 5/20 CBGT (25%) left before week 12; paper says 5 side-effect dropouts plus 'remaining six' (5+6=11≠10). Fewer women in clonazepam (48% vs 75%, p<.08)."
+   },
+   {
+    "comparator": "cognitive-behavioural group therapy",
+    "outcome_used": "Social Interaction Anxiety Scale at week 12 (endpoint/LOCF, all randomised)",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 30.9,
+    "sd_clz": 17.6,
+    "n_clz": 25,
+    "mean_cmp": 35.4,
+    "sd_cmp": 12.4,
+    "n_cmp": 20,
+    "sd_source": "printed",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": "not significant (p not printed)",
+    "quote": "Table 1 Endpoint SIAS: 30.9 (17.6) / 35.4 (12.4) (p352); completer Week 12 SIAS: 24.6** (13.9) / 39.6 (14.8); 'available scores revealed significant differences between groups for three outcome variables: the SIAS (F = 6.28; df = 1, 16; p < .05)' (p351).",
+    "note": "Primary endpoint (LOCF) analysis was not significant; the only significant SIAS difference was in completers at week 12 (n≤18 because of much missing patient-rated data), and the authors say attrition of more severe clonazepam patients may explain it. SDs printed."
+   }
+  ],
+  "harms": [
+   {
+    "term": "left for any reason",
+    "comparator": "cognitive-behavioural group therapy",
+    "ev_clz": 10,
+    "n_clz": 25,
+    "ev_cmp": 5,
+    "n_cmp": 20
+   },
+   {
+    "term": "left because of side effects",
+    "comparator": "cognitive-behavioural group therapy",
+    "ev_clz": 5,
+    "n_clz": 25,
+    "ev_cmp": 0,
+    "n_cmp": 20
+   }
+  ]
+ },
+ {
+  "paper": "10.1097--nmd.0b013e3181aac833",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Only the neurotic defense style showed a significant interaction (CNZ 4.66→5.10 vs CNZ+PGT 4.66→4.42, p=0.045, 6.4% variance); mature and immature styles did not differ (p=0.61 and 0.11), and the analysis was per protocol (n=23/28).",
+   "validity": "usable with limits",
+   "why_validity": "Secondary open-label self-report analysis of a small randomised trial, per protocol, with 5 dropouts all in the clonazepam arm and inconsistent sample counts.",
+   "funding": "mixed",
+   "design": "secondary report",
+   "tool": "RoB2",
+   "main_problem": "Secondary report, open-label, per-protocol; small sample; counts inconsistent (57 vs 29+29=58; 24 vs 23 clonazepam completers).",
+   "randomisation": "some",
+   "deviations": "high",
+   "missing": "some",
+   "measurement": "some",
+   "selection": "some",
+   "overall": "high",
+   "primary_result": "mixed",
+   "prior_benzodiazepine": "not stated",
+   "weeks": 12
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.3329--kyamcj.v13i3.63153",
+  "rating": {
+   "supported": "no",
+   "why_supported": "No outcome significantly favoured clonazepam: pre-procedure VAS 3.5 vs 3.9 with no between-group p (my t-test p≈0.48), sedation p=0.557, amnesia p>0.5, adverse effects 2/30 vs 5/30 (P>0.05); the abstract's P=0.856 is the baseline VAS P.",
+   "validity": "not reliable",
+   "why_validity": "Quasi-random odd/even allocation, unblinded, tiny sample, no between-group test for the named outcome, and a faces pain scale used as a VAS.",
+   "funding": "not stated",
+   "design": "rct active",
+   "tool": "RoB2",
+   "main_problem": "Quasi-random allocation, unblinded; no between-group p for pre-procedure VAS (abstract cites baseline P=0.856 as anxiety reduction); Wong-Baker faces scale called VAS.",
+   "randomisation": "high",
+   "deviations": "some",
+   "missing": "low",
+   "measurement": "high",
+   "selection": "some",
+   "overall": "high",
+   "primary_result": "not significant",
+   "prior_benzodiazepine": "not stated",
+   "weeks": "single dose"
+  },
+  "comparisons": [
+   {
+    "comparator": "bromazepam",
+    "outcome_used": "anxiety visual analogue score (Wong-Baker faces 0-10) just before the procedure",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 3.5,
+    "sd_clz": 2.1,
+    "n_clz": 30,
+    "mean_cmp": 3.9,
+    "sd_cmp": 2.3,
+    "n_cmp": 30,
+    "sd_source": "printed",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": null,
+    "quote": "Table II (p141): 'VAS preprocedure 3.5±2.1 3.9±2.3' with 'P value 0.32 0.38'; 'VAS Baseline 4.2±2.2 4.4±2.4 0.856'; Abstract (p139): 'mean anxiety reduction is not significantly different between the two groups (P value 0.856)'.",
+    "note": "No between-group p is printed for pre-procedure VAS or for change: P=0.856 belongs to baseline VAS (my t-test on printed baseline gives p≈0.74), and 0.32/0.38 are within-group p values. My between-group t-test for pre-procedure gives p≈0.48; change (baseline minus pre-procedure) is 0.7 vs 0.5 points. The 'VAS' figure is actually the Wong-Baker FACES pain scale 0-10, completed with doctors present. Single doses clonazepam 1 mg vs bromazepam 3 mg. n=30 per arm, all analysed."
+   }
+  ],
+  "harms": [
+   {
+    "term": "any side effect",
+    "comparator": "bromazepam",
+    "ev_clz": 2,
+    "n_clz": 30,
+    "ev_cmp": 5,
+    "n_cmp": 30
+   }
+  ]
+ },
+ {
+  "paper": "10.15406--jpnc.2016.05.00211",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Seizure control was 86/100 with buccal clonazepam vs 92/100 with IV midazolam (p=0.175), so the data show no significant difference and point to similar efficacy, but 'equivalence' is claimed without an equivalence test or margin (95% CI about -3% to +15%).",
+   "validity": "usable with limits",
+   "why_validity": "Quasi-randomised by odd/even days and open label, with episodes rather than independent patients and no equivalence design.",
+   "funding": "none",
+   "design": "rct active",
+   "tool": "RoB2",
+   "main_problem": "Quasi-random by odd/even days, open label; equivalence claimed from p=0.175 without an equivalence test; 200 episodes in 74 children; harms p misreported.",
+   "randomisation": "high",
+   "deviations": "some",
+   "missing": "low",
+   "measurement": "some",
+   "selection": "some",
+   "overall": "high",
+   "primary_result": "not significant",
+   "prior_benzodiazepine": "not stated",
+   "weeks": 0
+  },
+  "comparisons": [
+   {
+    "comparator": "midazolam",
+    "outcome_used": "cessation of all clinical seizure activity within 5 minutes of drug administration",
+    "same_as_task": true,
+    "better": "higher",
+    "kind": "endpoint",
+    "mean_clz": null,
+    "sd_clz": null,
+    "n_clz": 100,
+    "mean_cmp": null,
+    "sd_cmp": null,
+    "n_cmp": 100,
+    "sd_source": "none",
+    "resp_clz": 86,
+    "resp_n_clz": 100,
+    "resp_cmp": 92,
+    "resp_n_cmp": 100,
+    "resp_def": "cessation of all clinical seizure activity within 5 minutes of drug administration",
+    "p_printed": 0.175,
+    "quote": "Ninety two (92.0%) seizure episodes were controlled in IV Midazolam group Vs eighty six (86.0%) in buccal Clonazepam group. The difference was not statistically significant (p=0.175) (p2; also abstract p1).",
+    "note": "Quasi-randomised by alternate odd/even days, open label. 200 episodes in 38 vs 36 children (episodes not independent). Chi-square on 86/100 vs 92/100 gives p=0.175, matching the printed value; claimed 'equivalence' without an equivalence margin. Difference 6% (95% CI about -2.6% to +14.6%)."
+   }
+  ],
+  "harms": [
+   {
+    "term": "any side effect",
+    "comparator": "midazolam",
+    "ev_clz": 12,
+    "n_clz": 100,
+    "ev_cmp": 4,
+    "n_cmp": 100
+   }
+  ]
+ },
+ {
+  "paper": "10.1016--s0165-0327(98)00122-0",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "In this uncontrolled open trial 30/69 (43.5%) improved on HDRS after 4 weeks, and 3.0 mg gave 16/20 (80%) improvement vs 14/49 (28.6%) at 1.5 mg or less (P<0.05); without a control group or baseline comparability by dose, efficacy cannot be established.",
+   "validity": "not reliable",
+   "why_validity": "No control group, open label, dose groups of 8/41/20 described as randomly assigned without a method, and the main t-tests compare improvers with non-improvers.",
+   "funding": "not stated",
+   "design": "open trial",
+   "tool": "ROBINS-I",
+   "main_problem": "Uncontrolled open trial; circular statistics comparing improvers with unchanged patients; unequal dose groups and unclear allocation; no baseline by dose.",
+   "overall": "critical",
+   "primary_result": "none named",
+   "prior_benzodiazepine": "not stated",
+   "weeks": 4
+  },
+  "comparisons": [],
+  "harms": []
+ }
+]

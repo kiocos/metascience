@@ -1,0 +1,359 @@
+[
+ {
+  "paper": "10.1007--s00406-009-0034-0",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "One night of clonazepam 1 mg lowered the polysomnographic bruxism index from 7.2 ± 4.9 to 4.2 ± 2.6 per hour of sleep (Wilcoxon P < 0.01, n = 20; 42% reduction) with improved sleep efficiency (83.3 to 93.0%). However the design is a single-blind, nonrandomised crossover with placebo always given first, and only an acute single night.",
+   "validity": "usable with limits",
+   "why_validity": "Objective polysomnography and a prespecified primary variable, but the crossover is nonrandomised and fixed-order (pre-drug, placebo, clonazepam on three consecutive nights), so night/adaptation effects are confounded with the drug; single-blind; one patient's clonazepam recording lost (n = 20 of 21).",
+   "funding": "not stated",
+   "design": "other",
+   "tool": "ROBINS-I",
+   "overall": "serious",
+   "main_problem": "nonrandomised fixed-order single-blind crossover; one night only",
+   "primary_result": "significant for clonazepam",
+   "prior_benzodiazepine": "washed out",
+   "weeks": "one night"
+  },
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome_used": "sleep bruxism index (bruxism episodes per hour of sleep) on polysomnography",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 4.2,
+    "sd_clz": 2.6,
+    "n_clz": 20,
+    "mean_cmp": 7.2,
+    "sd_cmp": 4.9,
+    "n_cmp": 20,
+    "sd_source": "printed",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": "P<0.01",
+    "quote": "Conﬁrmatory statistics on the target variable, the bruxism index, demonstrated a signiﬁcant (P < 0.01, Wilcoxon) improvement from 7.2 ± 4.9/h of sleep under placebo to 4.2 ± 2.6 under 1 mg clonazepam (Fig. 2). ... 41.7 ± 14.8% ... (Fig. 2: n: 20). p6 (p168).",
+    "note": "NOT a randomised test of clonazepam: single-blind, nonrandomised crossover with fixed order (placebo night before clonazepam night); data are paired (Wilcoxon signed ranks) on 20 of 21 bruxers (one clonazepam recording lost). Acute single night only; mean ± SD printed. Overall change is P<0.01, abstract gives -42 ± 15%."
+   }
+  ],
+  "harms": []
+ },
+ {
+  "paper": "10.1007--s11325-022-02572-8",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Within the clonazepam arm visual RWA fell (any muscle activity 54.14 to 47.90%, p<0.05) while PR melatonin was unchanged (56.10 to 55.60%); CGI-I much/very much improvement 8/17 (47.1%) vs 2/13 (15.4%), p = 0.068. No between-group RWA difference was significant (largest trend any muscle change p = 0.057), so the conclusion rests on within-arm changes in a small open-label trial.",
+   "validity": "usable with limits",
+   "why_validity": "Randomised, registered, PSG scored blind with good reliability, but open-label without placebo, small (29/34 analysed for PSG; uneven loss 4/16 melatonin vs 1/18 clonazepam), and all primary between-group RWA comparisons were non-significant.",
+   "funding": "public or charity",
+   "design": "rct active",
+   "tool": "RoB2",
+   "randomisation": "some",
+   "deviations": "some",
+   "missing": "some",
+   "measurement": "low",
+   "selection": "some",
+   "overall": "some",
+   "main_problem": "open-label, small, no placebo; primary between-group differences non-significant",
+   "primary_result": "mixed",
+   "prior_benzodiazepine": "not stated",
+   "weeks": 4
+  },
+  "comparisons": [
+   {
+    "comparator": "melatonin",
+    "outcome_used": "Any muscle activity during REM sleep (%), week 4 (primary REM-sleep-without-atonia measure)",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 47.90,
+    "sd_clz": 17.14,
+    "n_clz": 17,
+    "mean_cmp": 55.60,
+    "sd_cmp": 25.77,
+    "n_cmp": 12,
+    "sd_source": "printed",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": "0.057 (between-group change); 0.288 (week 4 values)",
+    "quote": "Any muscle% / Baseline 56.10 ± 20.42 / 54.14 ± 15.04 / 0.507 / 0.057; 4 weeks 55.60 ± 25.77 / 47.90 ± 17.14* / 0.288 (Table 2, p5). Text p5: 'The degree of change before and after the treatment tended to be larger in the clonazepam group for any muscle activity (p = 0.057)'.",
+    "note": "Open-label active-comparator trial; week-4 endpoint means (melatonin vs clonazepam); within-clonazepam change 54.14→47.90 significant, melatonin 56.10→55.60 not. Between-group p = 0.057 for change, 0.288 at week 4; a simple t-test of the week-4 means gives t = -0.90, p ≈ 0.38. n = 17 and 12 analysed (5/34 missing PSG, uneven: 4/16 melatonin vs 1/18 clonazepam)."
+   },
+   {
+    "comparator": "melatonin",
+    "outcome_used": "'Much' or 'very much' improvement on the Clinical Global Impression-Improvement scale at 4 weeks",
+    "same_as_task": true,
+    "better": "higher",
+    "kind": "endpoint",
+    "mean_clz": null,
+    "sd_clz": null,
+    "n_clz": null,
+    "mean_cmp": null,
+    "sd_cmp": null,
+    "n_cmp": null,
+    "sd_source": "none",
+    "resp_clz": 8,
+    "resp_n_clz": 17,
+    "resp_cmp": 2,
+    "resp_n_cmp": 13,
+    "resp_def": "CGI-I score 'much improved' or 'very much improved' at 4 weeks (patient and/or bed partner)",
+    "p_printed": "0.068",
+    "quote": "CGI-I scores of 'much improved' or 'very much improved' tended to be higher in the clonazepam group than in the melatonin group (47.1% vs. 15.4%, p = 0.068) (Fig. 2). p5; Discussion p8: '47.1% for clonazepam and 15.4% for PR melatonin'.",
+    "note": "Counts derived from printed percentages of the questionnaire-analysed samples: 47.1% of 17 = 8/17, 15.4% of 13 = 2/13. Printed p = 0.068 matches chi-square on 8/17 vs 2/13 (0.068); Fisher exact gives 0.119. Open-label; questionnaire analysed in 13 melatonin and 17 clonazepam (not the randomised 16 and 18)."
+   }
+  ],
+  "harms": [
+   {
+    "term": "left for any reason",
+    "comparator": "melatonin",
+    "ev_clz": 1,
+    "n_clz": 18,
+    "ev_cmp": 3,
+    "n_cmp": 16
+   },
+   {
+    "term": "left because of side effects",
+    "comparator": "melatonin",
+    "ev_clz": 1,
+    "n_clz": 18,
+    "ev_cmp": 1,
+    "n_cmp": 16
+   },
+   {
+    "term": "any side effect",
+    "comparator": "melatonin",
+    "ev_clz": 3,
+    "n_clz": 17,
+    "ev_cmp": 1,
+    "n_cmp": 13
+   }
+  ]
+ },
+ {
+  "paper": "10.1002--hup.470020405",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "After 2 weeks of clonazepam 0.5 mg three times daily in 9 healthy volunteers, 3 of 13 cognitive tests were significantly impaired versus placebo (coding p<0.05, picture memory immediate p<0.05, delayed p<0.01) with 5 more borderline, while clobazam impaired 2 of 13; small n and uncorrected multiple tests.",
+   "validity": "usable with limits",
+   "why_validity": "Double-blind, placebo-controlled crossover with objective automated tests and drug levels, but only 9 volunteers, 13 outcomes without multiplicity correction, and randomisation/order not described.",
+   "funding": "public or charity",
+   "design": "rct other",
+   "tool": "RoB2",
+   "randomisation": "some",
+   "deviations": "low",
+   "missing": "low",
+   "measurement": "low",
+   "selection": "some",
+   "overall": "some",
+   "main_problem": "tiny sample (9 volunteers), 13 tests without multiplicity correction",
+   "primary_result": "none named",
+   "prior_benzodiazepine": "excluded",
+   "weeks": 2
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.4103--jmh.jmh_26_18",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "IRLSS fell in both arms by 8 weeks (clonazepam 20.32→13.68, nortriptyline 21.78→14.36) with no between-group difference (p = 0.632; reproduced t = 0.48, p ≈ 0.63); nortriptyline looked better on RLS frequency (p = 0.036 at 8 weeks) but was already lower at baseline (2.03 vs 2.55, p = 0.006). Open-label, no placebo, so 'comparable' rests on a null difference.",
+   "validity": "usable with limits",
+   "why_validity": "Randomised active-comparator trial with 1/120 lost, but open-label, no placebo, self-rated IRLSS with no blinded assessor, allocation concealment not described, no sample-size calculation.",
+   "funding": "none",
+   "design": "rct active",
+   "tool": "RoB2",
+   "randomisation": "some",
+   "deviations": "some",
+   "missing": "low",
+   "measurement": "some",
+   "selection": "some",
+   "overall": "some",
+   "main_problem": "open-label, no placebo, subjective self-report; IRLSS between-group difference non-significant",
+   "primary_result": "not significant",
+   "prior_benzodiazepine": "excluded",
+   "weeks": 8
+  },
+  "comparisons": [
+   {
+    "comparator": "nortriptyline",
+    "outcome_used": "IRLSS (International Restless Legs Syndrome Study Group rating scale) score",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 13.68,
+    "sd_clz": 7.65,
+    "n_clz": 60,
+    "mean_cmp": 14.36,
+    "sd_cmp": 7.84,
+    "n_cmp": 59,
+    "sd_source": "printed",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": "0.632 (8 weeks, between groups)",
+    "quote": "Table 2: 8 weeks | 13.68±7.65 (n=60) | 14.36±7.84 (n=59) | t 0.47 | P 0.632 | NS. Baseline: 20.32±8.44 vs 21.78±8.84 (P 0.356). Results, Table 2 (XML, no printed page numbers).",
+    "note": "Open-label active-comparator RCT (clonazepam 0.5 mg vs nortriptyline 25 mg nightly), no placebo; week-8 endpoint means. Between-group p = 0.632 (my t-test gives 0.63). Both arms improved significantly from baseline. Text prints 4-week clonazepam SD 8.5 while Table 2 prints 8.15. Baseline frequency of RLS differed (clonazepam 2.55 vs nortriptyline 2.03, p = 0.006)."
+   }
+  ],
+  "harms": [
+   {
+    "term": "somnolence",
+    "comparator": "nortriptyline",
+    "ev_clz": 30,
+    "n_clz": 60,
+    "ev_cmp": 10,
+    "n_cmp": 60
+   },
+   {
+    "term": "dizziness",
+    "comparator": "nortriptyline",
+    "ev_clz": 18,
+    "n_clz": 60,
+    "ev_cmp": 10,
+    "n_cmp": 60
+   }
+  ]
+ },
+ {
+  "paper": "10.2190--x6n2-8hyg-7llj-x6u2",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Of two primary responder outcomes, panic-frequency response did not differ (8/12 clonazepam vs 7/15 placebo, Fisher p = 0.44, reproduced 0.441) while HAM-A response did (7/12 vs 2/14, p = 0.038, reproduced 0.038); within-subject improvements on the primary outcomes were not significantly greater than placebo and other measures showed no consistent pattern in 27 completers.",
+   "validity": "usable with limits",
+   "why_validity": "Double-blind placebo-controlled randomised trial, but very small (27 four-week completers; report includes only completers), baseline panic frequency higher in placebo (5 vs 3.9/wk), flexible dose, multiple outcomes.",
+   "funding": "maker",
+   "design": "rct placebo",
+   "tool": "RoB2",
+   "randomisation": "some",
+   "deviations": "low",
+   "missing": "some",
+   "measurement": "low",
+   "selection": "some",
+   "overall": "some",
+   "main_problem": "tiny completer-only sample, baseline imbalance, split primary results",
+   "primary_result": "mixed",
+   "prior_benzodiazepine": "washed out",
+   "weeks": 4
+  },
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome_used": "panic attack frequency, responders",
+    "same_as_task": true,
+    "better": "higher",
+    "kind": "endpoint",
+    "mean_clz": null,
+    "sd_clz": null,
+    "n_clz": null,
+    "mean_cmp": null,
+    "sd_cmp": null,
+    "n_cmp": null,
+    "sd_source": "none",
+    "resp_clz": 8,
+    "resp_n_clz": 12,
+    "resp_cmp": 7,
+    "resp_n_cmp": 15,
+    "resp_def": "panic attack frequency at week 4 of zero per week or at least 50% decrease from baseline",
+    "p_printed": "0.44",
+    "quote": "The proportion of responders in the clonazepam group (8/12, 67%) was not significantly greater than the proportion of responders in the placebo group (7/15, 47%), according to Fisher's exact test, p = 0.44 (Table 2). p4-5; Table 2 p5.",
+    "note": "Only 4-week completers are reported (27 analysed); placebo had higher baseline panic frequency (5 vs 3.9/wk), and within-subject change over 4 weeks was not significantly greater than placebo. Fisher exact p = 0.44 reproduced (0.441)."
+   },
+   {
+    "comparator": "placebo",
+    "outcome_used": "HAM-A total, responders",
+    "same_as_task": true,
+    "better": "higher",
+    "kind": "endpoint",
+    "mean_clz": null,
+    "sd_clz": null,
+    "n_clz": null,
+    "mean_cmp": null,
+    "sd_cmp": null,
+    "n_cmp": null,
+    "sd_source": "none",
+    "resp_clz": 7,
+    "resp_n_clz": 12,
+    "resp_cmp": 2,
+    "resp_n_cmp": 14,
+    "resp_def": "week-4 HAM-A total score 50% or less of baseline",
+    "p_printed": "0.038",
+    "quote": "The proportion of responders in the clonazepam group (7/12, 58%) was significantly greater than the proportion of responders in the placebo group (2/14, 14%). p5-6. Abstract p1: 'seven of twelve (58%) clonazepam treated patients responded, while two of fifteen (14%) placebo treated patients responded, (p = .038)'. Table 3 note: 'Week 4 HAM A data were not available for one subject in the placebo group, so the total = 26'. p5.",
+    "note": "Denominator discrepancy: results text and Table 3 give placebo 2/14 (one placebo subject missing HAM-A), abstract says 2/15. Fisher exact p = 0.038 reproduces with 2/14 (0.038). Only 4-week completers; second of two primary outcomes; flexible dose; supportive visits in both arms."
+   }
+  ],
+  "harms": []
+ },
+ {
+  "paper": "10.1136--jnnp.50.12.1679",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Movement index fell from 60 to 34 per hour of sleep on clonazepam (within-group p<0.005, n=9) versus 77 to 73 on placebo (ns, n=10), with marked subjective improvement in 7/10 vs 1/10; small trial with no between-group test printed.",
+   "validity": "usable with limits",
+   "why_validity": "Double-blind, placebo-controlled parallel trial with polysomnographic recording, but very small (9 vs 10 analysed), one of 10 clonazepam patients stopped at 2 weeks (dizziness) and was excluded, baseline movement index differed (60 vs 77), and no between-group p-value is printed.",
+   "funding": "maker",
+   "design": "rct placebo",
+   "tool": "RoB2",
+   "randomisation": "some",
+   "deviations": "some",
+   "missing": "some",
+   "measurement": "low",
+   "selection": "some",
+   "overall": "some",
+   "main_problem": "very small, 1/10 clonazepam excluded, no between-group test",
+   "primary_result": "significant for clonazepam",
+   "prior_benzodiazepine": "not stated",
+   "weeks": 4
+  },
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome_used": "movement index (leg movements per hour of sleep) at the end of treatment",
+    "same_as_task": true,
+    "better": "lower",
+    "kind": "endpoint",
+    "mean_clz": 34,
+    "sd_clz": 24,
+    "n_clz": 9,
+    "mean_cmp": 73,
+    "sd_cmp": 62,
+    "n_cmp": 10,
+    "sd_source": "printed",
+    "resp_clz": null,
+    "resp_n_clz": null,
+    "resp_cmp": null,
+    "resp_n_cmp": null,
+    "resp_def": null,
+    "p_printed": "within-group p<0.005 (clonazepam) and ns (placebo); between-group not printed",
+    "quote": "Table 2: Movement index (mov/hr) | 60 (±30) | 34 (±24) | <0.005 | 77 (±49) | 73 (±62) | ns. p2. Text p2: 'there was ... a decrease in the number of leg movements per hour of sleep ... All these changes were statistically significant (paired t tests)'.",
+    "note": "Double-blind parallel group, dose individually adjusted 0.5-2 mg. n = 9 clonazepam (one of 10 stopped at ~2 weeks for dizziness) and n = 10 placebo; completer data. Table prints only within-group paired t-test p values, no between-group test (simple t-test on the end values: t = -1.84, p ≈ 0.08; baseline 60 vs 77). Values are end-of-treatment, mean ± SD."
+   }
+  ],
+  "harms": [
+   {
+    "term": "left because of side effects",
+    "comparator": "placebo",
+    "ev_clz": 1,
+    "n_clz": 10,
+    "ev_cmp": 0,
+    "n_cmp": 10
+   },
+   {
+    "term": "somnolence",
+    "comparator": "placebo",
+    "ev_clz": 1,
+    "n_clz": 10,
+    "ev_cmp": null,
+    "n_cmp": 10
+   }
+  ]
+ }
+]

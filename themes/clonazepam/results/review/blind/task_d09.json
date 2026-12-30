@@ -1,0 +1,64 @@
+[
+ {
+  "paper": "10.3390--ijerph19158999",
+  "comparisons": [
+   {
+    "comparator": "tongue protector",
+    "outcome": "VAS burning pain (0-10), 12 weeks after a 4-week course",
+    "weeks": 16,
+    "background": "none"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects"
+  ]
+ },
+ {
+  "paper": "10.1016--0920-1211(90)90100-a",
+  "comparisons": [],
+  "harm_terms": [
+   "left for any reason",
+   "fatigue"
+  ]
+ },
+ {
+  "paper": "10.5152--turkjnephrol.2024.23528",
+  "comparisons": [
+   {
+    "comparator": "noma syrup (lettuce leaf extract)",
+    "outcome": "Insomnia Severity Index after two weeks",
+    "weeks": "2",
+    "background": "none"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1016--s0165-1781(00)00135-9",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "no panic attack after breathing 35% CO2 (laboratory test, one hour after one dose)",
+    "weeks": 0,
+    "background": ""
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1136--acupmed-2015-010759",
+  "comparisons": [
+   {
+    "comparator": "acupuncture",
+    "outcome": "burning, 0-10 visual analogue scale, measured 1 month after the end of treatment",
+    "weeks": "4",
+    "background": ""
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "any side effect"
+  ]
+ }
+]

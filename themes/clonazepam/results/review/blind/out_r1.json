@@ -1,0 +1,259 @@
+[
+ {
+  "paper": "10.1002--14651858.cd003226.pub2",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Clonazepam 1 mg v placebo SMD -0.41 (-0.88 to 0.06), one crossover trial, n=38, sedation 61%; it says this drug was not shown to be better than placebo.",
+   "validity": "usable with limits",
+   "why_validity": "Sound for its time, but one small trial for clonazepam, and the review has been replaced.",
+   "funding": "public or charity",
+   "design": "meta-analysis",
+   "tool": "AMSTAR2",
+   "main_problem": "One small crossover trial cannot rule out an effect; outdated, with no test for publication bias.",
+   "overall": "low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1007--s00415-020-10353-0",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "684 of 1,026 (66.7%) improved in mostly uncontrolled reports, but the only randomised trial (n=40) had p=0.253; it says better trials are needed.",
+   "validity": "usable with limits",
+   "why_validity": "Fair reading of the literature, but improvement rates come from uncontrolled reports.",
+   "funding": "public or charity",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "The high response rate comes from uncontrolled reports whose quality was not rated.",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1080--14656566.2018.1504921",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Better protection from relapse than paroxetine rests on one unrandomised follow-up of 85 people in remission (median 5 v 1 year).",
+   "validity": "not reliable",
+   "why_validity": "The key claim comes from an unrandomised comparison with a longer taper on clonazepam.",
+   "funding": "none",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "An unrandomised follow-up is read as one drug being better than the other.",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1177--03331024211036152",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Topical benefit rests on one trial (33/33); oral 0.5 mg was not significant, SMD -0.63 (-1.56 to 0.29).",
+   "validity": "usable with limits",
+   "why_validity": "Bias rated and limits given, but one small trial per route.",
+   "funding": "public or charity",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "One small trial per route; English only, follow-up under 2 months excluded.",
+   "overall": "low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1177--00220345221130025",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Clonazepam v placebo MD -1.88 (-2.61 to -1.16) on a 10-point pain scale, moderate certainty; long use is not endorsed.",
+   "validity": "usable with limits",
+   "why_validity": "Good methods, but few and small trials.",
+   "funding": "public or charity",
+   "design": "network meta-analysis",
+   "tool": "AMSTAR2",
+   "main_problem": "Oral and topical clonazepam are mixed, and trials last 120 days at most.",
+   "overall": "moderate"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.19136--hs.a19n2.3685",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "1,488,989 prescriptions, 47.15% clonazepam; all prescriptions rose 236.2% in 2011-2015, but sudden jumps may reflect recording.",
+   "validity": "usable with limits",
+   "why_validity": "Complete national insurer data, but counts of prescriptions only.",
+   "funding": "not stated",
+   "design": "cross-sectional",
+   "tool": "ROBINS-I",
+   "main_problem": "Counts prescriptions, not people or rates, with no diagnoses.",
+   "overall": "serious"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.3390--jcm12185801",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Cautiously worded: v placebo SMD -1.23 (-1.91 to -0.55), one 5-day trial, n=40; v lithium -0.01 (-0.55 to 0.54); v haloperidol 0.25 (-0.20 to 0.71).",
+   "validity": "usable with limits",
+   "why_validity": "Careful review of 6 small old trials (192 people).",
+   "funding": "none",
+   "design": "meta-analysis",
+   "tool": "AMSTAR2",
+   "main_problem": "Too small to show it equals other drugs, and rescue antipsychotics were allowed.",
+   "overall": "moderate"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1111--j.1528-1157.1993.tb02138.x",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "A limit of 0.04 mg/kg came from the first patients (17 v 23); then none of 24 stops and none of 42 tapers within it worsened.",
+   "validity": "usable with limits",
+   "why_validity": "Limit tested on later patients, but one centre and one unblinded author.",
+   "funding": "not stated",
+   "design": "cohort",
+   "tool": "ROBINS-I",
+   "main_problem": "Few cases above the limit (1 of 3 and 1 of 4 worsened), so the threshold is imprecise.",
+   "overall": "serious"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1111--odi.12422",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Short-term trials agree: WMD -1.44 (-2.06 to -0.82), 3 trials. The headline -3.72 and long-term -4.50 include before-after change from uncontrolled series.",
+   "validity": "not reliable",
+   "why_validity": "The short-term trial result holds, but the headline figures mix in uncontrolled change.",
+   "funding": "public or charity",
+   "design": "meta-analysis",
+   "tool": "AMSTAR2",
+   "main_problem": "Uncontrolled series called case-control are pooled with trials, and certainty is then graded high.",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1002--14651858.cd009486.pub2",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "No trial was eligible (three excluded, for being too short or out of scope), and it says only that good evidence is lacking.",
+   "validity": "reliable",
+   "why_validity": "Sound search and a conclusion limited to the lack of evidence.",
+   "funding": "not stated",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "An empty review does not show that the drug fails.",
+   "overall": "high"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.21203--rs.3.rs-11927570--v1",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Consumption fell 68.5% and 23% of 80 patients had worsening noted; but only 24% had general relief recorded, and diazepam as best substitute rests on 3 patients.",
+   "validity": "usable with limits",
+   "why_validity": "Useful record of a real shortage, but from notes at one centre, not peer reviewed.",
+   "funding": "public or charity",
+   "design": "cohort",
+   "tool": "ROBINS-I",
+   "main_problem": "Effect judged from routine notes without a scale or control.",
+   "overall": "serious"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.4067--s0718-381x2016000200007",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Two clonazepam trials (n=20 and 66) were positive, but treatments were only counted by significance.",
+   "validity": "not reliable",
+   "why_validity": "No protocol, generous quality scores and no use of bias in the conclusion.",
+   "funding": "not stated",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "Counts significant results instead of comparing sizes of effect.",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.3389--fnagi.2021.709878",
+  "rating": {
+   "supported": "no",
+   "why_supported": "Claims significant improvement on clonazepam, but its only clonazepam trial (n=40) found no difference from placebo, p=0.253.",
+   "validity": "not reliable",
+   "why_validity": "The claim contradicts the only randomised evidence it includes, and bias was not assessed.",
+   "funding": "public or charity",
+   "design": "systematic review",
+   "tool": "AMSTAR2",
+   "main_problem": "Improvement over time in one arm is reported as benefit although the comparison with placebo was not significant.",
+   "overall": "critically low"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1176--ajp.144.6.aj1446823",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Mean akathisia score fell from 4.1 to 1.6 in 10 adolescents in one week (p<.005), without a control group.",
+   "validity": "not reliable",
+   "why_validity": "Ten patients, unblinded, before-after only.",
+   "funding": "not stated",
+   "design": "open trial",
+   "tool": "ROBINS-I",
+   "main_problem": "No control or blinding, one week, n=10.",
+   "overall": "critical",
+   "primary_result": "none named",
+   "prior_benzodiazepine": "not stated",
+   "weeks": "1, open; no randomised treatment"
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1016--s0190-9622(96)80143-5",
+  "rating": {
+   "supported": "yes",
+   "why_supported": "Began about a month after starting clonazepam, cleared 4 weeks after stopping, and lymphocytes reacted to clonazepam but not fluoxetine.",
+   "validity": "usable with limits",
+   "why_validity": "Good timing and laboratory support, but one case.",
+   "funding": "not stated",
+   "design": "case report",
+   "tool": "case",
+   "main_problem": "Both drugs were stopped together and there was no rechallenge."
+  },
+  "comparisons": [],
+  "harms": []
+ },
+ {
+  "paper": "10.1176--ajp.143.8.1055a",
+  "rating": {
+   "supported": "partly",
+   "why_supported": "Says only that clonazepam may help and asks for trials; based on two related patients, also given imipramine.",
+   "validity": "not reliable",
+   "why_validity": "Two uncontrolled cases in an illness that varies on its own.",
+   "funding": "not stated",
+   "design": "case series",
+   "tool": "case",
+   "main_problem": "Two cases, another drug used as well, no control."
+  },
+  "comparisons": [],
+  "harms": []
+ }
+]

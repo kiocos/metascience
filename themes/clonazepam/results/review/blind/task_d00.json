@@ -1,0 +1,92 @@
+[
+ {
+  "paper": "10.1038--s41398-026-03836-7",
+  "comparisons": [
+   {
+    "comparator": "minocycline",
+    "outcome": "Panic and Agoraphobia Scale severity, baseline to day 7",
+    "weeks": "1",
+    "background": "none"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1016--j.eurpsy.2008.05.004",
+  "comparisons": [
+   {
+    "comparator": "clonazepam plus psychodynamic group therapy",
+    "outcome": "CGI-Improvement",
+    "weeks": 12,
+    "background": "clonazepam in both arms"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason",
+   "left because of side effects",
+   "any side effect"
+  ]
+ },
+ {
+  "paper": "10.1136--jnnp-2012-302273",
+  "comparisons": [
+   {
+    "comparator": "ginkgo biloba",
+    "outcome": "matched tinnitus loudness (dB sensation level)",
+    "weeks": "3",
+    "background": "none"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1111--j.1600-0404.1984.tb07826.x",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "self-rated leg dysaesthesia, weekly score (daily 4-point scale summed over 7 days)",
+    "weeks": "1",
+    "background": "none"
+   },
+   {
+    "comparator": "placebo",
+    "outcome": "self-rated quality of sleep, weekly score",
+    "weeks": "1",
+    "background": "none"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1002--lary.22490",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "0-10 burning pain",
+    "weeks": "9",
+    "background": ""
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1001--archneur.1987.00520210023013",
+  "comparisons": [
+   {
+    "comparator": "propranolol",
+    "outcome": "resting tremor clinical score (0-3) at end of treatment",
+    "weeks": "about 4-8 weeks per arm",
+    "background": "carbidopa/levodopa continued unchanged (4 also on trihexyphenidyl)"
+   },
+   {
+    "comparator": "primidone",
+    "outcome": "resting tremor clinical score (0-3) at end of treatment",
+    "weeks": "about 4-8 weeks per arm",
+    "background": "carbidopa/levodopa continued unchanged (4 also on trihexyphenidyl)"
+   }
+  ],
+  "harm_terms": [
+   "somnolence"
+  ]
+ }
+]

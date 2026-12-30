@@ -1,0 +1,61 @@
+[
+ {
+  "paper": "10.1016--j.braindev.2014.04.007",
+  "comparisons": [
+   {
+    "comparator": "clobazam",
+    "outcome": "resolution of ESES pattern on EEG",
+    "weeks": "mean 6.7 months (clonazepam) vs 3.7 months (clobazam)",
+    "background": "mostly valproate"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.1176--ajp.147.4.445",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "MDRC Movement Disorder Scale dyskinesia score during clonazepam versus placebo (crossover, 12-week protocol)",
+    "weeks": "4",
+    "background": "unchanged neuroleptics (18/19) and other medication"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.3329--jbsa.v35i2.67893",
+  "comparisons": [],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.4103--jmh.jmh_130_20",
+  "comparisons": [
+   {
+    "comparator": "nortriptyline",
+    "outcome": "Greene climacteric scale, total menopausal symptom score at 8 weeks",
+    "weeks": "8",
+    "background": "none"
+   },
+   {
+    "comparator": "nortriptyline",
+    "outcome": "Greene climacteric vasomotor subscore (2 items) at 8 weeks",
+    "weeks": "8",
+    "background": "none"
+   }
+  ],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.5223--pghn.2014.17.4.209",
+  "comparisons": [
+   {
+    "comparator": "reassurance",
+    "outcome": "remission: symptom-free for 1 month within 6 months",
+    "weeks": "24",
+    "background": "none"
+   }
+  ],
+  "harm_terms": []
+ }
+]

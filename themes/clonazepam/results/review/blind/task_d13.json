@@ -1,0 +1,70 @@
+[
+ {
+  "paper": "10.1016--j.brat.2010.04.002",
+  "comparisons": [],
+  "harm_terms": []
+ },
+ {
+  "paper": "10.3390--jcm11092516",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "burning sensation VAS (0-10)",
+    "weeks": 8,
+    "background": "none"
+   },
+   {
+    "comparator": "melatonin",
+    "outcome": "burning sensation VAS (0-10)",
+    "weeks": 8,
+    "background": "none"
+   }
+  ],
+  "harm_terms": [
+   "any side effect"
+  ]
+ },
+ {
+  "paper": "10.1111--j.1440-1819.1992.tb00549.x",
+  "comparisons": [
+   {
+    "comparator": "antiparkinsonian drug",
+    "outcome": "akathisia response on the Yagi scale (effective within 14 days)",
+    "weeks": 6,
+    "background": "unchanged neuroleptic medication"
+   }
+  ],
+  "harm_terms": [
+   "left for any reason"
+  ]
+ },
+ {
+  "paper": "10.1111--j.1469-8749.1977.tb08369.x",
+  "comparisons": [
+   {
+    "comparator": "placebo",
+    "outcome": "seizure frequency, paired comparison of clonazepam vs placebo periods (better/worse/unchanged)",
+    "weeks": 8,
+    "background": "previous optimal anticonvulsant medication unchanged during trial"
+   }
+  ],
+  "harm_terms": [
+   "left because of side effects",
+   "any side effect",
+   "somnolence",
+   "ataxia or unsteadiness"
+  ]
+ },
+ {
+  "paper": "10.51642--ppmj.v27i4.108",
+  "comparisons": [
+   {
+    "comparator": "risperidone",
+    "outcome": "Hamilton Anxiety Rating Scale",
+    "weeks": 1.4,
+    "background": "sertraline 50 mg/day in both arms"
+   }
+  ],
+  "harm_terms": []
+ }
+]

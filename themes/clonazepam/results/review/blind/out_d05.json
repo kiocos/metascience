@@ -1,0 +1,351 @@
+[
+  {
+    "paper": "10.4088--jcp.08m04485blu",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "Phase 3 found no significant difference in PDSS reduction between medication optimization with clonazepam (3.78±3.80, n=9) and CBT (2.90±3.63, n=10; p=0.61), with only 1/9 vs 1/10 remitting; authors call both reasonable next-step options, but n=19 is underpowered and baseline PDSS differed (13.67 vs 9.70).",
+      "validity": "usable with limits",
+      "why_validity": "Randomised but open Phase 3 within a larger trial, small sample, baseline imbalance, and primary ratings by the treating pharmacotherapist; independent blind ratings agreed but were not significant.",
+      "funding": "public or charity",
+      "design": "rct active",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "low",
+      "missing": "low",
+      "measurement": "some",
+      "selection": "some",
+      "overall": "some",
+      "main_problem": "too small; baseline imbalance; unblinded primary ratings",
+      "primary_result": "not significant",
+      "prior_benzodiazepine": "washed out",
+      "weeks": 12
+    },
+    "comparisons": [
+      {
+        "comparator": "cognitive-behavioural therapy",
+        "outcome_used": "Panic Disorder Severity Scale (PDSS, 0-28), change (reduction) from week 12 to week 24",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "change",
+        "mean_clz": -3.78,
+        "sd_clz": 3.80,
+        "n_clz": 9,
+        "mean_cmp": -2.90,
+        "sd_cmp": 3.63,
+        "n_cmp": 10,
+        "sd_source": "printed",
+        "resp_clz": 1,
+        "resp_n_clz": 9,
+        "resp_cmp": 1,
+        "resp_n_cmp": 10,
+        "resp_def": "remission: zero panic attacks for at least 1 week and CGI-S 1 or 2 at week 12 endpoint",
+        "p_printed": 0.61,
+        "quote": "Table 2 (p16), Phase 3 reduction (Mean ± SD (n)): PDSS 3.78 ± 3.80 (9) for MO vs 2.90 ± 3.63 (10) for CBT; t(17)=0.51, p=0.61. Text (p7): 'only one additional patient in each group achieved remission status by Phase 3 endpoint (MO = 11%; CBT =10%)'.",
+        "note": "Clz arm = medication optimization: SSRI (mostly sertraline) plus clonazepam mean 2.5±0.8 mg/day, SSRI raised to 200 mg equivalent; comparator = SSRI + 12 weekly CBT. Table reports reductions; change is signed negative (after minus before). Randomised but open; n=19; baseline PDSS higher in MO (13.67 vs 9.70). Independent blind rater PDSS reduction 1.8±4.3 MO vs 3.3±3.3 CBT, p>0.39. t-test on printed means/SDs gives p≈0.61, matching."
+      }
+    ],
+    "harms": [
+      {
+        "term": "left for any reason",
+        "comparator": "cognitive-behavioural therapy",
+        "ev_clz": 1,
+        "n_clz": 9,
+        "ev_cmp": 1,
+        "n_cmp": 10
+      },
+      {
+        "term": "somnolence",
+        "comparator": "cognitive-behavioural therapy",
+        "ev_clz": 3,
+        "n_clz": 9,
+        "ev_cmp": 1,
+        "n_cmp": 10
+      },
+      {
+        "term": "dizziness",
+        "comparator": "cognitive-behavioural therapy",
+        "ev_clz": 3,
+        "n_clz": 9,
+        "ev_cmp": 0,
+        "n_cmp": 10
+      }
+    ]
+  },
+  {
+    "paper": "10.1097--jcp.0b013e31823fe4bd",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "Long-term CGI-S change slightly favoured clonazepam over paroxetine (-3.48±0.53 vs -3.24±0.50, p=0.02) and fewer AEs at month 36 (28.9% vs 70.6%, p<0.001), but efficacy differences were tiny, the design was open-label naturalistic, and partial responders were excluded from the monotherapy comparison.",
+      "validity": "usable with limits",
+      "why_validity": "Open-label long-term extension with responder-enriched monotherapy subgroups and no placebo; AE assessment was blinded, but efficacy ratings were not.",
+      "funding": "public or charity",
+      "design": "rct active",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "some",
+      "missing": "low",
+      "measurement": "some",
+      "selection": "some",
+      "overall": "some",
+      "main_problem": "open-label; responder-enriched monotherapy groups; not all long-term patients randomised",
+      "primary_result": "mixed",
+      "prior_benzodiazepine": "not stated",
+      "weeks": 156
+    },
+    "comparisons": [
+      {
+        "comparator": "paroxetine",
+        "outcome_used": "CGI-Severity, mean change (difference) from baseline averaged over months 2 to 36",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "change",
+        "mean_clz": -3.48,
+        "sd_clz": 0.53,
+        "n_clz": 47,
+        "mean_cmp": -3.24,
+        "sd_cmp": 0.50,
+        "n_cmp": 37,
+        "sd_source": "printed",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": null,
+        "p_printed": 0.02,
+        "quote": "p3: 'The mean CGI-S difference from baseline throughout the long-term study was slightly but significantly greater for clonazepam than for paroxetine (−3.48 [SD, 0.53] vs −3.24 [SD, 0.50], P = 0.02)'. Groups n=47 clonazepam, n=37 paroxetine (Table 1, p3).",
+        "note": "Long-term extension of an 8-week randomised open-label trial; only acute monotherapy responders continued monotherapy (partial responders switched to combination and were excluded). Doses clonazepam ~1.9 mg/day, paroxetine ~38 mg/day. P=0.02 is Wilcoxon-Mann-Whitney; independent t-test on printed means/SDs gives p≈0.037."
+      }
+    ],
+    "harms": [
+      {
+        "term": "left for any reason",
+        "comparator": "paroxetine",
+        "ev_clz": 2,
+        "n_clz": 47,
+        "ev_cmp": 4,
+        "n_cmp": 37
+      },
+      {
+        "term": "left because of side effects",
+        "comparator": "paroxetine",
+        "ev_clz": 0,
+        "n_clz": 47,
+        "ev_cmp": 3,
+        "n_cmp": 37
+      },
+      {
+        "term": "any side effect",
+        "comparator": "paroxetine",
+        "ev_clz": 13,
+        "n_clz": 45,
+        "ev_cmp": 23,
+        "n_cmp": 33
+      },
+      {
+        "term": "somnolence",
+        "comparator": "paroxetine",
+        "ev_clz": 11,
+        "n_clz": 45,
+        "ev_cmp": 17,
+        "n_cmp": 33
+      },
+      {
+        "term": "memory or concentration problems",
+        "comparator": "paroxetine",
+        "ev_clz": 7,
+        "n_clz": 45,
+        "ev_cmp": 9,
+        "n_cmp": 33
+      }
+    ]
+  },
+  {
+    "paper": "10.1093--sleep--9.3.385",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "In 10 patients with insomnia and nocturnal myoclonus, clonazepam increased sleep efficiency from 75.8% to 88.6% (p=0.005 vs baseline) and reduced jerks/h, but temazepam did likewise (87.3%) and no a priori direct test between drugs was planned; direct a posteriori comparison was not significant.",
+      "validity": "usable with limits",
+      "why_validity": "Small randomised crossover with objective polysomnography and washout, but n=10, only two nights per condition, no placebo, and between-drug tests were a posteriori.",
+      "funding": "rival maker",
+      "design": "rct active",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "low",
+      "missing": "low",
+      "measurement": "low",
+      "selection": "some",
+      "overall": "some",
+      "main_problem": "too small; no direct a priori comparison; no placebo",
+      "primary_result": "significant for clonazepam",
+      "prior_benzodiazepine": "washed out",
+      "weeks": 1
+    },
+    "comparisons": [
+      {
+        "comparator": "temazepam",
+        "outcome_used": "sleep efficiency (%) on polysomnography, mean during treatment (nights 6 and 7)",
+        "same_as_task": true,
+        "better": "higher",
+        "kind": "endpoint",
+        "mean_clz": 88.6,
+        "sd_clz": 8.0,
+        "n_clz": 10,
+        "mean_cmp": 87.3,
+        "sd_cmp": 5.2,
+        "n_cmp": 10,
+        "sd_source": "printed",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": null,
+        "p_printed": null,
+        "quote": "Table 1 (p4): Sleep efficiency (%) / 75.8 ± 13.1 (baseline) / 88.6 ± 8.0 (clonazepam, P vs baseline 0.005) / 87.3 ± 5.2 (temazepam, P vs baseline 0.005).",
+        "note": "Randomised crossover; each patient received both drugs (paired data), 7-day sessions separated by 14-day washout; same 10 patients in both arms, so do not pool as independent groups. Direct clonazepam vs temazepam comparison was a posteriori and reported not significant; no p printed. Independent t-test gives p≈0.67 but ignores pairing."
+      }
+    ],
+    "harms": []
+  },
+  {
+    "paper": "10.1111--j.1600-0447.1996.tb09812.x",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "Response (≥50% BRMS reduction) was 8/15 with lithium+clonazepam vs 6/13 with zuclopenthixol+clonazepam (Fisher p=1.0; log-rank not significant), with about two-thirds improving partly or fully in both arms; both arms received clonazepam 3 mg/day and baseline BRMS was higher in the zuclopenthixol arm, so the trial does not test clonazepam.",
+      "validity": "usable with limits",
+      "why_validity": "Randomised single-blind trial with a defined main outcome, but small n=28, baseline imbalance, both arms on clonazepam, and response curves not directly tested with a printed p-value.",
+      "funding": "public or charity",
+      "design": "rct active",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "some",
+      "missing": "low",
+      "measurement": "low",
+      "selection": "some",
+      "overall": "some",
+      "main_problem": "small; baseline imbalance; both arms on clonazepam; single-blind",
+      "primary_result": "not significant",
+      "prior_benzodiazepine": "not stated",
+      "weeks": 4
+    },
+    "comparisons": [
+      {
+        "comparator": "zuclopenthixol (both arms on clonazepam)",
+        "outcome_used": "Bech-Rafaelsen Mania Scale response (≥50% reduction), over 28 days",
+        "same_as_task": true,
+        "better": "higher",
+        "kind": "endpoint",
+        "mean_clz": null,
+        "sd_clz": null,
+        "n_clz": 15,
+        "mean_cmp": null,
+        "sd_cmp": null,
+        "n_cmp": 13,
+        "sd_source": "none",
+        "resp_clz": 8,
+        "resp_n_clz": 15,
+        "resp_cmp": 6,
+        "resp_n_cmp": 13,
+        "resp_def": "response = 50% or more reduction in BRMS mania score (Kaplan-Meier, 28 days)",
+        "p_printed": null,
+        "quote": "p3: 'In the ZU-CLO group 6 patients responded, and in the LI-CLO group 8 patients responded'; 'The two curves look quite similar and did not differ significantly'.",
+        "note": "Not a randomised test of clonazepam: both arms received clonazepam 3 mg/day (plus per-need up to 2 mg first week); comparison is lithium+clonazepam (clz arm) vs zuclopenthixol+clonazepam. Only response counts printed; no endpoint BRMS means. Fisher test on 8/15 vs 6/13 gives p=1.0; log-rank p not printed."
+      }
+    ],
+    "harms": []
+  },
+  {
+    "paper": "10.70945--ibmcj.v015i01.05",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "Clonazepam had longer arousal time (38.3±6.37 vs 10.3±2.37 min, p<0.001), higher satisfaction (24/30 vs 4/30, p<0.001) and less arm pain (3/30 vs 18/30, p<0.001) than propofol, but the trial was unblinded and small, tables II and III are duplicated, and several printed p-values (e.g. onset p=0.583) disagree with the means.",
+      "validity": "not reliable",
+      "why_validity": "Unblinded, single-dose, small trial with duplicated haemodynamic tables and internally inconsistent p-values; conclusion that longer sedation is better is not supported.",
+      "funding": "not stated",
+      "design": "rct active",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "some",
+      "missing": "low",
+      "measurement": "high",
+      "selection": "some",
+      "overall": "high",
+      "main_problem": "wrong statistics; duplicated tables; unblinded",
+      "primary_result": "significant for clonazepam",
+      "prior_benzodiazepine": "not stated",
+      "weeks": 0
+    },
+    "comparisons": [
+      {
+        "added": true,
+        "comparator": "propofol",
+        "outcome_used": "arousal time from sedation (OAA/S score of 5), minutes",
+        "same_as_task": false,
+        "better": "lower",
+        "kind": "endpoint",
+        "mean_clz": 38.3,
+        "sd_clz": 6.37,
+        "n_clz": 30,
+        "mean_cmp": 10.3,
+        "sd_cmp": 2.37,
+        "n_cmp": 30,
+        "sd_source": "printed",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": null,
+        "p_printed": "<0.001",
+        "quote": "Table IV (p14): 'Arousal time from sedation in min (OAA/S score of 5) / 38.3±6.37 / 10.3±2.37 / <0.001'; satisfaction: '24 (80%) / 4 (13.33%) / <0.001' (Group C vs Group P, n=30 each).",
+        "note": "Added: task listed no comparison but trial randomised clonazepam vs propofol in caesarean section under spinal anaesthesia. Single IV dose after fetal extraction; unblinded. Shorter arousal may be favourable for recovery, though authors interpret longer duration as benefit. Other p-values inconsistent (onset 1.81±0.51 vs 1.49±0.51 printed p=0.583; t-test p≈0.018); Tables II and III are identical. t-test on arousal means/SDs gives p<0.001, consistent."
+      }
+    ],
+    "harms": []
+  },
+  {
+    "paper": "10.1111--j.1600-0447.1987.tb02942.x",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "At 4 weeks total BPRS was lower with clonazepam+haloperidol than haloperidol+placebo in the figure (~28.5 vs 35), but the authors report no significant difference between groups at endpoint; early BPRS and excitement improved with clonazepam and EPSE scores were lower, in n=24 with no endpoint numbers printed.",
+      "validity": "usable with limits",
+      "why_validity": "Double-blind randomised add-on trial with validated BPRS, but n=24, endpoints only in a figure, group sizes not printed, and multiple outcomes without a primary.",
+      "funding": "not stated",
+      "design": "rct add-on",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "low",
+      "missing": "low",
+      "measurement": "low",
+      "selection": "some",
+      "overall": "some",
+      "main_problem": "too small; endpoint only in figure; multiple outcomes",
+      "primary_result": "mixed",
+      "prior_benzodiazepine": "not stated",
+      "weeks": 4
+    },
+    "comparisons": [
+      {
+        "comparator": "placebo",
+        "outcome_used": "total BPRS score at 4 weeks",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "endpoint",
+        "mean_clz": 28.5,
+        "sd_clz": 8.7,
+        "n_clz": 12,
+        "mean_cmp": 35.0,
+        "sd_cmp": 13.9,
+        "n_cmp": 12,
+        "sd_source": "from SE",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": null,
+        "p_printed": null,
+        "quote": "Fig. 1 (p2): 'BPRS TOTAL SCORE (MEAN +/- S.E.)' at 4 weeks, Group 1 (clonazepam+haloperidol, solid) about 28.5, Group 2 (haloperidol+placebo, dashed) about 35; text p3: 'No differences in BPRS scores were recorded between the two groups at the end of the study'.",
+        "note": "Means and SE error bars read from Fig. 1, approximate; SD computed as SE×sqrt(12) (SE ~2.5 and ~4.0). Group n not printed; 12/12 assumed from 24 randomised in two groups. Endpoint p not printed; independent t-test on approximate values gives p≈0.18, consistent with no difference. Both groups on haloperidol 3-19 mg/day (mean 8.2); clonazepam 3 mg/day."
+      }
+    ],
+    "harms": []
+  }
+]

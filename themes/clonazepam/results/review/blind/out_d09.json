@@ -1,0 +1,265 @@
+[
+  {
+    "paper": "10.3390--ijerph19158999",
+    "rating": {
+      "supported": "yes",
+      "why_supported": "Clonazepam VAS fell from 6.57 to 3.07 vs 5.59 to 4.97 with a tongue protector; post-treatment difference significant (p=0.0055), though baseline differed (p=0.054) and allocation was quasi-random and unblinded.",
+      "validity": "usable with limits",
+      "why_validity": "Odd/even quasi-random allocation, patients unblinded (assessors blinded), baseline VAS imbalance and no placebo arm, n=57 analysed.",
+      "funding": "none",
+      "design": "rct active",
+      "tool": "RoB2",
+      "randomisation": "high",
+      "deviations": "some",
+      "missing": "low",
+      "measurement": "some",
+      "selection": "some",
+      "overall": "high",
+      "main_problem": "quasi-random odd/even allocation, unblinded patients and baseline imbalance",
+      "primary_result": "significant for clonazepam",
+      "prior_benzodiazepine": "excluded",
+      "weeks": 4
+    },
+    "comparisons": [
+      {
+        "comparator": "tongue protector",
+        "outcome_used": "VAS burning pain (0-10), 12 weeks after the end of a 4-week course",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "endpoint",
+        "mean_clz": 3.07,
+        "sd_clz": 1.82,
+        "n_clz": 28,
+        "mean_cmp": 4.97,
+        "sd_cmp": 2.71,
+        "n_cmp": 29,
+        "sd_source": "printed",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": null,
+        "p_printed": 0.0055,
+        "quote": "Table 3: First group (n = 28) VAS before treatment 6.57 ± 1.5, after treatment 3.07 ± 1.82 ... Second group (n = 29) VAS before treatment 5.59 ± 2.1, after treatment 4.97 ± 2.71; difference in VAS values between groups after treatment p = 0.0055 (baseline p = 0.054).",
+        "note": "12 weeks after the end of 4 weeks of treatment (16 weeks from baseline); 2/30 clonazepam stopped for adverse effects and 1/30 control for difficulty placing the guard, excluded from n=28/29 (completers). Baseline imbalance and quasi-random allocation. Recomputing t from printed means/SDs gives p≈0.003 (paper used Mann-Whitney)."
+      }
+    ],
+    "harms": [
+      {
+        "term": "left for any reason",
+        "comparator": "tongue protector",
+        "ev_clz": 2,
+        "n_clz": 30,
+        "ev_cmp": 1,
+        "n_cmp": 30
+      },
+      {
+        "term": "left because of side effects",
+        "comparator": "tongue protector",
+        "ev_clz": 2,
+        "n_clz": 30,
+        "ev_cmp": 0,
+        "n_cmp": 30
+      }
+    ]
+  },
+  {
+    "paper": "10.1016--0920-1211(90)90100-a",
+    "rating": {
+      "supported": "yes",
+      "why_supported": "In healthy volunteers, 4.5 mg/day clonazepam reduced the hyperventilation-induced negative DC shift to -13.1 µV vs -36.4 µV with placebo (p<0.05), n=14 per group.",
+      "validity": "usable with limits",
+      "why_validity": "Double-blind randomised placebo-controlled experiment with objective EEG, but only 28 analysed (8/36 excluded) and no patient or symptom outcome.",
+      "funding": "mixed",
+      "design": "rct placebo",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "low",
+      "missing": "some",
+      "measurement": "low",
+      "selection": "some",
+      "overall": "some",
+      "main_problem": "small healthy-volunteer sample with 8/36 excluded from EEG analysis; no clinical outcome",
+      "primary_result": "significant for clonazepam",
+      "prior_benzodiazepine": "not stated",
+      "weeks": 1.3
+    },
+    "comparisons": [],
+    "harms": [
+      {
+        "term": "left for any reason",
+        "comparator": "placebo",
+        "ev_clz": 2,
+        "n_clz": 18,
+        "ev_cmp": 0,
+        "n_cmp": 18
+      },
+      {
+        "term": "fatigue",
+        "comparator": "placebo",
+        "ev_clz": 2,
+        "n_clz": 18,
+        "ev_cmp": 0,
+        "n_cmp": 18
+      }
+    ]
+  },
+  {
+    "paper": "10.5152--turkjnephrol.2024.23528",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "Both arms improved ISI by 4.35 points; post-treatment difference 0.99 (p=0.184, ANCOVA p=0.372), but concluding equal efficacy from a non-significant test is not supported and baseline ISI differed (p=0.009).",
+      "validity": "usable with limits",
+      "why_validity": "Randomised with ANCOVA for baseline imbalance, but blinding not described, 7/102 excluded before analysis and no equivalence test; n=95.",
+      "funding": "public or charity",
+      "design": "rct active",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "some",
+      "missing": "some",
+      "measurement": "some",
+      "selection": "some",
+      "overall": "some",
+      "main_problem": "baseline ISI imbalance, unclear blinding, excluded participants, null read as equal",
+      "primary_result": "not significant",
+      "prior_benzodiazepine": "excluded",
+      "weeks": 2
+    },
+    "comparisons": [
+      {
+        "comparator": "noma syrup (lettuce leaf extract)",
+        "outcome_used": "Insomnia Severity Index after two weeks",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "endpoint",
+        "mean_clz": 16.46,
+        "sd_clz": 3.0,
+        "n_clz": 49,
+        "mean_cmp": 17.45,
+        "sd_cmp": 4.13,
+        "n_cmp": 46,
+        "sd_source": "printed",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": null,
+        "p_printed": 0.184,
+        "quote": "Table 2: After the intervention: Intervention (Noma Syrup) 17.45 (± 4.13), Control (Clonazepam Tablets) 16.46 (± 3.00), P = .184; before: 21.8 (± 1.77) vs 20.81 (± 1.86), P = .009. Table 3 ANCOVA group F = 0.802, P = .372.",
+        "note": "Baseline imbalance (p=0.009) adjusted by ANCOVA (p=.372); 5/51 Noma excluded for non-adherence and 2/51 clonazepam for delirium (n=46/49 analysed). Blinding not stated. Abstract prints SD 3.01 for clonazepam, table 3.00. Recomputing t gives p≈0.19, matching .184."
+      }
+    ],
+    "harms": []
+  },
+  {
+    "paper": "10.1016--s0165-1781(00)00135-9",
+    "rating": {
+      "supported": "yes",
+      "why_supported": "One hour after a single 2 mg dose, 9/11 clonazepam patients vs 2/11 placebo patients had no panic attack after 35% CO2 (panic 18.2% vs 81.8%, p=0.02).",
+      "validity": "usable with limits",
+      "why_validity": "Randomised double-blind challenge, but tiny n=22, single acute dose and laboratory CO2 test rather than clinical panic attacks.",
+      "funding": "public or charity",
+      "design": "rct placebo",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "low",
+      "missing": "low",
+      "measurement": "low",
+      "selection": "some",
+      "overall": "some",
+      "main_problem": "very small single-dose laboratory challenge, not clinical treatment",
+      "primary_result": "significant for clonazepam",
+      "prior_benzodiazepine": "washed out",
+      "weeks": 0
+    },
+    "comparisons": [
+      {
+        "comparator": "placebo",
+        "outcome_used": "no panic attack after breathing 35% CO2 (laboratory test, one hour after one dose)",
+        "same_as_task": true,
+        "better": "higher",
+        "kind": "endpoint",
+        "mean_clz": null,
+        "sd_clz": null,
+        "n_clz": 11,
+        "mean_cmp": null,
+        "sd_cmp": null,
+        "n_cmp": 11,
+        "sd_source": "none",
+        "resp_clz": 9,
+        "resp_n_clz": 11,
+        "resp_cmp": 2,
+        "resp_n_cmp": 11,
+        "resp_def": "no panic attack during 35% CO2 challenge",
+        "p_printed": 0.02,
+        "quote": "p.181: In the clonazepam group (n=11) two patients (18.2%) had a mild panic attack in the CO2 challenge test. In the placebo group (n=11) nine patients (81.8%) had a moderate to severe panic attack (χ2 with Yates' correction=4.92, d.f.=1, P=0.02).",
+        "note": "Single 2 mg dose 1 h before laboratory 35% CO2 challenge; all patients also did an air challenge 20 min apart. Not a clinical treatment trial. Recomputing 2x2 from 9/11 vs 2/11 gives uncorrected χ2≈8.9 and Yates≈6.5, not printed 4.92, but p remains <.05."
+      }
+    ],
+    "harms": []
+  },
+  {
+    "paper": "10.1136--acupmed-2015-010759",
+    "rating": {
+      "supported": "partly",
+      "why_supported": "Both arms improved VAS (clonazepam 6 to 3, acupuncture 7 to 4); the authors report no significant between-group difference (no p printed; recomputed p≈0.21), but no equivalence test, unblinded, n=42.",
+      "validity": "usable with limits",
+      "why_validity": "Randomised with no dropouts, but open-label, coin-flip allocation, no between-group p value and discrepancies in group n.",
+      "funding": "not stated",
+      "design": "rct active",
+      "tool": "RoB2",
+      "randomisation": "some",
+      "deviations": "some",
+      "missing": "low",
+      "measurement": "high",
+      "selection": "some",
+      "overall": "high",
+      "main_problem": "unblinded patient-reported outcome, no between-group analysis, coin-flip allocation",
+      "primary_result": "not significant",
+      "prior_benzodiazepine": "not stated",
+      "weeks": 4
+    },
+    "comparisons": [
+      {
+        "comparator": "acupuncture",
+        "outcome_used": "burning, 0-10 visual analogue scale, measured 1 month after the end of treatment",
+        "same_as_task": true,
+        "better": "lower",
+        "kind": "endpoint",
+        "mean_clz": 3,
+        "sd_clz": 2,
+        "n_clz": 22,
+        "mean_cmp": 4,
+        "sd_cmp": 3,
+        "n_cmp": 20,
+        "sd_source": "printed",
+        "resp_clz": null,
+        "resp_n_clz": null,
+        "resp_cmp": null,
+        "resp_n_cmp": null,
+        "resp_def": null,
+        "p_printed": null,
+        "quote": "Table 2 (p.2): Visual analogue scale: acupuncture before 7±3, after 4±3*; clonazepam before 6±4, after 3±2* (*p<0.05 within groups). p.3: 'there were no significant differences between the scores of the two groups receiving the different therapeutic regimens.'",
+        "note": "Oral clonazepam 0.5-1 mg/day vs acupuncture, 1 month after 4 weeks; unblinded, coin-flip randomisation, no between-group p printed. Recomputing t from printed means/SDs gives p≈0.21. Text/abstract n=20 acupuncture and 22 clonazepam, but Table 1 lists 2/19 (21) per group."
+      }
+    ],
+    "harms": [
+      {
+        "term": "left for any reason",
+        "comparator": "acupuncture",
+        "ev_clz": 0,
+        "n_clz": 22,
+        "ev_cmp": 0,
+        "n_cmp": 20
+      },
+      {
+        "term": "any side effect",
+        "comparator": "acupuncture",
+        "ev_clz": 5,
+        "n_clz": 22,
+        "ev_cmp": 0,
+        "n_cmp": 20
+      }
+    ]
+  }
+]
