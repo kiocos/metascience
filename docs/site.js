@@ -31,10 +31,9 @@ const LO=-.6,HI=1.4,X=v=>(v-LO)/(HI-LO)*100;
 const phi=x=>Math.exp(-x*x/2), cdf=z=>{const t=1/(1+.2316419*Math.abs(z)),q=.39894228*Math.exp(-z*z/2)*t*(.31938153+t*(-.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-q:q};
 const panel=$('#panel'),btns=[];let cur=5;
 /* the fluoxetine curve slides from the last condition's gain to the new one */
-const curve=(()=>{const s=el('svg',{viewBox:'0 0 360 176',role:'img'}),d=el('defs',{},s);
-  [['cm','var(--mid)',.5],['cg','var(--gain)',.6]].forEach(([i,c,o])=>{const g=el('linearGradient',{id:i,x1:0,y1:0,x2:0,y2:1},d);el('stop',{offset:0,'stop-color':c,'stop-opacity':o},g);el('stop',{offset:1,'stop-color':c,'stop-opacity':.04},g)});
+const curve=(()=>{const s=el('svg',{viewBox:'0 0 360 176',role:'img'});
   const x=v=>180+(v-.3)*52,y=v=>146-v*122,path=m=>{let p='';for(let i=0;i<=80;i++){const v=-3.1+i*6.8/80;p+=(i?'L':'M')+x(v).toFixed(1)+' '+y(phi(v-m)).toFixed(1)}return p};
-  el('path',{d:path(0),fill:'url(#cm)',stroke:'var(--mid)','stroke-width':2.5},s);const f=el('path',{fill:'url(#cg)',stroke:'var(--gain)','stroke-width':2.5},s);
+  el('path',{d:path(0),fill:'var(--mid)','fill-opacity':.28,stroke:'var(--mid)','stroke-width':2.5},s);const f=el('path',{fill:'var(--gain)','fill-opacity':.38,stroke:'var(--gain)','stroke-width':2.5},s);
   el('line',{x1:x(0),x2:x(0),y1:y(1),y2:146,stroke:'var(--mid)','stroke-width':1.5,'stroke-dasharray':'2 4'},s);const l=el('line',{y1:y(1),y2:146,stroke:'var(--gain)','stroke-width':1.5,'stroke-dasharray':'2 4'},s);
   el('line',{x1:4,x2:356,y1:146,y2:146,stroke:'var(--pale-line)'},s);
   [['Feeling worse',4,'start'],['Feeling better',356,'end']].forEach(([t,a,k])=>{el('text',{x:a,y:168,'text-anchor':k,fill:'var(--ink3)','font-size':14},s).textContent=t});
