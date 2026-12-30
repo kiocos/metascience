@@ -1,5 +1,6 @@
 """Clonazepam: fills the pages of this folder from the result files. Called by ../build.py.
-Unlike Prozac there are no averages per condition: the review pooled no trials it would stand behind, so each condition page lists its trials one by one."""
+Unlike Prozac there are no averages per condition: the review pooled no trials it would stand behind, so each condition page shows its trials one by one,
+in a chart (gains worked out by results/review/forest.py; run that first if a trial changes) and in a table."""
 import json, sys
 from common import *
 from clonazepam.conditions import C, GROUPS
@@ -55,6 +56,29 @@ def trials(L, names=None):
         if t['result']: s = next((x for x in SAY.values() if x[1] == t['result']), ('unknown', t['result']))
         u = DOI[r.paper]; out.append([f'<a href="{e(u)}">{e(tname(r.trial))}</a>', *([names[i]] if names else []), e(VS.get(r.comparator, r.comparator)), t['label'], a, b, dot(*s), dot(*BIAS[r.q_overall])])
     j = bool(names); return table(['Trial', *(['Condition'] if names else []), 'Compared with', 'What was measured', 'Clonazepam', 'The other', 'Result', 'Risk of bias'], out, (3 + j, 4 + j))
+# forest plots: one line per trial, never an average
+FO = rd(R/'forest.csv'); FD = FO[FO.drawn.eq('yes')].copy(); FD[['est', 'lo', 'hi', 'n']] = FD[['est', 'lo', 'hi', 'n']].astype(float)
+TURN = 'everyone took both, in turn'; ref = lambda r: f'<a href="{e(DOI[r.paper])}">{e(tname(r.trial))}</a>'
+assert {(c['slug'], t['trial']) for c in C for t in c['trials']} <= set(zip(FO.slug, FO.trial)), 'trial in a table but not in forest.csv'
+def forest(groups):
+    """groups: (heading or '', rows, small text of a row). One shared scale; bigger dots mean more people."""
+    A = pd.concat([T for _, T, _ in groups]); lo, hi = max(-1.8, min(-.8, A.lo.min())), min(2.6, max(1.4, A.hi.max())); o = ''; i = 0
+    for head, T, small in groups:
+        if head: o += f'<h3 class="sub">{head}</h3>'
+        for r in T.itertuples():
+            b = BIAS[r.bias]; dag = '†' if r.note.startswith(TURN) else ''
+            o += f'<div class="r"><span>{ref(r)}{dag}<small>{small(r)}</small></span>{track(lo, hi, r.est, r.lo, r.hi, 7 + 9*(r.n/180)**.5, min(i, 20)*25)}<span class="v"><b>{f2(r.est)}</b> &nbsp;{num(r.n)} people</span><span class="b"><i style="background:var(--{b[0]})"></i>{b[1]}</span></div>'; i += 1
+    mk = [(v, t) for v, t in [(-1, ''), (0, 'no difference'), (1, 'large'), (2, '')] if lo <= v <= hi]
+    return f'<div class="fr"><div class="r hd"><span>Trial</span>{axis(lo, hi, mk)}<span class="v">Gain, size</span><span>Risk of bias</span></div>{o}</div>'
+def vs(r): return e(VS.get(r.versus, r.versus))
+HOW = 'The dot is the trial’s result and the line its 95% range. Bigger dots mean more people. To the right of “no difference”, clonazepam did better. If the line crosses it, the result could be chance.'
+DAG = '† Everyone took both treatments, in turn.'
+def chart(slug):
+    T = FD[FD.slug.eq(slug)]; out = FO[FO.slug.eq(slug) & FO.drawn.eq('no')]; g = [(h, x, s) for h, x, s in [('Against placebo', T[T.against.eq('placebo')], lambda r: e(r.label)), ('Against another treatment', T[T.against.eq('other')], lambda r: f'against {vs(r)}: {e(r.label)}')] if len(x)]
+    why = ''.join(f'<li>{ref(r)} is not drawn. {e(r.note)}.</li>' for r in out.itertuples())
+    if not len(T): return f'<p>There is no chart, because no trial here prints numbers that can be drawn.</p><ul class="pts" style="margin:18px 0 26px">{why}</ul>' if why else ''
+    extra = [(r, r.note.removeprefix(TURN).strip('; ')) for r in T.itertuples()]; seen = dict.fromkeys(f'<li>{ref(r)}: {e(x)}.</li>' for r, x in extra if x)
+    return f'<p>{HOW}</p>{forest(g)}' + (f'<p class="note" style="margin-top:14px">{DAG}</p>' if T.note.str.startswith(TURN).any() else '') + (f'<ul class="pts" style="margin-top:18px">{"".join(seen)}{why}</ul>' if seen or why else '') + '<h3 class="sub">The numbers behind it</h3>'
 count = lambda c: sum(r[4] in {cond(x) for x in c['papers']} for r in rows)
 bodies = {}
 for i, c in enumerate(C):
@@ -65,12 +89,17 @@ for i, c in enumerate(C):
     b += f'<section class="wrap sec txt"><div class="cols"><div><h2>What is known?</h2><p>{c["known"]}</p></div><div><h2>Why be careful?</h2><p>{c["care"]}</p></div></div>' + (f'<ul class="pts" style="margin-top:32px">' + ''.join(f'<li>{p}</li>' for p in c['points']) + '</ul>' if c['points'] else '') + '</section>'
     if c['trials']:
         one = len({t['trial'] for t in c['trials']}) == 1
-        b += f'<section class="wrap sec"><h2>{"The trial" if one else "Trial by trial"}</h2><p>{"One trial tested" if one else "The main trials that tested"} clonazepam against something else. “Leans to” means the numbers favour one side, but chance or a flaw could explain it. We did not average trials, because they are too few and too different.</p>{trials(c["trials"])}</section>'
+        b += f'<section class="wrap sec"><h2>{"The trial" if one else "Trial by trial"}</h2><p>{"One trial tested" if one else "The main trials that tested"} clonazepam against something else. “Leans to” means the numbers favour one side, but chance or a flaw could explain it. We did not average trials, because they are too few and too different.</p>{chart(c["slug"])}{trials(c["trials"])}</section>'
     p, q = C[i-1], C[(i+1) % len(C)]
     b += f'<section class="wrap sec" style="padding-top:12px"><div class="go2"><a href="../papers.html#{c["slug"]}"><b>The papers</b>All {num(c["n"])} papers on this condition, each with a summary.</a><a href="../stopping.html"><b>Stopping</b>Why it has to be slow, and what helps.</a></div><div class="pn"><a href="{p["slug"]}.html">← {e(p["name"])}</a><a href="{q["slug"]}.html">{e(q["name"])} →</a></div></section>'
     bodies[f'conditions/{c["slug"]}.html'] = (nm, re.sub('<[^>]+>', '', c['lead']), 'conditions.html', b)
 V['clist'] = ''.join(f'<h3 class="gh"><i class="mk" style="background:var(--{COL[g]})"></i>{t}<small>{s}</small></h3><div class="clist">' + ''.join(f'<a href="conditions/{c["slug"]}.html">{e(c["name"])}<span>{num(c["n"])} papers</span></a>' for c in C if c['group'] == g) + '</div>' for g, (t, s) in enumerate(GROUPS))
 
+# all placebo trials on one scale, and all trials against another treatment
+PF = FD[FD.against.eq('placebo') & FD.also.eq('')]; OF = FD[FD.against.eq('other')].sort_values('n', ascending=False); PAGE = {c['slug']: f'<a href="conditions/{c["slug"]}.html">{e(c["name"])}</a>' for c in C}
+V['placebo_all'] = forest([(PAGE[c['slug']], T, lambda r: e(r.label)) for c in C for T in [PF[PF.slug.eq(c['slug'])]] if len(T)]); V['placebo_n'] = str(PF.trial.nunique()); V['placebo_clear'] = str(PF[PF.lo.gt(0)].trial.nunique()); V['how'], V['dag'] = HOW, DAG
+nodraw = FO[FO.drawn.eq('no') & FO.against.eq('placebo')]; V['placebo_out'] = str(len(nodraw)); V['versus_out'] = ', '.join(ref(r) for r in FO[FO.drawn.eq('no') & FO.against.eq('other')].itertuples()); V['versus_all'] = forest([('', OF, lambda r: f'{PAGE[r.slug]}, against {vs(r)}')])
+print('forest: placebo trials', V['placebo_n'], 'clearly better', V['placebo_clear'], 'not drawn', V['placebo_out'], '| against another treatment', len(OF))
 one = {}   # every trial against another treatment, once, with its first listed result
 for c in C:
     for t in c['trials']:

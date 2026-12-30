@@ -1,0 +1,59 @@
+slug,trial,paper,versus,against,drawn,label,method,est,lo,hi,var,n,bias,also,note
+panic-disorder,Valenca 2003,10.1590--s1516-31802003000200009,placebo,placebo,yes,free of attacks after 6 weeks,people,1.8813,0.6421,3.1204,0.39972,34,some,,
+panic-disorder,Dyukova 1991,10.1007--bf01182877,placebo,placebo,yes,judged effective after 3 weeks,people,1.0985,0.2826,1.9144,0.17328,37,high,,the paper prints two different group sizes
+panic-disorder,Wulsin 1999,10.2190--x6n2-8hyg-7llj-x6u2,placebo,placebo,yes,attacks halved after 4 weeks,people,0.4558,-0.4106,1.3222,0.19541,27,some,,
+panic-disorder,Baker 2003,10.1177--070674370304800604,placebo,placebo,yes,anxiety halved after 4 weeks,people,0.1966,-0.6698,1.0631,0.19541,27,high,,
+panic-disorder,Goddard 2001,10.1001--archpsyc.58.7.681,placebo,placebo,yes,"score halved after 1 week, added to sertraline",people,1.5494,0.3511,2.7477,0.37378,47,high,,no clear difference at weeks 4 and 12
+panic-disorder,Pollack 2003,10.1177--02698811030173009,placebo,placebo,yes,"panic score after 12 weeks, added to paroxetine",score,0.109,-0.497,0.715,0.0956,42,high,,
+panic-disorder,Simon 2009,10.4088--jcp.08m04485blu,cognitive-behavioural therapy,other,yes,free of the disorder after 12 weeks,people,0.0649,-1.551,1.6808,0.6797,19,high,,
+epilepsy,Bensch 1977,10.1111--j.1469-8749.1977.tb08369.x,placebo,placebo,yes,"fewer seizures, 2 months on each",votes,0.6907,0.078,1.3033,0.0977,20,high,,"everyone took both, in turn"
+epilepsy,Dahlin 2000,10.1111--j.1528-1157.2000.tb00160.x,placebo,placebo,yes,epileptic discharges after one injection,paired,2.0017,0.393,3.6104,0.67364,10,some,,"everyone took both, in turn"
+epilepsy,Yamatogi 1997,10.3805--jjes.15.110,clobazam,other,yes,seizures halved after 12 weeks,people,-0.9662,-1.5654,-0.3671,0.09344,66,high,,
+epilepsy,Shakir 1979,10.1001--archneur.1979.00500410079012,valproate,other,yes,minor seizures halved after 12 weeks,people,-0.5648,-1.261,0.1313,0.12615,32,high,,"some people took both, in turn"
+status-epilepticus,Kumar 2016,10.15406--jpnc.2016.05.00211,midazolam,other,yes,seizure stopped within 5 minutes,people,-0.3457,-0.8513,0.1599,0.06655,74,high,,"counts are 200 seizures in 74 children, so the true range is wider"
+burning-mouth,Gremeau-Richard 2004,10.1016--j.pain.2003.12.002,placebo,placebo,yes,pain halved after 2 weeks,people,0.9807,0.1802,1.7812,0.16681,48,some,,
+burning-mouth,Heckmann 2012,10.1002--lary.22490,placebo,placebo,yes,pain at the end of treatment,score,0.2519,-0.6281,1.1319,0.20159,20,high,,
+burning-mouth,Garcia Martinez 2024,10.3390--biomedicines12051048,sham laser,placebo,yes,"pain after 4 weeks, against a sham laser",score,0.2395,-0.4074,0.8865,0.10896,37,high,,
+burning-mouth,Zborowski 2022,10.3390--ijerph19158999,tongue protector,other,yes,pain 12 weeks after treatment,score,0.8091,0.2689,1.3492,0.07594,57,high,,
+burning-mouth,Cinar 2018,10.5152--etd.2018.17160,pregabalin,other,yes,pain at the end,score,-0.6732,-1.2431,-0.1034,0.08453,50,high,,
+burning-mouth,Jurisic Kvesic 2015,10.1136--acupmed-2015-010759,acupuncture,other,yes,pain a month after treatment,score,0.3886,-0.2226,0.9998,0.09725,42,high,,
+social-anxiety,Pollack 2014,10.1176--appi.ajp.2013.12101353,placebo,placebo,yes,"free of the disorder after 12 weeks, added to sertraline",people,0.3274,-0.157,0.8118,0.06109,122,some,,
+social-anxiety,Ontiveros 1994,10.1016--0006-3223(94)90881-8,placebo,placebo,yes,clearly improved after 6 weeks,people,1.0414,0.3607,1.7221,0.12062,50,some,,
+social-anxiety,Otto 2000,10.1016--s0887-6185(00)00027-x,cognitive-behavioural group therapy,other,yes,free of the disorder after 12 weeks,people,-0.1586,-0.9353,0.6181,0.15705,45,high,,
+depression,Smith 1998,10.1176--ajp.155.10.1339,placebo,placebo,yes,"depression score after 3 weeks, added to fluoxetine",given,0.6437,0.1942,1.0931,0.05259,80,some,,spread of the scores taken from a second report on the same people
+depression,Smith 1998,10.1176--ajp.155.10.1339,placebo,placebo,yes,"the same 80 people after 8 weeks, clonazepam already stopped",people,0.1684,-0.3202,0.6569,0.06214,80,some,yes,
+depression,Smith 2002,10.1016--s0165-0327(01)00352-4,placebo,placebo,yes,"depression score after 12 weeks, added to fluoxetine",score,0.3901,-0.1695,0.9498,0.08152,50,high,,
+restless-legs,Montagna 1984,10.1111--j.1600-0404.1984.tb07826.x,placebo,placebo,yes,"leg discomfort, a week on each",paired,0.5446,0.1413,0.948,0.04236,6,some,,"everyone took both, in turn; the chart uses the daily scores, not the counts in the table"
+restless-legs,Boghen 1986,10.1017--s0317167100036350,placebo,placebo,yes,"leg discomfort, 4 weeks on each",paired,0.2629,-0.3492,0.8749,0.09751,6,some,,"everyone took both, in turn; the chart uses the daily scores, not the counts in the table"
+restless-legs,Peled 1987,10.1136--jnnp.50.12.1679,placebo,placebo,yes,marked improvement after 4 weeks,people,1.6785,0.3171,3.04,0.48248,20,high,,
+restless-legs,Manconi 2012,10.1002--ana.23565,placebo,placebo,yes,symptoms after one dose,score,1.1669,0.3791,1.9547,0.16157,29,high,,the clonazepam group started out better
+restless-legs,Roshi 2019,10.4103--jmh.jmh_26_18,nortriptyline,other,yes,restless legs score after 8 weeks,score,0.0872,-0.2723,0.4468,0.03365,119,high,,
+tardive-dyskinesia,Thaker 1990,10.1176--ajp.147.4.445,placebo,placebo,yes,"movement score, 6 people with mainly dystonic movements",given,1.0985,-0.1154,2.3125,0.38362,6,some,,"everyone took both, in turn; the paper’s own test, on all 19, found a clear difference"
+tardive-dyskinesia,Thaker 1990,10.1176--ajp.147.4.445,placebo,placebo,yes,"movement score, the 13 other people in this trial",given,0.6795,-0.1112,1.4701,0.16273,13,some,,"everyone took both, in turn; the paper’s own test, on all 19, found a clear difference"
+tinnitus,Han 2012,10.1136--jnnp-2012-302273,ginkgo biloba,other,yes,loudness down by a third after 3 weeks,people,1.4009,0.7642,2.0377,0.10554,38,high,,"everyone took both, in turn"
+rem-sleep-behaviour-disorder,Shin 2019,10.1016--j.jns.2019.04.029,placebo,placebo,yes,improved after 4 weeks,people,0.3085,-0.4905,1.1075,0.16618,37,some,,
+rem-sleep-behaviour-disorder,Byun 2023,10.1007--s11325-022-02572-8,melatonin,other,yes,much improved after 4 weeks,people,0.8749,-0.1078,1.8576,0.25138,30,high,,
+insomnia,Mowla 2015,10.1007--s40261-015-0304-8,gabapentin,other,yes,sleep problems after 4 weeks,score,0.0749,-0.4693,0.6191,0.07709,52,high,,
+insomnia,Huang 2009,10.1016--s0254-6272(09)60025-x,needle-rolling therapy (acupuncture),other,yes,improved after 4 weeks,people,-0.6208,-0.9987,-0.2429,0.03718,180,high,,
+insomnia,Ezzati 2023,10.18502--ijps.v18i4.13632,acupressure,other,yes,sleep problems after 2 weeks,score,-1.1562,-1.7029,-0.6095,0.07781,60,high,,
+insomnia,Azad Farzin 2024,10.5152--turkjnephrol.2024.23528,noma syrup (lettuce leaf extract),other,yes,insomnia after 2 weeks,score,0.2734,-0.1308,0.6777,0.04254,95,high,,
+generalised-anxiety,Vicente 2020,10.1007--s00213-020-05617-6,etifoxine 150 mg/day,other,yes,anxiety score after 12 weeks,given,-0.404,-0.731,-0.077,0.02783,179,high,,
+generalised-anxiety,Tubaki 2012,10.1089--acm.2010.0778,manasamitra vataka (ayurvedic tablet),other,yes,improved after a month,people,0.1966,-0.4508,0.844,0.1091,48,high,,
+generalised-anxiety,Graae 1994,10.1097--00004583-199403000-00011,placebo,placebo,yes,symptom score in children after 4 weeks,score,0.093,-0.7076,0.8936,0.16685,12,high,,"everyone took both, in turn"
+ptsd,Cates 2004,10.1345--aph.1e043,placebo,placebo,yes,"difficulty sleeping, 2 weeks on each",score,0.4634,-0.6833,1.6101,0.34228,6,high,,"everyone took both, in turn"
+ocd,Hollander 2003,10.3109--15622970309167908,placebo,placebo,yes,clearly improved after 10 weeks,people,-0.8023,-2.2152,0.6105,0.51963,25,high,,
+teeth-grinding,Sakai 2016,10.1111--jsr.12442,placebo,placebo,yes,jaw activity after one dose,score,-0.2611,-0.8997,0.3775,0.10616,19,some,,"everyone took both, in turn"
+facial-spasm,Baek 2022,10.1016--j.parkreldis.2022.07.025,placebo,placebo,yes,improved after 4 weeks,people,0.2816,-0.5215,1.0848,0.1679,30,some,,
+akathisia,Horiguchi 1992,10.1111--j.1440-1819.1992.tb00549.x,antiparkinsonian drug,other,yes,restlessness halved within 2 weeks,people,0.6907,-0.796,2.1774,0.57536,14,high,,
+panic-disorder,Nardi 2000,10.1016--s0165-1781(00)00135-9,placebo,placebo,no,,,,,,,,some,,"It tested attacks provoked in a laboratory after one dose, not treatment"
+burning-mouth,Castillo-Felipe 2022,10.3390--jcm11092516,placebo,placebo,no,,,,,,,,high,,Its printed numbers contradict each other
+mania,Edwards 1991,10.3109--00048679109077740,placebo,placebo,no,,,,,,,,high,,"It prints only middle values. Two later reviews estimated the gain at 0.64 and 1.23, which is too far apart to draw"
+mania,Chouinard 1983,10.1016--s0033-3182(85)72751-x,lithium,other,no,,,,,,,,some,,It does not print how much the scores varied
+restless-legs,Saletu 2001,10.1016--s0924-977x(01)00080-3,placebo,placebo,no,,,,,,,,serious,,"Everyone had the placebo night first, so the order could explain the result"
+teeth-grinding,Saletu A 2010,10.1007--s00406-009-0034-0,placebo,placebo,no,,,,,,,,serious,,"Everyone had the placebo night first, so the order could explain the result"
+tardive-dyskinesia,Bobruff 1981,10.1176--ajp.138.2.189,phenobarbital (active placebo),other,no,,,,,,,,some,,It does not print how much the scores varied
+tremor,Koller 1987,10.1001--archneur.1987.00520210023013,propranolol,other,no,,,,,,,,some,,It shows its results only as a drawing
+tremor,Loeb 1977,10.1159--000114803,placebo,placebo,no,,,,,,,,some,,"It prints only how many people did better, not by how much"
+startle-disease,Tijssen 1997,10.1016--s0022-510x(97)05378-1,placebo,placebo,no,,,,,,,,some,,"It prints a percentage fall in four people, without how much they varied"
+psychosis,Altamura 1987,10.1111--j.1600-0447.1987.tb02942.x,placebo,placebo,no,,,,,,,,some,,It shows its scores only as a drawing
+chronic-pain,Stensrud 1979,10.1111--j.1526-4610.1979.hed1906333.x,placebo,placebo,no,,,,,,,,some,,It shows its averages only as a drawing

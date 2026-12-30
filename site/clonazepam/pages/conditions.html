@@ -1,15 +1,22 @@
 <!-- title: Conditions
 desc: What the studies say about clonazepam in 27 conditions and uses, from panic disorder to restless legs, and how far to believe them. -->
-<header class="ph wrap"><h1>What it has been tested for</h1><p class="lead">Clonazepam is used for very different problems. We sorted {{nconds}} of them by what the studies can show. Each has its own page.</p><nav class="toc" aria-label="On this page"><a href="#all">All conditions</a><a href="#reading">How the groups were made</a></nav></header>
+<header class="ph wrap"><h1>What it has been tested for</h1><p class="lead">Clonazepam is used for very different problems. We sorted {{nconds}} of them by what the studies can show. Each has its own page.</p><nav class="toc" aria-label="On this page"><a href="#all">All conditions</a><a href="#trials">Placebo trials</a><a href="#reading">How the groups were made</a></nav></header>
 
 <section class="wrap sec" id="all">
   <h2>All conditions and uses</h2>
   <p>The number is how many papers we have on each. Many papers does not mean good evidence: most are case reports or studies without a comparison group.</p>
   {{clist}}
 </section>
+<section class="wrap sec" id="trials">
+  <h2>Every placebo trial on one scale</h2>
+  <p>{{placebo_n}} trials, grouped by condition. {{how}}</p>
+  {{placebo_all}}
+  <p class="note" style="margin-top:14px">{{dag}} One result per trial, except Thaker 1990, which reports two groups of patients separately. Another {{placebo_out}} placebo trials could not be drawn, or should not be. The condition pages say why.</p>
+</section>
 <section class="wrap sec" id="reading">
   <h2>How the groups were made</h2>
   <ul class="pts">
+    <li><b>Gain, in the chart.</b> Trials measure different things, so results are given in standard deviations, a common unit. About 0.2 is called small, 0.5 medium and 0.8 large. Counts of people who improved were converted to the same unit. In small trials, large gains are often luck.</li>
     <li><b>Some support, short term.</b> The best evidence in the collection: a Cochrane review, a large emergency trial, or a blinded trial with a clear result. None of it is strong.</li>
     <li><b>Not settled.</b> At least one study with some form of control points to a benefit, but the studies are small, short or contradict each other.</li>
     <li><b>Not shown to help.</b> The trials found no clear benefit, or none compared clonazepam with placebo in the people who usually take it.</li>
