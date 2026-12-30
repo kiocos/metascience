@@ -1,7 +1,7 @@
 """Words for the condition pages. Numbers in charts and tables come from the result files; numbers in these sentences are from
 REPORT.md, EFFICACY.md, grade/grade.csv and papers.csv. group: 0 probably helps, 1 may help, 2 not shown to help, 3 too little evidence (not rated), 4 probably does not help.
 cert: the row of grade.csv. against=True: the certainty is that any gain is too small to matter."""
-GROUPS = [('Probably helps', 'high or moderate certainty'), ('May help', 'low certainty'), ('Not shown to help', 'low certainty'), ('Too little evidence to say', 'certainty not rated'), ('Probably does not help', 'moderate or low certainty')]
+GROUPS = [('Probably helps', 'for weeks to months; high or moderate certainty'), ('May help', 'for weeks to months; low certainty'), ('Not shown to help', 'low certainty'), ('Too little evidence to say', 'certainty not rated'), ('Probably does not help', 'moderate or low certainty')]
 D = lambda doi, t: f'<a href="https://doi.org/{doi}">{t}</a>'
 C = [
 dict(slug='schizophrenia', name='Schizophrenia, sudden illness', formal='Schizophrenia: a sudden or severe spell of illness', pool='Schizophrenia, acute, adults', group=0, cert='A01', chart=True, papers=['schizophrenia'],
@@ -18,7 +18,8 @@ dict(slug='staying-well-schizophrenia', name='Staying well in schizophrenia', re
  lead='Going on with risperidone probably prevents many relapses. 10 in 100 people relapsed on an injection of it, and 29 in 100 after switching to placebo.',
  notice='Yes. About 19 fewer people in 100 relapsed.',
  why='It rests on one trial of 543 people, run by the maker of the injection. We know it only through a second report.',
- points=[f'More than about 5 mg a day {D("10.1001/jamapsychiatry.2021.2130","probably adds little")} protection, and higher doses make more people stop because of side effects.',
+ points=[f'<b>Daily life:</b> people who stayed on it {D("10.2147/NDT.S459104","rated their lives as somewhat better")} than those moved to placebo, in the same trial. What years of use do is not known. See <a href="../use.html#life">daily life</a>.',
+  f'More than about 5 mg a day {D("10.1001/jamapsychiatry.2021.2130","probably adds little")} protection, and higher doses make more people stop because of side effects.',
   f'Injections or tablets? The trials disagree. After a first episode {D("10.1001/jamapsychiatry.2015.0270","2 of 40 relapsed on injections and 14 of 43 on tablets")}. In long-ill veterans there was {D("10.1056/NEJMoa1005987","no clear difference")} in hospital stays.']),
 dict(slug='schizophrenia-young-people', name='Schizophrenia in teenagers', pool='Schizophrenia, youth', group=0, cert='A02', chart=True, papers=['schizophrenia, youth'],
  panel='One trial of 158 young people. 67 in 100 improved clearly, compared with 35 in 100 on placebo.',

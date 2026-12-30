@@ -7,7 +7,7 @@
 
 ## The answer
 
-**Risperidone works for the things it is mainly used for.** The gain over placebo is medium-sized in acute schizophrenia and mania, and large in the short term for severe irritability in autism. It also helps severe aggression in children and probably lowers the risk of relapse in schizophrenia.
+**Risperidone eases the symptoms it is mainly used for, over weeks to months. Whether it makes lives better over years is not known.** The gain over placebo is medium-sized in acute schizophrenia and mania, and large in the short term for severe irritability in autism. It also helps severe aggression in children for some weeks, and probably lowers the risk of relapse in schizophrenia. But half of the 89 placebo trials lasted 8 weeks or less, 5 lasted a year or more, and none of those 5 printed how people rated their own quality of life.
 
 **It is about as effective as most rival drugs.** Clozapine probably does more for illness that resists treatment, but the evidence is weak. The differences between the others are mostly in side effects.
 
@@ -39,7 +39,7 @@ The last five lines come from all placebo trials together, at any age and for an
 | Less weight gain than olanzapine. | More weight gain than haloperidol, and marked in children. |
 | Helps in severe irritability in autism and severe aggression in children, and probably in mania in the young. | Raises prolactin more than almost any similar drug: missed periods, sexual problems, sometimes milk. |
 | Tablets, liquid and injections lasting two weeks to two months. | More strokes, and probably more deaths, in people with dementia. |
-| An overdose of risperidone alone [is seldom dangerous](https://doi.org/10.1097/JCP.0b013e3181e5f7a5). Any overdose is still an emergency. | Patients' own view of their lives is hardly ever reported. |
+| An overdose of risperidone alone [is seldom dangerous](https://doi.org/10.1097/JCP.0b013e3181e5f7a5). Any overdose is still an emergency. | Patients' own view of their lives is hardly ever reported, and never against placebo for a year or more from the start. |
 
 ## When it works and when it does not
 
@@ -118,8 +118,27 @@ The last five lines come from all placebo trials together, at any age and for an
 - In schizophrenia the three trials ([1](https://doi.org/10.1016/j.schres.2016.03.020), [2](https://doi.org/10.2147/NDT.S392351), [3](https://doi.org/10.2147/NDT.S459104)) lean to risperidone, but their makers paid for them and the third compares staying on with stopping. In mania I found none.
 - Elsewhere the patients' view was better in depression (0.47), the same in PTSD (0.03), and leaned the wrong way in OCD, anxiety and dementia.
 - The patients' and the clinicians' lines rest mostly on different trials, so they do not prove that doctors see a gain that patients do not.
-- Leaving treatment is a rough measure of what people think of a drug. Fewer left risperidone than placebo (27 v 31 in 100).
+- Fewer left risperidone than placebo (27 v 31 in 100), because fewer stopped for lack of effect (8 v 16). As many stopped for side effects (6 v 6), so this does not show that people liked taking it.
 - Over longer times many leave it. In [CATIE](https://doi.org/10.1056/NEJMoa051688), 74% had stopped within 18 months, as on the old drug perphenazine (75%) and more than on olanzapine (64%).
+
+### Over years
+
+The gains above are short-term. For life over years the evidence is thin and does not settle the question either way.
+
+- **Length of trials.** The 89 placebo trials in the list with a stated length have a median of 8 weeks. Five lasted a year or more (four in bipolar disorder, one in autism); none of them printed quality of life.
+- **Staying on it v stopping (RISE).** People with stable schizophrenia who stayed on an injection [rated their lives as better by about 3 to 4 points](https://doi.org/10.2147/NDT.S459104) on the SQLS scale (0 to 100), and those moved to placebo as worse by about 2. The maker paid, and a trial of stopping does not show what starting does.
+- **PTSD, 6 months:** [no difference](https://doi.org/10.1001/jama.2011.1080) in quality of life or life satisfaction, 267 people.
+- **Work and housing.** After a year, [7 of 227 people](https://doi.org/10.1016/j.euroneuro.2013.07.006) had improved in both (8 of 211 on quetiapine).
+- **No comparison group.** In a year on injections, mental well-being on the SF-36 rose by [about 1.5 points from 42](https://doi.org/10.1192/bjp.187.2.131) (the norm is 50), and functioning by [2.2 points](https://doi.org/10.1097/NMD.0b013e31815c1982), where the authors call 6 to 7 relevant.
+- **Injections v tablets, 2 years:** [the same quality of life](https://doi.org/10.1056/NEJMoa1005987).
+
+**Outside the review.** Five well-known studies, not in the list and picked without a systematic search. Only their abstracts were read. All but the first cover antipsychotics as a group.
+
+- [STAGES](https://doi.org/10.1093/schizbullopen/sgaa015): 90 young people at low risk with a first psychosis got close support plus low-dose risperidone or paliperidone, or placebo. Functioning at 6 months differed by −0.2 points (−7.5 to 7.0). Only 33% completed it.
+- [Cochrane 2020](https://doi.org/10.1002/14651858.CD008016.pub3), 75 trials in schizophrenia: relapse 24% v 61% and hospital 7% v 18% at about a year. Quality of life might be better (0.32, 0.07 to 0.57; low certainty). Employment 39% v 34%, no clear difference.
+- [RADAR](https://doi.org/10.1016/S2215-0366(23)00258-4): 253 people. After 2 years of slowly lowering the dose, social functioning was the same as with staying on. Serious events affected 49 v 29 people.
+- [Wunderink 2013](https://doi.org/10.1001/jamapsychiatry.2013.19): 103 people followed for 7 years after a first psychosis. 40% had recovered after early dose reduction and 18% after staying on. Small and open.
+- [FIN20](https://doi.org/10.1002/wps.20699): 62,250 people in Finland. Fewer deaths during use than non-use (hazard ratio 0.48, 0.46 to 0.51). People who take the medicine may differ from those who do not, so it is no proof of cause.
 
 ## Side effects
 
@@ -208,15 +227,15 @@ Effect: positive means risperidone relieves symptoms more.
 
 ## When the evidence supports taking it
 
-My reading of the evidence, for discussion with a doctor.
+My reading of the evidence, for discussion with a doctor. It rests on symptoms and relapses, because long-term quality of life has hardly been studied.
 
 **Supported**
 - Acute schizophrenia and mania in adults, at about 4 to 6 mg a day.
 - Going on with it after a good response in schizophrenia, at the lowest dose that works.
 - Severe irritability and aggression in autism, when other help is not enough: low dose, weight and prolactin checked, a planned review.
-- Severe aggression in children with disruptive behaviour, for a limited time and after parent training and, in ADHD, a stimulant.
 
 **A close call**
+- Severe aggression in children with disruptive behaviour: only for a limited time, after parent training and, in ADHD, a stimulant. A year later the gain was no longer clear.
 - Schizophrenia or mania in teenagers: it probably works, but weight gain is faster than in adults.
 - Added to an antidepressant when depression does not lift: some weeks of benefit, no protection from relapse.
 - Tourette syndrome.
@@ -338,6 +357,7 @@ Every rating with its reasons is in `results/review/papers.csv`.
 
 ## What I could not find in any of these papers
 
+- The patients' own quality of life after a year or more on risperidone, against placebo from the start.
 - The patients' own view of their lives, against placebo, in mania, or in schizophrenia except with injections paid for by their makers.
 - A reliable trial of risperidone against placebo from the start for longer than about six months.
 - Growth, puberty, bones and fertility in children who take it for years, against a fair comparison.
