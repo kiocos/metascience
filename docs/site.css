@@ -350,7 +350,8 @@ footer .two{columns:2;column-gap:32px}footer li:first-child{margin-top:0}
 }
 @media (max-width:480px){.chips{grid-template-columns:minmax(0,1fr)}.brand{display:none}.topbar .in{gap:8px}.ask{margin-left:0}.wk .pod{gap:3px}.wk .pod i{width:9px;height:9px}}
 @media (max-width:374px){.ask{font-size:14px;gap:4px}.topbar .in{gap:5px}.burger{padding-inline:10px}.wk .pod i{width:7px;height:7px}}
-/* links to our analysis of a paper, and the page that shows it */
+/* links to our analysis of a paper, and the page that shows it. The ratings of a paper are such links too */
+a.b,a.dot,.pl .m a{color:var(--sky)}.fr a.b{justify-self:start;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent)}.fr a.b:hover{text-decoration-color:currentColor}.pl .m a b{color:inherit}
 a.an{display:inline-flex;gap:6px;align-items:center;margin-left:8px;padding:1px 9px 1px 7px;border-radius:99px;background:var(--card2);font-size:13px;line-height:20px;font-weight:400;letter-spacing:0;color:var(--ink2)!important;text-decoration:none;white-space:nowrap;vertical-align:1px;transition:color .15s}a.an:hover{color:var(--ink)!important;text-decoration:underline}a.an i{width:7px;height:7px;border-radius:50%;flex:none}
 .sec:not(.doc) .tbl td:first-child a.an{display:flex;width:fit-content;margin:7px 0 0}
 .pl a.full{display:inline-block;margin-top:14px;font-size:15px;font-weight:500;color:var(--sky)}

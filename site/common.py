@@ -102,15 +102,17 @@ def analysis(r, drug):
     d['f'] = [[k, v] for k, v in F if v]; return {k: v for k, v in d.items() if v}
 RNAME = ['usable, with limits', 'main conclusion not reliable', 'not evidence on patients', 'not rated']
 def linked(s, med, up):
-    """Puts a link to our analysis after each link to a paper of our list, once per paragraph, list item or table row."""
-    out = []; seen = set()
+    """Puts a link to our analysis after each link to a paper of our list, once per paragraph, list item or table row. In a row about one trial, its risk of bias ("High") is a link to the same analysis."""
+    out = []; seen = set(); row = None   # row: the first paper of the row, as (address of its analysis, name)
+    def label(m): return f'{m[1]}<a class="{m[2]}" href="{row[0]}" title="Our analysis" aria-label="Risk of bias: {m[4]}. Our analysis of {row[1]}">{m[3]}{m[4]}</a>'
     for part in re.split(r'(<a [^>]*?href="https://(?:doi\.org|pubmed\.ncbi\.nlm\.nih\.gov)/[^"]*"[^>]*>.*?</a>|</?(?:p|li|tr|section|h\d|details)\b[^>]*>|<div class="r[ "][^>]*>)', s, flags=re.S):
+        if row and part[:3] != '<a ': part = re.sub(r'()<span class="(b)">(<i [^>]*></i>)([^<]+)</span>', label, re.sub(r'(<td data-l="Risk of bias">)<span class="(dot)">(<i [^>]*></i>)([^<]+)</span>', label, part))
         out.append(part)
         if part.startswith('<a '):
             k = akey(html.unescape(re.search(r'href="([^"]*)"', part)[1]))
             if k in med.rated and k not in seen:
-                seen.add(k); j = med.rated[k]; t = (['reliable'] + RNAME)[j]; out.append(f'<a class="an" href="{up}paper.html#{quote(k, safe="/().:;-_")}" title="Our analysis: {t}"><i class="c{j}"></i>analysis</a>')
-        elif part[:2] == '</' or re.match(r'<(p|li|tr|div)\b', part): seen = set() if not part.startswith('</') else seen
+                seen.add(k); j = med.rated[k]; t = (['reliable'] + RNAME)[j]; to = f'{up}paper.html#{quote(k, safe="/().:;-_")}'; row = row or (to, re.sub('<[^>]+>', '', part).replace('"', '&quot;')); out.append(f'<a class="an" href="{to}" title="Our analysis: {t}"><i class="c{j}"></i>analysis</a>')
+        elif part[:2] == '</' or re.match(r'<(p|li|tr|div)\b', part): seen, row = (seen, row) if part.startswith('</') else (set(), None)
     return ''.join(out)
 PAPER = ('Analysis of one paper', 'What one paper says, how far to trust it, its risk of bias and its problems.', 'papers.html', '<div id="paper" data-n="%d"><header class="ph wrap"><p class="crumb"><a href="papers.html">Papers</a> / Analysis</p><h1>Our analysis of a paper</h1><p class="lead" id="wait">Loading. This page needs JavaScript. All ratings are also in the <a href="papers.html">list of papers</a>.</p></header></div>' % SHARDS)
 
