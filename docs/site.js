@@ -68,7 +68,7 @@ if($('#wk')){[['Week 2',3],['Week 4',5],['Week 6',15]].forEach(([w,n])=>{const l
 
 /* ---- side effects. A list may bring its own rows: name, placebo, drug, 1 if the difference is good ---- */
 const DB={all:[['Trouble reaching orgasm*',9,29],['Any sexual problem',13,28],['Nausea',11,18],['Insomnia',10,17],['Sleepiness',7,16],['Tiredness',8,14],['Poor appetite',4,13],['Diarrhoea',9,12],['Tremor',2,10],['Anxiety',6,10],['Sweating',3,9],['Quit because of side effects',4,9]],
-  home:[['Depression score falls by half',38,48,1],['Stops because it is not working',12,6,1],['Stops because of side effects',4,9],['Nausea',11,18],['Insomnia',10,18],['Sexual problems, when asked',13,28]]};
+  home:[['Depression score falls by half',38,48,1],['Stops because it is not helping',12,6,1],['Stops because of side effects',4,9],['Nausea',11,18],['Insomnia',10,18],['Sexual problems, when asked',13,28]]};
 $$('.db').forEach(host=>{(host.dataset.rows?JSON.parse(host.dataset.rows):DB[host.dataset.set]).forEach(([n,p,f,good],i,a)=>{
   const x=v=>(v+3)/(host.dataset.max||36)*100,li=h('li',host.dataset.set==='all'&&i===a.length-1?'last':''),t=h('span','t'),ln=h('i','ln'),P=h('i','p'),F=h('i','f'),pl=h('span','pl',p),fl=h('span','fl',f);t.style.cssText=`--from:${x(p)}%;--d:${i*60}ms`;
   const L=Math.min(p,f),M=Math.max(p,f);ln.style.left=x(L)+'%';ln.style.width=x(M)-x(L)+'%';if(good){F.style.background='var(--gain)';ln.style.background='var(--gain)'}

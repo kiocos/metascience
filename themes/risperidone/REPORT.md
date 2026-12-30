@@ -19,7 +19,7 @@
 |---|---|---|---|
 | Clearly better, acute schizophrenia | 47 | 22 | 25 more |
 | Clearly better, mania | 53 | 32 | 21 more |
-| Stop because the drug is not working | 8 | 16 | 8 fewer |
+| Stop because the drug is not helping | 8 | 16 | 8 fewer |
 | Stop because of side effects | 6 | 6 | about the same |
 | Sleepiness | 18 | 9 | 9 more |
 | Stiffness, shaking or similar movement problems | 17 | 9 | 8 more |
@@ -41,25 +41,25 @@ The last five lines come from all placebo trials together, at any age and for an
 | Tablets, liquid and injections lasting two weeks to two months. | More strokes, and probably more deaths, in people with dementia. |
 | An overdose of risperidone alone [is seldom dangerous](https://doi.org/10.1097/JCP.0b013e3181e5f7a5). Any overdose is still an emergency. | Patients' own view of their lives is hardly ever reported, and never against placebo for a year or more from the start. |
 
-## When it works and when it does not
+## When it helps and when it does not
 
 "Effect" is the gain over placebo in standard deviations: 0.2 is small, 0.5 medium, 0.8 large. Brackets are 95% intervals. A star means only 2 or 3 results, where the true uncertainty is larger than shown (in dementia, 5 trials entered as 3 results).
-"Certainty" is how sure we can be that it helps at all, on the GRADE scale (high, moderate, low, very low). Two raters worked separately, and two more rated the placebo results again with a fixed rule for small samples: fewer than 400 people costs one step, and fewer than 200, or a single trial with fewer than 400, two. For relapses the limits are 300 and 100 events. The lowest rating was kept. "Works" is used for high certainty and "probably works" for moderate. Trial detail: [EFFICACY.md](EFFICACY.md).
+"Certainty" is how sure we can be that it helps at all, on the GRADE scale (high, moderate, low, very low). Two raters worked separately, and two more rated the placebo results again with a fixed rule for small samples: fewer than 400 people costs one step, and fewer than 200, or a single trial with fewer than 400, two. For relapses the limits are 300 and 100 events. The lowest rating was kept. "Helps" is used for high certainty and "probably helps" for moderate. Trial detail: [EFFICACY.md](EFFICACY.md).
 
 | Condition | Effect on symptoms | Certainty | Big enough to notice? | Reading |
 |---|---|---|---|---|
-| Acute schizophrenia, adults | 0.53 (0.42 to 0.65), 19 trials | Moderate | For many: 47 v 22 in 100 respond | **Probably works.** The average gain, 9.4 points on the PANSS scale, is less than the 15 that one person needs to notice. |
-| Schizophrenia, teenagers | 0.68 (0.35 to 1.02), 1 trial, 158 people | Low | Yes: 67 v 35 in 100 | May work. Too few people for more. |
-| Staying well in schizophrenia | relapse 10 v 29 in 100, 1 trial, 89 relapses | Low for risperidone alone | Yes | **May work**, tested as an injection. [Antipsychotics as a group](https://doi.org/10.1002/14651858.CD008016.pub3) clearly do: 24 v 61 in 100. |
-| Mania, adults | 0.55 (0.28 to 0.83), 6 trials | High | Yes, for many: 53 v 32 in 100 | **Works.** The only trial not paid by the maker found little (0.14). |
-| Mania, children and teenagers | 1.28 (0.33 to 2.23)*, 2 trials, 131 people | Low | Yes: 63 v 23 in 100 | May work. One small trial inflates the size; the larger gives 0.90. |
-| Staying well in bipolar disorder | relapse 36 v 56 in 100, 4 trials that disagree (risk ratio 0.67, 0.42 to 1.08) | Moderate | Cannot tell | Probably works against mania, not against depression. |
-| Autism with severe irritability | 0.96 (0.53 to 1.39), 4 trials, 271 people | Moderate | Yes: 69 v 25 in 100 | **Probably works** for outbursts and aggression in the short term. |
-| Severe disruptive behaviour, children | 0.69 (0.42 to 0.95), 5 trials, 466 people | High | Yes: 58 v 34 in 100 | **Works** for weeks. [A year later the gain was no longer clear](https://doi.org/10.1016/j.jaac.2016.03.014). |
-| Depression, added to an antidepressant | 0.50 (0.26 to 0.73)*, 2 trials, 313 people | Low | Cannot tell: remission 29 v 12 in 100 | May work for some weeks. The second trial does not firmly confirm the first. |
+| Acute schizophrenia, adults | 0.53 (0.42 to 0.65), 19 trials | Moderate | For many: 47 v 22 in 100 respond | **Probably helps.** The average gain, 9.4 points on the PANSS scale, is less than the 15 that one person needs to notice. |
+| Schizophrenia, teenagers | 0.68 (0.35 to 1.02), 1 trial, 158 people | Low | Yes: 67 v 35 in 100 | May help. Too few people for more. |
+| Staying well in schizophrenia | relapse 10 v 29 in 100, 1 trial, 89 relapses | Low for risperidone alone | Yes | **May help**, tested as an injection. [Antipsychotics as a group](https://doi.org/10.1002/14651858.CD008016.pub3) clearly do: 24 v 61 in 100. |
+| Mania, adults | 0.55 (0.28 to 0.83), 6 trials | High | Yes, for many: 53 v 32 in 100 | **Helps.** The only trial not paid by the maker found little (0.14). |
+| Mania, children and teenagers | 1.28 (0.33 to 2.23)*, 2 trials, 131 people | Low | Yes: 63 v 23 in 100 | May help. One small trial inflates the size; the larger gives 0.90. |
+| Staying well in bipolar disorder | relapse 36 v 56 in 100, 4 trials that disagree (risk ratio 0.67, 0.42 to 1.08) | Moderate | Cannot tell | Probably helps against mania, not against depression. |
+| Autism with severe irritability | 0.96 (0.53 to 1.39), 4 trials, 271 people | Moderate | Yes: 69 v 25 in 100 | **Probably helps** for outbursts and aggression in the short term. |
+| Severe disruptive behaviour, children | 0.69 (0.42 to 0.95), 5 trials, 466 people | High | Yes: 58 v 34 in 100 | **Helps** for weeks. [A year later the gain was no longer clear](https://doi.org/10.1016/j.jaac.2016.03.014). |
+| Depression, added to an antidepressant | 0.50 (0.26 to 0.73)*, 2 trials, 313 people | Low | Cannot tell: remission 29 v 12 in 100 | May help for some weeks. The second trial does not firmly confirm the first. |
 | ... to prevent new depression | relapse 53 v 54 in 100, 1 trial, 130 relapses | Low | No | **Not shown to help.** |
 | Tourette syndrome | 0.80 (0.34 to 1.26)*, 2 trials, 80 people | Very low | Cannot tell | **Cannot say.** Both trials favour it, but 80 people are far too few. |
-| Dementia: agitation, psychosis | 0.21 (−0.02 to 0.44)*, 5 trials | Low | No: about 2.5 of 75 points | May work a little, for aggression and psychosis. See strokes and deaths below. |
+| Dementia: agitation, psychosis | 0.21 (−0.02 to 0.44)*, 5 trials | Low | No: about 2.5 of 75 points | May help a little, for aggression and psychosis. See strokes and deaths below. |
 | Schizophrenia, added to clozapine | 0.21 (−0.27 to 0.68), 4 trials | Low | Cannot tell | **Not shown.** The largest trial found nothing. |
 | OCD, added to an antidepressant | 0.43 (−0.30 to 1.15), 4 trials | Low | Cannot tell | **Not shown.** The largest trial found nothing. |
 | Anxiety, generalised or with bipolar disorder | 0.10 (−0.29 to 0.48)*, 3 trials | Low that any gain is too small to matter | No, on average: 40 v 40 in 100 respond | **Not shown.** Only a trial of 39 people found a gain. |
@@ -88,7 +88,7 @@ The last five lines come from all placebo trials together, at any age and for an
 
 - **Generalised anxiety, still troublesome on the usual medicine.** Neither trial was obtained; the figures come from their abstracts and a [Cochrane review](https://doi.org/10.1002/14651858.CD008120.pub2). [The small one](https://doi.org/10.4088/jcp.v66n1016) (40 people) found a gain on the Hamilton anxiety scale. [The large one](https://pubmed.ncbi.nlm.nih.gov/18007568/) (417 people) found none on its main measure, the patients' own ratings (p = .265). Together, response was no more common (odds ratio 1.19, 0.62 to 2.31), and 10% v 5% stopped for side effects. The review's text calls the average gain of 1.56 points on the Hamilton scale significant, but its range, −4.90 to 1.77, includes zero.
 - **Bipolar disorder with panic or generalised anxiety:** [no better than placebo](https://doi.org/10.1016/j.jad.2008.10.005) in 102 people. [Anxiety halved in 30 of 50 v 33 of 53](https://doi.org/10.1016/j.eurpsy.2011.08.001).
-- **Panic:** scores fell [about as much as on paroxetine](https://doi.org/10.1186/1471-244X-9-25) in 56 people, but nearly half left and nobody got placebo. This does not show that it works.
+- **Panic:** scores fell [about as much as on paroxetine](https://doi.org/10.1186/1471-244X-9-25) in 56 people, but nearly half left and nobody got placebo. This does not show that it helps.
 - **PTSD and OCD** are in the table above.
 
 ### By person
@@ -100,9 +100,9 @@ The last five lines come from all placebo trials together, at any age and for an
 
 ### Dose and time
 
-- **Schizophrenia, adults: about 4 to 6 mg a day.** [4 and 8 mg did equally well and both beat 1 mg](https://doi.org/10.1192/bjp.166.6.712). Doses of [10 mg and more worked worse and caused more stiffness](https://doi.org/10.1002/14651858.CD007474.pub2). In a first episode [about 3 mg was enough for three in four](https://doi.org/10.1176/appi.ajp.162.5.947).
+- **Schizophrenia, adults: about 4 to 6 mg a day.** [4 and 8 mg did equally well and both beat 1 mg](https://doi.org/10.1192/bjp.166.6.712). Doses of [10 mg and more helped less and caused more stiffness](https://doi.org/10.1002/14651858.CD007474.pub2). In a first episode [about 3 mg was enough for three in four](https://doi.org/10.1176/appi.ajp.162.5.947).
 - **To stay well, more than about 5 mg a day [probably adds little](https://doi.org/10.1001/jamapsychiatry.2021.2130).** Far higher doses make more people stop for side effects. This pools many similar drugs, converted to risperidone doses.
-- **Teenagers and children need less.** In [schizophrenia](https://doi.org/10.1089/cap.2008.0144) 1 to 3 mg did as well as 4 to 6 mg, and in [mania](https://doi.org/10.1111/j.1399-5618.2009.00750.x) 0.5 to 2.5 mg as well as 3 to 6 mg, with fewer side effects. In [autism](https://doi.org/10.1007/s10803-012-1723-5) 1.25 to 1.75 mg worked and a tenth of that did not clearly.
+- **Teenagers and children need less.** In [schizophrenia](https://doi.org/10.1089/cap.2008.0144) 1 to 3 mg did as well as 4 to 6 mg, and in [mania](https://doi.org/10.1111/j.1399-5618.2009.00750.x) 0.5 to 2.5 mg as well as 3 to 6 mg, with fewer side effects. In [autism](https://doi.org/10.1007/s10803-012-1723-5) 1.25 to 1.75 mg helped and a tenth of that did not clearly.
 - **Injections every two weeks:** [100 mg was no better than 50 mg](https://doi.org/10.1016/j.schres.2014.02.015) in resistant illness, and [75 mg no better than 25 or 50 mg](https://doi.org/10.1176/appi.ajp.160.6.1125) in acute illness.
 - **Speed.** The first clear gains over placebo came after about 3 days in mania, a week in children, and [9 days in a severe flare-up of schizophrenia](https://doi.org/10.1016/j.schres.2006.03.027).
 
@@ -215,7 +215,7 @@ Effect: positive means risperidone relieves symptoms more.
 | Olanzapine | −0.08 (−0.17 to 0.00), 20 trials | Moderate that there is no important difference | Large weight gain 19 v 34 in 100. Medicine for movement problems 37 v 20. Slightly more people leave (40 v 37). |
 | Quetiapine | 0.02 (−0.18 to 0.22), 11 trials | Moderate that there is no important difference | Less sleepiness, more movement problems, same weight. |
 | Aripiprazole | 0.18 (0.03 to 0.33), 7 trials | Moderate that there is no important difference | More weight gain and four to five times the menstrual problems, but fewer leave. |
-| Clozapine | −0.29 (−0.64 to 0.06), 8 trials | Low | Stopped because it did not work: 16 v 6 in 100. |
+| Clozapine | −0.29 (−0.64 to 0.06), 8 trials | Low | Stopped because it did not help: 16 v 6 in 100. |
 | Amisulpride | −0.07 (−0.28 to 0.14), 4 trials | Not rated | No clear difference. |
 | Paliperidone (its own active product) | 0.08 (−0.06 to 0.22), 7 trials | Not rated | No clear difference. |
 | Lurasidone | 0.17 (0.05 to 0.29)*, 3 trials | Not rated | Raised prolactin 27 v 8 in 100. |
@@ -232,12 +232,12 @@ My reading of the evidence, for discussion with a doctor. It rests on symptoms a
 
 **Supported**
 - Acute schizophrenia and mania in adults, at about 4 to 6 mg a day.
-- Going on with it after a good response in schizophrenia, at the lowest dose that works.
+- Going on with it after a good response in schizophrenia, at the lowest dose that helps.
 - Severe irritability and aggression in autism, when other help is not enough: low dose, weight and prolactin checked, a planned review.
 
 **A close call**
 - Severe aggression in children with disruptive behaviour: only for a limited time, after parent training and, in ADHD, a stimulant. A year later the gain was no longer clear.
-- Schizophrenia or mania in teenagers: it may work, but only 289 were in placebo trials, and weight gain is faster than in adults.
+- Schizophrenia or mania in teenagers: it may help, but only 289 were in placebo trials, and weight gain is faster than in adults.
 - Added to an antidepressant when depression does not lift: perhaps some weeks of benefit, no protection from relapse shown.
 - Tourette syndrome.
 - Long-term use in bipolar disorder: it probably lowers the risk of mania, not of depression.

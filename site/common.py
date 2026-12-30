@@ -134,7 +134,7 @@ def picker(meds, now, file, top):
     """The medicine menu. Choosing another medicine opens the same page there, or its first page if it has no such page."""
     to = lambda m: f'{top}{m.slug}/{"papers.html" if file == "paper.html" else file if file in m.pages else "index.html"}'
     items = ''.join(f'<li><a href="{to(m)}"{" aria-current=true" if m is now else ""}><i class="{m.icon}"></i><span><b>{e(m.name)}</b>{e(m.sub)}</span></a></li>' for m in meds)
-    return f'<details class="pick"><summary aria-label="{f"Medicine: {e(now.name)}. Change" if now else "Choose a medicine"}">{e(now.name) if now else "this medicine"}</summary><ul>{items}<li><a href="{top}index.html"{"" if now else " aria-current=true"}>All medicines</a></li></ul></details>'
+    return f'<details class="pick"><summary aria-label="{f"Medicine: {e(now.name)}. Change" if now else "Choose a medicine"}">{e(now.name) if now else "these medicines"}</summary><ul>{items}<li><a href="{top}index.html"{"" if now else " aria-current=true"}>All medicines</a></li></ul></details>'
 def fill(s, values):
     for k, v in values.items(): s = s.replace('{{' + k + '}}', v)
     return s

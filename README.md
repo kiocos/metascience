@@ -3,7 +3,7 @@
 Critical analysis of scientific papers with the Metascience Observatory's tools.
 Overview: https://metascienceobservatory.org/forensic-metascience-ai-toolkit
 
-## Finished: does Prozac work?
+## Finished: what do studies show about Prozac?
 
 What 2,352 papers on fluoxetine show, and how far to believe them. Another 1,067 (abstract only, or fluoxetine in passing) serve as support.
 
@@ -23,7 +23,7 @@ Credits: The Metascience Observatory (2026), Forensic Metascience AI Toolkit, ve
 `bin/metascience_hotfix.py`, https://github.com/The-Metascience-Observatory/forensic-metascience-ai-toolkit. Most adult
 depression trial figures come from the open data of [Cipriani et al. 2018](https://doi.org/10.17632/83rthbp8ys.2).
 
-## Finished, second round: does clonazepam work?
+## Finished, second round: what do studies show about clonazepam?
 
 What 792 papers on clonazepam (Klonopin, Rivotril) show, with 508 more as support (1,325 read; 25 left out). Second round completed 2026-12-30: 190 new papers read
 (including Davidson 1993 social anxiety, Beauclair 1994 panic and the 66-person burning-mouth trial), a blind second reading of 161 papers
@@ -37,7 +37,7 @@ results. Not all papers were read twice and the pooled averages are exploratory,
   Pooled averages in `pooled.csv` (`pools.py`), harms in `harms_pooled.csv` (`harms_pool.py`), certainty in `grade/GRADE.md`, blind check in
   `blind/SUMMARY.md`.
 
-## Finished: does risperidone work?
+## Finished: what do studies show about risperidone?
 
 What 1,381 papers on risperidone (Risperdal) show, with 477 more as support. The numbers behind the averages were extracted twice by the same AI
 model, and **no person has checked them**. 371 papers found were never obtained.

@@ -58,6 +58,8 @@ i.cap{display:block;flex:none;width:26px;height:13px;border-radius:99px;backgrou
 i.tab{display:block;flex:none;width:20px;height:20px;border-radius:50%;background:linear-gradient(90deg,var(--warn) calc(50% - 1px),transparent 0 calc(50% + 1px),var(--warn) 0)}
 i.obl{display:block;flex:none;width:26px;height:14px;border-radius:99px;background:linear-gradient(90deg,var(--lilac) calc(50% - 1px),transparent 0 calc(50% + 1px),var(--lilac) 0)}
 .ask{display:flex;align-items:center;gap:7px;margin-right:auto;margin-left:-6px;font:500 15px/1 var(--body);letter-spacing:-.01em;white-space:nowrap}
+.ask .q{font-size:13px;line-height:1.3;color:var(--ink3)}.ask .qm{margin-left:-2px}
+@media (min-width:640px){.topbar .in:not(:has(.links)) .q{font-size:15px;color:inherit}.topbar .in:not(:has(.links)) .q br{display:none}}
 .pick{position:relative}
 .pick>summary{display:flex;align-items:center;gap:9px;padding:8px 11px;border-radius:8px;background:var(--card2);transition:background .15s}.pick>summary:hover{background:var(--line2)}
 .pick>summary::after{content:"";width:6px;height:6px;border:solid var(--ink3);border-width:0 1.5px 1.5px 0;rotate:45deg;translate:0 -2px;transition:rotate .25s var(--out),translate .25s var(--out)}
@@ -354,4 +356,5 @@ a.an{display:inline-flex;gap:6px;align-items:center;margin-left:8px;padding:1px 
 .pl a.full{display:inline-block;margin-top:14px;font-size:15px;font-weight:500;color:var(--sky)}
 .one h1{font-size:clamp(28px,3.2vw,44px);line-height:1.18;letter-spacing:-.03em;max-width:32ch;text-wrap:pretty;overflow-wrap:anywhere}.one .meta{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:22px;font-size:16px;color:var(--ink3)}.one .tagp{display:flex;flex-wrap:wrap;gap:10px}.one .pill{text-decoration:none;color:var(--sky)}.one .lead{max-width:70ch}
 #paper .cols .dot{margin-top:14px;color:var(--ink);font-weight:500}#paper .tbl td{overflow-wrap:anywhere}@media(min-width:901px){#paper .bias td:first-child,#paper .facts td:first-child{width:30%}#paper .bias td:nth-child(2){white-space:nowrap}}#paper td:empty{display:none}@media(min-width:901px){#paper td:empty{display:table-cell}}
+@media (max-width:350px){.ask .q{font-size:11px}.ask .qm{display:none}}
 @media print{.topbar,.toc,.find,.chips,.moreb{display:none}main::before{display:none}}

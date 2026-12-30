@@ -95,7 +95,7 @@ The evidence is contradictory and small, but now includes a second positive topi
 - **Heckmann 2012** (20 patients, swallowed 0.5 mg): **no difference at the end of the 9-week treatment (4.5 v 4.5)**. It is often cited as positive, but its apparent advantage comes from a worse baseline in the clonazepam arm; the groups ended at similar pain levels.
 - **Castillo-Felipe 2022** (64 patients, topical rinse): the authors call it positive, but the comparison with placebo was **not significant as printed (p=0.590)**, the clonazepam arm was unblinded, and the printed means and p-value do not agree.
 - **Garcia Martinez 2024** (78 patients): very low-dose topical clonazepam was not better than sham laser. **Zborowski 2022** (57 patients) found benefit against a tongue protector, but assignment was not truly random, treatment was open, and there was no placebo. **Cinar 2018** and **Jurisic Kvesic 2015** were open active-comparator trials; one showed pregabalin at least as good, the other no difference from acupuncture.
-- Reviews calling clonazepam "most effective" rely on these small heterogeneous studies and re-count the same trials. A 2021 meta-analysis of 65 short benzodiazepine trials in anxiety concluded that benzodiazepines help within a week, but that claims that clonazepam works better than lorazepam rest on few trials and cannot be trusted as a class ranking. The Cochrane review on burning mouth found insufficient evidence.
+- Reviews calling clonazepam "most effective" rely on these small heterogeneous studies and re-count the same trials. A 2021 meta-analysis of 65 short benzodiazepine trials in anxiety concluded that benzodiazepines help within a week, but that claims that clonazepam is more effective than lorazepam rest on few trials and cannot be trusted as a class ranking. The Cochrane review on burning mouth found insufficient evidence.
 
 There is no good evidence for **systemic** clonazepam in chronic neuropathic pain or fibromyalgia: a Cochrane review found **zero** trials lasting ≥8 weeks that met its criteria. Small open series and case reports exist for trigeminal neuralgia, headache, temporomandibular pain and other pain, but they are uncontrolled. One quoted randomised headache trial (1979, n=38) was null.
 
@@ -128,7 +128,7 @@ This is where the literature is most consistent and most concerning.
 - **Long-term use and persistence:** in a Finnish cohort of incident clonazepam users, **21.2% were still purchasing clonazepam after 9 consecutive years**, the highest persistence among seven substances studied; 62.7% of adult non-epilepsy users were long-term users and 16.7% high-dose users, the highest proportions among anxiolytic benzodiazepines. Other prescribing audits report 40–88% long-term use in chronic users, and surveys from psychiatric outpatient clinics report clonazepam as a large share of benzodiazepine prescriptions, mostly for anxiety and insomnia.
 - **Abuse/dependence signals:** French pharmacovigilance found a reporting odds ratio for abuse/dependence of **5.7 (3.5–9.2)** for clonazepam; addiction-centre and forensic series show frequent high-dose use, diversion and buying without prescription. These are observational and reporting signals, not population incidence, but consistent across countries.
 - **Withdrawal:** abrupt stopping after long-term use can cause anxiety, insomnia, tremor, sweating, perceptual disturbances, delirium, catatonia and **seizures, including status epilepticus**. Case reports and case series in this set describe status epilepticus after halving or stopping clonazepam, withdrawal psychosis, delirium/catatonia, and rare withdrawal movement disorders; a review collected 26 cases of withdrawal catatonia responsive to reinstating benzodiazepines. In children with epilepsy, withdrawal symptoms occurred in about 47.5% in one series; seizures occurred in 8 of 13 in another; even slow tapering failed in about a quarter at 1 mg/week in another.
-- **Tapering works better with psychological support:** in panic patients on long-term benzodiazepines (mostly clonazepam), adding CBT to a slow taper increased success (62.5% v 26.7% at 6 months; 76% v 25% in an earlier study). Slow tapering over months is safer than abrupt discontinuation. **Nobody should stop clonazepam suddenly or without medical advice.**
+- **Tapering succeeds more often with psychological support:** in panic patients on long-term benzodiazepines (mostly clonazepam), adding CBT to a slow taper increased success (62.5% v 26.7% at 6 months; 76% v 25% in an earlier study). Slow tapering over months is safer than abrupt discontinuation. **Nobody should stop clonazepam suddenly or without medical advice.**
 - **Overdose:** in a Slovak series of 431 clonazepam intoxications (2001–2010), 69% were suicidal and 61% involved other drugs; 68% were mild, 2% severe, and 5 deaths (1.2%) all involved other drugs. Case reports describe prolonged coma, cyclic coma and respiratory depression, mostly with co-ingestants or in children; one case of about 15 mg caused coma requiring flumazenil in an older adult. **Clonazepam overdose is a medical emergency**, especially with opioids, alcohol or other sedatives; flumazenil is not routine and can precipitate seizures in dependent patients.
 
 ### Pregnancy, children and older people
@@ -167,7 +167,7 @@ Second-round random-effects pooling of placebo-controlled randomised trials with
 | Insomnia | 5 | 261 | 16% | 14% | 1.00 (0.22 to 4.64) | 48% |
 | Leaving because of side effects | 9 | 399 | 7.5% | 4.5% | 1.39 (0.50 to 3.83) | 0% |
 | Leaving for any reason | 11 | 630 | 25% | 29% | 0.83 (0.59 to 1.18) | 27% |
-| Leaving because it was not working | 3 | 109 | 13% | 47% | 0.30 (0.15 to 0.63) | 0% |
+| Leaving because it was not helping | 3 | 109 | 13% | 47% | 0.30 (0.15 to 0.63) | 0% |
 
 The clearest trial signal is **sleepiness**: 1.79 times as common on clonazepam, with no statistical heterogeneity. "Any side effect" is also more common. Dizziness, dry mouth, fatigue and sexual dysfunction lean the same way but are imprecise because events are few and trials short; they do not exclude a clinically important excess. Some trials used no checklist; placebo harm counts were often missing. GRADE certainty is low for sleepiness and very low for most other harms (see `grade/GRADE.md`).
 
@@ -237,12 +237,12 @@ Selected examples (more in `results/review/papers.csv`):
 
 | Paper | What it claims | What the data show |
 |---|---|---|
-| Castillo-Felipe 2022 (burning mouth) | Clonazepam rinse works | Placebo comparison p=0.590; unblinded; means/SD inconsistent with printed p |
+| Castillo-Felipe 2022 (burning mouth) | Clonazepam rinse effective | Placebo comparison p=0.590; unblinded; means/SD inconsistent with printed p |
 | Heckmann 2012 (burning mouth) | Swallowed clonazepam helps | Both arms ended at 4.5 v 4.5; apparent gain from baseline imbalance; n=20 |
 | Zborowski 2022 (burning mouth) | Clonazepam beats tongue protector | Not truly randomised, open, no placebo |
 | Roshi 2019/2020 | Clonazepam as good as nortriptyline | Open, no placebo; resting legs symptoms improved in both, no difference; also same trial reported in multiple papers |
 | Karim 2020/2022/2023 (sedation) | Clonazepam comparable/effective | Printed means and p-values contradict each other; clonazepam arm duplicated across papers |
-| García Martínez 2024 (burning mouth) | Laser works better than clonazepam and placebo | The four groups did not differ after treatment (p=0.236) |
+| García Martínez 2024 (burning mouth) | Laser more effective than clonazepam and placebo | The four groups did not differ after treatment (p=0.236) |
 | Cinar 2018 | Clonazepam effective | Open, no placebo; pregabalin at least as good; short illness duration |
 | Tubaki 2012 (GAD) | Clonazepam effective | No placebo; all arms improved; method weak |
 | Zhou 2022 (status epilepticus) | Clonazepam beats diazepam | Printed chi-squares, doses and counts inconsistent; not reliable |

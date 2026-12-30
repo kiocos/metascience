@@ -7,7 +7,7 @@
 
 ## The answer
 
-**Fluoxetine works, but the average gain is small in depression and moderate in obsessive-compulsive disorder (OCD), bulimia and premenstrual dysphoria.** It also keeps people well after they have improved.
+**Fluoxetine helps, but the average gain is small in depression and moderate in obsessive-compulsive disorder (OCD), bulimia and premenstrual dysphoria.** It also keeps people well after they have improved.
 Adding nearly 2,800 papers, unpublished trials and a second blind reading of the numbers I extracted did not change this.
 
 **In depression the average gain is real but below what is usually called noticeable:** about 1 to 2 points on the Hamilton scale, where 3 is the usual bar. About 10 more people in 100 respond than on placebo.
@@ -19,7 +19,7 @@ Adding nearly 2,800 papers, unpublished trials and a second blind reading of the
 | Out of 100 people | Fluoxetine | Placebo | Difference |
 |---|---|---|---|
 | Depression score falls by half or more | 48 | 38 | 10 more |
-| Stop because the drug is not working | 6 | 12 | 7 fewer |
+| Stop because the drug is not helping | 6 | 12 | 7 fewer |
 | Stop because of side effects | 9 | 4 | 5 more |
 | Nausea | 18 | 11 | 7 more |
 | Insomnia | 18 | 10 | 8 more |
@@ -29,7 +29,7 @@ The first line comes from depression trials, the others from all trials in adult
 
 So for every 100 people treated, about 10 more respond than would have on placebo. Nobody can yet predict who.
 
-**The literature is weaker than its size suggests.** Only 36 of the 2,352 core papers are reliable. Most reliable trials found no benefit on what they set out to test, partly because many tested fluoxetine where it does not work, such as recovery after a stroke.
+**The literature is weaker than its size suggests.** Only 36 of the 2,352 core papers are reliable. Most reliable trials found no benefit on what they set out to test, partly because many tested fluoxetine where it does not help, such as recovery after a stroke.
 
 ## Pros and cons
 
@@ -43,7 +43,7 @@ So for every 100 people treated, about 10 more respond than would have on placeb
 | Little effect on weight, blood pressure or pulse in adults. | More fractures and low sodium in older and ill people. |
 | Nearly forty years of use and study. | Blocks a liver enzyme (CYP2D6) that many other medicines need. |
 
-## When it works and when it does not
+## When it helps and when it does not
 
 "Effect" is the gain over placebo in standard deviations: 0.2 is small, 0.5 medium. Brackets are 95% intervals. A star means only 2 or 3 trials, where the true uncertainty is larger than shown.
 "Certainty" is how sure we can be that it helps at all, on the GRADE scale (high, moderate, low, very low). Two raters worked separately and the lower rating was kept. Trial detail: `EFFICACY.md`. Chart: `results/round2/chart.html`.
@@ -52,26 +52,26 @@ So for every 100 people treated, about 10 more respond than would have on placeb
 
 | Condition | Effect on symptoms | Certainty | Big enough to notice? | Reading |
 |---|---|---|---|---|
-| Premenstrual dysphoria | 0.88 (0.42 to 1.35) | Moderate | Yes: symptoms halved in 46 v 20 of 100 in the largest trial | **Works**, often within the first cycle, at 20 mg. The size is uncertain: the three largest trials average about 0.5. |
-| OCD, adults and children | 0.50 (0.26 to 0.73) | Moderate | Many respond, but the average falls short | **Works**, slowly. Judge it after 8 to 12 weeks. |
-| Bulimia | 0.36 (0.18 to 0.55) | Moderate | Yes: vomiting halved in 52 v 34 of 100 | **Works at 60 mg.** 20 mg did not reduce binges more than placebo. |
-| Staying well after depression | relapse 26 v 45 in 100 | Moderate | Yes | **Works** in people who responded. |
-| Depression, adults | 0.24 (0.15 to 0.33) | Moderate | On average, no | **Works, small.** |
-| Depression, children and teenagers | 0.20 (0.12 to 0.28) | Moderate | No: 2.6 points, bar 5 | **Works, small.** Weigh against serious events. |
-| Long-lasting or minor depression | 0.42 (0.06 to 0.78) | Moderate | Cannot tell | Probably works. |
-| Depression with physical illness | 0.42 (0.21 to 0.64) | Moderate | Cannot tell | Probably works. 0.33 without one trial with an implausibly large effect. |
-| Childhood anxiety | 0.53 (−0.21 to 1.26) | Low | Cannot tell | May work. Small trials that disagree; the two larger ones favour it, the pool does not settle it. |
-| Body dysmorphic disorder | 0.46 (0.07 to 0.84)* | Low | Cannot tell | May work. Two trials, 110 people. |
-| Panic disorder | 0.32 (0.14 to 0.51)* | Low | Cannot tell | May work. One trial without benefit was never published; counting it gives 0.25 (−0.03 to 0.53). |
-| Bipolar depression, added to olanzapine | 0.37 (0.13 to 0.61)* | Low | Cannot tell | May work, at the price of marked weight gain from olanzapine. |
+| Premenstrual dysphoria | 0.88 (0.42 to 1.35) | Moderate | Yes: symptoms halved in 46 v 20 of 100 in the largest trial | **Helps**, often within the first cycle, at 20 mg. The size is uncertain: the three largest trials average about 0.5. |
+| OCD, adults and children | 0.50 (0.26 to 0.73) | Moderate | Many respond, but the average falls short | **Helps**, slowly. Judge it after 8 to 12 weeks. |
+| Bulimia | 0.36 (0.18 to 0.55) | Moderate | Yes: vomiting halved in 52 v 34 of 100 | **Helps at 60 mg.** 20 mg did not reduce binges more than placebo. |
+| Staying well after depression | relapse 26 v 45 in 100 | Moderate | Yes | **Helps** in people who responded. |
+| Depression, adults | 0.24 (0.15 to 0.33) | Moderate | On average, no | **Helps a little.** |
+| Depression, children and teenagers | 0.20 (0.12 to 0.28) | Moderate | No: 2.6 points, bar 5 | **Helps a little.** Weigh against serious events. |
+| Long-lasting or minor depression | 0.42 (0.06 to 0.78) | Moderate | Cannot tell | Probably helps. |
+| Depression with physical illness | 0.42 (0.21 to 0.64) | Moderate | Cannot tell | Probably helps. 0.33 without one trial with an implausibly large effect. |
+| Childhood anxiety | 0.53 (−0.21 to 1.26) | Low | Cannot tell | May help. Small trials that disagree; the two larger ones favour it, the pool does not settle it. |
+| Body dysmorphic disorder | 0.46 (0.07 to 0.84)* | Low | Cannot tell | May help. Two trials, 110 people. |
+| Panic disorder | 0.32 (0.14 to 0.51)* | Low | Cannot tell | May help. One trial without benefit was never published; counting it gives 0.25 (−0.03 to 0.53). |
+| Bipolar depression, added to olanzapine | 0.37 (0.13 to 0.61)* | Low | Cannot tell | May help, at the price of marked weight gain from olanzapine. |
 | Bipolar depression, alone | one old trial | Very low | Cannot tell | Unknown. |
-| Staying well after PTSD | relapse 10 v 27 in 100* | Low | Cannot tell | May work. Two small trials. |
+| Staying well after PTSD | relapse 10 v 27 in 100* | Low | Cannot tell | May help. Two small trials. |
 | PTSD | 0.21 (−0.43 to 0.84) | Low | Cannot tell | **Not shown.** The largest trial found nothing. |
 | Depression over 60 | 0.03 (−0.33 to 0.39) | Low | No | **Not shown.** Large trials disagree: one for, two leaning to placebo. |
 | Depression with alcohol or drug problems | 0.06 (−0.26 to 0.38) | Low | No | **Not shown.** |
 | Social anxiety, adults | 0.18 (−0.19 to 0.56) | Low | Cannot tell | **Not shown.** |
 | Autism, repetitive behaviour | 0.12 (−0.51 to 0.74) | Low | Cannot tell | **Not shown.** The largest trial leaned to placebo. |
-| Binge eating disorder | 0.23 (−0.28 to 0.74)* | Very low | Cannot tell | Unknown. Talking therapy worked better. |
+| Binge eating disorder | 0.23 (−0.28 to 0.74)* | Very low | Cannot tell | Unknown. Talking therapy helped more. |
 | Alcohol, drinking | 0.21 (−0.37 to 0.80) | Very low | Cannot tell | Unknown. |
 | Anorexia | not pooled | Very low | Cannot tell | Unknown. The largest trial found no protection from relapse. |
 | Impulsive aggression; severe health anxiety | about 0.5, small trials | Very low | Cannot tell | Leans towards fluoxetine, but too weak to rely on. |
@@ -200,7 +200,7 @@ These are comparisons of women who did and did not take the drug, so the illness
 - **Never with MAO inhibitors.** Wait 2 weeks after an MAO inhibitor, and [5 weeks after fluoxetine](https://doi.org/10.1192/bjp.161.6.735) before starting one.
 - **It raises other drugs in the blood, and keeps doing so for [about 6 weeks after the last dose](https://doi.org/10.1097/00004714-200204000-00010):** [desipramine 4 to 5 times](https://doi.org/10.1097/00004714-199404000-00002),
   [risperidone 4 times](https://doi.org/10.1055/s-2002-25026) (1.4 times counting its active product), [clozapine by 40 to 70%](https://doi.org/10.1016/j.schres.2023.10.003), [alprazolam by a third](https://doi.org/10.1007/BF02246031).
-- Codeine, tramadol and tamoxifen need the enzyme it blocks and may work less well. I found the mechanism in these papers, not a trial of the consequence.
+- Codeine, tramadol and tamoxifen need the enzyme it blocks and may have less effect. I found the mechanism in these papers, not a trial of the consequence.
 - Liver cirrhosis [roughly triples](https://doi.org/10.2165/00003088-199426030-00004) how long it stays in the body.
 
 ### Stopping
@@ -216,7 +216,7 @@ These are comparisons of women who did and did not take the drug, so the illness
 - **Over about six months** a [2026 network of 32 trials](https://doi.org/10.1016/S2215-0366(26)00326-3) found that escitalopram (odds ratio 1.62), duloxetine (1.57) and agomelatine (1.40) kept more people well. Sertraline, paroxetine and venlafaxine were level with fluoxetine. Much of this is indirect comparison.
 - **Side effects differ more than effect.** 9 in 100 stop fluoxetine because of them, 14 in 100 venlafaxine. Less weight gain than mirtazapine (2% v 11%). Bupropion did about as well in depression with [no more sexual problems than placebo](https://doi.org/10.1016/s0149-2918(01)80090-4).
 - **Older tricyclics: about the same effect or slightly more, but harder to take.** Against amitriptyline, 6 v 15 in 100 stopped because of side effects (moderate certainty).
-- **Talking therapy.** Better than fluoxetine in [binge eating](https://doi.org/10.1016/j.biopsych.2004.11.002) and [childhood social anxiety](https://doi.org/10.1097/chi.0b013e318154bb57); level with it [in adult social anxiety](https://doi.org/10.1001/archpsyc.61.10.1005) in the largest trial. In teenage depression, fluoxetine [works faster than therapy alone](https://doi.org/10.1097/01.chi.0000237709.35637.c0) and
+- **Talking therapy.** Better than fluoxetine in [binge eating](https://doi.org/10.1016/j.biopsych.2004.11.002) and [childhood social anxiety](https://doi.org/10.1097/chi.0b013e318154bb57); level with it [in adult social anxiety](https://doi.org/10.1001/archpsyc.61.10.1005) in the largest trial. In teenage depression, fluoxetine [acts faster than therapy alone](https://doi.org/10.1097/01.chi.0000237709.35637.c0) and
   the two are level by about six months. For adult depression I found no trial large enough to choose between them.
 - **For stubborn depression, adding olanzapine** helps [some people](https://doi.org/10.4088/JCP.08m04984gre) (remission 26% v 17%), with weight gain that affects one in three or more over months.
 
@@ -244,7 +244,7 @@ My reading of the evidence, for discussion with a doctor.
 - Repetitive behaviour in autism; alcohol, cocaine or smoking; anorexia; chronic fatigue; weight loss.
 - After a stroke, for recovery or to prevent depression in everyone.
 - Bipolar disorder, fluoxetine alone.
-- Raising the dose above 20 mg in depression because it is not working, or carrying on past 8 to 10 weeks with no change.
+- Raising the dose above 20 mg in depression because it is not helping, or carrying on past 8 to 10 weeks with no change.
 
 ## How far can the studies be trusted?
 
