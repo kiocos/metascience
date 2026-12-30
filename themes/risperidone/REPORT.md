@@ -56,7 +56,7 @@ The last five lines come from all placebo trials together, at any age and for an
 | Staying well in bipolar disorder | relapse 36 v 56 in 100, 4 trials that disagree (risk ratio 0.67, 0.42 to 1.08) | Moderate | Cannot tell | Probably works against mania, not against depression. |
 | Autism with severe irritability | 0.96 (0.53 to 1.39), 4 trials, 271 people | Moderate | Yes: 69 v 25 in 100 | **Probably works** for outbursts and aggression in the short term. |
 | Severe disruptive behaviour, children | 0.69 (0.42 to 0.95), 5 trials, 466 people | High | Yes: 58 v 34 in 100 | **Works** for weeks. [A year later the gain was no longer clear](https://doi.org/10.1016/j.jaac.2016.03.014). |
-| Depression, added to an antidepressant | 0.50 (0.26 to 0.73)*, 2 trials, 313 people | Moderate | Cannot tell: remission 29 v 12 in 100 | Probably works for some weeks. |
+| Depression, added to an antidepressant | 0.50 (0.26 to 0.73)*, 2 trials, 313 people | Low | Cannot tell: remission 29 v 12 in 100 | May work for some weeks. The second trial does not firmly confirm the first. |
 | ... to prevent new depression | relapse 53 v 54 in 100, 1 trial, 130 relapses | Low | No | **Not shown to help.** |
 | Tourette syndrome | 0.80 (0.34 to 1.26)*, 2 trials, 80 people | Very low | Cannot tell | **Cannot say.** Both trials favour it, but 80 people are far too few. |
 | Dementia: agitation, psychosis | 0.21 (−0.02 to 0.44)*, 5 trials | Low | No: about 2.5 of 75 points | May work a little, for aggression and psychosis. See strokes and deaths below. |
@@ -73,9 +73,10 @@ The last five lines come from all placebo trials together, at any age and for an
 
 ### Depression and anxiety
 
-**Depression: probably some weeks of benefit, only on top of an antidepressant.** I found no trial against placebo of risperidone alone for ordinary depression.
+**Depression: perhaps some weeks of benefit, only on top of an antidepressant.** I found no trial against placebo of risperidone alone for ordinary depression.
 
 - **The two trials** used low doses: [1 to 2 mg](https://doi.org/10.7326/0003-4819-147-9-200711060-00003) (274 people, by the maker) and [about 1.6 mg](https://doi.org/10.1016/j.jpsychires.2008.05.003) (95 people analysed, public money). In the second, 24% v 6% had responded after a week, but by week 4 the gap in average scores was no longer clear.
+- **Why only low certainty:** the first trial has no week 6 score for 56 of its 274 people (35 of 141 on risperidone, 21 of 133 on placebo). In the second, more people were free of depression on risperidone (52% v 24%), but the 0.49 in the average is worked out from responders (55% v 33%, p = 0.049), and response on the other depression scale showed no clear difference (45% v 30%, p = 0.15). All four raters gave moderate; I lowered it one step for these reasons.
 - **Weight:** 1.3 kg gained in six weeks in the first and 2.0 kg in four weeks in the second, against about 0.1 kg on placebo.
 - **Staying on it** [did not prevent relapse](https://doi.org/10.1038/sj.npp.1301113): 53% v 54% over 24 weeks.
 - **Other add-ons.** In [225 people on paroxetine](https://doi.org/10.1097/JCP.0b013e31822bb1d9), remission was 27% with risperidone and 33 to 49% with four other drugs. The differences could be chance.
@@ -237,7 +238,7 @@ My reading of the evidence, for discussion with a doctor. It rests on symptoms a
 **A close call**
 - Severe aggression in children with disruptive behaviour: only for a limited time, after parent training and, in ADHD, a stimulant. A year later the gain was no longer clear.
 - Schizophrenia or mania in teenagers: it may work, but only 289 were in placebo trials, and weight gain is faster than in adults.
-- Added to an antidepressant when depression does not lift: some weeks of benefit, no protection from relapse.
+- Added to an antidepressant when depression does not lift: perhaps some weeks of benefit, no protection from relapse shown.
 - Tourette syndrome.
 - Long-term use in bipolar disorder: it probably lowers the risk of mania, not of depression.
 - Severe aggression or psychosis in dementia that puts someone in danger: a small gain, for a short time, against strokes and deaths.

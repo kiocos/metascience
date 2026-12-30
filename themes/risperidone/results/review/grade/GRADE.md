@@ -33,3 +33,10 @@ The first round judged sample size loosely. In the second round, `imprecision` f
 - With 2 or 3 trials, look at the Hartung-Knapp interval too, but with 2 trials it is nearly always useless; do not take down for that alone.
 
 Being above the limit does not make a result certain: the other reasons are judged as before, on their own merits. A small sample is no reason to lower a result twice, and no reason to call a drug useless.
+
+## One result lowered by hand: depression, added to an antidepressant (A17, 2026-12-30)
+
+All four raters gave moderate certainty that it helps at all, with one step off for the 313 people. On a second look at the two papers, one more step is taken for risk of bias, so it is low:
+- Mahmoud 2007 (by the maker): the week 6 scores cover 218 of the 274 people randomised, and more were missing on risperidone (35 of 141 v 21 of 133).
+- Keitner 2009: the paper says that the effect on scores "lost significance by week 4". The 0.49 in the pool is worked out from responders on the MADRS (34 of 62 v 11 of 33, p = .049). Response on the HAM-D (p = .151) and among completers (p = .201) showed no clear difference. Remission on the MADRS, its main outcome, did favour risperidone (32 of 62 v 8 of 33, p = .011).
+So the second trial does not firmly confirm the first, although the two averages look the same.

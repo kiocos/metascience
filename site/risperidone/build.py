@@ -49,6 +49,7 @@ def tlink(t, paper):
 BIAS = {'high': ('harm', 'High'), 'some': ('warn', 'Some'), 'low': ('gain', 'Low'), 'not rated': ('unknown', 'Not rated')}
 # short notes under a trial's name; the other notes concern the arithmetic and stand in EFFICACY.md
 def note(t):
+    if t.trial == 'Keitner 2009': return '<small>worked out from responders</small>'
     s = t.note
     for a, b in [('numbers from ClinicalTrials.gov', 'numbers from the US register'), ('monthly injection', 'monthly injection'), ('injection; the placebo', 'injection'), ('added to lithium', 'added to lithium or divalproex'), ('added to a mood', 'added to a mood stabiliser'), ('added to a stimulant', 'added to a stimulant and parent training'), ('added to methyl', 'added to methylphenidate'), ('low-dose arm', 'low-dose group'), ('ages 3 to 7', '7 children on placebo'), ('adults, maker', 'by the maker'), ('adults', 'adults'), ('CATIE-AD', 'public money'), ('generalised anxiety, added', 'generalised anxiety; numbers from a review'), ('bipolar disorder with panic', 'with bipolar disorder')]:
         if s.startswith(a): return f'<small>{b}</small>'
