@@ -3,12 +3,12 @@
    Colour means something: green = gain or reliable, red = harm or unreliable, amber = caution, violet-grey = not evidence on patients. Blue is for links and controls.
    --tint is the medicine's own colour. It appears once, in the headline of its overview: keep surfaces, menus and notices neutral. One dot = one paper, or one person. No gradients. */
 :root{
-  --ground:#0b0c0e; --card:#111316; --card2:#1a1c20; --line:#1c1e23; --line2:#30343b;
-  --ink:#f5f6f7; --ink2:#c3c7ce; --ink3:#969ca7;
-  --gain:#4fd1a1; --warn:#ecb866; --harm:#f0716f; --other:#777fae; --unknown:#646e80; --mid:#9aa3b2; --pale:#2c3037; --pale-line:#4b515c;
+  --ground:#17191d; --card:#1e2025; --card2:#282b31; --line:#2a2d33; --line2:#3f444d;
+  --ink:#f5f6f7; --ink2:#c3c7ce; --ink3:#a5abb6;
+  --gain:#4fd1a1; --warn:#ecb866; --harm:#f0716f; --other:#858dbb; --unknown:#737d90; --mid:#9aa3b2; --pale:#3a3f48; --pale-line:#5b626e;
   --sky:#82b7ff; --hot:#f0716f; --on:#0a0c10; --rim:none;
   --tint:#8dbcff; --lilac:#a994f2;
-  --shade:0 0 0 1px var(--line2),0 24px 60px -12px rgba(0,0,0,.75);
+  --shade:0 0 0 1px var(--line2),0 24px 60px -12px rgba(0,0,0,.6);
   --body:"Geist","Helvetica Neue",Arial,sans-serif;
   --out:cubic-bezier(.16,1,.3,1); --r:18px; --pad:40px; --gap:clamp(56px,6.6vw,96px); --gut:clamp(32px,5vw,72px);
   color-scheme:dark;
