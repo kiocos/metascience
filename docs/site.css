@@ -6,21 +6,21 @@
   --ink:#f7f8fa; --ink2:#c9ced8; --ink3:#a0a8b6;
   --gain:#3ecf9a; --warn:#f3b64c; --harm:#f5666d; --other:#8790f7; --unknown:#646e80; --mid:#9aa3b2; --pale:#2b303b; --pale-line:#4a5263;
   --sky:#74b3ff; --hot:#ff7a7a; --on:#0a0c10; --rim:none; --foot:#060709;
-  --tint:#7fb6ff; --t1:#2f7bff; --t2:#8a5cff;
+  --tint:#7fb6ff; --t1:#2f7bff; --wash:11%;
   --shade:0 0 0 1px var(--line),0 24px 60px -12px rgba(0,0,0,.75);
   --body:"Geist","Helvetica Neue",Arial,sans-serif;
   --out:cubic-bezier(.16,1,.3,1); --r:14px; --pad:36px; --gap:clamp(80px,9.5vw,136px);
   color-scheme:dark;
 }
-.prozac{--tint:#7be5c0;--t1:#12a87a;--t2:#2f6bff}
-.clonazepam{--tint:#ffd083;--t1:#d98a1c;--t2:#a04cff}
+.prozac{--tint:#7be5c0;--t1:#12a87a}
+.clonazepam{--tint:#ffd083;--t1:#d98a1c}
 /* the light theme, chosen with the switch in the top bar; printing uses it too (site.js) */
 :root[data-theme="light"]{
   --ground:#fff; --band:#f6f7f9; --card:#fff; --card2:#f3f5f8; --line:#e3e6ec; --line2:#c9cfd9;
   --ink:#0b0d12; --ink2:#3d4552; --ink3:#5f6877;
   --gain:#0b7f5b; --warn:#e0a02e; --harm:#cf343c; --other:#5b63d8; --unknown:#aab2bf; --mid:#7f899a; --pale:#e2e6ec; --pale-line:#c3cad5;
   --sky:#0b5fd0; --on:#fff; --rim:inset 0 0 0 1px var(--line2); --foot:#f6f7f9;
-  --tint:#0b5fd0; --shade:0 0 0 1px var(--line),0 24px 50px -16px rgba(12,20,40,.22);
+  --tint:#0b5fd0; --wash:7%; --shade:0 0 0 1px var(--line),0 24px 50px -16px rgba(12,20,40,.22);
   color-scheme:light;
 }
 [data-theme="light"] .prozac{--tint:#0b7f5b}[data-theme="light"] .clonazepam{--tint:#9a6200}
@@ -71,11 +71,12 @@ i.tab{display:block;flex:none;width:20px;height:20px;border-radius:50%;backgroun
 .burger{display:none;padding:7px 13px;border-radius:8px;background:var(--card2);box-shadow:inset 0 0 0 1px var(--line);font-size:14px;font-weight:500}
 .theme{display:flex;padding:8px;margin-right:-8px;color:var(--ink2);border-radius:8px}.theme:hover{color:var(--ink);background:var(--card2)}.theme svg{display:block;width:18px;height:18px}
 
-/* ---------- opening of a page: the medicine's colour, as light from above ---------- */
-main::before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:min(980px,120vh);pointer-events:none;
-  background:radial-gradient(52% 58% at 82% 0,color-mix(in srgb,var(--t1) 34%,transparent),transparent),radial-gradient(48% 52% at 38% -8%,color-mix(in srgb,var(--t2) 26%,transparent),transparent)}
+/* ---------- opening of a page: a flat band in the medicine's colour ---------- */
 body{isolation:isolate}
-[data-theme="light"] main::before{opacity:.42}
+/* one flat colour across the window; no gradients */
+.hero,.ph{position:relative}
+:root:not([data-theme="light"]) :is(.hero,.ph){--card:color-mix(in srgb,var(--t1) 11%,#14171e);--card2:color-mix(in srgb,var(--t1) 14%,#1c2029);--line:color-mix(in srgb,var(--t1) 15%,#1e222b)}
+.hero::before,.ph::before{content:"";position:absolute;z-index:-1;inset:0 calc(50% - 50vw);background:color-mix(in srgb,var(--t1) var(--wash),var(--ground));border-bottom:1px solid color-mix(in srgb,var(--t1) 16%,var(--line))}
 .hero>.wrap{padding-block:clamp(64px,10vh,120px) clamp(72px,7.5vw,108px)}
 .hero h1{font-size:clamp(42px,5.7vw,76px);line-height:1.02;letter-spacing:-.052em}
 .hero h1 span{display:block;color:var(--tint)}
@@ -102,7 +103,7 @@ body{isolation:isolate}
 main>:nth-child(odd of .sec){--card:#181b23;--card2:#20242e}
 main>:nth-child(odd of .sec)::before{background:var(--band)}
 [data-theme="light"] main>:nth-child(odd of .sec){--card:#fff;--card2:#f3f5f8}
-main>section:not([class*="sec"]):not(.half){padding-bottom:clamp(56px,6vw,88px)}
+main>section:not([class*="sec"]):not(.half){padding-block:clamp(48px,5vw,72px)}
 .sec>*+*{margin-top:28px}
 .sec>h2+p{margin-top:20px}
 .sec>p:not([class]){max-width:62ch;font-size:19px;line-height:1.65;letter-spacing:-.008em;color:var(--ink2);text-wrap:pretty}
@@ -139,7 +140,7 @@ main>section:not([class*="sec"]):not(.half){padding-bottom:clamp(56px,6vw,88px)}
 
 /* the three verdicts, in their colours */
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.card{--c:var(--gain);background:linear-gradient(180deg,color-mix(in srgb,var(--c) 15%,var(--card)),var(--card) 62%);border-color:color-mix(in srgb,var(--c) 18%,var(--line))}
+.card{--c:var(--gain);background:color-mix(in srgb,var(--c) 8%,var(--card));border-color:color-mix(in srgb,var(--c) 18%,var(--line))}
 .card:nth-child(2){--c:var(--warn)}.card:nth-child(3){--c:var(--mid)}
 .card h3{display:flex;gap:12px;align-items:center;font-size:24px;letter-spacing:-.03em;line-height:1.25}
 .card p{margin-top:12px;font-size:16px;line-height:1.6;color:var(--ink2)}
@@ -258,7 +259,7 @@ main>section:not([class*="sec"]):not(.half){padding-bottom:clamp(56px,6vw,88px)}
 .told figcaption{margin-top:18px;font-size:16.5px;line-height:1.5;color:var(--ink2)}.told figcaption b{display:block;font-size:30px;line-height:1.2;letter-spacing:-.04em;color:var(--ink)}
 .wk{display:grid;gap:16px;margin-top:26px}.wk li{display:grid;grid-template-columns:4.4em 1fr;gap:12px;align-items:center;font-size:16px;color:var(--ink2)}
 .wk li>span:last-child{display:flex;align-items:center;gap:14px;white-space:nowrap}.wk .pod{display:inline-flex;gap:5px}.wk .pod i{width:12px;height:12px;border-radius:50%;background:var(--pale);transition:scale .5s var(--out) calc(var(--n)*40ms)}.wk .pod i.on{background:var(--gain)}
-.half{padding:var(--gap) max(24px,50vw - 600px);color:#fff;background:radial-gradient(60% 90% at 90% 0,#7a1f3f,transparent),radial-gradient(70% 90% at 0 100%,#3a1450,transparent),#1c0d1a}
+.half{padding:var(--gap) max(24px,50vw - 600px);color:#fff;background:#2b1022}
 .half .lead{color:#e6ced8}.crowds{display:grid;grid-template-columns:1fr 1fr;gap:48px 88px;margin-top:56px}
 .crowds figcaption{margin-bottom:22px;font-size:17px;line-height:1.5;color:#e6ced8}.crowds figcaption b{display:block;font-size:clamp(36px,3.8vw,52px);line-height:1.1;letter-spacing:-.05em;color:#fff;font-variant-numeric:tabular-nums}
 .crowds svg{display:block;width:100%;height:auto;overflow:visible;--night-dot:#6d4660}.crowds .hit{fill:var(--hot);transform-box:fill-box;transform-origin:center;transition:transform .6s var(--out) var(--d),fill .3s var(--d)}
