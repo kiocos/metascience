@@ -88,17 +88,17 @@ def relapse(pool):
         a, b, c, d = map(int, re.match(r'(\d+)/(\d+) v (\d+)/(\d+)', t.basis).groups()); f, p = 100*a/b, 100*c/d; x = lambda v: v/80*100
         o += f'<div class="r"><span>{tlink(t.trial, t.paper)}</span><span class="t2"><i class="ln" style="left:{x(f):.1f}%;width:{x(p)-x(f):.1f}%"></i><i class="q" style="left:{x(p):.1f}%;background:var(--mid)"></i><i class="q" style="left:{x(f):.1f}%;background:var(--gain)"></i></span><span class="v"><b>{f:.0f}</b> v {p:.0f} in 100</span><span class="v">{num(b+d)} people</span></div>'
     return '<div class="lg top"><span><i class="sw gain"></i>Stayed on fluoxetine</span><span><i class="sw base"></i>Switched to placebo</span><span>People in 100 who relapsed</span></div><div class="fr">' + o + '</div>'
-DS = '<p class="note" style="margin-top:14px">'
+DS = '<p class="note">'
 count = lambda c: sum(r[4] in {cond(k) for k in c['papers']} for r in rows)
 bodies = {}
 for i, c in enumerate(C):
     g = GR.loc[c['cert']]; nm = c.get('formal', c['name']); gname = GROUPS[c['group']][0]; mark = f'<span class="tag"><i class="mk" style="background:var(--{COL[c["group"]]})"></i>{gname}</span>'
-    b = f'<header class="ph wrap"><p class="crumb"><a href="../conditions.html">Conditions</a> / {e(c["name"])}</p><h1>{e(nm)}</h1><p class="lead">{c["lead"]}</p><p style="margin-top:20px">{mark}</p>'
+    b = f'<header class="ph wrap"><p class="crumb"><a href="../conditions.html">Conditions</a> / {e(c["name"])}</p><h1>{e(nm)}</h1><p class="lead">{c["lead"]}</p><p class="tagp">{mark}</p>'
     if c.get('pool'):
         r = main(c['pool']); size = abs(float(r.est)); w = 'about none' if size < .1 else 'very small' if size < .2 else 'small' if size < .4 else 'medium' if size < .7 else 'large'
         crosses = float(r.lo) <= 0; b += f'<div class="stats"><div><b>{f2(r.est)}{star(r)}</b><span>average gain over placebo, in standard deviations ({w}{", but not shown" if crosses and size >= .1 else ""}). Likely range {ci(r)}</span></div><div><b>{num(r.n)}</b><span>people in {WORD.get(int(r.k), r.k)} trial{"s" if int(r.k) > 1 else ""}</span></div><div><b>{g.certainty.capitalize()}</b><span>certainty {"that it does not help" if c["group"] == 4 else "that it helps at all"}</span></div></div>'
     else: b += f'<div class="stats"><div><b>{g.certainty.capitalize()}</b><span>certainty of this conclusion</span></div><div><b>{num(count(c))}</b><span>papers in our list on this condition</span></div></div>'
-    b += f'</header><section class="wrap sec txt"><div class="cols"><div><h2>Is the gain big enough to notice?</h2><p>{c["notice"]}</p></div><div><h2>Why this certainty?</h2><p>{c["why"]}</p></div></div>' + (f'<ul class="pts" style="margin-top:32px">' + ''.join(f'<li>{p}</li>' for p in c['points']) + '</ul>' if c['points'] else '') + '</section>'
+    b += f'</header><section class="wrap sec txt"><div class="cols"><div><h2>Is the gain big enough to notice?</h2><p>{c["notice"]}</p></div><div><h2>Why this certainty?</h2><p>{c["why"]}</p></div></div>' + (f'<ul class="pts">' + ''.join(f'<li>{p}</li>' for p in c['points']) + '</ul>' if c['points'] else '') + '</section>'
     if c.get('pool'):
         fr, out, k = forest(c['pool']); r = main(c['pool']); cap = 'Each trial' if k > 1 else 'The one trial'
         b += f'<section class="wrap sec"><h2>{cap}</h2><p>The dot is the trial’s result and the line its 95% range. Bigger dots mean more people. To the right of “no gain”, fluoxetine did better than placebo.</p>{fr}'
@@ -108,13 +108,13 @@ for i, c in enumerate(C):
         if c['slug'] == 'bipolar-with-olanzapine': nt.append('Here “placebo” means olanzapine alone.')
         if 'depression-adults' == c['slug']: nt.append('Names without a link are listed as in the open data of the 2018 review.')
         b += DS + ' '.join(nt) + '</p>' if nt else ''
-        if out: b += f'<details class="more"><summary>Trials kept out of the average</summary><div class="in-more"><ul class="pts" style="margin-top:0">' + ''.join(f'<li>{x}</li>' for x in out) + '</ul></div></details>'
+        if out: b += f'<details class="more"><summary>Trials kept out of the average</summary><div class="in-more"><ul class="pts">' + ''.join(f'<li>{x}</li>' for x in out) + '</ul></div></details>'
         b += '</section>'; ts = tests(c['pool'])
         if ts: b += f'<section class="wrap sec"><h2>Does the result hold?</h2><p>The same average, worked out again with different choices of trials.</p>{ts}</section>'
     if c.get('relapse'):
         rr = main(c['relapse']); b += f'<section class="wrap sec"><h2>Staying well</h2><p>People who had improved on fluoxetine either stayed on it or were switched to placebo. Stopping suddenly may make the gap look larger.</p>{relapse(c["relapse"])}{DS}Risk of relapse on fluoxetine compared with placebo: {f2(rr.est)} times ({ci(rr)}).{" The range includes no difference." if float(rr.hi) > 1 else ""}</p></section>'
     prev, nxt = C[i-1], C[(i+1) % len(C)]
-    b += f'<section class="wrap sec" style="padding-top:12px"><div class="go2"><a href="../papers.html#{SLUG[cond(c["papers"][0])]}"><b>The papers</b>All {num(count(c))} papers on this condition, each with its rating.</a><a href="../safety.html"><b>Side effects</b>What the gain has to be weighed against.</a></div><div class="pn"><a href="{prev["slug"]}.html">← {e(prev["name"])}</a><a href="{nxt["slug"]}.html">{e(nxt["name"])} →</a></div></section>'
+    b += f'<section class="wrap sec"><div class="go2"><a href="../papers.html#{SLUG[cond(c["papers"][0])]}"><b>The papers</b>All {num(count(c))} papers on this condition, each with its rating.</a><a href="../safety.html"><b>Side effects</b>What the gain has to be weighed against.</a></div><div class="pn"><a href="{prev["slug"]}.html">← {e(prev["name"])}</a><a href="{nxt["slug"]}.html">{e(nxt["name"])} →</a></div></section>'
     bodies[f'conditions/{c["slug"]}.html'] = (nm, re.sub('<[^>]+>', '', c['lead']), 'conditions.html', b)
 V['cdata'] = json.dumps([[c['group'], c['name'], *(round(float(main(c['pool'])[k]), 2) for k in ('est', 'lo', 'hi')), int(main(c['pool']).k), num(main(c['pool']).n), GR.certainty[c['cert']], 1 if star(main(c['pool'])) else 0, c['panel'], c['slug']] for c in C if c.get('chart')], ensure_ascii=False).replace('</', '<\\/')
 V['clist'] = ''.join(f'<h3 class="gh"><i class="mk" style="background:var(--{COL[g]})"></i>{t}<small>{s}</small></h3><div class="clist">' + ''.join(f'<a href="conditions/{c["slug"]}.html">{e(c["name"])}<span>{(f2(main(c["pool"]).est) + star(main(c["pool"]))) if c.get("pool") else ""}</span></a>' for c in C if c['group'] == g) + '</div>' for g, (t, s) in enumerate(GROUPS))

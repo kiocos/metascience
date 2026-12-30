@@ -53,21 +53,21 @@ def report(path, folders):
     def code(m):
         hit = next((p for p in [m[1], *(f'{f}/{m[1]}' for f in folders)] if p in pub), None); return f'<a href="{GIT}{hit}"><code>{m[1]}</code></a>' if hit else m[0]
     def tab(m):
-        cells = lambda x, k: [c.strip() for c in re.findall(rf'<{k}[^>]*>(.*?)</{k}>', x, re.S)]
+        cells = lambda x, k: [c.strip() for c in re.findall(rf'<{k}(?: [^>]*)?>(.*?)</{k}>', x, re.S)]
         return table(cells(m[0], 'th'), [cells(r, 'td') for r in re.findall(r'<tr>(.*?)</tr>', m[0].split('</thead>')[1], re.S)])
     h = re.sub(r'<table>.*?</table>', tab, MD.render(t), flags=re.S); h = re.sub(r'<code>([^<]+)</code>', code, h)
     h = h.replace('<ul>', '<ul class="pts">').replace('<h3>', '<h3 class="sub">'); top, *parts = re.split(r'<h2>(.*?)</h2>', h, flags=re.S)
     title = re.search(r'<h1>(.*?)</h1>', top)[1]; note = re.search(r'<blockquote>(.*?)</blockquote>', top, re.S)[1]; secs = [(re.sub(r'[^a-z0-9]+', '-', html.unescape(a).lower()).strip('-'), a, b) for a, b in zip(parts[::2], parts[1::2])]
     assert len({s for s, _, _ in secs}) == len(secs) and '<h1>' not in ''.join(parts)
     body = f'<header class="ph wrap"><h1>{title}</h1><p class="lead">The full report behind this site, word for word. It goes into more detail than the other pages, and uses more technical terms.</p><nav class="toc" aria-label="On this page">' + ''.join(f'<a href="#{s}">{a}</a>' for s, a, _ in secs) + '</nav></header>'
-    body += f'<section class="wrap" style="padding-block:18px 0"><div class="infobox doc" style="margin-top:0">{note}</div></section>' + ''.join(f'<section class="wrap sec txt doc" id="{s}"><h2>{a}</h2>{b}</section>' for s, a, b in secs)
-    return ('Full report', html.unescape(re.sub('<[^>]+>', '', title)) + '.', 'report.html', body + f'<section class="wrap" style="padding-block:0 24px"><p class="note"><a href="{GIT}{own}">This report as a text file on GitHub</a></p></section>')
+    body += f'<section class="wrap"><div class="infobox doc">{note}</div></section>' + ''.join(f'<section class="wrap sec txt doc" id="{s}"><h2>{a}</h2>{b}</section>' for s, a, b in secs)
+    return ('Full report', html.unescape(re.sub('<[^>]+>', '', title)) + '.', 'report.html', body + f'<section class="wrap"><p class="note"><a href="{GIT}{own}">This report as a text file on GitHub</a></p></section>')
 
 # ---------- pages ----------
 class Medicine:
     """One medicine: its folder, its pages and the words around them. `bodies` holds pages made by code: file -> (title, description, active menu entry, html)."""
-    def __init__(self, slug, name, sub, bodies, values, rows, nav, warning, about):
-        self.slug, self.name, self.sub, self.values, self.rows, self.nav, self.warning, self.about = slug, name, sub, values, rows, nav, warning, about
+    def __init__(self, slug, name, sub, bodies, values, rows, nav, warning, about, icon='cap'):
+        self.slug, self.name, self.sub, self.values, self.rows, self.nav, self.warning, self.about, self.icon = slug, name, sub, values, rows, nav, warning, about, icon
         core = [(int(r[1]), r[5]) for r in rows if r[9] == 0]; values |= dict(years=years(core), years_small=years(core, small=True)); self.pages = {}
         for f in sorted((S/slug/'pages').glob('*.html')):
             t = f.read_text(); m = re.match(r'<!--\s*title: (.*?)\n\s*desc: (.*?)\s*-->\n', t, re.S); self.pages[f.name] = (m[1], m[2], f.name, t[m.end():])
@@ -77,19 +77,23 @@ LAYOUT = (S/'layout.html').read_text(); SCRIPT = {'papers.html': ('papers.js',)}
 def picker(meds, now, file, top):
     """The medicine menu. Choosing another medicine opens the same page there, or its first page if it has no such page."""
     to = lambda m: f'{top}{m.slug}/{file if file in m.pages else "index.html"}'
-    items = ''.join(f'<li><a href="{to(m)}"{" aria-current=true" if m is now else ""}><b>{e(m.name)}</b>{e(m.sub)}</a></li>' for m in meds)
+    items = ''.join(f'<li><a href="{to(m)}"{" aria-current=true" if m is now else ""}><i class="{m.icon}"></i><span><b>{e(m.name)}</b>{e(m.sub)}</span></a></li>' for m in meds)
     return f'<details class="pick"><summary aria-label="{f"Medicine: {e(now.name)}. Change" if now else "Choose a medicine"}">{e(now.name) if now else "this medicine"}</summary><ul>{items}<li><a href="{top}index.html"{"" if now else " aria-current=true"}>All medicines</a></li></ul></details>'
 def fill(s, values):
     for k, v in values.items(): s = s.replace('{{' + k + '}}', v)
     return s
+def titled(s):
+    """List items that open with a short bold phrase get it as a heading: "<b>Common:</b> anxiety" -> "Common" above "Anxiety"."""
+    return re.sub(r'<li><b>([^<]*?)([:.?])</b> ((?:<[^>]+>)*)([a-z]?)', lambda m: f'<li class="t"><b>{m[1]}{"?" if m[2] == "?" else ""}</b> {m[3]}{m[4].upper()}', s)
 def write(meds, med, file, page, values):
     """med is None for the front page of the whole site"""
     title, desc, active, body = page; path = f'{med.slug}/{file}' if med else file
     up = '../'*file.count('/'); top = '../'*path.count('/'); li = lambda L: ''.join(f'<li><a href="{u}">{n}</a></li>' for u, n in L)
     nav = [(up + u, n, u == active) for u, n in med.nav] if med else []; allm = [(f'{top}{m.slug}/index.html', f'{e(m.name)} ({e(m.sub)})') for m in meds]
     foot = (f'<div><b>{e(med.name)}</b><ul class="two">{li([x[:2] for x in nav])}</ul></div>' if med else '') + f'<div><b>Medicines</b><ul>{li(allm)}</ul></div>'
-    s = fill(LAYOUT, dict(body=fill(body, values), title=e(title if not med or file == 'index.html' else f'{title} | {med.title}'), desc=e(desc, quote=True), url=URL + path.replace('index.html', ''),
-        about=e(med.about if med else desc, quote=True), pick=picker(meds, med, file, top), foot=foot, warning=e(med.warning if med else 'Nobody should start, change or stop a medicine because of this site. Talk to the prescriber first.'),
+    body = fill(body, values); body = body if file == 'report.html' else titled(body)
+    s = fill(LAYOUT, dict(body=body, slug=med.slug if med else 'home-page', title=e(title if not med or file == 'index.html' else f'{title} | {med.title}'), desc=e(desc, quote=True), url=URL + path.replace('index.html', ''),
+        about=e(med.about if med else desc, quote=True), pick=picker(meds, med, file, top), icon=med.icon if med else 'cap', foot=foot, warning=e(med.warning if med else 'Nobody should start, change or stop a medicine because of this site. Talk to the prescriber first.'),
         menu=f'<button class="burger" aria-expanded="false" aria-controls="links">Menu</button><nav class="links" id="links" aria-label="Pages">' + ''.join(f'<a href="{u}"{" aria-current=page" if on else ""}>{n}</a>' for u, n, on in nav) + '</nav>' if med else '',
         extra=''.join(f'<script src="{top}{x}"></script>' for x in SCRIPT.get(file, ()) if med), top=top))
     assert '{{' not in s, (path, re.findall(r'\{\{.*?\}\}', s)); p = OUT/path; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(s)

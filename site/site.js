@@ -102,9 +102,6 @@ $$('.faults li').forEach(li=>{const n=li.querySelector('.n'),m=h('span','meter')
 $$('#twice li').forEach(li=>{const [a,b]=li.querySelector('b').textContent.match(/\d+/g),m=h('span','meter');m.style.setProperty('--p',a/b*100+'%');m.setAttribute('aria-hidden','true');m.append(h('i'));li.querySelector('h4').after(m);play(m)});
 $$('.crowds figcaption b').forEach(count);
 
-/* ---- things rise into place once ---- */
-$$('.sum li,.go2 a,.stats>div,.use>div,.rare>div,.dtext p,.acc li,.card,.six li,.panel,.told').forEach(e=>{if(e.closest('details'))return;const i=[...e.parentNode.children].indexOf(e);e.classList.add('rv');e.style.setProperty('--d',e.matches('li,.use>div,.rare>div,.dtext p,.card')?i%3*90+'ms':'0ms');seen(e,()=>e.classList.add('in'),'-6%')});
-
 /* ---- drawings written by the build script play the same way ---- */
 $$('.fr').forEach(play);
 $$('.meter[style]').forEach(play);
