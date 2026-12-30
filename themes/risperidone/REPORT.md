@@ -65,11 +65,31 @@ The last five lines come from all placebo trials together, at any age and for an
 | Aggression, adults with intellectual disability | 0.27 (−0.36 to 0.90)*, 2 trials | Low | Cannot tell | **Not shown.** [The publicly funded trial](https://doi.org/10.1016/S0140-6736(08)60072-0) found no gain. |
 | PTSD | 0.23 (0.01 to 0.45)*, 3 trials | Moderate that any gain is too small to matter | No: about 4 points, where 9 matter | **Little or no benefit.** |
 | Delirium in dying people | slightly worse than placebo, 1 trial | Low | No | **Probably does not help.** [Agar 2017](https://doi.org/10.1001/jamainternmed.2016.7491): distress a little worse, and survival no better. |
+| Generalised anxiety, added to the usual medicine | no clear gain, 2 trials (457 people), not obtained | Not rated | No sign of it | [Not shown.](https://doi.org/10.1002/14651858.CD008120.pub2) |
 | Anxiety with bipolar disorder | no gain, 1 trial | Not rated | No | [Not shown.](https://doi.org/10.1016/j.jad.2008.10.005) |
 
 - **How the main figure holds up.** For acute schizophrenia, trials where a rival company used risperidone as its yardstick give 0.47 (13 trials) and the maker's own give 0.67 (6 trials). The three trials without high risk of bias give 0.41. Six trials whose papers were not on our list, with numbers taken from the US register, are included; they give 0.48.
 - **A smaller estimate exists.** An [independent analysis of patient records from four of the maker's trials](https://doi.org/10.1186/s12916-021-02062-w) found 5.8 PANSS points (0.9 to 10.8), against 9.4 here. A [network of 212 trials](https://doi.org/10.1016/S0140-6736(13)60733-3) gives 0.56, in line with this review.
 - **One dose to prevent delirium after heart surgery** looked useful in [one small trial](https://doi.org/10.1177/0310057X0703500509) (7 of 63 v 20 of 63). It needs repeating.
+
+### Depression and anxiety
+
+**Depression: probably some weeks of benefit, only on top of an antidepressant.** I found no trial against placebo of risperidone alone for ordinary depression.
+
+- **The two trials** used low doses: [1 to 2 mg](https://doi.org/10.7326/0003-4819-147-9-200711060-00003) (274 people, by the maker) and [about 1.6 mg](https://doi.org/10.1016/j.jpsychires.2008.05.003) (95 people analysed, public money). In the second, 24% v 6% had responded after a week, but by week 4 the gap in average scores was no longer clear.
+- **Weight:** 1.3 kg gained in six weeks in the first and 2.0 kg in four weeks in the second, against about 0.1 kg on placebo.
+- **Staying on it** [did not prevent relapse](https://doi.org/10.1038/sj.npp.1301113): 53% v 54% over 24 weeks.
+- **Other add-ons.** In [225 people on paroxetine](https://doi.org/10.1097/JCP.0b013e31822bb1d9), remission was 27% with risperidone and 33 to 49% with four other drugs. The differences could be chance.
+- **Bipolar depression:** no sign that it helps. [1 of 22 people recovered](https://doi.org/10.1176/appi.ajp.163.2.210) in a small open trial, and [a trial of 30](https://doi.org/10.4088/jcp.v65n1218), known only from its abstract, found no difference between risperidone, paroxetine and both.
+- **Depression with psychosis:** [about half of 20 people responded](https://doi.org/10.1016/j.pnpbp.2006.01.016), with no comparison group.
+- **Suicidal thoughts:** [a pilot trial of 24 people](https://doi.org/10.4088/jcp.v69n0805), known only from its abstract, reports fewer than on placebo. It is too small to rely on.
+
+**Anxiety: not shown to help.**
+
+- **Generalised anxiety, still troublesome on the usual medicine.** Neither trial was obtained; the figures come from their abstracts and a [Cochrane review](https://doi.org/10.1002/14651858.CD008120.pub2). [The small one](https://doi.org/10.4088/jcp.v66n1016) (40 people) found a gain on the Hamilton anxiety scale. [The large one](https://pubmed.ncbi.nlm.nih.gov/18007568/) (417 people, by the maker) found none on its main measure, the patients' own ratings (p = .265). Together, response was no more common (odds ratio 1.19, 0.62 to 2.31), and 10% v 5% stopped for side effects. The review's text calls the average gain of 1.56 points on the Hamilton scale significant, but its range, −4.90 to 1.77, includes zero.
+- **Bipolar disorder with panic or generalised anxiety:** [no better than placebo](https://doi.org/10.1016/j.jad.2008.10.005) in 102 people. [Anxiety halved in 30 of 50 v 33 of 53](https://doi.org/10.1016/j.eurpsy.2011.08.001).
+- **Panic:** scores fell [about as much as on paroxetine](https://doi.org/10.1186/1471-244X-9-25) in 56 people, but nearly half left and nobody got placebo. This does not show that it works.
+- **PTSD and OCD** are in the table above.
 
 ### By person
 
@@ -310,7 +330,7 @@ Every rating with its reasons is in `results/review/papers.csv`.
 ## Limits
 
 - **One AI model did all of this.** The second readers were the same model, so a shared misreading would not show, and their agreement flatters the result. A person should check first the table of unusable claims, then the stroke and death figures, then the pooled trials.
-- **371 of the 2,230 papers wanted were not obtained,** among them the main reports of CATIE-AD (dementia, 2006), Katz 1999 (dementia), Tran 1997 (olanzapine) and the relapse trial of the monthly injection. Results of the others come from second reports of the same trials, but Tran 1997 (339 people) is missing from the averages against olanzapine. [A later report of it](https://doi.org/10.1016/S0006-3223(99)00049-9) says 27 of 94 responders relapsed on risperidone and 13 of 105 on olanzapine.
+- **371 of the 2,230 papers wanted were not obtained,** among them the main reports of CATIE-AD (dementia, 2006), Katz 1999 (dementia), Tran 1997 (olanzapine) and the relapse trial of the monthly injection. Results of the others come from second reports of the same trials, but Tran 1997 (339 people) is missing from the averages against olanzapine. The two trials in generalised anxiety are known only from abstracts and a review. [A later report of it](https://doi.org/10.1016/S0006-3223(99)00049-9) says 27 of 94 responders relapsed on risperidone and 13 of 105 on olanzapine.
 - The relapse figure in schizophrenia rests on one trial, known here only through a second report by the maker.
 - Most trials last 3 to 12 weeks, while people take the drug for years. What is known about the long term comes mostly from studies without a fair comparison.
 - "Big enough to notice" rests on bars that are mostly convention: 15 points for one person on the PANSS, 9 on the PTSD scale, about 5 on the mania scale.
