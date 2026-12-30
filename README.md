@@ -7,8 +7,8 @@ Overview: https://metascienceobservatory.org/forensic-metascience-ai-toolkit
 
 What 2,352 papers on fluoxetine show, and how far to believe them. Another 1,067 (abstract only, or fluoxetine in passing) serve as support.
 
-- **Website:** https://kiocos.github.io/metascience/. Nine main pages, a page for each of 30 conditions and uses, and a searchable list of all the papers.
-  Edit it in `site/`, then run `.venv/bin/python site/build.py` (after changing ratings, first `core.py` and `funding.py` in `results/round2`), which fills in the numbers from the results and writes `docs/`. Do not edit `docs/` by hand.
+- **Website:** https://kiocos.github.io/metascience/prozac/. Nine main pages, a page for each of 30 conditions and uses, and a searchable list of all the papers.
+  See [Website](#website) (after changing ratings, first run `core.py` and `funding.py` in `results/round2`).
 - **Full report:** [REPORT.md](themes/fluoxetine/REPORT.md). Placebo trials in detail: [EFFICACY.md](themes/fluoxetine/EFFICACY.md).
 - **Data and code:** [results/round2](themes/fluoxetine/results/round2), with the reading rules in
   [PROTOCOL.md](themes/fluoxetine/results/round2/PROTOCOL.md). First round: `results/all_papers/` and `results/efficacy/`.
@@ -22,6 +22,26 @@ the separate error audit (`SUMMARY.md` and `results/round1_reports/`), which is 
 Credits: The Metascience Observatory (2026), Forensic Metascience AI Toolkit, version 1.102.0, run with the local changes in
 `bin/metascience_hotfix.py`, https://github.com/The-Metascience-Observatory/forensic-metascience-ai-toolkit. Most adult
 depression trial figures come from the open data of [Cipriani et al. 2018](https://doi.org/10.17632/83rthbp8ys.2).
+
+## Finished, first pass: does clonazepam work?
+
+What 680 papers on clonazepam (Klonopin, Rivotril) show, with 436 more as support. Each paper was read once, by the same AI model, and
+**no person has checked the numbers**. 963 papers found were never obtained, among them the main panic and social anxiety trials. There are no
+averages per condition and no certainty ratings, so do not compare its ratings with Prozac's.
+
+- **Website:** https://kiocos.github.io/metascience/clonazepam/
+- **Full report:** [REPORT.md](themes/clonazepam/REPORT.md). **Data and code:** [results/review](themes/clonazepam/results/review).
+
+## Website
+
+One site, one folder per medicine. Edit it in `site/`, then run `.venv/bin/python site/build.py`, which fills in the numbers from the results
+and rewrites all of `docs/`. Do not edit `docs/` by hand.
+
+- `site/prozac/`, `site/clonazepam/`: the words (`pages/`, `conditions.py`) and the numbers (`build.py`) of each medicine.
+- `site/home.html`: the front page, where people choose a medicine. `layout.html`, `common.py`, `site.css` and the scripts are shared.
+- To add a medicine: copy the folder closest to it, point its `build.py` at the new results, add it to `MEDICINES` in `site/build.py`,
+  and write its card in `home.html`. The menu in the top bar and the footer pick it up.
+- The old Prozac addresses at the top of the site lead to `prozac/`.
 
 ## Layout
 

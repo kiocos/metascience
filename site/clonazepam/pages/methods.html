@@ -1,0 +1,36 @@
+<!-- title: Methods and limits
+desc: How the papers on clonazepam were found, read and rated, and what could be wrong. -->
+<header class="ph wrap"><h1>How we did it, and what could be wrong</h1><p class="lead">An AI model, Claude, did the reading, the ratings and the calculations. <b style="color:var(--ink);font-weight:600">No person has checked the numbers against the papers yet.</b></p><nav class="toc" aria-label="On this page"><a href="#found">Which papers</a><a href="#steps">What was done</a><a href="#limits">What could be wrong</a><a href="#gaps">What nobody has tested</a><a href="#data">Data and code</a><a href="#words">Glossary</a></nav></header>
+
+<section class="wrap sec" id="found"><h2>Which papers we found and read</h2><p>We searched PubMed, OpenAlex and Europe PMC for human studies of clonazepam. Of {{found}} papers found, we had a copy of {{read}}.</p>{{cover}}
+  <ul class="pts" style="margin-top:26px"><li><b>{{core}} core papers.</b> Mainly about clonazepam, and we had the full text. The ratings and quality counts on this site refer to these.</li>
+  <li><b>{{support}} supporting papers.</b> {{passing}} mention clonazepam only in passing, and {{abst}} we know only from the abstract. We use them where they add something the core lacks.</li>
+  <li><b>{{off}} left out:</b> about another subject, or the file was a different article.</li>
+  <li><b>{{never}} never read.</b> We found these but had no copy. {{never_trials}} are listed as trials, and some of them are <a href="evidence.html#missing">among the most important</a>.</li></ul></section>
+<section class="wrap sec" id="steps"><h2>What was done</h2><ul class="six">
+  <li><h4>Reading</h4><p>For each paper: the question, the design, who took part, the results, the side effects, who paid, and whether the conclusion follows from the data.</p></li>
+  <li><h4>Rating each study</h4><p>Published checklists: RoB 2 for randomised trials, ROBINS-I for studies without randomisation and AMSTAR-2 for reviews.</p></li>
+  <li><h4>Listing trials, not averaging them</h4><p>For most conditions there are only one to three trials, with different measures. An average would look more certain than it is.</p></li>
+  <li><h4>Combining side effects</h4><p>Only side effects were combined, as a rough guide (a random-effects meta-analysis). The studies differ a lot in kind.</p></li>
+  <li><h4>Counting each trial once</h4><p>Several trials were published three or four times. We tried to count each group of patients once.</p></li>
+  <li><h4>Sorting the conditions</h4><p>Into four groups, by judgement. There was <b>no formal certainty rating</b> (GRADE), unlike for Prozac.</p></li></ul></section>
+<section class="wrap sec" id="limits"><h2>What could be wrong</h2><ul class="six">
+  <li><h4>Nothing was checked twice</h4><p>For Prozac, a second reading tested a sample of the numbers. For clonazepam, <b>each paper was read once</b>, so expect more mistakes here.</p></li>
+  <li><h4>Important trials are missing</h4><p>We did not have the main trials in panic disorder and social anxiety. The papers we do have lean towards case reports.</p></li>
+  <li><h4>Short trials</h4><p>Most lasted days to weeks. They cannot show what happens over years, which is how many people take the drug.</p></li>
+  <li><h4>Old studies</h4><p>Much of the epilepsy work dates from the 1970s, when trials were small and briefly described.</p></li>
+  <li><h4>Judgement calls</h4><p>Which condition belongs in which group is our reading. Others could place some of them differently.</p></li>
+  <li><h4>What a person should check first</h4><p>The numbers behind the “some support” group: <a href="conditions/panic-disorder.html">panic disorder</a>, <a href="conditions/status-epilepticus.html">seizures that do not stop</a>, <a href="conditions/epilepsy.html">epilepsy</a> and <a href="conditions/burning-mouth.html">burning mouth</a>.</p></li></ul></section>
+<section class="wrap sec txt" id="gaps"><h2>What we could not find in any of these papers</h2><ul class="pts"><li>Clonazepam against placebo for a year or longer.</li><li>A placebo trial in people with ordinary insomnia.</li><li>A placebo trial on acting out dreams in people without Parkinson’s disease.</li><li>A large trial that followed memory, falls and withdrawal from the start.</li></ul></section>
+<section class="wrap sec" id="data"><h2>Data and code</h2><p>Everything needed to check or redo the numbers is public, except the papers themselves, which are under copyright.</p><div class="go2">
+  <a href="https://github.com/kiocos/metascience/blob/main/themes/clonazepam/REPORT.md"><b>Full report</b>All findings in one document.</a><a href="https://github.com/kiocos/metascience/blob/main/themes/clonazepam/results/review/EFFICACY.md"><b>Trials in detail</b>Every result, with notes on each.</a><a href="https://github.com/kiocos/metascience/blob/main/themes/clonazepam/results/review/papers.csv"><b>Ratings of papers</b>Rating, reasons and trial details for {{read}} papers.</a><a href="https://github.com/kiocos/metascience/blob/main/themes/clonazepam/results/review/PROTOCOL.md"><b>Reading rules</b>The instructions the AI model followed.</a></div>
+  <p class="note" style="margin-top:20px">Method and tools build on the <a href="https://github.com/The-Metascience-Observatory/forensic-metascience-ai-toolkit">Forensic Metascience AI Toolkit</a> of The Metascience Observatory (2026). Found a mistake? <a href="https://github.com/kiocos/metascience/issues">Tell us on GitHub</a>.</p></section>
+<section class="wrap sec" id="words"><h2>Glossary</h2><dl class="gloss">
+  <div><dt>Placebo</dt><dd>A pill without the drug. People often improve on it too, partly because time passes.</dd></div>
+  <div><dt>Benzodiazepine</dt><dd>The family of calming drugs that clonazepam belongs to, with diazepam (Valium), alprazolam (Xanax) and lorazepam.</dd></div>
+  <div><dt>Tolerance</dt><dd>The body gets used to a drug, and the same dose does less.</dd></div>
+  <div><dt>Withdrawal</dt><dd>Symptoms that appear when a drug the body is used to is reduced or stopped.</dd></div>
+  <div><dt>95% range (interval)</dt><dd>The span where the true average is likely to lie, if the studies are sound.</dd></div>
+  <div><dt>Risk of bias</dt><dd>The chance that the way a study was done pushed its result in one direction.</dd></div>
+  <div><dt>Randomised trial</dt><dd>A study in which chance decides who gets which treatment, so that the groups start out alike.</dd></div>
+  <div><dt>Observational study</dt><dd>A study that watches what people already do. Differences may come from the people and not from the drug.</dd></div></dl></section>

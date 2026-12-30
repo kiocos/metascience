@@ -26,6 +26,20 @@
 !/themes/fluoxetine/results/all_papers/
 !/themes/fluoxetine/results/efficacy/
 
+!/themes/clonazepam/
+/themes/clonazepam/*
+!/themes/clonazepam/papers.csv
+!/themes/clonazepam/REPORT.md
+!/themes/clonazepam/results/
+/themes/clonazepam/results/*
+!/themes/clonazepam/results/review/
+/themes/clonazepam/results/review/*
+!/themes/clonazepam/results/review/*.csv
+!/themes/clonazepam/results/review/*.py
+!/themes/clonazepam/results/review/EFFICACY.md
+!/themes/clonazepam/results/review/PROTOCOL.md
+/themes/clonazepam/results/review/usage.py
+
 # Scratch files and copied article text inside the folders above
 /themes/fluoxetine/results/round2/text/
 /themes/fluoxetine/results/round2/data/

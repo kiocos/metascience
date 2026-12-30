@@ -4,7 +4,7 @@ const h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=nul
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window), narrow=matchMedia('(max-width:900px)');
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 if(!calm)document.documentElement.classList.add('mv');
-addEventListener('beforeprint',()=>{document.documentElement.classList.remove('mv');$$('details').forEach(d=>d.open=true)});
+addEventListener('beforeprint',()=>{document.documentElement.classList.remove('mv');$$('details:not(.pick)').forEach(d=>d.open=true)});
 /* run once when an element comes into view */
 const seen=(e,f,m='-12%')=>{if(calm)return f();const o=new IntersectionObserver(x=>{if(x.some(y=>y.isIntersecting||y.boundingClientRect.top<0)){o.disconnect();f()}},{rootMargin:`0px 0px ${m} 0px`});o.observe(e)};
 const play=e=>{e.classList.add('go');seen(e,()=>e.classList.add('in'),'-18%')};
@@ -115,8 +115,9 @@ $$('.fr').forEach(play);
 $$('.meter[style]').forEach(play);
 
 /* ---- top bar: steps aside while reading down, returns on scrolling up ---- */
-(()=>{const bar=$('.topbar'),b=$('.burger'),l=$('.links');let was=scrollY,q=0;
-  const shut=()=>{l.classList.remove('open');b.setAttribute('aria-expanded','false')};
-  b.onclick=()=>b.setAttribute('aria-expanded',l.classList.toggle('open'));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape')shut()});document.addEventListener('click',e=>{if(!bar.contains(e.target))shut()});
+(()=>{const bar=$('.topbar'),pick=$('.pick'),b=$('.burger'),l=$('.links');let was=scrollY,q=0; /* the front page has no page menu, only the choice of medicine */
+  const fold=()=>{if(b){l.classList.remove('open');b.setAttribute('aria-expanded','false')}},shut=()=>{fold();pick.open=false};
+  if(b)b.onclick=()=>{pick.open=false;b.setAttribute('aria-expanded',l.classList.toggle('open'))};pick.addEventListener('toggle',()=>pick.open&&fold());
+  document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(pick.open&&pick.contains(document.activeElement))pick.firstElementChild.focus();shut()});
+  document.addEventListener('click',e=>{if(!bar.contains(e.target))shut();else if(!pick.contains(e.target))pick.open=false});
   addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(()=>{q=0;const y=scrollY;if(y<80||y<was-4)bar.classList.remove('off');else if(y>was+4&&!bar.matches(':focus-within')){bar.classList.add('off');shut()}was=y})},{passive:true})})();
