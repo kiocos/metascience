@@ -54,7 +54,7 @@ def note(t):
         if s.startswith(a): return f'<small>{b}</small>'
     return ''
 OUTNOTE = {'effect of 4.4 SD is not believable': 'an effect of 4.4 is not believable', 'stopping trial; 0.35 if change scores are used': 'a trial of stopping', 'stopping trial': 'a trial of stopping', 'only medians': 'printed no averages', 'no means; arm sizes assumed': 'printed no averages', 'measures autism itself (CARS)': 'measures autism itself, not irritability'}
-def forest(pool):
+def forest(pool, group=0):
     T = TR[TR.kind.eq('placebo') & TR.pool.eq(pool)]; m = T[T.status.eq('main')].copy(); m['w'] = m.n.astype(float); m = m.sort_values('w', ascending=False)
     g, sd = m.g.astype(float), m.v.astype(float)**.5; r = main(pool); lo, hi = min(-.8, max(-1.6, (g - 1.96*sd).min())), max(1.4, min(2.6, (g + 1.96*sd).max())); mx = m.w.max(); o = ''
     for i, t in enumerate(m.itertuples()):
@@ -64,7 +64,7 @@ def forest(pool):
     head = f'<div class="r hd"><span>Trial</span>{axis(lo, hi, mk)}<span class="v">Gain, size</span><span>Risk of bias</span></div>'
     tot = f'<div class="r sum-r"><span>Combined</span>{track(lo, hi, float(r.est), float(r.lo), float(r.hi), 16)}<span class="v"><b>{f2(r.est)}{star(r)}</b> &nbsp;{num(r.n)} people</span><span class="b"></span></div>' if int(r.k) > 1 else ''
     out = [f'{tlink(t.trial, t.paper)}: {e(OUTNOTE.get(t.note, t.note)) or "kept apart"}' for t in T[T.status.ne('main')].itertuples()]
-    return f'<div class="fr">{head}{o}{tot}</div>', out, len(m)
+    return f'<div class="fr g{group}">{head}{o}{tot}</div>', out, len(m)
 TEST = {'main': 'All trials', 'without high risk of bias': 'Without trials at high risk of bias', 'with doubtful trials': 'With doubtful trials added', 'trials without numbers entered as no effect': 'Counting trials without printed numbers as no effect', 'tablets only': 'Only tablets, no injections', 'risperidone was the reference drug of a rival': 'Only trials not paid for by the maker', 'trials by the maker of risperidone': 'Only trials by the maker',
  'only trials with a paper on our list': 'Only trials with a paper on our list', 'only trials whose numbers come from the registry': 'Only trials from the US register', 'risperidone alone': 'Only risperidone alone, not added to another drug'}
 def tests(pool):
@@ -99,7 +99,7 @@ for i, c in enumerate(C):
     else: b += f'<div class="stats"><div><b>{certain(c)}</b><span>certainty {"that it does not help" if c["group"] == 4 else "of this conclusion"}</span></div><div><b>{num(count(c))}</b><span>paper{"s" if count(c) > 1 else ""} in our list on this condition</span></div></div>'
     b += f'</header><section class="wrap sec txt"><div class="cols"><div><h2>Is the gain big enough to notice?</h2><p>{c["notice"]}</p></div><div><h2>{"Why this certainty?" if "cert" in c else "Why so little evidence?"}</h2><p>{c["why"]}</p></div></div>' + ('<ul class="pts">' + ''.join(f'<li>{p}</li>' for p in c['points']) + '</ul>' if c['points'] else '') + '</section>'
     if c.get('pool'):
-        fr, out, k = forest(c['pool']); cap = 'Each trial' if k > 1 else 'The one trial'
+        fr, out, k = forest(c['pool'], c['group']); cap = 'Each trial' if k > 1 else 'The one trial'
         b += f'<section class="wrap sec"><h2>{cap}</h2><p>The dot is the trial’s result and the line its 95% range. Bigger dots mean more people. To the right of “no gain”, risperidone did better than placebo.</p>{fr}'; nt = []
         if star(r): nt.append(f'* {"Three results" if c["slug"] == "dementia" else "Two or three trials"}: the true uncertainty is wider than the line shows.')
         if int(r.k) >= 4 and r.pred_lo: nt.append(f'The next trial could plausibly land anywhere from {f2(r.pred_lo)} to {f2(r.pred_hi)}.')

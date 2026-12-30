@@ -190,7 +190,7 @@ main>section:not(.sec):not(.half){padding-block:clamp(12px,1.6vw,24px) clamp(24p
 .fr .sum-r{margin:16px -16px 0;padding-inline:16px;border-radius:10px;background:var(--card2);font-weight:500;min-height:60px}.fr .sum-r .pt{border-radius:2px;rotate:45deg;box-shadow:none}
 .fr small{font-size:14px;line-height:1.45;color:var(--ink3);display:block;font-weight:400;margin-top:2px}
 .fr .sub{margin:36px 0 10px;font-size:19px}.fr .sub a{color:var(--ink)}
-.fr.mid .pt,.fr.mid .bar{background:var(--mid)}
+.fr.mid .pt,.fr.mid .bar{background:var(--mid)}.fr.mid .cutr{border-left-color:var(--mid)}.fr.mid .cutl{border-right-color:var(--mid)}
 .fr .t2 .ln{top:14px;height:2px;border-radius:2px;background:var(--gain);opacity:.75}.fr .t2 .q{top:9px;width:12px;height:12px;margin-left:-6px;border-radius:50%;box-shadow:0 0 0 3px var(--card)}
 .fr.sl .v .sw{width:8px;height:8px;border:0;margin-right:8px}.fr.sl .ax span:first-child{transform:none}.fr.sl .ax span:last-child{transform:translateX(-100%)}.fr.sl .ax .way{font-size:15px;font-weight:500;color:var(--ink)}
 /* conditions, side by side */
@@ -202,7 +202,9 @@ main>section:not(.sec):not(.half){padding-block:clamp(12px,1.6vw,24px) clamp(24p
 .grp{margin-top:36px}.grp h3{display:flex;gap:12px;align-items:center;margin-bottom:12px;font-size:19px}.grp h3 small{font-weight:400;font-size:15px;color:var(--ink3);letter-spacing:0}
 .g0 .mk{background:var(--gain)}.g1 .mk{border:3.5px solid var(--warn)}.g2 .mk{background:var(--mid)}
 .g1 .pt{background:var(--card);border:3px solid var(--warn)}.g1 .bar{background:var(--warn)}.g2 .pt,.g2 .bar{background:var(--mid)}
-.g3 .mk,.g3 .pt,.g3 .bar{background:var(--unknown)}.row span>small{display:block;font-size:13px;font-weight:400;color:var(--ink3)}
+.g3 .mk,.g3 .pt,.g3 .bar{background:var(--unknown)}
+.g1{--cut:var(--warn)}.g2{--cut:var(--mid)}.g3{--cut:var(--unknown)}.g1 .cutr,.g2 .cutr,.g3 .cutr{border-left-color:var(--cut)}.g1 .cutl,.g2 .cutl,.g3 .cutl{border-right-color:var(--cut)}
+.row span>small{display:block;font-size:13px;font-weight:400;color:var(--ink3)}
 .axis{font-size:14px;color:var(--ink3)}.axis div{position:relative;height:42px;line-height:1.45}.axis span{position:absolute;bottom:0;transform:translateX(-50%);white-space:nowrap;text-align:center}
 .panel{position:sticky;top:88px}
 .panel h3{font-size:24px;line-height:1.25;letter-spacing:-.03em}.panel svg{display:block;width:100%;height:auto;margin:24px 0 16px;overflow:visible}
