@@ -1,5 +1,5 @@
 """Clonazepam: fills the pages of this folder from the result files. Called by ../build.py.
-Second round: pooled averages exist for the five conditions with comparable placebo trials (results/review/pooled.csv, pools.py) and GRADE certainty lives in
+Pooled averages exist for the five conditions with comparable placebo trials (results/review/pooled.csv, pools.py) and GRADE certainty lives in
 results/review/grade/grade.csv. Every condition page still shows its trials one by one, in a chart (gains worked out by results/review/forest.py; run that first
 if a trial changes) and in a table."""
 import json, sys
@@ -86,16 +86,18 @@ count = lambda c: sum(r[4] in {cond(x) for x in c['papers']} for r in rows)
 bodies = {}
 for i, c in enumerate(C):
     nm = c.get('formal', c['name']); mine = [r for r in core if r[4] in {cond(x) for x in c['papers']}]; rnd = PC[PC.condition.isin(c['papers']) & PC.q_tool.eq('RoB2') & PC.design.ne('secondary report')]; good = sum(r[5] < 2 for r in mine); cs = sum(r[3] == 'Case report' for r in mine)
-    c['n'] = count(c); gname, gsub = GROUPS[c['group']]
+    c['n'] = count(c); gname, gsub = GROUPS[c['group']]; many = lambda k, w: f'{w} {num(k)} ' if k > 1 else ''
     b = f'<header class="ph wrap"><p class="crumb"><a href="../conditions.html">Conditions</a> / {e(c["name"])}</p><h1>{e(nm)}</h1><p class="lead">{c["lead"]}</p><p><span class="tag"><i class="mk" style="background:var(--{COL[c["group"]]})"></i>{gname}</span></p>'
-    b += f'<div class="stats"><div><b>{num(c["n"])}</b><span>papers in our list, {num(len(mine))} of them mainly about clonazepam and read in full</span></div><div><b>{num(len(rnd))}</b><span>of those {num(len(mine))} report{"s" if len(rnd) == 1 else ""} on a randomised trial. {num(cs)} {"are case reports" if cs != 1 else "is a case report"}</span></div><div><b>{num(good)}</b><span>of the {num(len(mine))} {"are" if good != 1 else "is"} reliable, or usable with limits</span></div></div></header>'
+    b += f'<div class="stats"><div><b>{num(c["n"])}</b><span>papers in our list, {num(len(mine))} of them mainly about clonazepam and read in full</span></div><div><b>{num(len(rnd))}</b><span>{many(len(mine), "of those")}report{"s" if len(rnd) == 1 else ""} on a randomised trial. {num(cs) if cs else "None"} {"are case reports" if cs != 1 else "is a case report"}</span></div><div><b>{num(good)}</b><span>{many(len(mine), "of the")}{"are" if good != 1 else "is"} reliable, or usable with limits</span></div></div></header>'
     if c.get('pool'):
         z = POOL[POOL.kind.eq('placebo') & POOL.pool.eq(c['pool']) & POOL.test.eq('main')].iloc[0]; g = GR.loc[c['cert']]
-        b += f'<section class="wrap sec"><div class="stats"><div><b>{f2(z.est)}{"*" if int(z.k) <= 3 else ""}</b><span>average gain over placebo, in standard deviations (likely range {f2(z.lo)} to {f2(z.hi)}; {num(int(z.k))} trials, {num(int(z.n))} people)</span></div><div><b>{g.certainty_any.capitalize()}</b><span>certainty (GRADE) that it helps at all; {g.certainty_matters} that the gain is big enough to notice</span></div></div>{"<p class=note>* Two or three trials: the true range is wider than shown.</p>" if int(z.k) <= 3 else ""}</section>'
+        big = f'{f2(z.est)}{"*" if int(z.k) <= 3 else ""}</b><span>average gain over placebo, in standard deviations (likely range {f2(z.lo)} to {f2(z.hi)}; {num(int(z.k))} trials, {num(int(z.n))} people)'
+        if c['slug'] == 'panic-disorder': y = POOL[POOL.kind.eq('responders') & POOL.pool.eq(c['pool']) & POOL.test.eq('main')].iloc[0]; big = f'{f2(y.est)} times</b><span>as likely to respond as on placebo (likely range {f2(y.lo)} to {f2(y.hi)}; {num(int(y.k))} trials, {num(int(y.n))} people)'   # all seven trials only count responders
+        b += f'<section class="wrap sec"><div class="stats"><div><b>{big}</span></div><div><b>{g.certainty_any.capitalize()}</b><span>certainty (GRADE) that it helps at all; {g.certainty_matters} that the gain is big enough to notice</span></div></div>{"<p class=note>* Two or three trials: the true range is wider than shown.</p>" if int(z.k) <= 3 else ""}</section>'
     b += f'<section class="wrap sec txt"><div class="cols"><div><h2>What is known?</h2><p>{c["known"]}</p></div><div><h2>Why be careful?</h2><p>{c["care"]}</p></div></div>' + (f'<ul class="pts">' + ''.join(f'<li>{p}</li>' for p in c['points']) + '</ul>' if c['points'] else '') + '</section>'
     if c['trials']:
         one = len({t['trial'] for t in c['trials']}) == 1
-        avg = f' The page header gives the second-round average over comparable trials; the chart still shows each trial.' if c.get('pool') else ' We did not average trials, because they are too few and too different.'
+        avg = f' The number at the top is the average over comparable trials.' if c.get('pool') else ' We did not average trials, because they are too few and too different.'
         b += f'<section class="wrap sec"><h2>{"The trial" if one else "Trial by trial"}</h2><p>{"One trial tested" if one else "The main trials that tested"} clonazepam against something else. “Leans to” means the numbers favour one side, but chance or a flaw could explain it.{avg}</p>{chart(c["slug"])}{trials(c["trials"])}</section>'
     p, q = C[i-1], C[(i+1) % len(C)]
     b += f'<section class="wrap sec"><div class="go2"><a href="../papers.html#{c["slug"]}"><b>The papers</b>All {num(c["n"])} papers on this condition, each with a summary.</a><a href="../stopping.html"><b>Stopping</b>Why it has to be slow, and what helps.</a></div><div class="pn"><a href="{p["slug"]}.html">← {e(p["name"])}</a><a href="{q["slug"]}.html">{e(q["name"])} →</a></div></section>'
@@ -130,7 +132,7 @@ V['sleepy'] = '<h3 class="sub">How many people got sleepy in each study</h3><div
 def rr(z): m = meta(*zip(*[logrr(r.a, r.b, r.c, r.d) for r in z.itertuples()])); return [2.718281828459045**m[x] for x in ('est', 'lo', 'hi')]
 s = HP.loc['somnolence']; assert abs(rr(Z)[0] - float(s.rr)) < .01 and len(Z) == int(s.k)
 V.update(som=f2(s.rr), somr=f'{f2(s.lo)} to {f2(s.hi)}', somk=s.k); print('sleepiness, all', V['som'], V['somr'], 'trials', V['somk'])
-TERM = [('somnolence', 'Sleepiness'), ('any side effect', 'Any side effect'), ('ataxia or unsteadiness', 'Unsteadiness'), ('fatigue', 'Tiredness'), ('dizziness', 'Dizziness'), ('dry mouth', 'Dry mouth'), ('headache', 'Headache'), ('nausea', 'Nausea'), ('left because of side effects', 'Stopped because of side effects'), ('left for any reason', 'Left for any reason')]
+TERM = [('somnolence', 'Sleepiness'), ('any side effect', 'Any side effect'), ('ataxia or unsteadiness', 'Unsteadiness'), ('memory or concentration problems', 'Memory or concentration problems'), ('fatigue', 'Tiredness'), ('dizziness', 'Dizziness'), ('sexual dysfunction', 'Sexual problems'), ('dry mouth', 'Dry mouth'), ('headache', 'Headache'), ('nausea', 'Nausea'), ('left because of side effects', 'Stopped because of side effects'), ('left for any reason', 'Left for any reason')]
 V['harms'] = table(['Effect', 'Risk compared with placebo', 'Trials', 'People', 'Difference'], [[t, f'{f2(r.rr)}{"*" if int(r.k) < 4 else ""} ({f2(r.lo)} to {f2(r.hi)})', r.k, r.n, 'more' if float(r.lo) > 1 else 'fewer' if float(r.hi) < 1 else 'not clear'] for x, t in TERM for r in [HP.loc[x]]], (1, 2, 3))
 
 # ---------- how good the studies are ----------
@@ -139,6 +141,7 @@ V['tally'] = '<ul class="tally">' + ''.join(f'<li><span><i class="sw c{j}"></i>{
 RC = [('Reliable', 'var(--gain)'), ('Usable, with limits', 'var(--warn)'), ('Not reliable', 'var(--harm)')]
 KINDS = {'Placebo trial': 'Placebo trials', 'Trial against another treatment': 'Trials against another treatment', 'Trial without a comparison group': 'Trials without a comparison group', 'Observational study': 'Observational studies', 'Case report': 'Case reports and series', 'Review with pooled results': 'Reviews with pooled results', 'Systematic review': 'Systematic reviews', 'Drug levels and pharmacology': 'Drug levels and pharmacology'}
 V['by_type'] = stack([(t, f'{num(sum(x))} papers', x) for a, t in KINDS.items() for x in [[sum(r[3] == a and r[5] == j for r in core) for j in range(3)]]], RC)
+V['type_out'] = num(len(core) - sum(r[3] in KINDS and r[5] < 3 for r in core))
 sp = PC.supported.value_counts(); V['sup'] = stack([('Conclusion supported by the paper’s own data', f'{num(len(core))} core papers', [sp.yes, sp.partly, sp.no, len(core) - sp.yes - sp.partly - sp.no])], [('Yes', 'var(--gain)'), ('Partly', 'var(--warn)'), ('No', 'var(--harm)'), ('Does not apply', 'var(--mid)')])
 q = lambda tool, order: [int((PC.q_tool.eq(tool) & PC.q_overall.isin(o)).sum()) for o in order]
 rob = q('RoB2', [['low'], ['some'], ['high']]); assert rob == [0, 44, 73], rob

@@ -15,11 +15,11 @@ More trials, regulator files and unpublished results moved the numbers little.
 
 | Condition | Effect | Trials (people) | A new trial | Without trials at high risk of bias | Best trial out | Certainty |
 |---|---|---|---|---|---|---|
-| Premenstrual dysphoria | 0.88 (0.42 to 1.35) | 10 (924) | −0.37 to 2.14 | 0.74 (−0.02 to 1.50), 5 trials | 0.74 (0.31 to 1.17) | moderate |
+| Premenstrual dysphoria | 0.88 (0.42 to 1.35) | 10 (891) | −0.37 to 2.14 | 0.74 (−0.02 to 1.50), 5 trials | 0.74 (0.31 to 1.17) | moderate |
 | OCD | 0.50 (0.26 to 0.73) | 7 (760) | 0.11 to 0.89 | 0.61 (0.31 to 0.91), 5 trials | 0.42 (0.18 to 0.65) | moderate |
 | Bulimia | 0.36 (0.18 to 0.55) | 7 (964) | 0.17 to 0.55 | 0.40 (0.06 to 0.74)*, 3 trials | 0.33 (0.10 to 0.56) | moderate |
-| Depression, adults | 0.24 (0.15 to 0.33) | 47 (8,616) | −0.13 to 0.62 | ratings not linked to the data set | 0.21 (0.14 to 0.29) | moderate |
-| Depression, young people | 0.20 (0.12 to 0.28) | 14 (2,878) | 0.12 to 0.28 | ratings not linked to the data set |  | moderate |
+| Depression, adults | 0.24 (0.15 to 0.33) | 47 (8,616) | −0.13 to 0.62 | 0.18 (0.09 to 0.26), 32 trials | 0.21 (0.14 to 0.29) | moderate |
+| Depression, young people | 0.20 (0.12 to 0.28) | 14 (2,878) | 0.12 to 0.28 | 0.18 (0.10 to 0.27), 12 trials |  | moderate |
 | Depression over 60 | 0.03 (−0.33 to 0.39) | 5 (1,366) | −0.82 to 0.88 | −0.07 (−0.39 to 0.25)*, 3 trials | −0.06 (−0.52 to 0.40) | low |
 | Dysthymia, minor depression | 0.42 (0.06 to 0.78) | 4 (386) | −0.07 to 0.91 | 0.46 (0.21 to 0.70)*, 3 trials | 0.38 (0.14 to 0.61)* | moderate |
 | Depression in physical illness | 0.42 (0.21 to 0.64) | 15 (935) | −0.18 to 1.03 | 0.54 (0.16 to 0.91), 9 trials | 0.33 (0.17 to 0.49) | moderate |
@@ -37,8 +37,8 @@ More trials, regulator files and unpublished results moved the numbers little.
 | Schizophrenia, negative symptoms (add-on) | 0.42 (−0.42 to 1.25)* | 3 (104) |  | no trial left or no change | 0.05 (−0.41 to 0.51)* | very low |
 | Alcohol, drinking | 0.21 (−0.37 to 0.80) | 5 (275) | −1.14 to 1.56 | 0.33 (−0.33 to 1.00)*, 3 trials | 0.06 (−0.58 to 0.70) | very low |
 | Impulsive aggression | 0.47 (0.08 to 0.85) | 6 (195) | 0.05 to 0.88 | 0.54 (0.00 to 1.08), 1 trial | 0.41 (−0.04 to 0.87) | very low |
-| Fibromyalgia, pain or well-being | 0.59 (0.12 to 1.05)* | 3 (116) |  | 0.90 (0.33 to 1.48), 1 trial | 0.37 (−0.23 to 0.98)* | very low |
-| Premature ejaculation, time | 1.00 (0.00 to 2.00) | 5 (175) | −1.46 to 3.46 | 1.29 (0.40 to 2.18), 4 trials | 0.72 (−0.32 to 1.77) | low |
+| Fibromyalgia, pain or well-being | 0.59 (0.12 to 1.05)* | 3 (96) |  | 0.90 (0.33 to 1.48), 1 trial | 0.37 (−0.23 to 0.98)* | very low |
+| Premature ejaculation, time | 1.00 (0.00 to 2.00) | 5 (139) | −1.46 to 3.46 | 1.29 (0.40 to 2.18), 4 trials | 0.72 (−0.32 to 1.77) | low |
 | Migraine, attacks or pain | 0.47 (−0.07 to 1.01) | 4 (161) | −0.26 to 1.20 | no trial left or no change | 0.40 (0.02 to 0.78)* | very low |
 | Chronic fatigue | −0.04 (−0.30 to 0.22)* | 2 (232) |  | no trial left or no change |  | moderate |
 

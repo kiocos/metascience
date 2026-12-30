@@ -374,12 +374,12 @@ olanzapine,admission to hospital,youth,1,41,35,4,2,9.756,5.714,1.707,0.332,8.77,
 olanzapine,agitation,all,5,782,831,74,68,9.463,8.183,1.22,0.5,2.98,65.316,1.803
 olanzapine,agitation,adults,4,772,821,73,65,9.456,7.917,1.352,0.469,3.897,70.661,2.786
 olanzapine,agitation,youth,1,10,10,1,3,10.0,30.0,0.333,0.041,2.686,,-20.0
-olanzapine,akathisia,all,16,1430,1405,162,96,11.329,6.833,1.558,1.004,2.416,43.437,3.811
-olanzapine,akathisia,adults,13,1381,1362,161,89,11.658,6.535,1.723,1.124,2.642,40.775,4.725
+olanzapine,akathisia,all,15,1307,1281,151,94,11.553,7.338,1.465,0.964,2.225,40.122,3.409
+olanzapine,akathisia,adults,12,1258,1238,150,87,11.924,7.027,1.6,1.06,2.415,36.643,4.218
 olanzapine,akathisia,youth,2,32,28,1,5,3.125,17.857,0.252,0.045,1.415,0.0,-13.363
 olanzapine,akathisia,elderly,1,17,15,0,2,0.0,13.333,0.178,0.009,3.433,,-10.963
-olanzapine,antiparkinson medicine used,all,21,1632,1672,603,330,36.949,19.737,2.014,1.53,2.652,63.292,20.019
-olanzapine,antiparkinson medicine used,adults,18,1559,1609,575,314,36.883,19.515,2.121,1.564,2.875,66.138,21.87
+olanzapine,antiparkinson medicine used,all,20,1517,1552,556,299,36.651,19.265,2.085,1.546,2.81,65.042,20.895
+olanzapine,antiparkinson medicine used,adults,17,1444,1489,528,283,36.565,19.006,2.22,1.59,3.1,67.998,23.191
 olanzapine,antiparkinson medicine used,youth,3,73,63,28,16,38.356,25.397,1.435,0.718,2.866,34.06,11.04
 olanzapine,anxiety,all,6,830,883,89,99,10.723,11.212,0.976,0.684,1.393,0.0,-0.268
 olanzapine,anxiety,adults,6,830,883,89,99,10.723,11.212,0.976,0.684,1.393,0.0,-0.268
@@ -434,12 +434,12 @@ olanzapine,left because of no effect,all,26,1385,1414,156,161,11.264,11.386,1.0,
 olanzapine,left because of no effect,adults,21,1270,1307,145,152,11.417,11.63,1.0,0.795,1.257,0.0,0.001
 olanzapine,left because of no effect,youth,4,83,73,9,6,10.843,8.219,1.132,0.225,5.691,0.0,1.089
 olanzapine,left because of no effect,elderly,1,32,34,2,3,6.25,8.824,0.708,0.126,3.967,,-2.574
-olanzapine,left because of side effects,all,29,2383,2428,205,207,8.603,8.526,1.031,0.799,1.331,11.624,0.267
-olanzapine,left because of side effects,adults,24,2268,2321,191,200,8.422,8.617,1.017,0.778,1.329,11.791,0.145
+olanzapine,left because of side effects,all,28,2268,2308,201,201,8.862,8.709,1.048,0.805,1.363,14.12,0.415
+olanzapine,left because of side effects,adults,23,2153,2201,187,194,8.686,8.814,1.033,0.784,1.362,14.886,0.292
 olanzapine,left because of side effects,youth,4,83,73,11,7,13.253,9.589,1.145,0.164,7.978,18.528,1.386
 olanzapine,left because of side effects,elderly,1,32,34,3,0,9.375,0.0,7.424,0.398,138.321,,0.0
-olanzapine,left for any reason,all,41,3021,3076,1223,1124,40.483,36.541,1.116,1.055,1.18,0.0,4.241
-olanzapine,left for any reason,adults,34,2840,2908,1178,1082,41.479,37.208,1.122,1.06,1.188,0.0,4.542
+olanzapine,left for any reason,all,40,2906,2956,1184,1091,40.743,36.908,1.114,1.052,1.179,0.0,4.2
+olanzapine,left for any reason,adults,33,2725,2788,1139,1049,41.798,37.626,1.12,1.057,1.186,0.0,4.511
 olanzapine,left for any reason,youth,5,132,119,30,31,22.727,26.05,0.946,0.229,3.918,58.899,-1.394
 olanzapine,left for any reason,elderly,2,49,49,15,11,30.612,22.449,1.262,0.308,5.163,75.515,5.88
 olanzapine,liver injury,all,1,31,31,6,4,19.355,12.903,1.5,0.469,4.8,,6.452
@@ -491,8 +491,8 @@ olanzapine,seizure,all,1,26,18,1,0,3.846,0.0,2.111,0.091,49.088,,0.0
 olanzapine,seizure,adults,1,26,18,1,0,3.846,0.0,2.111,0.091,49.088,,0.0
 olanzapine,serious side effect,all,8,992,1052,107,104,10.786,9.886,1.224,0.749,2.002,20.507,2.216
 olanzapine,serious side effect,adults,8,992,1052,107,104,10.786,9.886,1.224,0.749,2.002,20.507,2.216
-olanzapine,sexual dysfunction,all,13,1047,1102,156,118,14.9,10.708,1.474,0.96,2.264,40.434,5.078
-olanzapine,sexual dysfunction,adults,13,1047,1102,156,118,14.9,10.708,1.474,0.96,2.264,40.434,5.078
+olanzapine,sexual dysfunction,all,12,924,978,149,117,16.126,11.963,1.382,0.918,2.08,36.958,4.567
+olanzapine,sexual dysfunction,adults,12,924,978,149,117,16.126,11.963,1.382,0.918,2.08,36.958,4.567
 olanzapine,somnolence,all,25,2056,2093,458,482,22.276,23.029,0.95,0.857,1.052,12.883,-1.161
 olanzapine,somnolence,adults,21,1994,2036,421,446,21.113,21.906,0.945,0.826,1.082,26.552,-1.197
 olanzapine,somnolence,youth,2,29,26,19,18,65.517,69.231,0.949,0.779,1.157,0.0,-3.538
@@ -507,16 +507,16 @@ olanzapine,tardive dyskinesia,all,4,362,402,9,9,2.486,2.239,0.921,0.22,3.857,0.0
 olanzapine,tardive dyskinesia,adults,2,302,352,5,5,1.656,1.42,1.042,0.309,3.516,0.0,0.06
 olanzapine,tardive dyskinesia,youth,1,41,35,1,1,2.439,2.857,0.854,0.055,13.153,,-0.418
 olanzapine,tardive dyskinesia,elderly,1,19,15,3,3,15.789,20.0,0.789,0.185,3.366,,-4.211
-olanzapine,tremor,all,6,684,742,73,44,10.673,5.93,1.666,1.006,2.76,10.262,3.948
-olanzapine,tremor,adults,5,671,730,64,38,9.538,5.205,1.766,0.882,3.536,23.123,3.988
+olanzapine,tremor,all,5,561,618,56,37,9.982,5.987,1.541,0.836,2.844,12.82,3.242
+olanzapine,tremor,adults,4,548,606,47,31,8.577,5.116,1.607,0.604,4.275,32.701,3.104
 olanzapine,tremor,youth,1,13,12,9,6,69.231,50.0,1.385,0.707,2.711,,19.231
 olanzapine,vomiting,all,2,93,97,12,10,12.903,10.309,1.229,0.244,6.195,72.216,2.364
 olanzapine,vomiting,adults,2,93,97,12,10,12.903,10.309,1.229,0.244,6.195,72.216,2.364
 olanzapine,weight gain,all,9,801,855,85,135,10.612,15.789,0.702,0.52,0.947,3.661,-4.709
 olanzapine,weight gain,adults,8,774,822,70,116,9.044,14.112,0.642,0.461,0.894,0.0,-5.047
 olanzapine,weight gain,elderly,1,27,33,15,19,55.556,57.576,0.965,0.617,1.508,,-2.02
-olanzapine,weight gain of 7% or more,all,19,1658,1759,321,603,19.361,34.281,0.605,0.508,0.721,39.824,-13.525
-olanzapine,weight gain of 7% or more,adults,18,1648,1749,313,597,18.993,34.134,0.583,0.494,0.689,26.694,-14.225
+olanzapine,weight gain of 7% or more,all,18,1583,1673,308,568,19.457,33.951,0.618,0.516,0.74,39.597,-12.973
+olanzapine,weight gain of 7% or more,adults,17,1573,1663,300,562,19.072,33.794,0.594,0.501,0.705,26.176,-13.718
 olanzapine,weight gain of 7% or more,youth,1,10,10,8,6,80.0,60.0,1.333,0.737,2.414,,20.0
 olanzapine,worse psychosis or relapse,all,3,445,497,79,79,17.753,15.895,1.207,0.826,1.763,28.214,3.283
 olanzapine,worse psychosis or relapse,adults,3,445,497,79,79,17.753,15.895,1.207,0.826,1.763,28.214,3.283

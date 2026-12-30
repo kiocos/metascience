@@ -265,8 +265,8 @@ olanzapine,"waist, cm",all,2,349,-1.494,-3.12,0.132,0.0,units,2.754,4.211
 olanzapine,"waist, cm",adults,2,349,-1.494,-3.12,0.132,0.0,units,2.754,4.211
 olanzapine,"weight, %",all,1,112,-6.0,-10.317,-1.683,,units,11.3,17.3
 olanzapine,"weight, %",adults,1,112,-6.0,-10.317,-1.683,,units,11.3,17.3
-olanzapine,"weight, kg",all,23,3182,-1.849,-2.334,-1.364,36.601,units,1.999,4.128
-olanzapine,"weight, kg",adults,19,3019,-1.879,-2.448,-1.309,44.191,units,1.913,4.06
+olanzapine,"weight, kg",all,22,3021,-1.856,-2.361,-1.351,39.457,units,1.994,4.147
+olanzapine,"weight, kg",adults,18,2858,-1.888,-2.488,-1.287,47.24,units,1.903,4.075
 olanzapine,"weight, kg",youth,3,131,-2.163,-3.415,-0.911,0.0,units,4.069,6.301
 olanzapine added to risperidone,"glucose, mg/dL",all,1,26,-9.8,-20.399,0.799,,units,-2.0,7.8
 olanzapine added to risperidone,"glucose, mg/dL",adults,1,26,-9.8,-20.399,0.799,,units,-2.0,7.8

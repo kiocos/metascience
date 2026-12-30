@@ -8,7 +8,7 @@ Overview: https://metascienceobservatory.org/forensic-metascience-ai-toolkit
 What 2,352 papers on fluoxetine show, and how far to believe them. Another 1,067 (abstract only, or fluoxetine in passing) serve as support.
 
 - **Website:** https://metascience.vercel.app/prozac/. Nine main pages, a page for each of 30 conditions and uses, and a searchable list of all the papers.
-  See [Website](#website) (after changing ratings, first run `core.py` and `funding.py` in `results/round2`).
+  See [Website](#website) (after changing ratings, first run `pools/pool2.py`, `core.py` and `funding.py` in `results/round2`).
 - **Full report:** [REPORT.md](themes/fluoxetine/REPORT.md). Placebo trials in detail: [EFFICACY.md](themes/fluoxetine/EFFICACY.md).
 - **Data and code:** [results/round2](themes/fluoxetine/results/round2), with the reading rules in
   [PROTOCOL.md](themes/fluoxetine/results/round2/PROTOCOL.md). First round: `results/all_papers/` and `results/efficacy/`.

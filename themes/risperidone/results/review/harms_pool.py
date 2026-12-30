@@ -7,9 +7,10 @@ rd = lambda f: pd.read_csv(eff.H/f, dtype=str, keep_default_na=False)
 I = rd('papers.csv').set_index('paper'); H = rd('harms.csv'); M = rd('measures.csv')
 OKSEC = {'10.1016--j.clineuro.2005.03.013': 'Katz, De Deyn, Brodaty pooled'}   # De Deyn 2005: pooled report used in place of its trials when it gives the term
 cross = {p for p in I.index if re.search('yes|cross', I.t_crossover[p].lower()) and not re.match(r'\s*no', I.t_crossover[p].lower())}
+SAME = {'10.1016--j.pnpbp.2006.05.010': 'Alvarez 2006'}   # Ciudad 2006 and Alvarez 2006 are two reports of one Spanish trial (21 centres, 250 randomised); the numbers of Alvarez are kept
 def key(t): return re.sub(r'\s*\(.*', '', t).strip().lower()[:28]
 def clean(D):
-    D = D[D.design.isin(['rct placebo', 'rct active', 'rct add-on', 'rct other']) & ~D.paper.isin(cross)].copy(); D['tk'] = D.trial.map(key); D['fund'] = D.paper.map(I.funding); return D
+    D = D[D.design.isin(['rct placebo', 'rct active', 'rct add-on', 'rct other']) & ~D.paper.isin(cross) & ~D.paper.isin(SAME)].copy(); D['tk'] = D.trial.map(key); D['fund'] = D.paper.map(I.funding); return D
 H = clean(H); M = clean(M)
 for c in ['n_ris', 'n_cmp', 'events_ris', 'events_cmp']: H[c] = pd.to_numeric(H[c], errors='coerce')
 for c in ['mean_ris', 'sd_ris', 'n_ris', 'mean_cmp', 'sd_cmp', 'n_cmp']: M[c] = pd.to_numeric(M[c], errors='coerce')

@@ -25,7 +25,7 @@ Gaps are fluoxetine minus placebo, measured on the scale named. **(c)** means co
 | Depression after 60 | As adults | As adults | Not pooled: 1.7 better in one trial, 1.5 worse in the other; responders 37 v 27 and 38 v 42 | Responders: just, in one trial of two |
 | Staying well after depression | 10 fewer relapses per 100 | Borrowed from response; no bar for relapse found | 18 fewer (9-28) | Yes on average, though stopping suddenly may inflate it |
 | Dysthymia, minor depression | 3 HAM-D points | As adults. A review of minor depression used the same 3 and called it "rather arbitrary" | 3.4 (1.6-5.2)* (c), SD 7.4; the larger trial on the Hamilton scale 2.5 (-0.4 to 5.4) | Borderline |
-| Depression with physical illness | 3 HAM-D points | As adults | 1.9 (0.3-3.4) (c), SD 7.2 | On average no |
+| Depression with physical illness | 3 HAM-D points | As adults | 3.0 (1.5-4.6) (c), SD 7.2 | Just on the bar |
 | Depression with addiction | 3 HAM-D points | As adults | 0.8 (-2.3 to 3.8) (c), SD 8.4 | Not shown |
 | Bipolar depression | 3 MADRS points | 2 is industry's figure, 3-6 a review's | 3.5 (0.6-6.4), SD 12.9, in the one trial on the MADRS, with olanzapine in both groups; a small, weak trial found 10 HAM-D points | Just, in one trial |
 | OCD | 5 Y-BOCS points | Set with a patient panel, for talking therapy. One person needs 4.9-6 (W); the authors of 4.9 say a smaller gap between groups can still mean that patients gain enough | Adults 3.1 (1.0-5.3)*, SD 6.7; children 4.4 (1.6-7.1)*, SD 9.0; all six trials 3.5 (1.4-5.5), or 2.6 (0.4-4.9) without Tollefson 1994 | Points: on average no. Responders: yes, 29 v 8 (Tollefson), 49 v 25 (children) |

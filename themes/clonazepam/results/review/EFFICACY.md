@@ -10,17 +10,17 @@ From `pools.py` (random effects, REML; plain 95% interval for 2 or 3 trials). Po
 
 | Outcome | Test | k | People | Estimate (95% CI) | I2 | Certainty (any / matters) | Verdict |
 |---|---|---|---|---|---|---|---|
-| Panic disorder | placebo | 7 | 1022 | g 0.77 (0.18 to 1.36) | 57 | low / low | may work |
-| Panic disorder, symptoms | placebo | 4 | 140 | g 0.90 (-1.62 to 3.42) | 93 | very low / very low | unclear |
-| Social anxiety | placebo | 3 | 247 | g 0.66 (0.32 to 1.01) | 37 | low / very low | may work |
-| Social anxiety, response | placebo | 3 | 250 | g 0.85 (0.30 to 1.39) | 68 | low / very low | may work |
-| Burning mouth | placebo | 3 | 134 | g 0.63 (0.18 to 1.08) | 39 | low / low | may work |
-| Burning mouth, response | placebo | 2 | 114 | g 1.30 (0.74 to 1.85) | 9 | low / low | may work |
-| Depression, added to fluoxetine | placebo | 2 | 130 | g 0.54 (0.19 to 0.89) | 0 | very low / very low | may work |
-| Restless legs, symptoms | placebo | 3 | 53 | g 0.81 (0.24 to 1.38) | 0 | very low / very low | unclear |
-| Panic disorder | responders | 7 | 1022 | RR 1.69 (1.33 to 2.16) | 40 | low / low | may work |
-| Social anxiety, response | responders | 3 | 250 | RR 2.23 (1.33 to 3.73) | 59 | low / very low | may work |
-| Burning mouth, response | responders | 2 | 114 | RR 4.79 (2.31 to 9.93) | 0 | low / low | may work |
+| Panic disorder | placebo | 7 | 1022 | g 0.77 (0.18 to 1.36) | 57 | low / low | may help |
+| Panic disorder, symptoms | placebo | 4 | 140 | g 1.31 (-0.44 to 3.05) | 86 | very low / very low | unclear |
+| Social anxiety | placebo | 3 | 247 | g 0.66 (0.32 to 1.01) | 37 | low / very low | may help |
+| Social anxiety, response | placebo | 3 | 250 | g 0.85 (0.30 to 1.39) | 68 | low / very low | may help |
+| Burning mouth | placebo | 3 | 134 | g 0.63 (0.18 to 1.08) | 39 | very low / very low | may help |
+| Burning mouth, response | placebo | 2 | 114 | g 1.30 (0.74 to 1.85) | 9 | very low / very low | may help |
+| Depression, added to fluoxetine | placebo | 2 | 130 | g 0.54 (0.19 to 0.89) | 0 | very low / very low | may help |
+| Restless legs, symptoms | placebo | 3 | 41 | g 0.81 (0.24 to 1.38) | 0 | very low / very low | unclear |
+| Panic disorder | responders | 7 | 1022 | RR 1.69 (1.33 to 2.16) | 40 | low / low | may help |
+| Social anxiety, response | responders | 3 | 250 | RR 2.23 (1.33 to 3.73) | 59 | low / very low | may help |
+| Burning mouth, response | responders | 2 | 114 | RR 4.79 (2.31 to 9.93) | 0 | very low / very low | may help |
 
 ## Placebo-controlled or placebo-augmentation rows
 

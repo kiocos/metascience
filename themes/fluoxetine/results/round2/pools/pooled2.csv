@@ -31,12 +31,12 @@ Binge eating disorder,main,3,284,0.2313,-0.2753,0.738,-0.9221,1.3847,69.6185,-5.
 Binge eating disorder,without high risk from missing data,1,108,-0.1797,-0.6065,0.247,-0.6065,0.247,,,,0.4091,g
 Binge eating disorder,without high overall risk of bias,1,108,-0.1797,-0.6065,0.247,-0.6065,0.247,,,,0.4091,g
 Binge eating disorder,without the most favourable trial (Arnold 2002),2,224,0.0277,-0.3448,0.4003,-2.3875,2.443,43.6221,,,0.9078,g
-Premenstrual dysphoria,main,10,924,0.8842,0.4166,1.3519,0.4166,1.3519,76.9736,-0.368,2.1364,0.0021,g
-Premenstrual dysphoria,with doubtful trials,12,1184,0.82,0.4594,1.1806,0.4594,1.1806,73.073,-0.1598,1.7998,0.0004,g
-Premenstrual dysphoria,missing trials entered as no effect,11,964,0.8045,0.3474,1.2615,0.3474,1.2615,76.4965,-0.4608,2.0697,0.0029,g
-Premenstrual dysphoria,without high risk from missing data,8,880,0.832,0.32,1.3441,0.32,1.3441,79.4207,-0.4738,2.1379,0.0064,g
-Premenstrual dysphoria,without high overall risk of bias,5,747,0.7413,-0.0174,1.5,-0.0174,1.5,83.4572,-0.9986,2.4812,0.0534,g
-Premenstrual dysphoria,without the most favourable trial (Ozeren 1997),9,894,0.7402,0.3113,1.169,0.3113,1.169,73.3602,-0.2526,1.7329,0.0041,g
+Premenstrual dysphoria,main,10,891,0.8842,0.4166,1.3519,0.4166,1.3519,76.9736,-0.368,2.1364,0.0021,g
+Premenstrual dysphoria,with doubtful trials,12,1121,0.82,0.4594,1.1806,0.4594,1.1806,73.073,-0.1598,1.7998,0.0004,g
+Premenstrual dysphoria,missing trials entered as no effect,11,931,0.8045,0.3474,1.2615,0.3474,1.2615,76.4965,-0.4608,2.0697,0.0029,g
+Premenstrual dysphoria,without high risk from missing data,8,847,0.832,0.32,1.3441,0.32,1.3441,79.4207,-0.4738,2.1379,0.0064,g
+Premenstrual dysphoria,without high overall risk of bias,5,730,0.7413,-0.0174,1.5,-0.0174,1.5,83.4572,-0.9986,2.4812,0.0534,g
+Premenstrual dysphoria,without the most favourable trial (Ozeren 1997),9,861,0.7402,0.3113,1.169,0.3113,1.169,73.3602,-0.2526,1.7329,0.0041,g
 Depression in physical illness,main,15,935,0.4231,0.2092,0.637,0.2092,0.637,46.7526,-0.179,1.0252,0.0008,g
 Depression in physical illness,with doubtful trials,17,1142,0.4242,0.1511,0.6973,0.1511,0.6973,72.5004,-0.5414,1.3898,0.0046,g
 Depression in physical illness,missing trials entered as no effect,16,1016,0.3903,0.1831,0.5975,0.1831,0.5975,48.9662,-0.2218,1.0023,0.0011,g
@@ -76,25 +76,27 @@ Impulsive aggression,without the most favourable trial (Coccaro 1997),5,155,0.41
 Hypochondriasis,main,2,134,0.4598,0.067,0.8525,-2.0862,3.0057,0.0,,,0.2616,g
 Hypochondriasis,without high risk from missing data,1,45,0.6638,-0.0128,1.3404,-0.0128,1.3404,,,,0.0545,g
 Hypochondriasis,without high overall risk of bias,1,45,0.6638,-0.0128,1.3404,-0.0128,1.3404,,,,0.0545,g
-"Fibromyalgia, pain or well-being",main,3,116,0.586,0.1238,1.0482,-0.484,1.656,35.1819,-3.5909,4.7629,0.1426,g
+"Fibromyalgia, pain or well-being",main,3,96,0.586,0.1238,1.0482,-0.484,1.656,35.1819,-3.5909,4.7629,0.1426,g
 "Fibromyalgia, pain or well-being",without high risk from missing data,1,51,0.9026,0.3263,1.4788,0.3263,1.4788,,,,0.0021,g
 "Fibromyalgia, pain or well-being",without high overall risk of bias,1,51,0.9026,0.3263,1.4788,0.3263,1.4788,,,,0.0021,g
-"Fibromyalgia, pain or well-being",without the most favourable trial (Arnold 2002 (fibromyalgia)),2,65,0.3734,-0.2302,0.9769,-3.5395,4.2862,28.6889,,,0.4391,g
-"Premature ejaculation, time",main,5,175,0.9992,0.0007,1.9976,0.0007,1.9976,79.3686,-1.4643,3.4627,0.0499,g
+"Fibromyalgia, pain or well-being",without the most favourable trial (Arnold 2002 (fibromyalgia)),2,45,0.3734,-0.2302,0.9769,-3.5395,4.2862,28.6889,,,0.4391,g
+"Premature ejaculation, time",main,5,139,0.9992,0.0007,1.9976,0.0007,1.9976,79.3686,-1.4643,3.4627,0.0499,g
 "Premature ejaculation, time",without high risk from missing data,4,103,1.2929,0.4028,2.183,0.4028,2.183,31.3229,-0.5713,3.157,0.0191,g
 "Premature ejaculation, time",without high overall risk of bias,4,103,1.2929,0.4028,2.183,0.4028,2.183,31.3229,-0.5713,3.157,0.0191,g
-"Premature ejaculation, time",without the most favourable trial (Mattos 2008),4,145,0.7243,-0.3243,1.7729,-0.3243,1.7729,68.5646,-1.9286,3.3773,0.1154,g
+"Premature ejaculation, time",without the most favourable trial (Mattos 2008),4,109,0.7243,-0.3243,1.7729,-0.3243,1.7729,68.5646,-1.9286,3.3773,0.1154,g
 "Migraine, attacks or pain",main,4,161,0.4733,-0.0658,1.0124,-0.0658,1.0124,0.0,-0.2555,1.2021,0.0682,g
 "Migraine, attacks or pain",without high risk from missing data,2,110,0.3416,-0.068,0.7513,-2.3139,2.9972,0.0,,,0.3495,g
 "Migraine, attacks or pain",without the most favourable trial (Steiner 1998),3,128,0.4011,0.0247,0.7775,-0.4251,1.2273,0.0,-2.0389,2.8411,0.172,g
 Chronic fatigue,main,2,232,-0.0413,-0.299,0.2164,-1.7119,1.6293,0.0,,,0.8063,g
 "Depression, adults",main,47,8616,0.2408,0.1546,0.3271,0.1546,0.3271,60.3043,-0.1335,0.6152,0.0,g
+"Depression, adults",without high overall risk of bias,32,6350,0.1758,0.0912,0.2604,0.0912,0.2604,50.8362,-0.0752,0.4268,0.0002,g
 "Depression, adults",Cipriani data only (round 1),35,7019,0.2248,0.1367,0.3128,0.1367,0.3128,56.8435,-0.1335,0.583,0.0,g
 "Depression, adults",Cipriani data and NCT01808612,36,7532,0.2129,0.1245,0.3012,0.1245,0.3012,61.179,-0.1669,0.5927,0.0,g
 "Depression, adults",without Cohn 1985,46,8505,0.2139,0.1417,0.2861,0.1417,0.2861,49.9176,-0.061,0.4887,0.0,g
 "Depression, adults",trials with 100 or more people,31,7844,0.2198,0.1304,0.3091,0.1304,0.3091,64.4326,-0.1609,0.6004,0.0,g
 "Depression, adults",with special groups,50,8838,0.246,0.1639,0.3281,0.1639,0.3281,58.583,-0.1195,0.6115,0.0,g
 "Depression, young people",main,14,2878,0.1997,0.1182,0.2813,0.1182,0.2813,0.0,0.1175,0.282,0.0001,g
+"Depression, young people",without high overall risk of bias,12,2619,0.1846,0.0975,0.2718,0.0975,0.2718,0.0,0.0964,0.2729,0.0007,g
 "Depression, young people",with doubtful trials,15,2918,0.2161,0.1021,0.3301,0.1021,0.3301,48.8302,0.1119,0.3203,0.0012,g
 "Depression, young people",trials built to test fluoxetine,5,700,0.3241,0.1129,0.5353,0.1129,0.5353,0.0,0.082,0.5662,0.0131,g
 "Depression, young people",trials where fluoxetine was the comparator,9,2178,0.1591,0.0588,0.2593,0.0588,0.2593,0.0,0.0563,0.2619,0.0064,g

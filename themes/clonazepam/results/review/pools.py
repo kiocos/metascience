@@ -45,7 +45,7 @@ tes = x('Tesar 1991', null(26, 22), 48, 'outside/trials.json', 'no numbers in an
 PBO = {
  'Panic disorder': [ros, mor, t('10.1097--00004714-199404000-00005#1', 'r', note='primary response; 1/16 placebo v 1/10 in the Discussion text'), t('10.1590--s1516-31802003000200009#0', 'r', note='free of panic attacks at 6 weeks; same 34 patients as Valenca 2002'),
               t('10.1007--bf01182877#0', 'r', note='outcome undefined; random allocation not stated; table prints placebo n=16 though 6+11=17'), t('10.2190--x6n2-8hyg-7llj-x6u2#0', 'r', note='panic attacks halved or none; completers only'), t('10.1177--070674370304800604#0', 'r', note='HAM-A halved; no difference in printed test'), tes],
- 'Panic disorder, symptoms': [t('10.1097--00004714-199404000-00005#0', note='CGI severity, adjusted endpoint means'), x('Goddard 2001', smd(8.54, 4.46, 22, 12.48, 4.70, 25), 47, '10.1001--archpsyc.58.7.681', 'PDSS sum at week 1, added to sertraline; means and SE read from the figure in the blind second read; SD from SE', outcome='PDSS sum score at week 1', rob='high', funding='maker', weeks=1),
+ 'Panic disorder, symptoms': [t('10.1097--00004714-199404000-00005#0', note='CGI severity, adjusted endpoint means'), x('Goddard 2001', smd(12.48, 4.70, 25, 8.54, 4.46, 22), 47, '10.1001--archpsyc.58.7.681', 'PDSS sum at week 1, added to sertraline; means and SE read from the figure in the blind second read; SD from SE', outcome='PDSS sum score at week 1', rob='high', funding='maker', weeks=1),
               t('10.1177--02698811030173009#0', note='PDSS mean item at week 12, added to paroxetine'), t('10.1590--s0004-282x2000000600008#0', note='CGI severity from a secondary report of Valenca 2003; not pooled with the main report row')],
  'Social anxiety': [t('10.1097--00004714-199312000-00008#0', note='LSAS endpoint, baseline-adjusted means'), t('title-estudiocontroladodobleciegoconclonazepamyplaceboen#0', note='CGI severity improvement; full report of the Ontiveros 1994 abstract'),
               t('10.1176--appi.ajp.2013.12101353#0', note='LSAS change; added to sertraline in both arms')],
@@ -69,7 +69,7 @@ def add(kind, pool, test, q, scale='g', c=('g', 'v')):
     m = meta(q[c[0]], q[c[1]]); few = m['k'] <= 3; f = np.exp if scale == 'RR' else (lambda z: z)
     rows.append(dict(kind=kind, pool=pool, test=test, k=m['k'], n=int(q.n.sum()), est=f(m['est']), lo=f(m['plo'] if few else m['lo']), hi=f(m['phi'] if few else m['hi']), i2=m['i2'], pred_lo=f(m['pl']) if m['pl']==m['pl'] else np.nan, pred_hi=f(m['ph']) if m['ph']==m['ph'] else np.nan, p=m['p'], scale=scale))
 for k, L in PBO.items():
-    q = pd.DataFrame(L); q.insert(0, 'pool', k); q.insert(0, 'kind', 'placebo'); D.append(q); m = q[q.status.eq('main')]; add('placebo', k, 'main', m, 'g')
+    q = pd.DataFrame(L); q.insert(0, 'pool', k); q.insert(0, 'kind', 'placebo'); q['n'] = q.n.where(~q.note.str.startswith('paired crossover'), q.n/2); D.append(q); m = q[q.status.eq('main')]; add('placebo', k, 'main', m, 'g')
     if q.status.eq('extra').any(): add('placebo', k, 'with doubtful trials', q[q.status.ne('silent')], 'g')
     if q.status.eq('silent').any(): add('placebo', k, 'trials without numbers entered as no effect', q[q.status.ne('extra')], 'g')
     for lab, f in (('without high risk of bias', ~m.rob.isin(['high', 'not rated'])), ('without the most doubtful trial validity', m.validity.eq('usable with limits')),):

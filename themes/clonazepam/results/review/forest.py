@@ -20,7 +20,7 @@ D = [
 ('panic-disorder', 'Baker 2003', 'placebo', 'HAM-A', 'people', 'anxiety halved after 4 weeks', ''),
 ('panic-disorder', 'Goddard 2001', 'placebo', 'end of week 1', 'people', 'score halved after 1 week, added to sertraline', 'no clear difference at weeks 4 and 12'),
 ('panic-disorder', 'Pollack 2003', 'placebo', 'Panic Disorder Severity', 'score', 'panic score after 12 weeks, added to paroxetine', ''),
-('panic-disorder', 'Simon 2009', 'cognitive', 'Panic Disorder', 'people', 'free of the disorder after 12 weeks', ''),
+('panic-disorder', 'Simon 2009', 'cognitive', 'Panic Disorder', 'people', 'in remission after 12 weeks', ''),
 ('epilepsy', 'Bensch 1977', 'placebo', 'seizure frequency', 'votes', 'fewer seizures, 2 months on each', BOTH, 14, 4),
 ('epilepsy', 'Dahlin 2000', 'placebo', 'epileptiform', 'paired', 'epileptic discharges after one injection', BOTH, stats.t.isf(.0015/2, 9)),
 ('epilepsy', 'Yamatogi 1997', 'clobazam', 'at least 50%', 'people', 'seizures halved after 12 weeks', ''),
@@ -36,7 +36,7 @@ D = [
 ('social-anxiety', 'Davidson 1993', 'placebo', 'response (CGI-I)', 'people', 'clearly improved after 10 weeks', ''),
 ('social-anxiety', 'Pollack 2014', 'placebo', 'Liebowitz', 'change', 'anxiety score after 12 weeks, added to sertraline', '', *smd(26.5, 24.4, 63, 16.5, 23.0, 59)),
 ('social-anxiety', 'Ontiveros 2008', 'placebo', 'CGI severity', 'people', 'much improved after 16 weeks', ''),
-('social-anxiety', 'Otto 2000', 'cognitive', 'CGI', 'people', 'free of the disorder after 12 weeks', ''),
+('social-anxiety', 'Otto 2000', 'cognitive', 'CGI', 'people', 'in remission after 12 weeks', ''),
 # Papakostas 2010 (10.1097/YIC.0b013e32833205a4), same 80 people: fall in score 10.5 (SD 5.33) v 7.0 (SD 5.44); Smith 1998 prints no SDs
 ('depression', 'Smith 1998', 'placebo', 'day 21', 'given', 'depression score after 3 weeks, added to fluoxetine', 'spread of the scores taken from a second report on the same people', *smd(10.5, 5.33, 40, 7.0, 5.44, 40)),
 ('depression', 'Smith 1998', 'placebo', 'day 56', 'people', 'the same 80 people after 8 weeks, clonazepam already stopped', 'also'),
@@ -44,7 +44,7 @@ D = [
 # Boghen: t from the six pairs of scores in Table 1. Montagna: t as printed
 ('restless-legs', 'Montagna 1984', 'placebo', 'dysaesthesia', 'paired', 'leg discomfort, a week on each', BOTH + '; the chart uses the daily scores, not the counts in the table', 2.91),
 ('restless-legs', 'Boghen 1986', 'placebo', 'discomfort', 'paired', 'leg discomfort, 4 weeks on each', BOTH + '; the chart uses the daily scores, not the counts in the table', stats.ttest_rel([.73, 1.82, .04, 3.77, 1.24, 3.71], [.55, 2.11, .23, 3.42, 1.57, .86]).statistic),
-('restless-legs', 'Peled 1987', 'placebo', 'movement index', 'people', 'marked improvement after 4 weeks', ''),
+('restless-legs', 'Peled 1987', 'placebo', 'movement index', 'people', 'marked improvement after 4 weeks', 'the people had leg movements in sleep, and only 3 of the 20 also had restless legs'),
 ('restless-legs', 'Manconi 2012', 'placebo', 'visual analogue', 'score', 'symptoms after one dose', 'the clonazepam group started out better'),
 ('restless-legs', 'Roshi 2019', 'nortriptyline', 'IRLSS', 'score', 'restless legs score after 8 weeks', ''),
 # Thaker prints means only for two kinds of patients (Table 2), not for all 19
@@ -67,11 +67,11 @@ D = [
 ('facial-spasm', 'Baek 2022', 'placebo', 'CGI', 'people', 'improved after 4 weeks', ''),
 ('akathisia', 'Pujalte 1994', 'placebo', 'Barnes', 'score', 'akathisia change after 2 weeks', ''),
 ('akathisia', 'Horiguchi 1992', 'antiparkinsonian', 'akathisia', 'people', 'restlessness halved within 2 weeks', ''),
-('tremor', 'Thompson 1984', 'placebo', 'Physician tremor', 'score', 'tremor after 1 week, all took both', BOTH),
+('tremor', 'Thompson 1984', 'placebo', 'Physician tremor', 'score', 'essential tremor after 1 week', BOTH + '; 9 of 15 people had left before this test, and tremor on placebo was worse than before the trial', 6),
 ]
 # trials that cannot be drawn, or should not be
 OUT = [('panic-disorder', 'Nardi 2000', 'It tested attacks provoked in a laboratory after one dose, not treatment'), ('burning-mouth', 'Castillo-Felipe 2022', 'Its printed numbers contradict each other'),
- ('mania', 'Edwards 1991', 'It prints only middle values. Two later reviews estimated the gain at 0.64 and 1.23, which is too far apart to draw'), ('mania', 'Chouinard 1983', 'It does not print how much the scores varied'),
+ ('ocd', 'Hewlett 1992', 'Everyone took several drugs in turn, and the paper does not print how much the scores differed between people'), ('mania', 'Edwards 1991', 'It prints only middle values. Two later reviews estimated the gain at 0.64 and 1.23, which is too far apart to draw'), ('mania', 'Chouinard 1983', 'It does not print how much the scores varied'),
  ('restless-legs', 'Saletu 2001', 'Everyone had the placebo night first, so the order could explain the result'), ('teeth-grinding', 'Saletu A 2010', 'Everyone had the placebo night first, so the order could explain the result'),
  ('tardive-dyskinesia', 'Bobruff 1981', 'It does not print how much the scores varied'), ('tremor', 'Koller 1987', 'It shows its results only as a drawing'), ('tremor', 'Loeb 1977', 'It prints only how many people did better, not by how much'),
  ('startle-disease', 'Tijssen 1997', 'It prints a percentage fall in four people, without how much they varied'), ('akathisia', 'Kutcher 1989', 'It does not print means or SDs'), ('psychosis', 'Altamura 1987', 'It shows its scores only as a drawing'), ('chronic-pain', 'Stensrud 1979', 'It shows its averages only as a drawing')]

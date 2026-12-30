@@ -28,7 +28,7 @@ if($('#rows')){
 const own=$('#rows').dataset,DRUG=own.drug||'Fluoxetine',G=own.groups?JSON.parse(own.groups):[['Probably helps','moderate certainty'],['May help','low certainty'],['Not shown to help','low or very low certainty']];
 const C=JSON.parse($('#cdata').textContent);
 const LO=-.6,HI=+(own.hi||1.4),X=v=>(v-LO)/(HI-LO)*100;
-[[0,'no gain'],[.2,'small'],[.5,'medium'],[.8,'large']].forEach(([v,t])=>{const s=h('span','',v.toFixed(1).replace('0.0','0'));s.style.left=X(v)+'%';if(!v){s.style.transform='translateX(calc(-100% + 4px))';s.style.textAlign='right'}s.prepend(document.createTextNode(t),document.createElement('br'));$('#axis').append(s)});
+[[0,'no gain'],[.2,'small'],[.5,''],[.8,'large']].forEach(([v,t])=>{const s=h('span','',v.toFixed(1).replace('0.0','0'));s.style.left=X(v)+'%';if(!v){s.style.transform='translateX(calc(-100% + 4px))';s.style.textAlign='right'}s.prepend(document.createTextNode(t),document.createElement('br'));$('#axis').append(s)});
 const phi=x=>Math.exp(-x*x/2), cdf=z=>{const t=1/(1+.2316419*Math.abs(z)),q=.39894228*Math.exp(-z*z/2)*t*(.31938153+t*(-.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-q:q};
 const panel=$('#panel'),btns=[],first=+(own.first||5);let cur=first;
 /* the drug's curve slides from the last condition's gain to the new one */
@@ -56,8 +56,8 @@ G.forEach(([t,sub],g)=>{const box=h('div','grp g'+g),hd=h('h3');hd.append(h('i',
 show(first);narrow.addEventListener('change',place);
 }
 
-/* ---- with and without the weakest trials. The list may bring its own rows and scale ---- */
-if($('#tw')){const own=$('#tw').dataset,lo=+(own.lo||-.12),span=+(own.span||1.7);(own.rows?JSON.parse(own.rows):[['Severe premenstrual symptoms',.88,.42,1.35,.74,-.02,1.50,''],['Obsessive-compulsive disorder',.50,.26,.73,.61,.31,.91,''],['Depression with a physical illness',.42,.21,.64,.54,.16,.91,''],['Long-lasting mild depression',.42,.06,.78,.46,.21,.70,'*'],['Bulimia',.36,.18,.55,.40,.06,.74,'*'],['Depression in adults',.24,.15,.33,.21,.14,.29,'†']]).forEach(([n,a,al,ah,b,bl,bh,m],i)=>{
+/* ---- with and without the weakest trials. The page brings the rows, and the scale if it differs ---- */
+if($('#tw')){const own=$('#tw').dataset,lo=+(own.lo||-.12),span=+(own.span||1.7);JSON.parse(own.rows).forEach(([n,a,al,ah,b,bl,bh,m],i)=>{
   const x=v=>(v-lo)/span*100,li=h('li'),t=h('span','t'),z=h('i','z');z.style.left=x(0)+'%';t.append(z);
   [[a,al,ah,'var(--mid)',4],[b,bl,bh,'var(--gain)',22]].forEach(([e,l,u,c,y],j)=>{const B=h('i','b'+(j?' two':'')),D=h('i','d'+(j?' two':''));
     B.style.cssText=`left:${x(l)}%;width:${x(u)-x(l)}%;top:${y+5}px;background:${c};--from:${x(al)}%;--fw:${x(ah)-x(al)}%;--ft:9px;--d:${.35+i*.12}s`;D.style.cssText=`left:${x(e)}%;top:${y}px;background:${c};--from:${x(a)}%;--ft:4px;--d:${.35+i*.12}s`;t.append(B,D)});
@@ -66,10 +66,8 @@ if($('#tw')){const own=$('#tw').dataset,lo=+(own.lo||-.12),span=+(own.span||1.7)
 /* ---- weeks ---- */
 if($('#wk')){[['Week 2',3],['Week 4',5],['Week 6',15]].forEach(([w,n])=>{const li=h('li'),box=h('span'),pod=h('span','pod');for(let i=0;i<n;i++){const b=h('i',i?'':'on');b.style.setProperty('--n',i);pod.append(b)}pod.setAttribute('role','img');pod.setAttribute('aria-label',`about 1 in ${n}`);box.append(pod,h('span','',` 1 in ${n}`));li.append(h('span','',w),box);$('#wk').append(li)});play($('#wk'))}
 
-/* ---- side effects. A list may bring its own rows: name, placebo, drug, 1 if the difference is good ---- */
-const DB={all:[['Trouble reaching orgasm*',9,29],['Any sexual problem',13,28],['Nausea',11,18],['Insomnia',10,17],['Sleepiness',7,16],['Tiredness',8,14],['Poor appetite',4,13],['Diarrhoea',9,12],['Tremor',2,10],['Anxiety',6,10],['Sweating',3,9],['Quit because of side effects',4,9]],
-  home:[['Depression score falls by half',38,48,1],['Stops because it is not helping',12,6,1],['Stops because of side effects',4,9],['Nausea',11,18],['Insomnia',10,18],['Sexual problems, when asked',13,28]]};
-$$('.db').forEach(host=>{(host.dataset.rows?JSON.parse(host.dataset.rows):DB[host.dataset.set]).forEach(([n,p,f,good],i,a)=>{
+/* ---- side effects. The page brings the rows: name, placebo, drug, 1 if the difference is good ---- */
+$$('.db').forEach(host=>{JSON.parse(host.dataset.rows).forEach(([n,p,f,good],i,a)=>{
   const x=v=>(v+3)/(host.dataset.max||36)*100,li=h('li',host.dataset.set==='all'&&i===a.length-1?'last':''),t=h('span','t'),ln=h('i','ln'),P=h('i','p'),F=h('i','f'),pl=h('span','pl',p),fl=h('span','fl',f);t.style.cssText=`--from:${x(p)}%;--d:${i*60}ms`;
   const L=Math.min(p,f),M=Math.max(p,f);ln.style.left=x(L)+'%';ln.style.width=x(M)-x(L)+'%';if(good){F.style.background='var(--gain)';ln.style.background='var(--gain)'}
   if(f<p){fl.classList.add('rev');pl.classList.add('rev');}P.style.left=x(p)+'%';F.style.left=x(f)+'%';if(f<p){pl.style.left=x(p)+'%';fl.style.right=100-x(f)+'%'}else{pl.style.right=100-x(p)+'%';fl.style.left=x(f)+'%'}
