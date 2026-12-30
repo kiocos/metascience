@@ -3,7 +3,7 @@
    Colour means something: green = gain or reliable, red = harm or unreliable, amber = caution, violet-grey = not evidence on patients. Blue is for links and controls.
    --tint is the medicine's own colour. It appears once, in the headline of its overview: keep surfaces, menus and notices neutral. One dot = one paper, or one person. No gradients. */
 :root{
-  --ground:#0b0c0e; --card:#15171b; --card2:#1f2227; --line:#1f2227; --line2:#30343b;
+  --ground:#0b0c0e; --card:#111316; --card2:#1a1c20; --line:#1c1e23; --line2:#30343b;
   --ink:#f5f6f7; --ink2:#c3c7ce; --ink3:#969ca7;
   --gain:#4fd1a1; --warn:#ecb866; --harm:#f0716f; --other:#777fae; --unknown:#646e80; --mid:#9aa3b2; --pale:#2c3037; --pale-line:#4b515c;
   --sky:#82b7ff; --hot:#f0716f; --on:#0a0c10; --rim:none;
