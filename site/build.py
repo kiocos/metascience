@@ -10,13 +10,15 @@ for p in OUT.iterdir():
     if p.name != '.nojekyll': shutil.rmtree(p) if p.is_dir() else p.unlink()
 for m in MEDICINES:
     for file, page in m.pages.items(): write(MEDICINES, m, file, page, m.values)
-    (OUT/m.slug/'data').mkdir(); (OUT/m.slug/'data/papers.json').write_text('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in m.rows) + '\n]\n')
+    (OUT/m.slug/'data/analysis').mkdir(parents=True)
+    for i, s in enumerate(m.analyses): (OUT/m.slug/f'data/analysis/{i}.json').write_text(json.dumps(s, ensure_ascii=False, separators=(',', ':')))
+    (OUT/m.slug/'data/papers.json').write_text('[\n' + ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in m.rows) + '\n]\n')
 t = (S/'home.html').read_text(); h = re.match(r'<!--\s*title: (.*?)\n\s*desc: (.*?)\s*-->\n', t, re.S)
 write(MEDICINES, None, 'index.html', (h[1], h[2], '', t[h.end():]), {f'{m.slug}_{k}': v for m in MEDICINES for k, v in m.values.items()} | dict(years_key=key()))
-for f in ('site.css', 'site.js', 'papers.js'): shutil.copy(S/f, OUT/f)
+for f in ('site.css', 'site.js', 'papers.js', 'paper.js'): shutil.copy(S/f, OUT/f)
 # the address of each shared file changes with its content, so that a browser never shows a new page with an old chart script or style
-ver = {f: hashlib.sha1((S/f).read_bytes()).hexdigest()[:8] for f in ('site.css', 'site.js', 'papers.js')}
-for p in OUT.rglob('*.html'): p.write_text(re.sub(r'((?:href|src)="(?:\.\./)*)(site\.css|site\.js|papers\.js)"', lambda m: f'{m[1]}{m[2]}?v={ver[m[2]]}"', p.read_text()))
+ver = {f: hashlib.sha1((S/f).read_bytes()).hexdigest()[:8] for f in ('site.css', 'site.js', 'papers.js', 'paper.js')}
+for p in OUT.rglob('*.html'): p.write_text(re.sub(r'((?:href|src)="(?:\.\./)*)(site\.css|site\.js|papers\.js|paper\.js)"', lambda m: f'{m[1]}{m[2]}?v={ver[m[2]]}"', p.read_text()))
 
 # Until December 2026 the Prozac pages stood at the top of the site. The old addresses lead to the new ones.
 for file in MEDICINES[0].pages:

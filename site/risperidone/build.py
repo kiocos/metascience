@@ -183,7 +183,7 @@ V['flaws2'] = '<ul class="pts">' + ''.join(f'<li>{ml(l[2:])}</li>' for l in md.s
 
 # ---------- pages ----------
 rep = report(F/'REPORT.md', ['themes/risperidone', 'themes/risperidone/results/review']); bodies['report.html'] = (*rep[:3], rep[3].replace('href="EFFICACY.md"', f'href="{GIT}themes/risperidone/EFFICACY.md"'))
-SITE = Medicine('risperidone', 'Risperidone', 'Risperdal', bodies, V, rows, icon='obl',
+SITE = Medicine('risperidone', 'Risperidone', 'Risperdal', bodies, V, rows, icon='obl', details={link(r['doi'], r['pmid']): r for r in P.to_dict('records')},
     nav=[('index.html', 'Overview'), ('conditions.html', 'Conditions'), ('use.html', 'Taking it'), ('compare.html', 'Compared'), ('safety.html', 'Side effects'), ('young-people.html', 'Young people'), ('evidence.html', 'Evidence'), ('papers.html', 'Papers'), ('report.html', 'Report'), ('methods.html', 'Methods')],
     warning='Nobody should start, change or stop risperidone because of this site. Talk to the prescriber first.',
     about='Part of an illustrated website on risperidone (Risperdal), drawn from 1,381 research papers. Pages cover each condition with trial-by-trial charts, dose, side effects, young people, comparisons with other antipsychotics, how reliable the studies are, a searchable list of papers, and methods. Science communication, evidence review.')

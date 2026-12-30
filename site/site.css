@@ -348,4 +348,10 @@ footer .two{columns:2;column-gap:32px}footer li:first-child{margin-top:0}
 }
 @media (max-width:480px){.chips{grid-template-columns:minmax(0,1fr)}.brand{display:none}.topbar .in{gap:8px}.ask{margin-left:0}.wk .pod{gap:3px}.wk .pod i{width:9px;height:9px}}
 @media (max-width:374px){.ask{font-size:14px;gap:4px}.topbar .in{gap:5px}.burger{padding-inline:10px}.wk .pod i{width:7px;height:7px}}
+/* links to our analysis of a paper, and the page that shows it */
+a.an{display:inline-flex;gap:6px;align-items:center;margin-left:8px;padding:1px 9px 1px 7px;border-radius:99px;background:var(--card2);font-size:13px;line-height:20px;font-weight:400;letter-spacing:0;color:var(--ink2)!important;text-decoration:none;white-space:nowrap;vertical-align:1px;transition:color .15s}a.an:hover{color:var(--ink)!important;text-decoration:underline}a.an i{width:7px;height:7px;border-radius:50%;flex:none}
+.sec:not(.doc) .tbl td:first-child a.an{display:flex;width:fit-content;margin:7px 0 0}
+.pl a.full{display:inline-block;margin-top:14px;font-size:15px;font-weight:500;color:var(--sky)}
+.one h1{font-size:clamp(28px,3.2vw,44px);line-height:1.18;letter-spacing:-.03em;max-width:32ch;text-wrap:pretty;overflow-wrap:anywhere}.one .meta{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:22px;font-size:16px;color:var(--ink3)}.one .tagp{display:flex;flex-wrap:wrap;gap:10px}.one .pill{text-decoration:none;color:var(--sky)}.one .lead{max-width:70ch}
+#paper .cols .dot{margin-top:14px;color:var(--ink);font-weight:500}#paper .tbl td{overflow-wrap:anywhere}@media(min-width:901px){#paper .bias td:first-child,#paper .facts td:first-child{width:30%}#paper .bias td:nth-child(2){white-space:nowrap}}#paper td:empty{display:none}@media(min-width:901px){#paper td:empty{display:table-cell}}
 @media print{.topbar,.toc,.find,.chips,.moreb{display:none}main::before{display:none}}

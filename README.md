@@ -52,6 +52,7 @@ and rewrites all of `docs/`. Do not edit `docs/` by hand.
   and write its card in `home.html`. The menu in the top bar and the footer pick it up.
 - Colours are at the top of `site.css`: dark by default, light under `data-theme="light"`, chosen with the switch in the top bar. The chart of papers by year on
   each first page is drawn by `years()` in `common.py`.
+- Every link to a paper on the lists gets an “analysis” link after it, made by `linked()` in `common.py`. It opens `paper.html#<DOI>`, drawn by `paper.js` from the paper’s row in the results.
 - `report.html` of each medicine is its `REPORT.md`, word for word: edit the report, then build.
 - The old Prozac addresses at the top of the site lead to `prozac/`.
 

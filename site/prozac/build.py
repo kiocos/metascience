@@ -178,7 +178,10 @@ V['cover'] = stack([('Papers found', f'{num(3549 + never - 6)} in all', [full, p
 
 # ---------- pages ----------
 bodies['report.html'] = report(ROOT/'themes/fluoxetine/REPORT.md', ['themes/fluoxetine', 'themes/fluoxetine/results/round2', 'themes/fluoxetine/results/round2/pools'])
-SITE = Medicine('prozac', 'Prozac', 'fluoxetine', bodies, V, rows,
+# the second round's reading comes first; the first round fills what it left empty
+first = {r['paper']: r for r in A.to_dict('records')}; DETAILS = {link(r['doi'], r['pmid']): r for r in A.to_dict('records')}
+for r in P.to_dict('records'): DETAILS[link(r['doi'], r['pmid'])] = first.get(r['paper'], {}) | {k: v for k, v in r.items() if v}
+SITE = Medicine('prozac', 'Prozac', 'fluoxetine', bodies, V, rows, details=DETAILS,
     nav=[('index.html', 'Overview'), ('conditions.html', 'Conditions'), ('use.html', 'Taking it'), ('compare.html', 'Compared'), ('safety.html', 'Side effects'), ('young-people.html', 'Young people'), ('evidence.html', 'Evidence'), ('papers.html', 'Papers'), ('report.html', 'Report'), ('methods.html', 'Methods')],
     warning='Nobody should start, change or stop fluoxetine because of this site. Talk to the prescriber first.',
     about='Part of an illustrated website on fluoxetine (Prozac), drawn from 2,352 research papers. Pages cover each condition with trial-by-trial charts, dose, side effects, young people, comparisons, how reliable the studies are, a searchable list of papers, and methods. Science communication, evidence review.')
