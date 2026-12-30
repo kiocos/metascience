@@ -202,6 +202,7 @@ main>section:not(.sec):not(.half){padding-block:clamp(12px,1.6vw,24px) clamp(24p
 .grp{margin-top:36px}.grp h3{display:flex;gap:12px;align-items:center;margin-bottom:12px;font-size:19px}.grp h3 small{font-weight:400;font-size:15px;color:var(--ink3);letter-spacing:0}
 .g0 .mk{background:var(--gain)}.g1 .mk{border:3.5px solid var(--warn)}.g2 .mk{background:var(--mid)}
 .g1 .pt{background:var(--card);border:3px solid var(--warn)}.g1 .bar{background:var(--warn)}.g2 .pt,.g2 .bar{background:var(--mid)}
+.g3 .mk,.g3 .pt,.g3 .bar{background:var(--unknown)}.row span>small{display:block;font-size:13px;font-weight:400;color:var(--ink3)}
 .axis{font-size:14px;color:var(--ink3)}.axis div{position:relative;height:42px;line-height:1.45}.axis span{position:absolute;bottom:0;transform:translateX(-50%);white-space:nowrap;text-align:center}
 .panel{position:sticky;top:88px}
 .panel h3{font-size:24px;line-height:1.25;letter-spacing:-.03em}.panel svg{display:block;width:100%;height:auto;margin:24px 0 16px;overflow:visible}

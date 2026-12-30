@@ -1,0 +1,690 @@
+[
+ {
+  "id": "A01",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "risk_of_bias": "trials at high risk hold most of the people (about 2,080 of 3,582); a third to two thirds often left early; the 3 better trials still show 0.41",
+   "inconsistency": "nearly all trials point the same way; the average is clear of the bar"
+  },
+  "bar": "6 PANSS points between groups (trial authors); 15 is for one person",
+  "exception": "",
+  "verdict": "probably works",
+  "plain": "About 47 in 100 respond on risperidone and 22 in 100 on placebo over 2 to 12 weeks.",
+  "doubt": "Direction is hardly in doubt: the step is for the high-risk trials holding most weight. The average (9.4 points) passes the 6-point bar but not 15 points. Maker trials give 0.67, rivals' trials 0.47."
+ },
+ {
+  "id": "A02",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "imprecision": "one trial, 158 people (-2), one step back for the dose trial; the interval starts at 0.35, just under the bar"
+  },
+  "bar": "none given; 0.4 SD or 10 more in 100 used",
+  "exception": "Haas 2009 second trial, standard v very low dose, 257 youths, 0.51 SD",
+  "verdict": "probably works",
+  "plain": "About 67 in 100 teenagers respond on risperidone and 35 in 100 on placebo.",
+  "doubt": "One placebo trial, by the maker."
+ },
+ {
+  "id": "A03",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "yes"
+  },
+  "why": {
+   "risk_of_bias": "the only trial is at high risk; counts come from a secondary report by the maker",
+   "imprecision": "89 events (-2), one step back for other trials; whole interval passes the bar"
+  },
+  "bar": "none given; 10 fewer relapses in 100 used",
+  "exception": "acute schizophrenia trials (A01) and the dose meta-analysis of 26 relapse trials (0.43)",
+  "verdict": "may work",
+  "plain": "About 10 in 100 relapse on risperidone injections and 29 in 100 after switching to placebo.",
+  "doubt": "Withdrawal design: everyone was already stable on risperidone. The dose meta-analysis covers newer antipsychotics as a group, so the exception leans on the acute trials too."
+ },
+ {
+  "id": "A04",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "imprecision": "182 people; interval from -0.27 to 0.68 holds harm and a clear gain"
+  },
+  "bar": "none given; 0.4 SD or 10 more in 100 used",
+  "exception": "",
+  "verdict": "unclear",
+  "plain": "Adding risperidone to clozapine has not been shown to help: about 19 in 100 respond with it and 16 in 100 without, in only 182 people.",
+  "doubt": "The two publicly paid trials give 0.42, the other two about nil."
+ },
+ {
+  "id": "A05",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "risk_of_bias": "3 of 6 trials at high risk but under half of the people; same result without them (0.56)",
+   "inconsistency": "all six trials favour risperidone; the spread comes from one trial (I2 15% without it)",
+   "imprecision": "1,163 people; interval clear of no effect, but 2.5 to 9.9 points crosses the bar of 5.4"
+  },
+  "bar": "5.4 YMRS points",
+  "exception": "",
+  "verdict": "works",
+  "plain": "About 53 in 100 respond on risperidone and 32 in 100 on placebo after 3 weeks.",
+  "doubt": "Five of six trials are by the maker; the one public trial found only 0.14 (-0.28 to 0.56)."
+ },
+ {
+  "id": "A06",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "imprecision": "131 people (-2), one step back for the TEAM trial; the interval starts at 0.33, just under the bar",
+   "inconsistency": "both trials show large gains"
+  },
+  "bar": "none given; 0.4 SD or 10 more in 100 used",
+  "exception": "TEAM trial, 279 children: 68 v 36 (lithium) and 68 v 24 (divalproex) per 100 responded",
+  "verdict": "probably works",
+  "plain": "About 63 in 100 children respond on risperidone and 23 in 100 on placebo.",
+  "doubt": "The second trial had 7 children on placebo, so the size of 1.28 is not reliable; the larger trial gives 0.90."
+ },
+ {
+  "id": "A07",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": -1,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "yes"
+  },
+  "why": {
+   "imprecision": "333 events, but the interval (0.42 to 1.08) crosses no effect and the bar",
+   "inconsistency": "I2 70%: three injection trials agree, the tablet trial shows nothing; already counted in the wide interval",
+   "indirectness": "for size: the gain is in mania only, not depression, and nearly all from injections"
+  },
+  "bar": "none given; 10 fewer relapses in 100 used",
+  "exception": "",
+  "verdict": "probably works",
+  "plain": "About 38 in 100 relapse on risperidone and 56 in 100 on placebo, mostly fewer manias and not fewer depressions.",
+  "doubt": "The tablet trial (60 people) found no difference. Three of four trials are by the maker."
+ },
+ {
+  "id": "A08",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "imprecision": "271 people (-1), taken back for the stopping trials; for size, 5.2 to 11.4 points crosses the bar of 6.6",
+   "risk_of_bias": "no pooled trial at high risk"
+  },
+  "bar": "6.6 points on ABC irritability",
+  "exception": "two stopping trials in autism (RUPP 2005, Troost 2005; A09), relapse ratio 0.30",
+  "verdict": "works",
+  "plain": "About 69 in 100 respond on risperidone and 25 in 100 on placebo.",
+  "doubt": "The interval of the responder ratio (0.81 to 10.34) is wide although scores agree well. Irritability and behaviour, not autism itself."
+ },
+ {
+  "id": "A09",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "imprecision": "56 people, 23 events (-2), one step back for the symptom trials; the interval passes the bar"
+  },
+  "bar": "none given; 10 fewer relapses in 100 used",
+  "exception": "four symptom trials in autism (A08), 0.96 SD",
+  "verdict": "probably works",
+  "plain": "About 18 in 100 relapse if they go on and 64 in 100 if they stop.",
+  "doubt": "Very small trials, only in children who had already done well."
+ },
+ {
+  "id": "A10",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": 0,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "high"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "imprecision": "466 people and clear of no effect; for size the interval starts at 0.42, on the bar, falls below it without Aman 2002, and the responder ratio crosses 1",
+   "risk_of_bias": "only 20 people in trials at high risk; same result without them"
+  },
+  "bar": "none given; 0.4 SD or 10 more in 100 used",
+  "exception": "",
+  "verdict": "works",
+  "plain": "About 58 in 100 children respond on risperidone and 34 in 100 on placebo over some weeks.",
+  "doubt": "At one year in TOSCA no clear difference remained. Abbasi 2026 (4.4 SD) is rightly left out."
+ },
+ {
+  "id": "A11",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "yes"
+  },
+  "why": {
+   "imprecision": "one trial, 116 events; for size, 5 to 22 fewer in 100 crosses the bar"
+  },
+  "bar": "none given; 10 fewer relapses in 100 used",
+  "exception": "",
+  "verdict": "probably works",
+  "plain": "About 27 in 100 relapse if they go on and 42 in 100 if they stop.",
+  "doubt": "42% and 62% left early. Exception not used: the short trials (A10) agree, but TOSCA shows no clear gain at one year."
+ },
+ {
+  "id": "A12",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "inconsistency": "the maker's trial finds a gain, the public one none",
+   "imprecision": "132 people; interval from -0.36 to 0.90"
+  },
+  "bar": "none given; 0.4 SD or 10 more in 100 used",
+  "exception": "",
+  "verdict": "unclear",
+  "plain": "Two small trials disagree, so we cannot say whether risperidone reduces aggression in adults with intellectual disability.",
+  "doubt": "Tyrer 2008 reports medians only."
+ },
+ {
+  "id": "A13",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": -1,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "no"
+  },
+  "why": {
+   "imprecision": "1,757 people, but the interval (-0.02 to 0.44) just crosses no effect and the 0.4 SD bar",
+   "inconsistency": "I2 75%, already in the interval for direction; for size, trials run from none to 0.40 and the responder counts pass 10 in 100",
+   "risk_of_bias": "the high-risk maker pool holds under half of the weight; same estimate without it"
+  },
+  "bar": "NPI 8 to 10 points; none for BEHAVE-AD, 0.4 SD used",
+  "exception": "",
+  "verdict": "probably works",
+  "plain": "On average a small gain: about 55 in 100 improve on risperidone and 42 in 100 on placebo, but only some 2.5 points on a 75-point scale.",
+  "doubt": "The verdict means a small effect. Two of the four maker trials missed their main outcome. Scores say small, responder counts (13 more in 100, interval crosses none) say more."
+ },
+ {
+  "id": "A14",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "yes"
+  },
+  "why": {
+   "imprecision": "one trial, 110 people, 47 events"
+  },
+  "bar": "none given; 10 fewer relapses in 100 used",
+  "exception": "",
+  "verdict": "may work",
+  "plain": "About 33 in 100 relapse if they go on and 60 in 100 if they stop.",
+  "doubt": "Exception not used: the symptom trials (A13) do not clearly show a gain. Only people who had responded."
+ },
+ {
+  "id": "A15",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "imprecision": "118 people; interval from -0.30 to 1.15 holds harm and a clear gain"
+  },
+  "bar": "5 Y-BOCS points, about 0.7 SD",
+  "exception": "",
+  "verdict": "unclear",
+  "plain": "About 34 in 100 respond with risperidone added and 10 in 100 with placebo, but in only 132 people, and the largest trial found nothing.",
+  "doubt": "Without the most favourable trial the gain is 0.22 SD."
+ },
+ {
+  "id": "A16",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate",
+   "yes_no": "no"
+  },
+  "why": {
+   "imprecision": "331 people; the interval only just clears no effect (0.01) and crosses it with the two silent trials; its top (0.45 SD, about 8 points) stays under the bar",
+   "risk_of_bias": "three quarters of the people are in the better trial; same estimate there (0.21)"
+  },
+  "bar": "9 CAPS points",
+  "exception": "",
+  "verdict": "probably little or no benefit",
+  "plain": "Risperidone lowers PTSD scores by about 4 points where 9 would be noticeable.",
+  "doubt": "A tiny effect is likely, one that matters is not. Two small trials gave no usable numbers. The 27 v 3 responders come from one small high-risk trial."
+ },
+ {
+  "id": "A17",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "moderate"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "cannot tell"
+  },
+  "why": {
+   "imprecision": "313 people; for size, the estimate (0.50) sits on the bar and the interval (0.26 to 0.73) runs well to both sides"
+  },
+  "bar": "3 HAM-D points or 0.5 SD",
+  "exception": "",
+  "verdict": "probably works",
+  "plain": "About 41 in 100 respond with risperidone added and 27 in 100 with placebo.",
+  "doubt": "2.8 HAM-D points is just under the bar, while remission (29 v 12 in 100) looks larger. Going on with it did not prevent relapse (A18)."
+ },
+ {
+  "id": "A18",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "no"
+  },
+  "why": {
+   "imprecision": "one trial, 130 events; the interval (0.77 to 1.23) allows about 12 fewer or 12 more relapses in 100"
+  },
+  "bar": "none given; 10 fewer relapses in 100 used",
+  "exception": "",
+  "verdict": "unclear",
+  "plain": "No gain was seen: about 53 in 100 relapsed on risperidone and 54 in 100 on placebo, in one trial.",
+  "doubt": "The claim rated is no important effect. The interval passes the bar by only about 2 in 100 on each side, so moderate would be defensible. The verdict list has no word for 'may be little or no benefit', which is what this is."
+ },
+ {
+  "id": "A19",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "very low",
+   "yes_no": "yes"
+  },
+  "why": {
+   "risk_of_bias": "the trial at high risk holds about 60% of the weight; the other shows a larger gain",
+   "imprecision": "80 people; the interval starts at 0.34, just under the bar"
+  },
+  "bar": "none given; 0.4 SD or 10 more in 100 used",
+  "exception": "",
+  "verdict": "may work",
+  "plain": "About 60 in 100 respond on risperidone and 17 in 100 on placebo, in only 82 people.",
+  "doubt": "Both trials point clearly the same way; the better one alone (34 people) would be rated low, so low is defensible."
+ },
+ {
+  "id": "A20",
+  "any": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": 0,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -2,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "no"
+  },
+  "why": {
+   "imprecision": "one treatment trial of 247 people; one prevention trial of 126 people with 27 events"
+  },
+  "bar": "none given; 0.4 SD or 10 in 100 used",
+  "exception": "",
+  "verdict": "unclear",
+  "plain": "Treating delirium in palliative care did not help and symptoms were slightly worse; one dose after heart surgery was followed by delirium in 11 in 100 instead of 32.",
+  "doubt": "Two different questions. The rating is for treatment in palliative care (no benefit, slightly worse); prevention is one small trial, low at best. No risk of bias rating in the packet."
+ },
+ {
+  "id": "A28",
+  "any": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low"
+  },
+  "matters": {
+   "start": "high",
+   "risk_of_bias": -1,
+   "inconsistency": 0,
+   "indirectness": 0,
+   "imprecision": -1,
+   "publication_bias": 0,
+   "up": 0,
+   "certainty": "low",
+   "yes_no": "no"
+  },
+  "why": {
+   "risk_of_bias": "all three trials judged at high risk; two papers not obtained",
+   "imprecision": "510 people, but the interval (-0.29 to 0.48) crosses the bar; it is -0.20 to 0.17 without the smallest trial",
+   "inconsistency": "one trial of 39 people stands apart; already in the interval"
+  },
+  "bar": "none given; 0.4 SD used",
+  "exception": "",
+  "verdict": "unclear",
+  "plain": "No gain was seen: about 40 in 100 respond on risperidone and 40 in 100 on placebo.",
+  "doubt": "The claim rated is no important effect. The largest trial (369 people) alone rules out a gain above about 0.2 SD. The verdict list has no word for 'may be little or no benefit', which is what this is."
+ }
+]

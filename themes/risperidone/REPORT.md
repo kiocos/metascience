@@ -7,7 +7,7 @@
 
 ## The answer
 
-**Risperidone eases the symptoms it is mainly used for, over weeks to months. Whether it makes lives better over years is not known.** The gain over placebo is medium-sized in acute schizophrenia and mania, and large in the short term for severe irritability in autism. It also helps severe aggression in children for some weeks, and probably lowers the risk of relapse in schizophrenia. But half of the 89 placebo trials lasted 8 weeks or less, 5 lasted a year or more, and none of those 5 printed how people rated their own quality of life.
+**Risperidone eases the symptoms it is mainly used for, over weeks to months. Whether it makes lives better over years is not known.** The gain over placebo is medium-sized in acute schizophrenia and mania, and large in the short term for severe irritability in autism. It also helps severe aggression in children for some weeks, and probably lowers the risk of relapse in schizophrenia, judging by one trial of it and 75 of antipsychotics as a group. But half of the 89 placebo trials lasted 8 weeks or less, 5 lasted a year or more, and none of those 5 printed how people rated their own quality of life.
 
 **It is about as effective as most rival drugs.** Clozapine probably does more for illness that resists treatment, but the evidence is weak. The differences between the others are mostly in side effects.
 
@@ -37,33 +37,33 @@ The last five lines come from all placebo trials together, at any age and for an
 | Lowers relapse: 10 v 29 in 100 stable people on an injection v placebo. | In everyday use [half stop within about five months](https://doi.org/10.1177/070674370505001404). |
 | Fewer movement problems than haloperidol, about half as many. | More movement problems than olanzapine or quetiapine. |
 | Less weight gain than olanzapine. | More weight gain than haloperidol, and marked in children. |
-| Helps in severe irritability in autism and severe aggression in children, and probably in mania in the young. | Raises prolactin more than almost any similar drug: missed periods, sexual problems, sometimes milk. |
+| Helps in severe irritability in autism and severe aggression in children, and perhaps in mania in the young. | Raises prolactin more than almost any similar drug: missed periods, sexual problems, sometimes milk. |
 | Tablets, liquid and injections lasting two weeks to two months. | More strokes, and probably more deaths, in people with dementia. |
 | An overdose of risperidone alone [is seldom dangerous](https://doi.org/10.1097/JCP.0b013e3181e5f7a5). Any overdose is still an emergency. | Patients' own view of their lives is hardly ever reported, and never against placebo for a year or more from the start. |
 
 ## When it works and when it does not
 
 "Effect" is the gain over placebo in standard deviations: 0.2 is small, 0.5 medium, 0.8 large. Brackets are 95% intervals. A star means only 2 or 3 results, where the true uncertainty is larger than shown (in dementia, 5 trials entered as 3 results).
-"Certainty" is how sure we can be that it helps at all, on the GRADE scale (high, moderate, low, very low). Two raters worked separately and the lower rating was kept. "Works" is used for high certainty and "probably works" for moderate. Trial detail: [EFFICACY.md](EFFICACY.md).
+"Certainty" is how sure we can be that it helps at all, on the GRADE scale (high, moderate, low, very low). Two raters worked separately, and two more rated the placebo results again with a fixed rule for small samples: fewer than 400 people costs one step, and fewer than 200, or a single trial with fewer than 400, two. For relapses the limits are 300 and 100 events. The lowest rating was kept. "Works" is used for high certainty and "probably works" for moderate. Trial detail: [EFFICACY.md](EFFICACY.md).
 
 | Condition | Effect on symptoms | Certainty | Big enough to notice? | Reading |
 |---|---|---|---|---|
 | Acute schizophrenia, adults | 0.53 (0.42 to 0.65), 19 trials | Moderate | For many: 47 v 22 in 100 respond | **Probably works.** The average gain, 9.4 points on the PANSS scale, is less than the 15 that one person needs to notice. |
-| Schizophrenia, teenagers | 0.68 (0.35 to 1.02), 1 trial | Moderate | Yes: 67 v 35 in 100 | Probably works. |
-| Staying well in schizophrenia | relapse 10 v 29 in 100, 1 trial | Moderate | Yes | **Probably works**, tested as an injection. |
+| Schizophrenia, teenagers | 0.68 (0.35 to 1.02), 1 trial, 158 people | Low | Yes: 67 v 35 in 100 | May work. Too few people for more. |
+| Staying well in schizophrenia | relapse 10 v 29 in 100, 1 trial, 89 relapses | Low for risperidone alone | Yes | **May work**, tested as an injection. [Antipsychotics as a group](https://doi.org/10.1002/14651858.CD008016.pub3) clearly do: 24 v 61 in 100. |
 | Mania, adults | 0.55 (0.28 to 0.83), 6 trials | High | Yes, for many: 53 v 32 in 100 | **Works.** The only trial not paid by the maker found little (0.14). |
-| Mania, children and teenagers | 1.28 (0.33 to 2.23)*, 2 trials | Moderate | Yes: 63 v 23 in 100 | Probably works. One small trial inflates the size; the larger gives 0.90. |
+| Mania, children and teenagers | 1.28 (0.33 to 2.23)*, 2 trials, 131 people | Low | Yes: 63 v 23 in 100 | May work. One small trial inflates the size; the larger gives 0.90. |
 | Staying well in bipolar disorder | relapse 36 v 56 in 100, 4 trials that disagree (risk ratio 0.67, 0.42 to 1.08) | Moderate | Cannot tell | Probably works against mania, not against depression. |
-| Autism with severe irritability | 0.96 (0.53 to 1.39), 4 trials | Moderate | Yes: 69 v 25 in 100 | **Probably works** for outbursts and aggression in the short term. |
-| Severe disruptive behaviour, children | 0.69 (0.42 to 0.95), 5 trials | High | Yes: 58 v 34 in 100 | **Works** for weeks. [A year later the gain was no longer clear](https://doi.org/10.1016/j.jaac.2016.03.014). |
-| Depression, added to an antidepressant | 0.50 (0.26 to 0.73)*, 2 trials | Moderate | Cannot tell: remission 29 v 12 in 100 | Probably works for some weeks. |
-| ... to prevent new depression | relapse 53 v 54 in 100, 1 trial | Moderate | No | **Probably does not help.** |
-| Tourette syndrome | 0.80 (0.34 to 1.26)*, 2 trials, 80 people | Low | Cannot tell | May work. |
+| Autism with severe irritability | 0.96 (0.53 to 1.39), 4 trials, 271 people | Moderate | Yes: 69 v 25 in 100 | **Probably works** for outbursts and aggression in the short term. |
+| Severe disruptive behaviour, children | 0.69 (0.42 to 0.95), 5 trials, 466 people | High | Yes: 58 v 34 in 100 | **Works** for weeks. [A year later the gain was no longer clear](https://doi.org/10.1016/j.jaac.2016.03.014). |
+| Depression, added to an antidepressant | 0.50 (0.26 to 0.73)*, 2 trials, 313 people | Moderate | Cannot tell: remission 29 v 12 in 100 | Probably works for some weeks. |
+| ... to prevent new depression | relapse 53 v 54 in 100, 1 trial, 130 relapses | Low | No | **Not shown to help.** |
+| Tourette syndrome | 0.80 (0.34 to 1.26)*, 2 trials, 80 people | Very low | Cannot tell | **Cannot say.** Both trials favour it, but 80 people are far too few. |
 | Dementia: agitation, psychosis | 0.21 (−0.02 to 0.44)*, 5 trials | Low | No: about 2.5 of 75 points | May work a little, for aggression and psychosis. See strokes and deaths below. |
 | Schizophrenia, added to clozapine | 0.21 (−0.27 to 0.68), 4 trials | Low | Cannot tell | **Not shown.** The largest trial found nothing. |
 | OCD, added to an antidepressant | 0.43 (−0.30 to 1.15), 4 trials | Low | Cannot tell | **Not shown.** The largest trial found nothing. |
 | Anxiety, generalised or with bipolar disorder | 0.10 (−0.29 to 0.48)*, 3 trials | Low that any gain is too small to matter | No, on average: 40 v 40 in 100 respond | **Not shown.** Only a trial of 39 people found a gain. |
-| Aggression, adults with intellectual disability | 0.27 (−0.36 to 0.90)*, 2 trials | Low | Cannot tell | **Not shown.** [The publicly funded trial](https://doi.org/10.1016/S0140-6736(08)60072-0) found no gain. |
+| Aggression, adults with intellectual disability | 0.27 (−0.36 to 0.90)*, 2 trials, 132 people | Very low | Cannot tell | **Cannot say.** [The publicly funded trial](https://doi.org/10.1016/S0140-6736(08)60072-0) found no gain. |
 | PTSD | 0.23 (0.01 to 0.45)*, 3 trials | Moderate that any gain is too small to matter | No: about 4 points, where 9 matter | **Little or no benefit.** |
 | Delirium in dying people | slightly worse than placebo, 1 trial | Low | No | **Probably does not help.** [Agar 2017](https://doi.org/10.1001/jamainternmed.2016.7491): distress a little worse, and survival no better. |
 
@@ -236,7 +236,7 @@ My reading of the evidence, for discussion with a doctor. It rests on symptoms a
 
 **A close call**
 - Severe aggression in children with disruptive behaviour: only for a limited time, after parent training and, in ADHD, a stimulant. A year later the gain was no longer clear.
-- Schizophrenia or mania in teenagers: it probably works, but weight gain is faster than in adults.
+- Schizophrenia or mania in teenagers: it may work, but only 289 were in placebo trials, and weight gain is faster than in adults.
 - Added to an antidepressant when depression does not lift: some weeks of benefit, no protection from relapse.
 - Tourette syndrome.
 - Long-term use in bipolar disorder: it probably lowers the risk of mania, not of depression.
@@ -340,7 +340,7 @@ Every rating with its reasons is in `results/review/papers.csv`.
 
 - **The numbers in the averages were extracted twice,** the second time blind (177 comparisons, 149 papers). Averages agreed within 0.1 standard deviations in 148 of 157 and counts closely in 52 of 53. The larger gaps came from using end scores or change scores when the groups had started at different levels.
 - **Side effects:** 837 of 871 numbers agreed within 20%, and 822 within 5%. Most of the rest were other definitions, times or dose groups.
-- **Certainty:** two raters worked separately on 43 outcomes. They gave the same rating in 37 and were one step apart in 6.
+- **Certainty:** two raters worked separately on 43 outcomes. They gave the same rating in 37 and were one step apart in 6. Two others rated the 21 placebo results again, blind to the first round and with the fixed rule for small samples, and agreed in 20. The lowest rating of all was kept. In schizophrenia in teenagers and mania in the young, the second pair took one step for size instead of two because of trials without a placebo group; I did not accept that, so both are low. The rule was set after seeing the results.
 - **Ratings:** 42 random papers were rated again blind. Validity agreed in 35, quality in 32 and "supported" in 32. The second reader was somewhat kinder.
 - **Criticism of other papers:** a sceptical reader rechecked 20 objections. None was overturned, but 6 were too strong and were reworded, moved to the milder list or left out.
 - **This report:** a separate reader checked it against the data and the papers and found 46 points to correct, among them three trials missing from the quality of life average. All are handled in this version.
@@ -366,11 +366,11 @@ Every rating with its reasons is in `results/review/papers.csv`.
 
 ## How it was done, and files
 
-Rules: `results/review/PROTOCOL.md`. Order of the scripts in `results/review`: `ris.py` (read and save), `merge.py`, `audit.py`, `pools.py`, `harms_pool.py`, `life_pool.py`, `funding.py`, `blind/make.py` and `blind/compare.py`, `check/compare_ratings.py`, `outside/ctgov.py`, `outside/ctgov_results.py` and `outside/ctgov_missing.py`, `grade/make.py` and `grade/final.py`, `efficacy_md.py`.
+Rules: `results/review/PROTOCOL.md`. Order of the scripts in `results/review`: `ris.py` (read and save), `merge.py`, `audit.py`, `pools.py`, `harms_pool.py`, `life_pool.py`, `funding.py`, `blind/make.py` and `blind/compare.py`, `check/compare_ratings.py`, `outside/ctgov.py`, `outside/ctgov_results.py` and `outside/ctgov_missing.py`, `grade/make.py`, `grade/size.py` and `grade/final.py`, `efficacy_md.py`.
 
 - [EFFICACY.md](EFFICACY.md): every trial in the averages, and those left out with the reason.
 - `papers.csv`: ratings, reasons and trial details of 1,859 papers. `efficacy.csv`, `harms.csv`, `measures.csv`, `life.csv`, `facts.csv`: every number extracted.
 - `pooled.csv`, `pool_trials.csv`, `harms_pooled.csv`, `measures_pooled.csv`, `life_pooled.csv`: the averages.
-- `grade/grade.csv`: certainty of each outcome, both raters, with reasons. `check/objections_out.json`: the recheck of the criticisms. `outside/`: the register.
+- `grade/grade.csv`: certainty of each outcome, all raters, with reasons. `grade/size.md`: people and events behind each result. `check/objections_out.json`: the recheck of the criticisms. `outside/`: the register.
 
 Downloads used `fetchpdf` from the Metascience Observatory (2026), Forensic Metascience AI Toolkit, https://github.com/The-Metascience-Observatory/forensic-metascience-ai-toolkit.

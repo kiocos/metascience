@@ -52,7 +52,7 @@ function show(i){cur=i;const c=C[i],n=Math.round(cdf(c[2]/Math.SQRT2)*100);
 G.forEach(([t,sub],g)=>{const box=h('div','grp g'+g),hd=h('h3');hd.append(h('i','mk'),t,h('small','',sub));const ul=h('ul');box.append(hd,ul);$('#rows').append(box);let n=0;
   C.forEach((c,i)=>{if(c[0]!==g)return;const li=h('li'),b=h('button','row');b.setAttribute('aria-controls','panel');
     const tr=h('span','trk'),z=h('i','zero'),br=h('i','bar'),pt=h('i','pt');tr.style.cssText=`--z:${X(0)}%;--d:${n++*70}ms`;z.style.left=X(0)+'%';br.style.left=X(c[3])+'%';br.style.width=X(Math.min(c[4],HI))-X(c[3])+'%';pt.style.left=X(c[2])+'%';tr.append(z,br,pt);if(c[4]>HI)tr.append(h('i','cutr'));
-    b.append(h('span','',c[1]),tr,h('span','val',c[2].toFixed(2)+(c[8]?'*':'')));b.onclick=()=>show(i);btns[i]=b;li.append(b);ul.append(li)});play(box)});
+    const nm=h('span','',c[1]);if(own.people)nm.append(h('small','',c[6]+' people'));b.append(nm,tr,h('span','val',c[2].toFixed(2)+(c[8]?'*':'')));b.onclick=()=>show(i);btns[i]=b;li.append(b);ul.append(li)});play(box)});
 show(first);narrow.addEventListener('change',place);
 }
 

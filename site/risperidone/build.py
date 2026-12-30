@@ -115,7 +115,7 @@ for i, c in enumerate(C):
     bodies[f'conditions/{c["slug"]}.html'] = (nm, re.sub('<[^>]+>', '', c['lead']), 'conditions.html', b)
 chart = [c for c in C if c.get('chart')]
 V['cdata'] = json.dumps([[c['group'], c['name'], *(round(float(main(c['pool'])[k]), 2) for k in ('est', 'lo', 'hi')), 5 if c['slug'] == 'dementia' else int(main(c['pool']).k), num(main(c['pool']).n), certain(c).lower(), 1 if star(main(c['pool'])) else 0, c['panel'], c['slug']] for c in chart], ensure_ascii=False).replace('</', '<\\/')
-V |= dict(nchart=str(len(chart)), ncond=str(len(C)), cgroups=js([list(GROUPS[j]) for j in range(3)]))
+V |= dict(nchart=str(len(chart)), ncond=str(len(C)), cgroups=js([list(GROUPS[j]) for j in range(4)]))
 def shown(c):
     if c.get('pool'): r = main(c['pool']); return f2(r.est) + star(r)
     if c.get('relapse'): f, p, *_ = rtot(c['relapse']); return f'{f:.0f} v {p:.0f}'

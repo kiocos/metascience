@@ -22,3 +22,14 @@ Certainty: high, moderate, low, very low. Never count the same doubt twice. Do n
 
 Output: JSON list, one object per outcome: {"id": "A01", "any": {"start": "high", "risk_of_bias": -1, "inconsistency": 0, "indirectness": 0, "imprecision": 0, "publication_bias": 0, "up": 0, "certainty": "moderate"}, "matters": {same keys, "yes_no": "yes" | "no" | "cannot tell"}, "why": {"risk_of_bias": "...", ...}, "bar": "...", "verdict": "...", "plain": "...", "doubt": "anything in the packet that looks wrong or that a reader must know"}
 The certainty must equal start plus the steps (never below very low). Check this with a script before you finish.
+
+## Sample size: a fixed rule (added in the second round, 2026-12-30)
+
+The first round judged sample size loosely. In the second round, `imprecision` for both claims starts from this rule, using `size.md`:
+- Average scores: fewer than 400 people in all, -1. Fewer than 200 people, or a single trial with fewer than 400, -2.
+- Yes/no outcomes such as relapse: fewer than 300 events in all, -1. Fewer than 100 events, -2.
+- One step less only if other randomised evidence on risperidone in the same condition, named in the packet, clearly points the same way. Name it.
+- At least -1 as well if the interval crosses the line of the claim, and -2 if it holds both harm and a clear gain. This and the size count once together, never more than -2.
+- With 2 or 3 trials, look at the Hartung-Knapp interval too, but with 2 trials it is nearly always useless; do not take down for that alone.
+
+Being above the limit does not make a result certain: the other reasons are judged as before, on their own merits. A small sample is no reason to lower a result twice, and no reason to call a drug useless.
